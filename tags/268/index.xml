@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>268 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/268/</link>
+		<description>Recent content in 268 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 09 Apr 2012 20:36:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/268/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El nuevo juego del creador de Minecraft se basa en la programación en ensamblador</title>
+				<link>https://www.cyberhades.com/2012/04/09/el-nuevo-juego-del-creador-de-minecraft-se-basa-en-la-programacion-en-ensamblador/</link>
+				<pubDate>Mon, 09 Apr 2012 20:36:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/09/el-nuevo-juego-del-creador-de-minecraft-se-basa-en-la-programacion-en-ensamblador/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/0x10c_7061826305_o_opt.jpg&#34; alt=&#34;0x10c&#34; width=&#34;470&#34; height=&#34;192&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues sí, el juego llamado &lt;strong&gt;&lt;a href=&#34;http://0x10c.com/&#34;&gt;0x10^c&lt;/a&gt;&lt;/strong&gt; (elevado a &#34;c&#34;) y &lt;strong&gt;se desarrolla en un universo de Ciencia Ficción&lt;/strong&gt; donde un error en un ordenador hace hibernar en 1988 a toda la Humanidad hasta trillones de años en el futuro, cuando el Universo casi está desapareciendo. Tendrá batallas estelares contra la &lt;em&gt;IA&lt;/em&gt; o incluso otros jugadores, etc, pero lo mejor es que &lt;strong&gt;todo el juego gira alrededor de un ordenador de 16 bits llamado DCPU-16&lt;/strong&gt; (el único sistema que había en 1988). E&lt;strong&gt;ste ordenador está instalado en las naves espaciales&lt;/strong&gt; de los jugadores  y &lt;strong&gt;cada una de ellas contiene un ordenador DCPU-16 totalmente funcional&lt;/strong&gt; para controlar toda la nave y que tendremos que programar en &lt;a href=&#34;http://es.wikipedia.org/wiki/Lenguaje_ensamblador&#34;&gt;lenguaje ensamblador&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

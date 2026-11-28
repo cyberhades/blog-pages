@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SP1 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sp1/</link>
+		<description>Recent content in SP1 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Apr 2008 18:53:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sp1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Windows Vista sólo reconoce 3Gb de tus 4Gb ... y el SP1 de Vista te engaña</title>
+				<link>https://www.cyberhades.com/2008/04/11/windows-vista-solo-reconoce-3gb-de-tus-4gb-y-el-sp1-de-vista-te-engana/</link>
+				<pubDate>Fri, 11 Apr 2008 18:53:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/04/11/windows-vista-solo-reconoce-3gb-de-tus-4gb-y-el-sp1-de-vista-te-engana/</guid>
+				<description>&lt;img src=&#34;http://blogs.technet.com/blogfiles/askperf/WindowsLiveWriter/MemoryManagementDudeWheresmyRAM_6E4B/4GBVista.jpg&#34; alt=&#34;&#34; /&gt;&#xA;&lt;p&gt;Primero el tema de los 4Gb:&lt;/p&gt;&#xA;&lt;p&gt;Te compras un PC con 4 o más Gb de RAM, con Windows Vista, llegas a casa y toma castaña, sólo reconoce 3Gb.&lt;/p&gt;&#xA;&lt;p&gt;Vamos a intentar explicar el motivo:&lt;/p&gt;&#xA;&lt;p&gt;Un &lt;a href=&#34;http://es.wikipedia.org/wiki/32_bits&#34;&gt;sistema operativo de 32 bits &lt;/a&gt;como Vista, debería de soportar 2&lt;sup&gt;32&lt;/sup&gt; bytes = 4GB de memoria. En cambio sólo puedes ver 3.12 Gb de esos 4. No es un problema de hardware aunque lo parezca.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

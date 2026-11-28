@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rifle on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rifle/</link>
+		<description>Recent content in Rifle on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 26 Apr 2010 11:30:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rifle/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sniffing rifle, para WiFi y Bluetooth</title>
+				<link>https://www.cyberhades.com/2010/04/26/sniffing-rifle-para-wifi-y-bluetooth/</link>
+				<pubDate>Mon, 26 Apr 2010 11:30:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/26/sniffing-rifle-para-wifi-y-bluetooth/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/wifi-bt-sniffing-rifle.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-13482 aligncenter&#34; title=&#34;wifi-bt-sniffing-rifle&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/wifi-bt-sniffing-rifle.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;241&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Usando un rifle de juguete &#34;&lt;a href=&#34;http://www.hasbro.com/nerf/n-strike/&#34;&gt;Nerf&lt;/a&gt;&#34;, dos antenas usando recipientes de &lt;a href=&#34;http://images.google.es/images?hl=es&amp;amp;q=antenas%20pringles&amp;amp;um=1&amp;amp;ie=UTF-8&amp;amp;source=og&amp;amp;sa=N&amp;amp;tab=wi&#34;&gt;Pringles&lt;/a&gt;, un tablet PC (&lt;a href=&#34;http://www.umpcportal.com/products/Fujitsu/Lifebook%20U810/FPCM21341&#34;&gt;Fujitsu u810&lt;/a&gt;) y otros objetos varios, &lt;a href=&#34;http://www.hackfromacave.com/articles_and_adventures/building_vera-ng.html&#34;&gt;[.ronin]&lt;/a&gt; ha construido este &lt;strong&gt;espectacular rifle para buscar y conectar con dispositivos Bluetooth o WiFi&lt;/strong&gt;. La primera prueba, en un centro comercial donde encontró 250 dispositivos Bluetooth usando &lt;a href=&#34;http://www.hackfromacave.com/projects/spooftooph.html&#34;&gt;SpoofTooph&lt;/a&gt;.&lt;/p&gt;&#xA;Aquí puedes ver una &lt;a href=&#34;http://www.google.com/url?sa=t&amp;amp;source=web&amp;amp;ct=res&amp;amp;cd=6&amp;amp;ved=0CCMQFjAF&amp;amp;url=http%3A%2F%2Fwww.hackfromacave.com%2Fpublications%2FVERA-NG_CarolinaCon2010.pdf&amp;amp;rct=j&amp;amp;q=vera-ng&amp;amp;ei=uWXQS8-HL4iSNrPopfYP&amp;amp;usg=AFQjCNHjKC9wvJefxd_jL1Lk1qH_jtfCMw&amp;amp;sig2=Nu4LP5MD16BReBFZa1Cd3A&#34;&gt;presentación en PDF &lt;/a&gt;sobre el aparatito.&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hackaday.com/2010/04/23/wifi-and-bluetooth-sniffing-rifle/&#34;&gt;HackADay&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rfiddler</title>
+				<link>https://www.cyberhades.com/2009/12/30/rfiddler/</link>
+				<pubDate>Wed, 30 Dec 2009 03:28:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/30/rfiddler/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/rfiddler.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-10952&#34; title=&#34;rfiddler&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/rfiddler.jpg&#34; alt=&#34;&#34; width=&#34;560&#34; height=&#34;209&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Pistola o más bien parece un rifle, que destruye (quema) chips de identificación por radiofrecuencia (RFID) y algún otro dispositivo electrónico, como lápices USB.&#xA;&lt;p&gt;Según el creador de esta arma de ciencia ficción, se ha basado en una &lt;a href=&#34;https://events.ccc.de/congress/2005/static/r/f/i/RFID-Zapper%28ES%29_42f2.html&#34;&gt;charla del CCC del 2005&lt;/a&gt;. Aquí os dejo un vídeo de demostración. En el mismo podéis ver como destruye un pasaporte Alemán y una tarjeta de hotel.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/wApnKraftWo&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=de_DE&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/wApnKraftWo&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=de_DE&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

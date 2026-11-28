@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Copy on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/copy/</link>
+		<description>Recent content in Copy on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 02 Sep 2010 03:16:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/copy/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Réplica casera 1:10 de un Cray-1A</title>
+				<link>https://www.cyberhades.com/2010/09/02/replica-casera-110-de-un-cray-1a/</link>
+				<pubDate>Thu, 02 Sep 2010 03:16:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/02/replica-casera-110-de-un-cray-1a/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;cray_vs_cray by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cray_vs_cray_4949687729_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cray_vs_cray_4949687729_o_opt.jpg&#34; alt=&#34;cray_vs_cray&#34; width=&#34;500&#34; height=&#34;266&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Chris Fenton nos cuenta en su el &lt;a href=&#34;http://chrisfenton.com/&#34;&gt;blog&lt;/a&gt; el proceso que siguió para hacer una réplica 1:10 de un &lt;a href=&#34;http://www.cisl.ucar.edu/computers/gallery/cray/cray1.jsp&#34;&gt;Cray-1A&lt;/a&gt;. En dicha entrada también podemos ver algunas fotos del proceso de la creación del mismo.&#xA;&lt;p&gt;Para emular el hardware, usó una Xilinx Spartan-3E 1600, según la FPGA más grande que encontró a un precio razonable. Actualmente su réplica corre a 33MHz y dispone de 4096 palabras de RAM. El sistema todavía está incompleto. Algunas de las funciones que le faltan son:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Duplicando discos de vinilo</title>
+				<link>https://www.cyberhades.com/2010/08/13/duplicando-discos-de-vinilo/</link>
+				<pubDate>Fri, 13 Aug 2010 02:24:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/13/duplicando-discos-de-vinilo/</guid>
+				<description>&lt;p&gt;En los tiempos que corren, ya casi ni nos preocupamos por copiar CDs o DVDs, sino que lo que sea nos lo bajamos, lo escuchamos o vemos y si nos gusta, vamos y lo compramos&amp;hellip; ¿Verdad?&lt;/p&gt;&#xA;&lt;p&gt;Algunos de ustedes puede que ni hayan visto y/o escuchado un disco de vinilo, pero antiguamente todo lo que podías hacer era grabar la música a una cinta de &lt;a href=&#34;http://es.wikipedia.org/wiki/Casete&#34;&gt;casete&lt;/a&gt;. Nunca se me había pasado por la cabeza el copiar un disco de vinilo a otro, hasta que vi &lt;a href=&#34;http://mikesenese.com/DOIT/2010/07/how-vinyl-records-are-made-and-how-to-pirate-a-vinyl-record/&#34;&gt;esta entrada&lt;/a&gt;, donde explican paso a paso de como crear/copiar un disco de estos. Mirando las fotos, que a continuación os dejo aquí, parece un proceso fácil. Me pregunto si en la práctica también lo es.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

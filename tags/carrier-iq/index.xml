@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Carrier IQ on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/carrier-iq/</link>
+		<description>Recent content in Carrier IQ on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 Nov 2011 23:10:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/carrier-iq/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Carrier IQ, la aplicación secreta que te vigila</title>
+				<link>https://www.cyberhades.com/2011/11/30/carrier-iq-la-aplicacion-secreta-que-te-vigila/</link>
+				<pubDate>Wed, 30 Nov 2011 23:10:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/30/carrier-iq-la-aplicacion-secreta-que-te-vigila/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;httpv://youtu.be/T17XQI_AYNo&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Menudo lío se está montando en el mundo &lt;del&gt;de Android&lt;/del&gt; de los Smartphones. Un desarrollador de aplicaciones ha publicado una prueba concluyente donde demuestra que &lt;strong&gt;millones de smartphones con Android (iPhone, Nokia y Blackberry también) son monitorizados secretamente controlando las pulsaciones de teclas, localizaciones geográficas y mensajes recibidos.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;Trevor Eckhart&lt;/em&gt; ha sido el creador de este video donde se prueba que una empresa de Silicon Valley llamada &lt;a href=&#34;http://www.carrieriq.com/&#34;&gt;Carrier IQ&lt;/a&gt; &lt;strong&gt;almacena en tiempo real las teclas pulsadas&lt;/strong&gt;. Usando un&lt;em&gt; sniffer&lt;/em&gt; mientras el dispositivo estaba en &#34;&lt;em&gt;modo avión&lt;/em&gt;&#34; ha demostrado como cada número pulsado y cada mensaje recibido es monitorizado por el software.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

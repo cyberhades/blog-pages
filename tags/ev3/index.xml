@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>EV3 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ev3/</link>
+		<description>Recent content in EV3 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 13 Feb 2013 23:18:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ev3/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lego Mindstorms EV3 compatible con Android y iOS para este año</title>
+				<link>https://www.cyberhades.com/2013/02/13/lego-mindstorms-ev3-compatible-con-android-y-ios-para-este-ano/</link>
+				<pubDate>Wed, 13 Feb 2013 23:18:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/13/lego-mindstorms-ev3-compatible-con-android-y-ios-para-este-ano/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/Unjiv0oBcV0?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Cuando &lt;a href=&#34;http://www.cyberhades.com/2012/01/06/mi-regalo-de-reyes-lego-mindstorm-nxt-2-0/&#34;&gt;&lt;strong&gt;aún no he abierto mi Lego Mindstorm NXT 2.0&lt;/strong&gt; &lt;/a&gt;(sí sí, lleva un año cerrado en la caja), &lt;strong&gt;ya está a punto de salir (a mitad de este año) la nueva generación llamada &lt;a href=&#34;http://mindstorms.lego.com/en-us/News/ReadMore/Default.aspx?id=476243&#34;&gt;EV3&lt;/a&gt;&lt;/strong&gt;. Una de sus nuevas características es que &lt;strong&gt;son compatibles con &lt;em&gt;iOS&lt;/em&gt; y &lt;em&gt;Android&lt;/em&gt;&lt;/strong&gt; para poder controlarlos. El &lt;em&gt;firmware&lt;/em&gt; del &amp;ldquo;&lt;em&gt;ladrillo&lt;/em&gt;&amp;rdquo; es ahora Linux, lleva un procesador ARM9, sensor de infrarrojos y expansión por tarjeta SD.&lt;/p&gt;&#xA;&lt;img alt=&#34;Cerebro-Lego-Mindstorms-EV3&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cerebro-lego-mindstorms-ev3_8471128267_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;432&#34; /&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

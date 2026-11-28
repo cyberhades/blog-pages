@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Phpvirtualbox on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/phpvirtualbox/</link>
+		<description>Recent content in Phpvirtualbox on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 20 Jul 2010 16:23:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/phpvirtualbox/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Administra tu VirtualBox remotamente</title>
+				<link>https://www.cyberhades.com/2010/07/20/administra-tu-virtualbox-remotamente/</link>
+				<pubDate>Tue, 20 Jul 2010 16:23:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/20/administra-tu-virtualbox-remotamente/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/500x_sshot-2010-07-19-1-15-11-52_4811981041_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;371&#34; /&gt;&lt;/p&gt;&#xA;Siempre podemos tirar de algún software de administración remota para conectarnos a nuestra máquina y hacer lo que tengamos que hacer, pero si necesitamos administrar cierto software de forma remota y además lo podemos hacer a través de una interfaz web mejor que mejor. Eso implica que podríamos conectarnos desde cualquier parte del mundo y un navegador controlar nuestro servidor.&#xA;&lt;p&gt;Leyendo &lt;a href=&#34;http://lifehacker.com/5590935/phpvirtualbox-manages-your-virtual-machines-remotely&#34;&gt;lifehacker&lt;/a&gt;, conocí este proyecto llamado &lt;a href=&#34;http://code.google.com/p/phpvirtualbox/&#34;&gt;phpVirtualBox&lt;/a&gt;. Este proyecto precisamente nos permita controlar de forma remota a través de una interfaz web nuestro &lt;a href=&#34;www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt;. Dicha interfaz requiere el uso de un navegador moderno.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

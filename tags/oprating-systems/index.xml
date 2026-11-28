@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Oprating Systems on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/oprating-systems/</link>
+		<description>Recent content in Oprating Systems on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 09 Feb 2010 04:22:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/oprating-systems/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Chuletas para desarrolladores</title>
+				<link>https://www.cyberhades.com/2010/02/09/chuletas-para-desarrolladores/</link>
+				<pubDate>Tue, 09 Feb 2010 04:22:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/09/chuletas-para-desarrolladores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/devcheatsheets.gif&#34;&gt;&lt;img class=&#34;size-full wp-image-11961  aligncenter&#34; title=&#34;devcheatsheets&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/devcheatsheets.gif&#34; alt=&#34;&#34; width=&#34;430&#34; height=&#34;80&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Bueno viendo la cantidad y chuletas que han recopilado en &lt;a href=&#34;http://devcheatsheet.com/&#34;&gt;devcheatsheet&lt;/a&gt;, podemos decir que no son sólo para desarrolladores. Las hay de todos los tipos, lenguajes de programación, seguridad, servidores, sistemas operativos, aplicaciones varias, etc.&#xA;&lt;p&gt;Un repositorio muy completo y que seguro que te interesa tener en tus marcadores.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

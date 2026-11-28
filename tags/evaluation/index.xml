@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Evaluation on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/evaluation/</link>
+		<description>Recent content in Evaluation on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 17 Aug 2012 01:01:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/evaluation/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Evaluación de seguridad en aplicaciones Android</title>
+				<link>https://www.cyberhades.com/2012/08/17/evaluacion-de-seguridad-en-aplicaciones-android/</link>
+				<pubDate>Fri, 17 Aug 2012 01:01:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/17/evaluacion-de-seguridad-en-aplicaciones-android/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/asef-architecturepng_7798576388_o_opt.png&#34; alt=&#34;asef&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/asef-architecturepng_7798576388_o_opt.png&#34;&gt;Android Security Evaluation Framework o ASEF&lt;/a&gt; es básicamente un dispositivo virtual de Android (AVD - Android Virtual Device) pre-configurado capaz de estudiar el comportamiento de una o varias aplicaciones Android. La idea es importar dentro de este una o varias aplicaciones de un dispositivo Android, ya sean éstas, pre-instaladas por nuestro proveedor o instaladas por nosotros mismos.&lt;/p&gt;&#xA;&lt;p&gt;Este framework o marco de trabajo simula el ciclo completo de una aplicación y recoge toda la información que la aplicación maneja. Éste requiere intervención del usuario, es decir, el proceso sería instalar una aplicación dentro de este dispositivo virtual y jugar con dicha aplicación, ASEF monitorizará y guardará toda la actividad generada y luego basado en la colección de dichos datos aplica un serie de análisis cuyo objetivo es detectar comportamiento fuera de los normal, envío de datos personales: IMEI, IMSI, número de teléfono, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evaluación de seguridad en aplicaciones web</title>
+				<link>https://www.cyberhades.com/2009/10/09/evalucion-de-seguridad-en-aplicaciones-web/</link>
+				<pubDate>Fri, 09 Oct 2009 10:56:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/09/evalucion-de-seguridad-en-aplicaciones-web/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8821  aligncenter&#34; title=&#34;webappsec&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/webappsec.jpg&#34; alt=&#34;webappsec&#34; width=&#34;400&#34; height=&#34;99&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El consorcio de seguridad de aplicaciones web (&lt;a href=&#34;http://www.webappsec.org/&#34;&gt;Web Application Security Consortium&lt;/a&gt;) acaba hacer público, la primera versión del poyecto titulado: &lt;a href=&#34;http://projects.webappsec.org/Web-Application-Security-Scanner-Evaluation-Criteria&#34;&gt;Web Application Security Scanner Evaluation Criteria&lt;/a&gt; (Criterio de evaluación de escaners de seguridad de aplicaciones web). Este documento ha sido elaborado gracias a la experiencia aportado por un gran número de voluntarios. El objetivo de este proyecto, es proveer una guía a seguir a la hora de evaluar una aplicación web desde el punto de vista de la seguridad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Paint on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/paint/</link>
+		<description>Recent content in Paint on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 09 Aug 2012 03:51:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/paint/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Programando desde el Paint</title>
+				<link>https://www.cyberhades.com/2012/08/09/programando-desde-el-paint/</link>
+				<pubDate>Thu, 09 Aug 2012 03:51:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/09/programando-desde-el-paint/</guid>
+				<description>&lt;a href=&#34;http://i.imgur.com/QlGpd.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-qlgpdgifpng_7744045730_o_opt.png&#34; alt=&#34;Screenshot-QlGpd.gif.png&#34; width=&#34;500&#34; height=&#34;276&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;¿Quién dijo que vi o vim era el mejor editor para programar? ¿Emacs? Los hombres programan desde el ¡&lt;strong&gt;Paint&lt;/strong&gt;! Haz click en la imagen y lo comprobarás.&lt;/p&gt;&#xA;&lt;!-- #VIMPRESS_TAG# https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2012/08/vimpress_502325cb_mkd.txt vimpress_502325cb_mkd.txt --&gt;</description>
+			</item>
+	</channel>
+</rss>

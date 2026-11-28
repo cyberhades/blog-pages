@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Compartir on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/compartir/</link>
+		<description>Recent content in Compartir on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 04 Nov 2010 13:42:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/compartir/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Herramientas para crear tu propia red local desde Internet usando VPN</title>
+				<link>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</link>
+				<pubDate>Thu, 04 Nov 2010 13:42:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;xbox-router2 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xbox-router2_5145793448_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xbox-router2_5145793448_o_opt.jpg&#34; alt=&#34;xbox-router2&#34; width=&#34;433&#34; height=&#34;291&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Foto vista en &lt;a href=&#34;http://www.vidaextra.com/xbox-360/crea-tu-propio-adaptador-wireless-para-xbox360-y-olvidate-de-cables&#34;&gt;VidaExtra&lt;/a&gt;)&lt;/p&gt;&#xA;Llevamos tiempo NOP y yo pensando la forma óptima de jugar desde Internet pero en modo red local con nuestras Xbox (sin tener que usar el Xbox Live). Lo tenemos claro, sólo hay que crear una &lt;a href=&#34;http://es.wikipedia.org/wiki/Red_privada_virtual&#34;&gt;VPN&lt;/a&gt; y montar nuestra propia red. Por supuesto &lt;strong&gt;no sólo vale para Xbox&lt;/strong&gt;, también podrías jugar desde cualquier plataforma que tenga opción de jugar por red local. Pero además, &lt;strong&gt;no sólo es para jugar&lt;/strong&gt;, podrías &lt;span style=&#34;text-decoration: underline;&#34;&gt;compartir archivos&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;hacer streaming de video ó musica&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;imprimir&lt;/span&gt; en cualquier impresora conectada en la red, etc  ...&#xA;&lt;p&gt;&lt;strong&gt;Hay dos formas&lt;/strong&gt;, puedes &lt;strong&gt;configurar los routers&lt;/strong&gt; (ya pondremos una entrada próximamente) para crear la VPN (es la mejor opción, pero es más compleja y además depende también del hardware) y la otra es &lt;strong&gt;usar una de estas tres herramientas&lt;/strong&gt; (hay más, hemos seleccionado estas tres por su sencillez de instalación y gestión) instaladas en un PC con Linux o Windows (sólo para el servidor, luego &lt;span style=&#34;text-decoration: underline;&#34;&gt;no importa la plataforma que conectes a la red tanto de ordenadores como de consolas ó incluso reproductores multimedia&lt;/span&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Dushare, sencilla herramienta P2P vía web para compartir ficheros </title>
+				<link>https://www.cyberhades.com/2010/09/04/dushare-sencilla-herramienta-p2p-via-web-para-compartir-ficheros/</link>
+				<pubDate>Sat, 04 Sep 2010 09:06:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/04/dushare-sencilla-herramienta-p2p-via-web-para-compartir-ficheros/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;dushare by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dushare_4956531742_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dushare_4956531742_o_opt.jpg&#34; alt=&#34;dushare&#34; width=&#34;500&#34; height=&#34;410&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Buena herramienta para transferir ficheros a quien quieras de una manera sencilla, ideal para casos urgentes y no tienes a mano un &lt;a href=&#34;http://es.wikipedia.org/wiki/File_Transfer_Protocol&#34;&gt;FTP&lt;/a&gt;. &lt;strong&gt;Si es demasiado grande para el email o si está detrás de un cortafuegos, esta puede ser la solución ya que la transferencia se hace vía navegador&lt;/strong&gt;. La velocidad de transferencia será tan rápida como la que tengas contratada con tu proveedor de Internet.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ubuntu &#43; fotos &#43; flickr = Nautilus Uploader</title>
+				<link>https://www.cyberhades.com/2010/03/10/ubuntu-fotos-flickr-nautilus-uploader/</link>
+				<pubDate>Wed, 10 Mar 2010 12:30:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/10/ubuntu-fotos-flickr-nautilus-uploader/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-12647 aligncenter&#34; title=&#34;nautilus-flickr-uploader&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/nautilus-flickr-uploader-300x208.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;208&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Flickr no tenía una herramienta específica, basada en linux, para subir las fotos hasta que ha llegado &lt;strong&gt;Nautilus Flickr Uploader&lt;/strong&gt;. Es un plugin para el explorador de archivos predeterminado del escritorio de GNOME.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Completamente desarrollado en Perl y las librerías de GNOME, ello le otorga una cohesión muy grande y un funcionamiento sin inconveniente alguno, a contramano de algunos plugins desarrolllados en C/C++. Es muy simple de instalar, un click y tu synaptic se encargará.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como acceder a un equipo con Linux desde un equipo con Windows</title>
+				<link>https://www.cyberhades.com/2008/11/23/como-acceder-a-un-equipo-con-linux-desde-un-equipo-con-windows/</link>
+				<pubDate>Sun, 23 Nov 2008 07:00:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/23/como-acceder-a-un-equipo-con-linux-desde-un-equipo-con-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/linux_tux.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/linux_tux.jpg&#34; alt=&#34;linux_tux.jpg&#34; width=&#34;129&#34; height=&#34;155&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Al revés ya sabes que es fácil, pero desde Windows a Linux necesitarás alguna configuración y herramienta de ayuda. Ante todo asumimos que tienes instalado &lt;a href=&#34;http://es.wikipedia.org/wiki/Samba_(programa)&#34;&gt;Samba&lt;/a&gt; en tu equipo Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

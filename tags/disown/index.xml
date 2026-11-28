@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Disown on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/disown/</link>
+		<description>Recent content in Disown on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 18 Jul 2009 04:20:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/disown/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>disown</title>
+				<link>https://www.cyberhades.com/2009/07/18/disown/</link>
+				<pubDate>Sat, 18 Jul 2009 04:20:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/18/disown/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6771  aligncenter&#34; title=&#34;linux-tux-large&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/06/linux-tux-large-236x300.jpg&#34; alt=&#34;linux-tux-large&#34; width=&#34;236&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Normalmente cuando tienes que correr alguna tarea, en sistemas Linux, que lleve tiempo en ejecutarse, backups, mover ficheros de un lado hacia otro, etc. Es una muy buena idea hacer uso de &lt;a href=&#34;http://www.gnu.org/software/screen/&#34;&gt;screen&lt;/a&gt;. Esta simple, pero potente aplicación permite que nos conectemos a sistema Linux, ejecutemos lo que sea, nos desconectemos, nos volvamos a conectar más tarde desde cualquier otra parte y recuperar la sesión que habíamos dejado, pero ¿Qué pasa cuando se nos ha olvidado ejecutar screen antes de hacer esa tarea pesada que tenemos que correr? Pues no pasa nada, para eso está &lt;a href=&#34;http://www.google.com/search?q=disown+linux&#34;&gt;disown&lt;/a&gt;. Esta pequeña utilidad que lo que hace es que algún proceso que ya tengamos corriendo desde nuestra sesión, lo separe de la misma. De forma que cuando cerremos la sesión, dicho proceso se siga ejecutando. A diferencia de screen, no podremos recuperar la sesión en la que estábamos, pero por lo menos no tendremos que matar ese proceso que llevaba 1 hora corriendo y empezarlo de nuevo más tarde.&#xA;La forma de uso es muy sencilla. Lo primero que hay que hacer es suspender el proceso que queramos separar de nuestra sesión, luego lo ponemos a correr en segundo plano finalmente ejecutamos disown.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

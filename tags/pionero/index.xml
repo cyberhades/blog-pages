@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pionero on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pionero/</link>
+		<description>Recent content in Pionero on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 16 Dec 2012 19:37:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pionero/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Art and Science of Smalltalk y otros 25 libros gratuitos sobre este lenguaje de programación</title>
+				<link>https://www.cyberhades.com/2012/12/16/the-art-and-science-of-smalltalk-y-otros-25-libros-mas-sobre-este-lenguaje-de-programacion/</link>
+				<pubDate>Sun, 16 Dec 2012 19:37:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/12/16/the-art-and-science-of-smalltalk-y-otros-25-libros-mas-sobre-este-lenguaje-de-programacion/</guid>
+				<description>&lt;img alt=&#34;Smalltalk1977&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/smalltalk1977_8277615109_o_opt.jpg&#34; width=&#34;373&#34; height=&#34;460&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Smalltalk en Xerox, 1977 (visto en &lt;a href=&#34;http://stephane.ducasse.free.fr/FreeBooks/Programando/ProgramandoConSmalltalk-BORRADORFINAL07-Febrero-2006.pdf&#34;&gt;este libro&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Smalltalk&#34;&gt;Smalltalk&lt;/a&gt; es un lenguaje de programación muy importante en la historia de la Informática.  La intención de&lt;a href=&#34;http://es.wikipedia.org/wiki/Alan_Kay&#34;&gt; Alan Kay&lt;/a&gt;, uno de sus creadores, era &lt;strong&gt;realizar tareas de computación en un entorno de objetos virtuales que se pasan mensaje, más o menos lo mismo que ocurre en el mundo real&lt;/strong&gt;. Todo en &lt;em&gt;Smalltalk&lt;/em&gt; se considera un objeto y cada uno tiene sus características como una memoria propia, capacidad de comunicarse, capacidad de heredar características y la capacidad de procesamiento.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: Konrad Zuse y el &#34;Z1&#34;, el primer ordenador</title>
+				<link>https://www.cyberhades.com/2011/05/05/microhistorias-konrad-zuse-y-el-z1-el-primer-ordenador/</link>
+				<pubDate>Thu, 05 May 2011 10:00:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/05/microhistorias-konrad-zuse-y-el-z1-el-primer-ordenador/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;CartelExposicion by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cartelexposicion_5687874028_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cartelexposicion_5687874028_o_opt.jpg&#34; alt=&#34;CartelExposicion&#34; width=&#34;375&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt; (Cartel de la exposición en el Museo de la Técnica de Berlín, Foto Cybercaronte)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Cada día me doy cuenta que soy un inculto en esto de la historia de la informática, admito que no conocía a &lt;a href=&#34;http://es.wikipedia.org/wiki/Konrad_Zuse&#34;&gt;Konrad Zuse&lt;/a&gt;, &lt;strong&gt;el padre del primer ordenador funcional programable binario llamado&lt;a href=&#34;http://en.wikipedia.org/wiki/Z1_(computer)&#34;&gt; Z1&lt;/a&gt;&lt;/strong&gt;. Al menos estas &lt;a href=&#34;http://www.cyberhades.com/category/microhistoria/&#34;&gt;Microhistorias&lt;/a&gt; me sirven para aprender un poco sobre estos grandes pioneros de la informática.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

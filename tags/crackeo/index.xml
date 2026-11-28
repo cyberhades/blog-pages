@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Crackeo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/crackeo/</link>
+		<description>Recent content in Crackeo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 19 Mar 2010 16:00:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/crackeo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mejora tus habilidades como Pen-Tester</title>
+				<link>https://www.cyberhades.com/2010/03/19/mejora-tus-habilidades-como-pen-tester/</link>
+				<pubDate>Fri, 19 Mar 2010 16:00:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/19/mejora-tus-habilidades-como-pen-tester/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12841  aligncenter&#34; title=&#34;pen testing&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/pen-testing.png&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;337&#34; /&gt;&lt;/p&gt;&#xA;Actualmente no sólo los profesionales que se dedican a hacer auditorías de seguridad de aplicaciones web o redes son los únicos que deberían de conocer al menos las técnicas básicas de penetración (en sistemas informáticos!! mal pensado!) como SQL Injection o Cross Site Scripting (XSS), sino que también los responsables de un proyecto web, deberían tener un conocimiento mínimo sobre estas técnicas. De forma que puedan aplicar ciertos mecanismos de seguridad a sus aplicaciones para evitar que estas sean vulneradas.&#xA;&lt;p&gt;Y que mejor forma de defenderse, que sabiendo como vamos a ser atacados. Formas de ser atacados hay millones y seguro que siempre se nos queda muchas en el tintero, pero como dije, un mínimo de conocimiento es necesario para por lo menos quitarnos del medio a los script kiddies.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

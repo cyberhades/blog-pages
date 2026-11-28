@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sun on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sun/</link>
+		<description>Recent content in Sun on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 10 Apr 2012 03:05:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sun/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Base de datos abierta de procesadores</title>
+				<link>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</link>
+				<pubDate>Tue, 10 Apr 2012 03:05:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es un magnífico proyecto el que hospeda la Universidad de Stanford para investigadores y apasionados de los microprocesadores llamado &lt;a href=&#34;http://cpudb.stanford.edu/&#34;&gt;CPU DB&lt;/a&gt;. El proyecto se basa principalmente en construir una base de datos abierta, con los datos no sólo actuales, sino también históricos sobre los microprocesadores comerciales. Perfecto para aquellos que quieran por ejemplo hacer un estudio sobre la tendencia de estos.&lt;/p&gt;&#xA;&lt;p&gt;Puedes visualizar los &lt;a href=&#34;http://cpudb.stanford.edu/visualize&#34;&gt;datos desde el navegador&lt;/a&gt; o bajártelos en un archivo &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.zip&#34;&gt;zip&lt;/a&gt; o &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.tar.gz&#34;&gt;tar.gz&lt;/a&gt;. El formato de los datos está en &lt;a href=&#34;http://es.wikipedia.org/wiki/CSV&#34;&gt;CSV&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reemplaza OpenOffice.org por LibreOffice</title>
+				<link>https://www.cyberhades.com/2011/01/14/reemplaza-openoffice-org-por-libreoffice/</link>
+				<pubDate>Fri, 14 Jan 2011 03:08:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/14/reemplaza-openoffice-org-por-libreoffice/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libreoffice2png_5352948205_o_opt.png      title=&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libreoffice2png_5352948205_o_opt.png&#34; alt=&#34;libreoffice2.png&#34; width=&#34;500&#34; height=&#34;330&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Después de la compra de Sun por parte de Oracle, muchos de los trabajadores de Sun se han ido yendo poco a poco, algunos incluso antes de que la compra finalizara.&#xA;&lt;p&gt;En algunos de los casos dichos trabajadores se han llevado, bueno no se han llevado, pero han creado forks de algunos de los proyectos en los que trabajaban gracias a sus licencias. Uno de estos proyectos es OpenOffice.org, la suite ofimática que viene instalada por defecto en la mayoría de las distribuciones de Linux o Hudson que cuyo proyecto &lt;a href=&#34;http://kohsuke.org/2010/11/23/hudson-java-net-migration-status-update/&#34;&gt;ha sido movido&lt;/a&gt; fuera de los servidores de Oracle (java.net) y cuyo nombre ahora será Jenkins.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>En memoria de Sun, fotos para el recuerdo</title>
+				<link>https://www.cyberhades.com/2010/02/22/en-memoria-de-sun-fotos-para-el-recuerdo/</link>
+				<pubDate>Mon, 22 Feb 2010 16:05:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/22/en-memoria-de-sun-fotos-para-el-recuerdo/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/sun0_introMemoriam.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12279   aligncenter&#34; title=&#34;sun0_introMemoriam&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/sun0_introMemoriam.jpg&#34; alt=&#34;&#34; width=&#34;440&#34; height=&#34;330&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;En &lt;a href=&#34;http://www.infoworld.com/t/tech-industry-analysis/rise-and-fall-sun-microsystems-914&amp;amp;current=1&amp;amp;last=2#slideshowTop&#34;&gt;infoworld.com&lt;/a&gt; dedicaron un post de forma gráfica sobre algunos de los momentos más memorables de Sun.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Visto en &lt;a href=&#34;http://www.javahispano.org/contenidos/es/in_memoriam_11/&#34;&gt;Javahispano&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Adiós viejo amigo</title>
+				<link>https://www.cyberhades.com/2010/01/22/adios-viejo-amigo/</link>
+				<pubDate>Fri, 22 Jan 2010 15:41:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/22/adios-viejo-amigo/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/SunRIPsmall.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-11566&#34; title=&#34;SunRIPsmall&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/SunRIPsmall.jpg&#34; alt=&#34;&#34; width=&#34;504&#34; height=&#34;394&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/James_Gosling&#34;&gt;James Gosling&lt;/a&gt; &lt;a href=&#34;http://blogs.sun.com/jag/entry/so_long_old_friend&#34;&gt;blog&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;Servidor&#34; Sun</title>
+				<link>https://www.cyberhades.com/2009/10/05/servidor-sun/</link>
+				<pubDate>Mon, 05 Oct 2009 20:28:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/05/servidor-sun/</guid>
+				<description>&lt;p&gt;Más de uno se volvería loco por administrar este &amp;ldquo;servidor&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8767  aligncenter&#34; title=&#34;beerserver2&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/beerserver21.jpg&#34; alt=&#34;beerserver2&#34; width=&#34;480&#34; height=&#34;359&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a href=&#34;http://www.tburke.net/fun_stuff/pictures/computers/beerserver.htm&#34;&gt;Enlace original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

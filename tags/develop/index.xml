@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Develop on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/develop/</link>
+		<description>Recent content in Develop on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 05 Apr 2011 03:26:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/develop/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Librerías para el desarrollo de aplicaciones root para Android</title>
+				<link>https://www.cyberhades.com/2011/04/05/librerias-para-el-desarrollo-de-aplicaciones-root-para-android/</link>
+				<pubDate>Tue, 05 Apr 2011 03:26:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/05/librerias-para-el-desarrollo-de-aplicaciones-root-para-android/</guid>
+				<description>&lt;a title=&#34;root.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rootpng_5590468593_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rootpng_5590468593_o_opt.png&#34; alt=&#34;root.png&#34; width=&#34;338&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/RootTools&#34;&gt;RootTools&lt;/a&gt; es un conjunto de herramientas o más bien librerías que le hará la vida más fácil a aquellos que quieran desarrollar una aplicación para Android en la que se requiera acceso root.&lt;/p&gt;&#xA;&lt;p&gt;Es un proyecto de código abierto alojado en &lt;a href=&#34;http://code.google.com/p/roottools/&#34;&gt;Google&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Lo que nos ofrece este proyecto es lo siguiente:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Checking_for_busybox&#34;&gt;Comprobar si el sistema tiene instalado buysbox&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Checking_for_su&#34;&gt;Comprobar si &#34;su&#34; está instalado&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Checking_the_SD_Card_for_available_space&#34;&gt;Comprobar el espacio disponible en la memoria externa (SD card)&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Running_root_commands&#34;&gt;Ejecutar comandos como root&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Para usar esta librería sólo tienes que &lt;a href=&#34;http://code.google.com/p/roottools/downloads/list&#34;&gt;bajártela&lt;/a&gt; e &lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Including_the_Library_in_Eclipse&#34;&gt;incluirla en el Classpath&lt;/a&gt; de tu aplicación.&#xA;&lt;p&gt;Quiero dejar claro que esto no es una librería para ganar acceso root en tu android, sino unas librerías que te ayudan a verificar ciertos parámetros en el sistema, los cuales, de forma general, te indican que el usuario tiene acceso root.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>YouTube Direct</title>
+				<link>https://www.cyberhades.com/2009/11/18/youtube-direct/</link>
+				<pubDate>Wed, 18 Nov 2009 00:35:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/18/youtube-direct/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-9897  aligncenter&#34; title=&#34;ytd_architecture_diagram&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/ytd_architecture_diagram1-300x222.png&#34; alt=&#34;ytd_architecture_diagram&#34; width=&#34;300&#34; height=&#34;222&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es una nueva plataforma que Google ha puesto disposición de los desarrolladores para poder enriquecer sus blogs, páginas web con el envío de vídeos por parte de los usuarios. Esta plataforma es una capa más de abstracción encima de la &lt;a href=&#34;http://code.google.com/apis/youtube/overview.html&#34;&gt;API de Youtube&lt;/a&gt;.&#xA;&lt;a href=&#34;http://code.google.com/p/youtube-direct/&#34;&gt;YouTube Direct&lt;/a&gt; está compuesto de 2 componentes. El primer componente sería un panel de control para la administración de los vídeos y el segundo es un componente visual o widget, el cual se usa para el envío, propiamente dicho,  de los vídeos. Ambos componentes, la plataforma en sí, corren sobre el &lt;a href=&#34;http://code.google.com/appengine/&#34;&gt;Google App Engine&lt;/a&gt;, servidores que Google provee en la nube.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Motorola también apuesta por Android</title>
+				<link>https://www.cyberhades.com/2009/08/06/motorola-tambien-apuesta-por-android/</link>
+				<pubDate>Thu, 06 Aug 2009 00:54:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/06/motorola-tambien-apuesta-por-android/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7635  aligncenter&#34; title=&#34;studio_android_banner&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/studio_android_banner.jpg&#34; alt=&#34;studio_android_banner&#34; width=&#34;481&#34; height=&#34;133&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;¿Acabará Motorola sacando un terminal con Android? No lo sé, pero lo que si es un hecho es que creado &lt;a href=&#34;http://developer.motorola.com/docstools/motodevstudio/download/&#34;&gt;Motodev Studio para Android&lt;/a&gt;. Un completo entorno de desarrollo para el sistema operativo del &lt;a href=&#34;http://www.google.com&#34;&gt;sabio&lt;/a&gt; para dispositivos móviles. Básicamente es un &lt;a href=&#34;http://www.eclipse.org&#34;&gt;eclipse&lt;/a&gt; con todos sus avíos para programar en Android, más algunos añadidos de la propia Motorola. Le pena, que no han sacado una versión para Linux, sólo Windows XP y MacOS.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Search on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/search/</link>
+		<description>Recent content in Search on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 08 Jul 2011 04:07:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/search/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ejemplos para la línea de comandos</title>
+				<link>https://www.cyberhades.com/2011/07/08/ejemplos-para-la-linea-de-comandos/</link>
+				<pubDate>Fri, 08 Jul 2011 04:07:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/08/ejemplos-para-la-linea-de-comandos/</guid>
+				<description>&lt;a title=&#34;linux_command_line.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux_command_linepng_5914295484_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux_command_linepng_5914295484_o_opt.png&#34; alt=&#34;linux_command_line.png&#34; width=&#34;350&#34; height=&#34;255&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Muchas veces la documentación no es suficiente o no lo suficientemente clara cuando necesitamos ejecutar un comando más o menos complejo o que al menos requiera varios parámetros. En estos casos nada mejor que un ejemplo práctico para guiarnos.&lt;/p&gt;&#xA;&lt;p&gt;Una de las webs que nos pueden ayudar en esta tarea es &lt;a href=&#34;http://www.commandlinefu.com/&#34;&gt;commandlinefu.com&lt;/a&gt;, de la que ya hablamos &lt;a href=&#34;http://www.cyberhades.com/2009/02/05/command-line-fu/&#34;&gt;aquí&lt;/a&gt; hace un tiempo, pero como dos es mejor que uno, aquí os traigo otro servicio llamado &lt;a href=&#34;http://examplenow.com/&#34;&gt;examplenow&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evenenamiento de motores de búsqueda (Infografía)</title>
+				<link>https://www.cyberhades.com/2011/06/18/evenenamiento-de-motores-de-busqueda-infografia/</link>
+				<pubDate>Sat, 18 Jun 2011 08:31:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/18/evenenamiento-de-motores-de-busqueda-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;6a01156f8c7ad8970c01538f0ee3a4970b.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/6a01156f8c7ad8970c01538f0ee3a4970bjpg_5843799721_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/6a01156f8c7ad8970c01538f0ee3a4970bjpg_5843799721_o_opt.jpg&#34; alt=&#34;6a01156f8c7ad8970c01538f0ee3a4970b.jpg&#34; width=&#34;452&#34; height=&#34;1024&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.imperva.com/2011/06/search-engine-poisoning-on-the-rise.html&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Buscador de servidores</title>
+				<link>https://www.cyberhades.com/2010/03/07/buscador-de-servidores/</link>
+				<pubDate>Sun, 07 Mar 2010 14:03:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/07/buscador-de-servidores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12584  aligncenter&#34; title=&#34;shodan&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/shodan.png&#34; alt=&#34;&#34; width=&#34;528&#34; height=&#34;378&#34; /&gt;&lt;/p&gt;&#xA;Cuando digo servidores, me refiero a los servicios que sirven datos, como un servidor web, ssh, ftp, etc.&#xA;&lt;p&gt;En ciertas ocasiones nos puede interesar encontrar quien esta corriendo cierta versión de apache por ejemplo, o un IIS en el país X. Para ello tenemos este buscador llamado &lt;a href=&#34;http://www.shodanhq.com/&#34;&gt;Shodan&lt;/a&gt;, un buscador de nodos que corren ciertos servicios y digo nodo, porque el resultado puede ser un ordenador, como un router o cualquier otro dispositivo que esté conectado a internet.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Búsquedas anónimas en Google</title>
+				<link>https://www.cyberhades.com/2010/02/25/busquedas-anonimas-en-google/</link>
+				<pubDate>Thu, 25 Feb 2010 04:03:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/25/busquedas-anonimas-en-google/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12338  aligncenter&#34; title=&#34;scrooge3&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/scrooge3.jpg&#34; alt=&#34;&#34; width=&#34;335&#34; height=&#34;143&#34; /&gt;&lt;/p&gt;&#xA;Creo que ha día de hoy a nadie se le escapa el control que tiene Google de nuestros datos. Ya no sólo aquellos que usamos Gmail, sino los que usamos cualquiera de sus servicios. ¿Conoces a alguien que no use ningún servicio de Google?&#xA;&lt;p&gt;En este post no te voy a decir como dar de baja tu cuenta de Gmail, pero sí voy a hablar de un servicio que nos ayudará a ser un poco más anónimos en nuestras búsquedas en el buscador por excelencia.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>BugSpy</title>
+				<link>https://www.cyberhades.com/2009/10/10/bugspy/</link>
+				<pubDate>Sat, 10 Oct 2009 10:37:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/10/bugspy/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8873  aligncenter&#34; title=&#34;bugspy&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/bugspy.png&#34; alt=&#34;bugspy&#34; width=&#34;257&#34; height=&#34;68&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://bugspy.net/&#34;&gt;BugSpy&lt;/a&gt; es un motor de búsqueda de errores no resueltos, en proyectos de código abierto. En ciertas ocasiones, puede resultar muy útil.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Buscadores de iconos</title>
+				<link>https://www.cyberhades.com/2009/09/05/buscadores-de-iconos/</link>
+				<pubDate>Sat, 05 Sep 2009 15:21:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/05/buscadores-de-iconos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-8168  aligncenter&#34; title=&#34;iconfinder&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/iconfinder-300x136.jpg&#34; alt=&#34;iconfinder&#34; width=&#34;300&#34; height=&#34;136&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;¿Cuántas veces has necesitado un icono y te ha llevado un buen rato en encontrar algo que te guste?&#xA;Aquí te dejo una lista de concretamente 6 buscadores de iconos.&lt;/p&gt;&#xA;&lt;p&gt;1.- &lt;a href=&#34;http://www.iconfinder.net/&#34;&gt;Iconfinder&lt;/a&gt;&#xA;2.- &lt;a href=&#34;http://www.iconlet.com/&#34;&gt;IconLet&lt;/a&gt;&#xA;3.- &lt;a href=&#34;http://www.iconlook.com/&#34;&gt;IconLook&lt;/a&gt;&#xA;4.- &lt;a href=&#34;http://www.veryicon.com/&#34;&gt;VeryIcon&lt;/a&gt;&#xA;5.- &lt;a href=&#34;http://www.iconseeker.com/&#34;&gt;IconSeeker&lt;/a&gt;&#xA;6.- &lt;a href=&#34;http://icons-search.com/&#34;&gt;Icons-Search&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://pelfusion.com/tools/top-6-search-engines-for-designers-to-find-icons/&#34;&gt;Fuente original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AndroLib.com</title>
+				<link>https://www.cyberhades.com/2009/07/08/androlibcom/</link>
+				<pubDate>Wed, 08 Jul 2009 12:58:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/08/androlibcom/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151  aligncenter&#34; title=&#34;android&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos usuarios de &lt;a href=&#34;http://www.android.com/&#34;&gt;Android&lt;/a&gt;, habrán notado que para buscar una aplicación lo debes hacer desde el teléfono o el dispositivo que uses con &lt;a href=&#34;http://www.android.com/&#34;&gt;Android &lt;/a&gt;como sistema. Sorprendentemente, Google, creador de &lt;a href=&#34;http://www.android.com/&#34;&gt;Android&lt;/a&gt;, de su mercado de aplicaciones y el motor de búsqueda por excelencia en internet, no proveía de ningún método &amp;ldquo;cómodo&amp;rdquo; para la búsqueda de aplicaciones en el mercado de &lt;a href=&#34;http://www.android.com/&#34;&gt;Android&lt;/a&gt;. Por ese mismo motivo apareció &lt;a href=&#34;http://www.androlib.com/&#34;&gt;AndroLib.com&lt;/a&gt;, una web que nos brinda de forma sencilla la búsqueda de aplicaciones para &lt;a href=&#34;http://www.android.com/&#34;&gt;Android &lt;/a&gt;desde nuestro ordenador.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

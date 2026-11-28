@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Manejando on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/manejando/</link>
+		<description>Recent content in Manejando on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Feb 2013 14:00:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/manejando/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Manejando servicios con PowerShell</title>
+				<link>https://www.cyberhades.com/2013/02/02/manejando-servicios-con-powershell/</link>
+				<pubDate>Sat, 02 Feb 2013 14:00:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/02/manejando-servicios-con-powershell/</guid>
+				<description>&lt;img alt=&#34;Manage-Services-with-PowerShell-get-service&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/manage-services-with-powershell-get-service_8436440222_o_opt.png&#34; width=&#34;620&#34; height=&#34;490&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En la web de &lt;a href=&#34;http://4sysops.com&#34;&gt;4SysOps&lt;/a&gt;, han creado una serie de &lt;strong&gt;5 artículos en los cuales nos explican cómo controlar, visualizar y manejar los &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_service&#34;&gt;servicios&lt;/a&gt; de Windows&lt;/strong&gt; desde la consola &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_PowerShell&#34;&gt;PowerShell&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puede que controlar los servicios desde una ventana de comandos como PowerShell te parezca muy complicado, pero en estos artículos nos muestran que no. La mayoría son comandos directos, sin utilizar ningún script (sí que usa&lt;a href=&#34;http://en.wikipedia.org/wiki/Pipeline_(computing)&#34;&gt;&lt;em&gt; pipes&lt;/em&gt;&lt;/a&gt;) , fáciles de entender.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

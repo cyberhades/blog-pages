@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>CMD on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cmd/</link>
+		<description>Recent content in CMD on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Feb 2017 12:30:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cmd/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pon a prueba tus conocimientos sobre Bash</title>
+				<link>https://www.cyberhades.com/2017/02/06/pon-a-prueba-tus-conocimientos-sobre-bash/</link>
+				<pubDate>Mon, 06 Feb 2017 12:30:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2017/02/06/pon-a-prueba-tus-conocimientos-sobre-bash/</guid>
+				<description>&lt;a title=&#34;cmdchallenge.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cmdchallengepng_32702689306_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cmdchallengepng_32702689306_o_opt.png&#34; alt=&#34;cmdchallenge.png&#34; width=&#34;500&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Un buen conocimiento sobre la línea de comandos es una habilidad esencial que cualquier profesional de la informática (programadores, administradores de sistema, seguridad, etc) debe desarrollar con soltura.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;https://cmdchallenge.com&#34;&gt;cmdchallenge.com&lt;/a&gt; podemos encontrar, como su nombre indica, varios retos que debemos resolver usando comandos de Bash. Todo lo que necesitas es un navegador con javascript y algo de tiempo. Actualmente contiene 15 retos, pero siempre puedes añadir los tuyos propios. El código fuente del proyecto está disponible en &lt;a href=&#34;https://github.com/jarv/cmdchallenge&#34;&gt;Github&lt;/a&gt;, y allí también tienes las instrucciones necesarias para añadir tus propios retos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>20&#43;1 maneras de sacar más partido a la línea de comandos en Windows</title>
+				<link>https://www.cyberhades.com/2011/12/06/201-maneras-de-sacar-mas-partido-a-la-linea-de-comandos-en-windows/</link>
+				<pubDate>Tue, 06 Dec 2011 11:02:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/06/201-maneras-de-sacar-mas-partido-a-la-linea-de-comandos-en-windows/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/00_command_line_6464663597_o_opt.png&#34; alt=&#34;00_command_line&#34; width=&#34;620&#34; height=&#34;270&#34; /&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Yo utilizo la línea de comandos continuamente. Los que ya tenemos una edad y nos hemos criado entre ventanas de fósforo verde y monocromo con cursores parpadeando, nos sentimos más cómodos en este tipo de entorno antes que con el ratón (sobre todo si eres también usuario de &lt;em&gt;Linux&lt;/em&gt;). A veces es más rápido realizar tareas desde aquí (sobre todo administrativas) o incluso algunas sólo puedes realizarlas desde el&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/S%C3%ADmbolo_del_sistema&#34;&gt; cmd&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

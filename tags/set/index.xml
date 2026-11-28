@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SET on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/set/</link>
+		<description>Recent content in SET on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 09 Apr 2011 12:56:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/set/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cheat sheet sobre el uso de Collections en Java</title>
+				<link>https://www.cyberhades.com/2011/04/09/cheat-sheet-sobre-el-uso-de-collections-en-java/</link>
+				<pubDate>Sat, 09 Apr 2011 12:56:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/09/cheat-sheet-sobre-el-uso-de-collections-en-java/</guid>
+				<description>&lt;a title=&#34;collections.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/collectionspng_5602421559_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/collectionspng_5602421559_o_opt.png&#34; alt=&#34;collections.png&#34; width=&#34;438&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Como anillo al dedo me viene esta plantilla. Una de las tareas que he estado haciendo esta última semana es la revisión de código de una de las aplicaciones que estamos desarrollando y madre mía&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;En cierto momento la aplicación reventaba porque un índice de una array se iba de madre. Después de revisar dicha función, llego a la conclusión que lo que dicha función se supone debe hacer es que a partir de 2 listas de datos, poder mover elementos de una lista a la otra.&#xA;Pues bien, al que escribió esa función no se le ocurrió mejor cosa que usar un total de 5 arrays, incluidas las 2 originales, para llevar a cabo dichas operaciones. Imagínate la cantidad de variables índices usadas por todos lados, claro y al final pasó lo que tenía que pasar, uno de esos índices tomaba un valor mayor del que debería.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SET 38</title>
+				<link>https://www.cyberhades.com/2009/10/25/set-38/</link>
+				<pubDate>Sun, 25 Oct 2009 01:38:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/25/set-38/</guid>
+				<description>&lt;div class=&#34;mceTemp mceIEcenter&#34;&gt;&lt;dl id=&#34;attachment_6630&#34; class=&#34;wp-caption     aligncenter&#34; style=&#34;width: 151px;&#34;&gt; &lt;dt class=&#34;wp-caption-dt&#34;&gt;&lt;img class=&#34;size-full wp-image-6630&#34; title=&#34;logo-set&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/06/logo-set.jpg&#34; alt=&#34;Logo SET&#34; width=&#34;141&#34; height=&#34;156&#34; /&gt;&lt;/dt&gt; &lt;/dl&gt;&lt;/div&gt;&#xA;Acaba de salir el &lt;a href=&#34;http://www.set-ezine.org/ezines/set/txt/set38.zip&#34;&gt;número 38&lt;/a&gt; de la ezine española con más solera y posiblemente calidad, &lt;a href=&#34;http://www.set-ezine.org/&#34;&gt;SET&lt;/a&gt;. Aquí copio el contenido de este ejemplar:&#xA;&lt;p&gt;0x00     Contenidos&#xA;0x01     Editorial&#xA;0x02     Malloc Des-Maleficarum&#xA;0x03     Bazar de SET&#xA;3x01  ASLR No Tan Aleatorio&#xA;3x02  Shellcodes Polimorficos en Linux&#xA;3x03  Respuestas Reveladoras en Win 2003 SBS Terminal Server&#xA;0x04     Return Into to Libc en MacOS X&#xA;0x05     Reversing XnView por diversion&#xA;0x06     Anonimato: Fantasmas en la Red&#xA;0x07     Hacking ZyXEL Prestige 660&#xA;0x08     Proyectos, peticiones, avisos&#xA;0x09     Sistemas Industriales&#xA;0x0A     Captcha-Killer Wargame: OCR&#xA;0x0B     Heap Overflows en Linux: II&#xA;0x0C     Llaves PGP&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nuevo número de SET (nº36) disponible</title>
+				<link>https://www.cyberhades.com/2009/02/21/nuevo-numero-de-set-n%c2%ba36-disponible/</link>
+				<pubDate>Sat, 21 Feb 2009 12:00:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/21/nuevo-numero-de-set-n%c2%ba36-disponible/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4628  aligncenter&#34; title=&#34;set&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/set.jpg&#34; alt=&#34;set&#34; width=&#34;370&#34; height=&#34;136&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;No puedes perdértelo (si no los conoces pulsa &lt;a href=&#34;http://www.cyberhades.com/2008/04/23/la-fabulosa-ezine-set/&#34;&gt;aquí&lt;/a&gt;), puedes descargarlo desde:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.set-ezine.org/archivo/txt/set36.zip&#34;&gt;&#xA;&lt;a href=&#34;http://www.set-ezine.org/archivo/txt/set36.zip&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.set-ezine.org/archivo/txt/set36.zip&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Este es el índice:&lt;/p&gt;&#xA;&lt;p&gt;0x00   Contenidos                         &lt;/p&gt;&#xA;&lt;p&gt;0x01   Editorial                          &lt;/p&gt;&#xA;&lt;p&gt;0x02   TOR - Una Verdad a Medias          &lt;/p&gt;&#xA;&lt;p&gt;0x03   Bazar de SET                       &lt;/p&gt;&#xA;&lt;p&gt;      3x01 1er Reto Torneo Shell Warzone (BoF)       &lt;/p&gt;&#xA;&lt;p&gt;      3x02 Biblioteca del Hacker 3.0                &lt;/p&gt;&#xA;&lt;p&gt;0x04   HTTP Fingerprinting                &lt;/p&gt;&#xA;&lt;p&gt;0x05   2do Reto Torneo Shell Warzone (HoF)&lt;/p&gt;&#xA;&lt;p&gt;0x06   3er Reto Torneo Shell Warzone (BoF)&lt;/p&gt;&#xA;&lt;p&gt;0x07   Criptografia Practica 02           &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SET ezine Nº35 en la calle</title>
+				<link>https://www.cyberhades.com/2008/11/10/set-ezine-n%c2%ba35-en-la-calle/</link>
+				<pubDate>Mon, 10 Nov 2008 16:26:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/10/set-ezine-n%c2%ba35-en-la-calle/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/set1.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2524    aligncenter&#34; title=&#34;set1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/set1-300x156.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;156&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Gracias a un comentario de &lt;em&gt;blackngel&lt;/em&gt; dejado en CyberHades en &lt;a href=&#34;http://www.cyberhades.com/2008/04/23/la-fabulosa-ezine-set/&#34;&gt;este post&lt;/a&gt;, sabemos que ya está en la calle calentito el nuevo &lt;a href=&#34;http://www.set-ezine.org/archivo/txt/set35.zip&#34;&gt;SET Nº35&lt;/a&gt;. Fijaros que menú tan suculento:&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;0x00   Contenidos                          &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;0x01   Editorial                          &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;0x02   Crackear usando WINE                &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;0x03   Bazar de SET                        &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;   3x01  Certificaciones                          &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;   3x02  La Cripta                                 &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;   3x03  Syn vs Fin Scan                           &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;0x04   Hack Symbian                        &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;0x05   Protocolo MetroTRK                  &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

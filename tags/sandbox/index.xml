@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sandbox on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sandbox/</link>
+		<description>Recent content in Sandbox on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 17 May 2011 03:53:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sandbox/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El análisis del Cuco</title>
+				<link>https://www.cyberhades.com/2011/05/17/el-analisis-del-cuco/</link>
+				<pubDate>Tue, 17 May 2011 03:53:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/17/el-analisis-del-cuco/</guid>
+				<description>&lt;a title=&#34;index.jpeg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/indexjpeg_5728810478_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/indexjpeg_5728810478_o_opt.jpg&#34; alt=&#34;index.jpeg&#34; width=&#34;194&#34; height=&#34;56&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esto me recordó a &lt;a href=&#34;http://carnitos.files.wordpress.com/2008/07/el-huevo-del-cuco.pdf&#34;&gt;El huevo del Cuco&lt;/a&gt;, un libro basado en hechos reales que si no has leído y eres lector de este blog te encantará.&lt;/p&gt;&#xA;&lt;p&gt;Bueno, de lo  que quería hablaros en esta entrada es de un proyecto llamado &lt;a href=&#34;http://cuckoo.it/&#34;&gt;Cuckoo Sandbox&lt;/a&gt;.&#xA;Éste es un proyecto para el &lt;strong&gt;análisis de malware&lt;/strong&gt; a través de la &lt;strong&gt;virtualización&lt;/strong&gt; y así creando la &lt;strong&gt;sandbox&lt;/strong&gt; o caja de arena para que cuando el especimen corra, lo haga de forma aislada.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tutorial para empezar con Minecraft</title>
+				<link>https://www.cyberhades.com/2011/04/11/tutorial-para-empezar-con-minecraft/</link>
+				<pubDate>Mon, 11 Apr 2011 16:48:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/11/tutorial-para-empezar-con-minecraft/</guid>
+				<description>&lt;p&gt;Si te pica la curiosidad como a mi pero no te atreves a jugar al que está considerado el juego &lt;strong&gt;más geek, echa un vistazo a este tutorial de &lt;a href=&#34;how-to-get-started-with-minecraft-a-game-geeks-love&#34;&gt;How to Geek &lt;/a&gt;a ver si te convence.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Minecraft es un juego &lt;a href=&#34;http://www.3djuegos.com/foros/tema/405477/0/hilo-unico-sandbox/&#34;&gt;sandbox&lt;/a&gt; de creación y construcción&lt;/strong&gt;, donde puedes recopilar materiales para luego hacer construcciones y objetos. También aparecen animales (como lobos, pollos, cerdos, etc) que puedes domesticar y otros seres más agresivos como zombies y arañas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

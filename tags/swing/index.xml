@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Swing on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/swing/</link>
+		<description>Recent content in Swing on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 05 Oct 2009 18:52:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/swing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>9 look and feels para aplicaciones Java Swing</title>
+				<link>https://www.cyberhades.com/2009/10/05/10-look-and-feels-para-aplicaciones-java-swing/</link>
+				<pubDate>Mon, 05 Oct 2009 18:52:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/05/10-look-and-feels-para-aplicaciones-java-swing/</guid>
+				<description>&lt;p&gt;Ya hace algún desde mi última aplicación de escritorio que escribí en Java usando las librearías &lt;a href=&#34;http://es.wikipedia.org/wiki/Swing_%28biblioteca_gr%C3%A1fica%29&#34;&gt;Swing&lt;/a&gt;. Y la verdad que el aspecto había mejorado mucho desde aquellas primeras versiones. Había perdido un poco el hilo de la evolución de las plantillas para &lt;a href=&#34;http://es.wikipedia.org/wiki/Swing_%28biblioteca_gr%C3%A1fica%29&#34;&gt;Swing&lt;/a&gt;, especialmente desde que, desde mi punto de vista, a Sun le interesa más bien poco ese proyecto y de hecho parece que &lt;a href=&#34;http://www.infoq.com/news/2009/09/java7_m5&#34;&gt;la versión 7 de java no incluirá swing&lt;/a&gt;, pero ayer vi &lt;a href=&#34;http://www.taranfx.com/blog/best-java-swing-look-and-feel-themes-professional-casual-top-10&#34;&gt;este post&lt;/a&gt; y la verdad es que me sorprendió mucho el aspecto de algunas plantillas para &lt;a href=&#34;http://es.wikipedia.org/wiki/Swing_%28biblioteca_gr%C3%A1fica%29&#34;&gt;swing&lt;/a&gt;.&#xA;Aquí os dejo 9 pantallazos de 9 plantillas inyectables para &lt;a href=&#34;http://es.wikipedia.org/wiki/Swing_%28biblioteca_gr%C3%A1fica%29&#34;&gt;swing&lt;/a&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

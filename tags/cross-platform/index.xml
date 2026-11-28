@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cross Platform on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cross-platform/</link>
+		<description>Recent content in Cross Platform on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 06 Jul 2011 04:37:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cross-platform/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Escribe tu software una vez e instálalo en cualquier dispositivo móvil</title>
+				<link>https://www.cyberhades.com/2011/07/06/escribe-tu-software-una-vez-e-instalalo-en-cualquier-dispositivo-movil/</link>
+				<pubDate>Wed, 06 Jul 2011 04:37:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/06/escribe-tu-software-una-vez-e-instalalo-en-cualquier-dispositivo-movil/</guid>
+				<description>&lt;a title=&#34;coreapi_01.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coreapi_01jpg_5906864491_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coreapi_01jpg_5906864491_o_opt.jpg&#34; alt=&#34;coreapi_01.jpg&#34; width=&#34;500&#34; height=&#34;401&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esto me recuerda a los inicios de Java: Write once, run everywhere. Aunque en este caso en concreto nuestro objetivo serían los dispositivos móviles y aplicaciones HTML5.&lt;/p&gt;&#xA;&lt;p&gt;El proyecto &lt;a href=&#34;http://www.particlecode.com/&#34;&gt;Particle Code&lt;/a&gt; es una plataforma abierta y extensible, que a partir de una aplicación escrita en Java o ActionScript 3 (C# en desarrollo), es capaz de generar una aplicación nativa para prácticamente cualquier sistema móvil de los que conocemos hoy en día, además de aplicaciones HTML5.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

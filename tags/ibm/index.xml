@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IBM on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ibm/</link>
+		<description>Recent content in IBM on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 May 2012 17:53:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ibm/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mini MicroHistoria: &#34;Blue Busters&#34;, el vídeo perdido de Steve Jobs haciendo de &#34;Cazafantasmas&#34;</title>
+				<link>https://www.cyberhades.com/2012/05/10/mini-microhistoria-blue-busters-el-video-perdido-de-steve-jobs-haciendo-de-cazafantasmas/</link>
+				<pubDate>Thu, 10 May 2012 17:53:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/10/mini-microhistoria-blue-busters-el-video-perdido-de-steve-jobs-haciendo-de-cazafantasmas/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://bloom.bg/KGriXr#ooid=JteXBuNDobnZVO8RQQ-Wf9aGCW58INoJ&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/stevejobscazafantasmas_7171635840_o_opt.jpg&#34; alt=&#34;SteveJobsCazafantasmas&#34; width=&#34;600&#34; height=&#34;373&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Click en la imagen para ver el vídeo y la entrevista a Craig Elliot)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Vaya sorpresa me he encontrado en &lt;a href=&#34;http://www.applesfera.com/curiosidades/blue-busters-el-video-perdido-de-apple-con-steve-jobs-y-su-version-de-los-cazafantasmas&#34;&gt;Applesfera&lt;/a&gt;, &lt;strong&gt;un par de vídeos&lt;/strong&gt; donde aparece &lt;em&gt;Steve Jobs&lt;/em&gt; en uno (&lt;strong&gt;vestido de &lt;a href=&#34;http://es.wikipedia.org/wiki/Los_Cazafantasmas&#34;&gt;Cazafantasmas&lt;/a&gt;&lt;/strong&gt; con un &lt;a href=&#34;http://es.wikipedia.org/wiki/Apple_II#Apple_IIc&#34;&gt;Apple IIc&lt;/a&gt; de mochila) y otro donde al final aparece &lt;em&gt;Steve Wozniak&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/kpzKJ0e5TNc?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estos vídeos s&lt;strong&gt;e rodaron para una convención en Hawaii en 1984,&lt;/strong&gt; pero eran de uso interno, por eso no habían salido a la luz hasta ahora.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Base de datos abierta de procesadores</title>
+				<link>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</link>
+				<pubDate>Tue, 10 Apr 2012 03:05:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es un magnífico proyecto el que hospeda la Universidad de Stanford para investigadores y apasionados de los microprocesadores llamado &lt;a href=&#34;http://cpudb.stanford.edu/&#34;&gt;CPU DB&lt;/a&gt;. El proyecto se basa principalmente en construir una base de datos abierta, con los datos no sólo actuales, sino también históricos sobre los microprocesadores comerciales. Perfecto para aquellos que quieran por ejemplo hacer un estudio sobre la tendencia de estos.&lt;/p&gt;&#xA;&lt;p&gt;Puedes visualizar los &lt;a href=&#34;http://cpudb.stanford.edu/visualize&#34;&gt;datos desde el navegador&lt;/a&gt; o bajártelos en un archivo &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.zip&#34;&gt;zip&lt;/a&gt; o &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.tar.gz&#34;&gt;tar.gz&lt;/a&gt;. El formato de los datos está en &lt;a href=&#34;http://es.wikipedia.org/wiki/CSV&#34;&gt;CSV&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: ¿Por qué se utilizó &#34;\&#34; para indicar una ruta en DOS? y otros secretos de los caracteres &#34;\&#34; y &#34;/&#34;</title>
+				<link>https://www.cyberhades.com/2012/03/20/microhistorias-por-que-se-utilizo-para-indicar-una-ruta-en-dos-y-otros-secretos-de-los-caracteres-y/</link>
+				<pubDate>Tue, 20 Mar 2012 17:31:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/20/microhistorias-por-que-se-utilizo-para-indicar-una-ruta-en-dos-y-otros-secretos-de-los-caracteres-y/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cdos-cdosrun-rundosrun_7000356439_o_opt.jpg&#34; alt=&#34;CDos-CDosRun-RunDosRun&#34; width=&#34;500&#34; height=&#34;364&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Foto (C) &lt;a href=&#34;http://foxtv.es/&#34;&gt;FOX&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Bueno no solo en &lt;a href=&#34;http://es.wikipedia.org/wiki/DOS&#34;&gt;DOS&lt;/a&gt;, también hoy en todos los sistemas &lt;em&gt;Windows&lt;/em&gt;, cuando abres una línea de comandos, este es el caracter &#34;\&#34; (barra invertida) usado para delimitar la ruta hacia un archivo o carpeta del sistema.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues &lt;strong&gt;todo empieza con la relación tan íntima que tuvieron al principio &lt;em&gt;Microsoft&lt;/em&gt; e &lt;em&gt;IBM&lt;/em&gt;&lt;/strong&gt;. Muchas de las utilidades DOS fueron escritas por IBM y ellos usaban el caracter &#34;/&#34; como delimitador (&lt;em&gt;switch&lt;/em&gt;) para introducir los parámetros de dichos comandos. En *NIX dicho caracter es el guión &#34;-&#34; pero en los sistemas &lt;a href=&#34;http://es.wikipedia.org/wiki/Digital_Equipment_Corporation&#34;&gt;DEC&lt;/a&gt; (incluyendo&lt;em&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/OpenVMS&#34;&gt; VMS&lt;/a&gt;&lt;/em&gt;, &lt;em&gt;DECSystem-20&lt;/em&gt; y &lt;em&gt;DECSystem10&lt;/em&gt;), se usaba &#34;/&#34;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Introducción a la manipulación de texto en sistemas basados en UNIX</title>
+				<link>https://www.cyberhades.com/2012/03/18/introduccion-a-la-manipulacion-de-texto-en-sistemas-basados-en-unix/</link>
+				<pubDate>Sun, 18 Mar 2012 15:00:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/18/introduccion-a-la-manipulacion-de-texto-en-sistemas-basados-en-unix/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;terminal by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/terminal_6961784363_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/terminal_6961784363_o_opt.jpg&#34; alt=&#34;terminal&#34; width=&#34;400&#34; height=&#34;306&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos sabemos la potencia de &lt;em&gt;Linux/UNIX&lt;/em&gt; para procesar ficheros de texto. En &lt;a href=&#34;http://www.ibm.com/developerworks/aix/library/au-unixtext/index.html&#34;&gt;este documento de IBM &lt;/a&gt;nos ofrecen un estupendo documento de introducción a los comandos que podemos encontrar en sistemas operativos basados en UNIX destinados a la manipulación de textos (nos advierten que algunas &lt;em&gt;flags&lt;/em&gt;, comportamiento, etc de los comandos pueden variar en función de la distrubución de &lt;em&gt;Linux&lt;/em&gt;)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un documento que no viene mal tenerlo a mano.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IBM y 3M en cómo crear un procesador 1000 veces más rápido</title>
+				<link>https://www.cyberhades.com/2011/09/13/ibm-y-3m-en-como-crear-un-procesador-1000-veces-mas-rapido/</link>
+				<pubDate>Tue, 13 Sep 2011 17:01:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/13/ibm-y-3m-en-como-crear-un-procesador-1000-veces-mas-rapido/</guid>
+				<description>&lt;p&gt;Por lo visto el truco está en un &amp;ldquo;pegamento&amp;rdquo; especial capaz de disipar el calor de las distintas capas del micro y poder así construir torres de silicio, permitiendo crear torres de hasta 100 capas.&lt;/p&gt;&#xA;&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/rbj5vrXulD0?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;a href=&#34;http://mashable.com/2011/09/09/breakthrough-the-secret-to-making-processors-1000-times-faster-video/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ya tenemos el primer circuito integrado de grafeno</title>
+				<link>https://www.cyberhades.com/2011/06/13/ya-tenemos-el-primer-circuito-integrado-de-grafeno/</link>
+				<pubDate>Mon, 13 Jun 2011 22:22:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/13/ya-tenemos-el-primer-circuito-integrado-de-grafeno/</guid>
+				<description>&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a title=&#34;FETGrafeno by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fetgrafeno_5830214806_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fetgrafeno_5830214806_o_opt.jpg&#34; alt=&#34;FETGrafeno&#34; width=&#34;453&#34; height=&#34;306&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y como no, tenía que ser &lt;a href=&#34;http://es.wikipedia.org/wiki/IBM&#34;&gt;IBM&lt;/a&gt; la primera en fabricarlo. Exactamente, el circuito integrado es un&lt;strong&gt; transistor FET &lt;/strong&gt;(&lt;a href=&#34;http://es.wikipedia.org/wiki/Transistor_de_efecto_campo&#34;&gt;Transistor de Efecto de Campo)&lt;/a&gt;. Ventajas, una es por ejemplo que este transistor podría trabajar a velocidades de &lt;a href=&#34;http://es.wikipedia.org/wiki/Hercio&#34;&gt;terahercios&lt;/a&gt; (10^12 Hercios). Otra gran ventaja (aparte de la ya famosa &lt;strong&gt;&lt;em&gt;superconductividad&lt;/em&gt;&lt;/strong&gt; que les caracteriza) es la temperatura, ya que los circuitos fabricados con &lt;a href=&#34;http://es.wikipedia.org/wiki/Grafeno&#34;&gt;grafeno&lt;/a&gt; se calientan mucho menos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Aún quedan algunos años hasta que los circuitos de grafeno sustituyan a los de silicio actuales, que por cierto, &lt;strong&gt;llegarán a su límite de integración a finales de esta década&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Celebrando los 20 años de Linux, anuncio IBM Linux</title>
+				<link>https://www.cyberhades.com/2011/04/09/celebrando-los-20-anos-de-linux-anuncio-ibm-linux/</link>
+				<pubDate>Sat, 09 Apr 2011 09:44:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/09/celebrando-los-20-anos-de-linux-anuncio-ibm-linux/</guid>
+				<description>&lt;iframe title=&#34;YouTube video player&#34; width=&#34;480&#34; height=&#34;390&#34; src=&#34;http://www.youtube.com/embed/_Bu4hLxL_EM&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;p&gt;No había visto este video, es muy bueno. LOL! (puedes activar los subtítulos)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IBM Centennial Film: They Were There - People who changed the way the world works</title>
+				<link>https://www.cyberhades.com/2011/02/17/ibm-centennial-film-they-were-there-people-who-changed-the-way-the-world-works/</link>
+				<pubDate>Thu, 17 Feb 2011 07:47:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/17/ibm-centennial-film-they-were-there-people-who-changed-the-way-the-world-works/</guid>
+				<description>&lt;p&gt;No, este no es Er docu der finde.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;500&#34; height=&#34;312&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/XrhDaAmn5Uw?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;500&#34; height=&#34;312&#34; src=&#34;http://www.youtube.com/v/XrhDaAmn5Uw?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Libro gratuito en PDF &#34;TCP/IP Tutorial and Technical Overview&#34; de IBM/Redbooks</title>
+				<link>https://www.cyberhades.com/2010/09/17/libro-gratuito-en-pdf-tcpip-tutorial-and-technical-overview-de-ibmredbooks/</link>
+				<pubDate>Fri, 17 Sep 2010 10:06:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/17/libro-gratuito-en-pdf-tcpip-tutorial-and-technical-overview-de-ibmredbooks/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;libroIBMTCPIP by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libroibmtcpip_4996625871_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libroibmtcpip_4996625871_o_opt.png&#34; alt=&#34;libroIBMTCPIP&#34; width=&#34;421&#34; height=&#34;482&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Echando un vistazo al repositorio de documentación de&lt;a href=&#34;http://en.wikipedia.org/wiki/Ibm&#34;&gt; IBM&lt;/a&gt; llamado &lt;a href=&#34;http://www.redbooks.ibm.com/&#34;&gt;Redbooks&lt;/a&gt;, donde puedes encontrar muy buena documentación técnica sobre los productos de esta gran compañía (lugar que debes de conocer si trabajas con tecnología IBM), he encontrado este l&lt;strong&gt;ibro muy interesante sobre el protocolo de comunicaciones &lt;a href=&#34;http://en.wikipedia.org/wiki/TCP_IP&#34;&gt;TCP/IP&lt;/a&gt;&lt;span style=&#34;font-weight: normal;&#34;&gt; llamado &lt;em&gt;&#34;TCP/IP Tutorial and Technical Overview&lt;/em&gt;&#34; con &lt;/span&gt;&lt;span style=&#34;font-weight: normal;&#34;&gt;casi 1000 páginas&lt;/span&gt;&lt;/strong&gt;. Es del año 2006 pero sirve perfectamente para profundizar y aprender más sobre el pilar básico de las comunicaciones y el transporte de datos en Internet.&#xA;&lt;p&gt;Echa un vistazo al índice:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IBM y FujiFilm crean una cinta de datos de 35TB</title>
+				<link>https://www.cyberhades.com/2010/01/23/ibm-y-fujifilm-crean-una-cinta-de-datos-de-35tb/</link>
+				<pubDate>Sat, 23 Jan 2010 22:40:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/23/ibm-y-fujifilm-crean-una-cinta-de-datos-de-35tb/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-11592 aligncenter&#34; title=&#34;ibm_magnetic_tape&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/ibm_magnetic_tape.jpg&#34; alt=&#34;&#34; width=&#34;386&#34; height=&#34;281&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Han estado tres años trabajando para conseguir este &lt;strong&gt;nuevo record en grabación de datos en cintas magnéticas de datos, 35TeraBytes&lt;/strong&gt;. Tiene además la ventaja del menor coste comparado con la fabricación de tecnologías tipo flash y  discos duros.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.youtube.com/IBMResearchZurich#p/a/u/0/z2w-pzMjpx0&#34;&gt;Aquí &lt;/a&gt;puedes ver un video (en inglés) de este gran logro.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://gizmodo.com/5454719/ibm-sets-magnetic-tape-data-density-record-35tb-of-storage&#34;&gt;GizModo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

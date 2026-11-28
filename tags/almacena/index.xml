@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Almacena on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/almacena/</link>
+		<description>Recent content in Almacena on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 13 Sep 2013 13:13:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/almacena/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google conoce casi todas las contraseñas WiFi del mundo </title>
+				<link>https://www.cyberhades.com/2013/09/13/google-conoce-casi-todas-las-contrasenas-wifi-del-mundo/</link>
+				<pubDate>Fri, 13 Sep 2013 13:13:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/09/13/google-conoce-casi-todas-las-contrasenas-wifi-del-mundo/</guid>
+				<description>&lt;p&gt;&lt;a class=&#34;vt-p&#34; title=&#34;backup_settings by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/backup_settings_9736466404_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;backup_settings&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/backup_settings_9736466404_o_opt.png&#34; width=&#34;192&#34; height=&#34;320&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y si &lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;em&gt;Google&lt;/em&gt; las conoce, por defecto la &lt;strong&gt;NSA&lt;/strong&gt; y la &lt;strong&gt;CIA&lt;/strong&gt; también&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Y cómo puede ser esto?, pues muy sencillo. Si un dispositivo Android (&lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Comparison_of_Android_devices&#34;&gt;ya os podéis imaginar los que hay por el mundo&lt;/a&gt;), ya sea teléfono o tablet, se conecta con una WiFi esta queda almacenada en el aparato y por lo tanto, se almacena también en Google (desde la versión 2.2) cuando se hace una &lt;strong&gt;copia de seguridad de la configuración &lt;/strong&gt;(ver la imagen del post). Evitar esto es sencillo, simplemente desactiva la opción de &lt;em&gt;Backup&lt;/em&gt;, el problema es que esta opción es bastante útil cuando pierdes el móvil, se estropea o lo cambias.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

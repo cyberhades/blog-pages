@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Puerta on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/puerta/</link>
+		<description>Recent content in Puerta on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 04 Feb 2014 05:12:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/puerta/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Controlando las puertas del garaje con un Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/</link>
+				<pubDate>Tue, 04 Feb 2014 05:12:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;2014-02-02_13-48-45_462.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;2014-02-02_13-48-45_462.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta entrada os voy a detallar un pequeño proyecto en el que trabajé la semana pasada aprovechando la helada que tuvimos.&lt;/p&gt;&#xA;&lt;p&gt;El proyecto consiste en poder abrir y cerrar las puertas del garaje de forma remota, así como saber el estado (abierta o cerrada) de cada una de las puertas. En mi caso, hablo de puertas en plural porque como podéis ver en la foto que encabeza esta entrada mi garaje tiene dos puertas. El proyecto es perfectamente válido para garajes de una o más de dos puertas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

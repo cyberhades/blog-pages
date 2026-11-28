@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lento on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lento/</link>
+		<description>Recent content in Lento on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 31 Mar 2012 00:02:56 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lento/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El mínimo sistema que puede ejecutar Ubuntu, tarda seis horas en arrancar</title>
+				<link>https://www.cyberhades.com/2012/03/31/el-minimo-sistema-que-puede-ejecutar-ubuntu-tarda-seis-horas-en-arrancar/</link>
+				<pubDate>Sat, 31 Mar 2012 00:02:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/31/el-minimo-sistema-que-puede-ejecutar-ubuntu-tarda-seis-horas-en-arrancar/</guid>
+				<description>&lt;p&gt;&#xA;&#x9;&#x9;&#x9;&lt;div&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;iframe&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;src=&#34;https://player.vimeo.com/video/39286771?dnt=0&#34;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allow=&#34;fullscreen&#34;&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;/iframe&gt;&#xA;&#x9;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No me preguntes para qué, pero &lt;em&gt;&lt;a href=&#34;http://dmitry.co/index.php?p=./04.Thoughts/07.%20Linux%20on%208bit&#34;&gt;Dmitry&lt;/a&gt;&lt;/em&gt; ha creado el que quizás sea el ordenador más lento en arrancar una distribución Linux, &lt;strong&gt;al menos tenemos el sistema Linux creado con las mínimas especificaciones posibles&lt;/strong&gt;, eso sí tarda un poquito:&lt;/p&gt;&#xA;&lt;ul style=&#34;text-align: justify;&#34;&gt;&#xA;&#x9;&lt;li&gt;2 Horas para tener el &lt;em&gt;prompt&lt;/em&gt; &lt;a href=&#34;http://es.wikipedia.org/wiki/Bash&#34;&gt;bash&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;4 Horas para cargar &lt;em&gt;Ubuntu&lt;/em&gt; y el login&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Bueno es normal &lt;strong&gt;al tratarse realmente de PC construido alrededor de un microcontrolador de 8bits CMOS, un &lt;a href=&#34;http://www.atmel.com/devices/atmega1284p.aspx&#34;&gt;ATMega1284p&lt;/a&gt;&lt;/strong&gt;. Este microcontrolador &lt;span style=&#34;text-decoration: underline;&#34;&gt;sólo tiene 16KB (sí, kilobytes) de SRAM y 128 KB de almacenamiento corriendo a &lt;strong&gt;6,5 KHz&lt;/strong&gt;&lt;/span&gt;. ¿Entonces como consigue cargar toda una distribución &lt;em&gt;Ubuntu&lt;/em&gt;?, bueno pues se lo ha currado bastante (&lt;a href=&#34;http://dmitry.co/index.php?p=./04.Thoughts/07.%20Linux%20on%208bit&#34;&gt;aquí en su blog&lt;/a&gt; tienes toda la información del proyecto), por ejemplo, le ha conectado una &lt;strong&gt;SIMM de RAM vieja de 30 pines&lt;/strong&gt; (las que llevaban los &lt;em&gt;80286&lt;/em&gt;) directamente al controlador y 1GB de la tarjeta SD hace las veces de disco duro.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

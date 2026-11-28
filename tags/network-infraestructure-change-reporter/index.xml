@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Network Infraestructure Change Reporter on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/network-infraestructure-change-reporter/</link>
+		<description>Recent content in Network Infraestructure Change Reporter on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 26 Mar 2011 13:51:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/network-infraestructure-change-reporter/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>NetWrix Infraestructure Change Reporter, herramienta para auditar y controlar tus dispositivos de red</title>
+				<link>https://www.cyberhades.com/2011/03/26/netwrix-infraestructure-change-reporter-herramienta-para-auditar-y-controlar-tus-dispositivos-de-red/</link>
+				<pubDate>Sat, 26 Mar 2011 13:51:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/26/netwrix-infraestructure-change-reporter-herramienta-para-auditar-y-controlar-tus-dispositivos-de-red/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Network_Device_Discovery_NetWrix_Infrastructure_Change by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/network_device_discovery_netwrix_infrastructure_change_5560881442_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/network_device_discovery_netwrix_infrastructure_change_5560881442_o_opt.png&#34; alt=&#34;Network_Device_Discovery_NetWrix_Infrastructure_Change&#34; width=&#34;325&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.netwrix.com/network_infrastructure_change_reporter_freeware.html&#34;&gt;Network Infraestructure Change Reporter&lt;/a&gt; es una herramienta &lt;strong&gt;gratuita que te permite auditar y descubrir cambios que se realicen en tu red local&lt;/strong&gt;. Escanéa rangos IP para encontrar dispositivos de red nuevos, informar de otros que se han retirado (o están apagados) y lo más importante, es capaz de detectar cambios en la configuración de dichos dispositivos como parámetros, &lt;a href=&#34;http://es.wikipedia.org/wiki/Tabla_de_enrutamiento&#34;&gt;tablas de enrutamiento&lt;/a&gt;, permisos, reglas de firewall y cualquier información que pueda transimitr el protocolo &lt;a href=&#34;http://es.wikipedia.org/wiki/Simple_Network_Management_Protocol&#34;&gt;SNMP&lt;/a&gt; y ficheros &lt;a href=&#34;http://es.wikipedia.org/wiki/Management_Information_Base&#34;&gt;MIB&lt;/a&gt; del dispositivo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

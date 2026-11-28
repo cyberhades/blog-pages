@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Start on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/start/</link>
+		<description>Recent content in Start on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 Jun 2010 01:54:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/start/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Reinicia los servicios de tu Windows desde un sistema Linux</title>
+				<link>https://www.cyberhades.com/2010/06/30/reinicia-los-servicios-de-tu-windows-desde-un-sistema-linux/</link>
+				<pubDate>Wed, 30 Jun 2010 01:54:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/30/reinicia-los-servicios-de-tu-windows-desde-un-sistema-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;commandline fu&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/500x_sshot-2010-06-29-1-14-59-33_4747045867_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;155&#34; /&gt;&lt;/p&gt;&#xA;Los administradores de sistemas y/o redes, normalmente trabajan con distintos sistemas operativos. Hoy en día en cualquier red empresarial, sobre todo en la parte de servidores, te vas a encontrar con una variedad importante de sistemas. Desde Windows a todo tipo de sistemas *NIX.&#xA;&lt;p&gt;Esta simple línea de comandos que os dejo a continuación nos permitirá para y arrancar servicios Windows desde un terminal Linux.&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;net rpc -I ADDRESS -U USERNAME%PASSWORD service {stop|start} SVCNAME&lt;/pre&gt;&#xA;&lt;p&gt;Todo lo que necesitas es tener instalado samba en tu Linux. (Ubuntu, debian&amp;hellip;)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

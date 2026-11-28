@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Interface on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/interface/</link>
+		<description>Recent content in Interface on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 22 Sep 2011 20:29:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/interface/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo crear un Interface de teclado PS/2</title>
+				<link>https://www.cyberhades.com/2011/09/22/como-crear-un-interface-de-teclado-ps2/</link>
+				<pubDate>Thu, 22 Sep 2011 20:29:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/22/como-crear-un-interface-de-teclado-ps2/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/W2c2NXV7gD0?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este proyecto me ha parecido importante ya que &lt;strong&gt;hoy día encontramos teclado para casi todo&lt;/strong&gt;. No viene mal saber cómo podríamos crear una interface para reconocer las teclas pulsadas y sobre todo entender cómo funciona el &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/PS/2_(puerto)&#34;&gt;PS/2&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En este artículo se describe y se muestra un ejemplo para montar un sistema capaz de interactuar con un teclado, para poder luego interpretar las pulsaciones para lo que queramos. El componente principal del proyecto es un &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Microcontrolador_PIC&#34;&gt;PIC&lt;/a&gt;&lt;/strong&gt;, el cual recibirá las teclas pulsadas y lo enviará al &lt;strong&gt;&lt;a href=&#34;http://www.google.es/search?q=display+7+segmentos&amp;amp;hl=es&amp;amp;biw=944&amp;amp;bih=977&amp;amp;prmd=imvns&amp;amp;tbm=isch&amp;amp;tbo=u&amp;amp;source=univ&amp;amp;sa=X&amp;amp;ei=CX17Ts3QJ5GK4gSwy6TqDw&amp;amp;sqi=2&amp;amp;ved=0CCgQsAQ&#34;&gt;display de 7 segmentos&lt;/a&gt;&lt;/strong&gt; para mostrarla.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Jugando al World of Warcraft con Kinect</title>
+				<link>https://www.cyberhades.com/2010/12/29/jugando-al-world-of-warcraft-con-kinect/</link>
+				<pubDate>Wed, 29 Dec 2010 13:07:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/29/jugando-al-world-of-warcraft-con-kinect/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;512&#34; height=&#34;319&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/62wj8eJ0FHw?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;512&#34; height=&#34;319&#34; src=&#34;http://www.youtube.com/v/62wj8eJ0FHw?fs=1&amp;amp;hl=es_ES&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;A ese ritmo no creo que la gente dure mucho jugando ;)&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.joystiq.com/2010/12/28/kinect-hacks-world-of-warcraft-gets-moving/#continued&#34;&gt;Joystick&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Linux Programming Interface</title>
+				<link>https://www.cyberhades.com/2010/11/18/the-linux-programming-interface/</link>
+				<pubDate>Thu, 18 Nov 2010 17:31:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/18/the-linux-programming-interface/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;DSC_3317-ax-red by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dsc_3317-ax-red_5186989551_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dsc_3317-ax-red_5186989551_o_opt.jpg&#34; alt=&#34;DSC_3317-ax-red&#34; width=&#34;500&#34; height=&#34;358&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Ya puedes comprar este libro en tu tienda favorita, bueno a lo mejor no en la favorita, pero &lt;a href=&#34;http://www.amazon.com/gp/product/1593272200?ie=UTF8&amp;amp;tag=man7org-20&amp;amp;linkCode=as2&amp;amp;camp=1789&amp;amp;creative=9325&amp;amp;creativeASIN=1593272200&#34;&gt;Amazon&lt;/a&gt; o &lt;a href=&#34;http://search.barnesandnoble.com/The-Linux-Programming-Interface/Michael-Kerrisk/e/9781593272203/?itm=1&amp;amp;USRI=linux+programming+interface&#34;&gt;Barnes&amp;amp;Noble&lt;/a&gt; por ejemplo lo tienen.&#xA;&lt;p&gt;Este libro es una guía detallada sobre la interfaz que el sistema expone al programador. O dicho de otra forma, es la API de Linux.&lt;/p&gt;&#xA;&lt;p&gt;Aunque éste, esté orientado más al programador, es totalmente válido para aquellos que quieran saber como funciona un SO Linux o Unix de forma interna. Como se manejan los procesos, memoria, ficheros, permisos, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>gitweb</title>
+				<link>https://www.cyberhades.com/2010/11/04/gitweb/</link>
+				<pubDate>Thu, 04 Nov 2010 22:12:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/04/gitweb/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;perl by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/perl_5146258949_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/perl_5146258949_o_opt.jpg&#34; alt=&#34;perl&#34; width=&#34;250&#34; height=&#34;270&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;https://github.com/git/git/blob/master/gitweb/gitweb.perl&#34;&gt;GitWeb&lt;/a&gt; es una interfaz web para repositorios git escrita en perl. Un sólo fichero perl, gitweb.perl, eso sí con más de 7000 líneas de código, que te permite navegar por tu repositorio a través del navegador.</description>
+			</item>
+			<item>
+				<title>Nueva interfaz de la tira geek xkcd</title>
+				<link>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</link>
+				<pubDate>Thu, 01 Apr 2010 22:31:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/xkcd.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-13088  aligncenter&#34; title=&#34;xkcd&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/xkcd.jpg&#34; alt=&#34;&#34; width=&#34;503&#34; height=&#34;131&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Impresionante la interfaz que han implementado en la web &lt;a href=&#34;http://xkcd.com/&#34;&gt;xkcd.com&lt;/a&gt;, la famosa tira geek.&#xA;&lt;p&gt;La nueva interfaz pretende emular una shell o línea de comandos a través de la cual podemos navegar por las distintas tiras o por la propia web en general.&lt;/p&gt;&#xA;&lt;p&gt;Ahora mismo dispones de los siguientes comandos:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;next &lt;/strong&gt;: te lleva a la siguiente tira. Si acabas de abrir la página y ejecutas este comando, te devolverá un error diciendo que la imagen no existe. Esto es porque ya estás viendo la última tira y no hay una siguiente.&#xA;&lt;strong&gt;prev &lt;/strong&gt;: visualiza la tira anterior&#xA;&lt;strong&gt;first &lt;/strong&gt;: muestra la primera tira.&#xA;&lt;strong&gt;last &lt;/strong&gt;: muestra la última.&#xA;&lt;strong&gt;display &lt;/strong&gt;: muestra una tira determinada.&#xA;&lt;strong&gt;random &lt;/strong&gt;: muestra una tira aleatoria.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Interfaz humano</title>
+				<link>https://www.cyberhades.com/2009/12/14/interfaz-humano/</link>
+				<pubDate>Mon, 14 Dec 2009 04:18:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/14/interfaz-humano/</guid>
+				<description>&lt;p&gt;¿Qué es lo que realmente ocurre dentro de nuestro ordenador?&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;400&#34; height=&#34;300&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=4697849&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;400&#34; height=&#34;300&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=4697849&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/4697849&#34;&gt;Hi&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/multitouchbcn&#34;&gt;Multitouch Barcelona&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Máquina de billar virtual de 1990, usando palo y bola</title>
+				<link>https://www.cyberhades.com/2009/09/22/billar-virtual-de-1990-con-palo-y-todo/</link>
+				<pubDate>Tue, 22 Sep 2009 12:00:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/22/billar-virtual-de-1990-con-palo-y-todo/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;476&#34; height=&#34;305&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/2Wc_DXGe2fQ&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;476&#34; height=&#34;305&#34; src=&#34;http://www.youtube.com/v/2Wc_DXGe2fQ&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Antes que la Wii&lt;/strong&gt;, creada en 1990. En la mitad del video (minuto 1 y 20 segundos) se muestra el secreto detrás de todo. No hay nada sofisticado, &lt;span style=&#34;text-decoration: underline;&#34;&gt;sólo cuatro detectores (emisor y receptor)  de infrarrojos y un procesador de 8 bits&lt;/span&gt; que calcula la velocidad. Lo más impresionante es que tiene un &#34;minitapete&#34; donde pones la bola para golpearla con el palo. Luego el microprocesador calcula la trayectoria de la bola usando los sensores que antes hemos comentado. Realmente la protagonista de esta máquina es la bola, ya que abre más posibilidades para otro tipo de juegos usándola como interface (al final del video se muestran otros ejemplos de juegos).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo hacer que GIMP se parezca al Photoshop</title>
+				<link>https://www.cyberhades.com/2009/04/06/como-hacer-que-gimp-se-parezca-al-photoshop/</link>
+				<pubDate>Mon, 06 Apr 2009 16:00:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/06/como-hacer-que-gimp-se-parezca-al-photoshop/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5582  aligncenter&#34; title=&#34;gimp&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/04/gimp-300x225.jpg&#34; alt=&#34;gimp&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows, Mac y Linux&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.gimp.org/&#34;&gt;GIMP&lt;/a&gt; es una herramienta gratuita de retoque fotográfico fantástica, pero si eres usuario de Photoshop puedes adaptar los menús usando esta aplicación gratuita GIMPShop. &lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.gimpshop.com/index.shtml&#34;&gt;GIMPShop&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Y para adaptarlo todavía más, la web de &lt;a href=&#34;http://www.smashingmagazine.com&#34;&gt;SmashingMagazine&lt;/a&gt; tiene un artículo para todavía perfeccionarlo más aún:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.smashingmagazine.com/2009/04/03/8-handy-tweaks-to-make-gimp-replace-photoshop/&#34;&gt;8 Handy Tweaks to make gimp replace photoshop&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/5198012/tweak-gimp-to-be-more-like-photoshop&#34;&gt;LifeHacker&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evolución del diseño de los sistemas operativos</title>
+				<link>https://www.cyberhades.com/2009/03/12/evolucion-del-diseno-de-los-sistemas-operativos/</link>
+				<pubDate>Thu, 12 Mar 2009 18:08:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/12/evolucion-del-diseno-de-los-sistemas-operativos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5078 aligncenter&#34; title=&#34;amiga-workbench-2&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/amiga-workbench-2.gif&#34; alt=&#34;amiga-workbench-2&#34; width=&#34;450&#34; height=&#34;360&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En este &lt;a href=&#34;http://www.webdesignerdepot.com/2009/03/operating-system-interface-design-between-1981-2009/&#34; target=&#34;_self&#34;&gt;link &lt;/a&gt;hacen un repaso sobre la evolución en el diseño del interfaz de usuario de los distintos sistemas operativos a lo largo de los años, concretamente desde 1981 hasta la actualidad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

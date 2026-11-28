@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Desde MSDOS on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/desde-msdos/</link>
+		<description>Recent content in Desde MSDOS on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Mar 2011 20:06:28 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/desde-msdos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Actualizando un ordenador desde MSDOS a Windows 7 (video)</title>
+				<link>https://www.cyberhades.com/2011/03/03/actualizando-un-ordenador-desde-msdos-a-windows-7-video/</link>
+				<pubDate>Thu, 03 Mar 2011 20:06:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/03/actualizando-un-ordenador-desde-msdos-a-windows-7-video/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=vPnehDhGa14[/youtube]&lt;/p&gt;&#xA;&lt;p&gt;Mira lo que ocurre &lt;strong&gt;cuando intentas actualizar desde MSDOS hasta Windows 7&lt;/strong&gt; un ordenador (toda la cadena completa). Este &lt;strong&gt;experimento es posible usando VMWare&lt;/strong&gt; (más una &lt;a href=&#34;http://es.wikipedia.org/wiki/M%C3%A1quina_virtual&#34;&gt;máquina virtual&lt;/a&gt;) y grabando todo el proceso.&lt;/p&gt;&#xA;&lt;p&gt;Realmente curioso.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.howtogeek.com/news/man-upgrades-from-windows-1-0-to-windows-7-on-the-same-machine-video/3734/&#34;&gt;HowToGeek.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

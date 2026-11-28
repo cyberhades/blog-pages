@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Prince of Persia on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/prince-of-persia/</link>
+		<description>Recent content in Prince of Persia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 15 Jun 2013 17:18:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/prince-of-persia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Revisión del código fuente de Prince of Persia</title>
+				<link>https://www.cyberhades.com/2013/06/15/revision-del-codigo-fuente-de-prince-of-persia/</link>
+				<pubDate>Sat, 15 Jun 2013 17:18:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/15/revision-del-codigo-fuente-de-prince-of-persia/</guid>
+				<description>&lt;a title=&#34;files_to_ram.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/files_to_rampng_9051550016_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;files_to_ram.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/files_to_rampng_9051550016_o_opt.png&#34; width=&#34;410&#34; height=&#34;458&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hace poco más de un año que salto la noticia de la &lt;a href=&#34;http://www.cyberhades.com/2012/04/22/microhistorias-salvando-prince-of-persia-de-una-muerte-digital/&#34;&gt;aparición y recuperación del código fuente de Prince of Persia&lt;/a&gt;. Incluso Cybercaronte nos trajo una Microhistoria sobre &lt;a href=&#34;http://www.cyberhades.com/2012/04/22/microhistorias-salvando-prince-of-persia-de-una-muerte-digital/&#34;&gt;cómo se recuperó el código fuente del mismo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Gracias a que no sólo recuperaron el código fuente, sino que además lo hicieron &lt;a href=&#34;https://github.com/jmechner/Prince-of-Persia-Apple-II&#34;&gt;público&lt;/a&gt;, cualquiera puede echar mano del mismo y ver cómo se escribió ese magnífico y revolucionario juego.&lt;/p&gt;&#xA;&lt;p&gt;Eso es precisamente lo que &lt;a href=&#34;http://fabiensanglard.net/&#34;&gt;Fabien Sanglard&lt;/a&gt; has hecho. Ha analizado el código fuente y ha empezado una serie de artículos explicando los detalles del juego. Por ahora tiene publicada 3 entradas:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MicroHistorias: salvando “Prince of Persia” de una muerte digital</title>
+				<link>https://www.cyberhades.com/2012/04/22/microhistorias-salvando-prince-of-persia-de-una-muerte-digital/</link>
+				<pubDate>Sun, 22 Apr 2012 13:05:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/22/microhistorias-salvando-prince-of-persia-de-una-muerte-digital/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;krauss-princeofpersia-006 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/krauss-princeofpersia-006_6955740392_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/krauss-princeofpersia-006_6955740392_o_opt.jpg&#34; alt=&#34;krauss-princeofpersia-006&#34; width=&#34;610&#34; height=&#34;390&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Fotos: Wired)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Hoy vamos a hablar en nuestras &lt;a href=&#34;http://www.cyberhades.com/category/microhistoria/&#34;&gt;MicroHistorias&lt;/a&gt; de un hecho reciente, &lt;strong&gt;la recuperación del fantástico clásico, el juego “&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Prince_of_Persia&#34;&gt;Prince of Persia&lt;/a&gt;&lt;/em&gt;”&lt;/strong&gt;,y de cómo un grupo de &lt;em&gt;geeks&lt;/em&gt; lo han salvado de una muerte digital segura.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.cyberhades.com/2012/03/29/el-creador-de-prince-of-persia-encuentra-el-codigo-fuente-del-juego-perdido-hace-23-anos/&#34;&gt;Ya comentamos en CyberHades&lt;/a&gt; que &lt;a href=&#34;http://es.wikipedia.org/wiki/Jordan_Mechner&#34;&gt;Jordan Mechner&lt;/a&gt; había encontrado, gracias a su padre, tres cajas con&lt;strong&gt; discos de 3,5”&lt;/strong&gt; en &lt;em&gt;ProDos&lt;/em&gt; con el código fuente de “&lt;em&gt;Prince of Persia&lt;/em&gt;” y luego también &lt;a href=&#34;http://www.cyberhades.com/2012/04/17/ya-puedes-descargar-el-codigo-fuente-de-prince-of-persia-para-apple-ii/&#34;&gt;comentamos en un post&lt;/a&gt; que lo había puesto a disposición del público.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ya puedes descargar el código fuente de &#34;Prince of Persia&#34; para Apple II</title>
+				<link>https://www.cyberhades.com/2012/04/17/ya-puedes-descargar-el-codigo-fuente-de-prince-of-persia-para-apple-ii/</link>
+				<pubDate>Tue, 17 Apr 2012 22:47:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/17/ya-puedes-descargar-el-codigo-fuente-de-prince-of-persia-para-apple-ii/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/prince-of-persia_6942525202_o_opt.png&#34; alt=&#34;prince-of-persia&#34; width=&#34;470&#34; height=&#34;294&#34; /&gt;&#xA;&lt;p&gt;Ya os contamos que el creador de &lt;strong&gt;Prince of Persia&lt;/strong&gt; &lt;a href=&#34;http://www.cyberhades.com/2012/03/29/el-creador-de-prince-of-persia-encuentra-el-codigo-fuente-del-juego-perdido-hace-23-anos/&#34;&gt;había encontrado el código fuente del juego&lt;/a&gt; y anunciamos que tenía pinta según sus comentarios, de us intención de publicarlo y ponerlo a disposición de todos.&lt;/p&gt;&#xA;&lt;p&gt;Bueno pues &lt;a href=&#34;https://github.com/jmechner/Prince-of-Persia-Apple-II&#34;&gt;ya está publicado&lt;/a&gt; (coincidiendo con la celebración del &lt;a href=&#34;http://www.neatorama.com/2012/04/16/happy-birthday-apple-ii/&#34;&gt;cumpleaños de Apple II&lt;/a&gt;) y listo para echarle un vistazo a este trozo de la historia de los videojuegos y la Informática.&lt;/p&gt;&#xA;&lt;p&gt;Puedes descargarlo desde &lt;a href=&#34;https://github.com/jmechner/Prince-of-Persia-Apple-II&#34;&gt;aquí.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hackaday.com/2012/04/17/original-prince-of-persia-game-source-code-released/&#34;&gt;HackADay&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El creador de &#34;Prince of Persia&#34; encuentra el código fuente del juego perdido hace 23 años</title>
+				<link>https://www.cyberhades.com/2012/03/29/el-creador-de-prince-of-persia-encuentra-el-codigo-fuente-del-juego-perdido-hace-23-anos/</link>
+				<pubDate>Thu, 29 Mar 2012 22:21:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/29/el-creador-de-prince-of-persia-encuentra-el-codigo-fuente-del-juego-perdido-hace-23-anos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;POP by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pop_6881682762_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pop_6881682762_o_opt.png&#34; alt=&#34;POP&#34; width=&#34;580&#34; height=&#34;434&#34; /&gt;&lt;/a&gt;&#xA;&lt;em style=&#34;text-align: center;&#34;&gt;(Esta es la caja real en la que se encontraba el código fuente)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Jordan_Mechner&#34;&gt;Jordan Mechner&lt;/a&gt; es el creador de ese juego revolucionario llamado &#34;&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Prince_of_Persia&#34;&gt;Prince of Persia&lt;/a&gt;&lt;/em&gt;&#34;, creado originalmente para &lt;em&gt;Apple II&lt;/em&gt; en 1989. Ha trabajado con &lt;a href=&#34;http://www.ubi.com/es/&#34;&gt;Ubisoft&lt;/a&gt; para crear &lt;em&gt;Prince of Persia 2: The Shadow and the Flame&lt;/em&gt; pero&lt;strong&gt; durante ese recorrido de 23 años, el código fuente del primer Prince of Persia se perdió&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Prince of Persia C64/128</title>
+				<link>https://www.cyberhades.com/2011/10/17/prince-of-persia-c64128/</link>
+				<pubDate>Mon, 17 Oct 2011 03:31:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/17/prince-of-persia-c64128/</guid>
+				<description>&lt;a title=&#34;title.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/titlepng_6252314928_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/titlepng_6252314928_o_opt.png&#34; alt=&#34;title.png&#34; width=&#34;320&#34; height=&#34;200&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy se ha lanzado una versión del legendario &lt;a href=&#34;http://en.wikipedia.org/wiki/Prince_of_Persia&#34;&gt;Prince of Persia&lt;/a&gt; para Commodore 64/128. Éste es una copia del original del Apple II.&lt;/p&gt;&#xA;&lt;p&gt;Podéis descargar la imagen desde &lt;a href=&#34;http://noname.c64.org/csdb/release/?id=102248&#34;&gt;aquí&lt;/a&gt;. Necesitaras un cartucho del tipo EasyFlash o 100% compatible.&lt;/p&gt;&#xA;&lt;p&gt;Pero lo mejor no es sólo esta joya para nos nostálgicos, sino que al autor del mismo, según dice en su &lt;a href=&#34;http://popc64.blogspot.com/2011/10/prince-of-persia-for-commodore-64128.html&#34;&gt;blog&lt;/a&gt;, va a ir escribiendo como ha hecho la migración, los problemas que se ha encontrado, errores, trucos, etc o como el mismo lo llama: su diario de desarrollo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Prince of Persia</title>
+				<link>https://www.cyberhades.com/2009/11/20/prince-of-persia/</link>
+				<pubDate>Fri, 20 Nov 2009 16:08:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/20/prince-of-persia/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10014  aligncenter&#34; title=&#34;prince-of-persia-ss1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/prince-of-persia-ss1.gif&#34; alt=&#34;prince-of-persia-ss1&#34; width=&#34;320&#34; height=&#34;200&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Seguro que los más antiguos del lugar recordarán este magnífico juego. Yo nunca he sido un gran jugador, ni he pasado tardes enteras delante de ningún juego. Bueno vale, el Sensible Soccer. Pero recuerdo el &lt;a href=&#34;http://www.bestoldgames.net/eng/old-games/prince-of-persia.php&#34;&gt;Prince of Persia&lt;/a&gt; por el salto que dio en la animación de los sprites, el del muñeco vaya. Para mi fue un shock el ver la suavidad con la que se movía el muñequito.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Trailer &#34;Prince of Persia, The Sands of Time&#34;</title>
+				<link>https://www.cyberhades.com/2009/11/04/trailer-prince-of-persia-the-sands-of-time/</link>
+				<pubDate>Wed, 04 Nov 2009 06:37:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/04/trailer-prince-of-persia-the-sands-of-time/</guid>
+				<description>&lt;p&gt;&lt;span style=&#34;font-family: Verdana; color: #999999; font-size: xx-small;&#34;&gt;&lt;a style=&#34;font: Verdana&#34; href=&#34;http://vids.myspace.com/index.cfm?fuseaction=vids.individual&amp;amp;videoid=100361565&#34;&gt;Prince of Persia: The Sands of Time&lt;/a&gt;&#xA;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;488&#34; height=&#34;362&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;wmode&#34; value=&#34;transparent&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://mediaservices.myspace.com/services/media/embed.aspx/m=100361565,t=1,mt=video&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;488&#34; height=&#34;362&#34; src=&#34;http://mediaservices.myspace.com/services/media/embed.aspx/m=100361565,t=1,mt=video&#34; allowfullscreen=&#34;true&#34; wmode=&#34;transparent&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;a style=&#34;font: Verdana&#34; href=&#34;http://www.myspace.com/trailerpark&#34;&gt;Trailer Park&lt;/a&gt; | &lt;a style=&#34;font: Verdana&#34; href=&#34;http://vids.myspace.com&#34;&gt;Vídeo MySpace&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/span&gt;&#xA;&lt;pre&gt;&lt;/pre&gt;</description>
+			</item>
+	</channel>
+</rss>

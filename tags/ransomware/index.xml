@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ransomware on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ransomware/</link>
+		<description>Recent content in Ransomware on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 12 Nov 2015 03:46:49 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ransomware/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Linux.Encoder.1 y la esperanza de recuperar tus ficheros</title>
+				<link>https://www.cyberhades.com/2015/11/12/linux-encoder-1-y-la-esperanza-de-recuperar-tus-ficheros/</link>
+				<pubDate>Thu, 12 Nov 2015 03:46:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/12/linux-encoder-1-y-la-esperanza-de-recuperar-tus-ficheros/</guid>
+				<description>&lt;a title=&#34;01_linux_penguin_shoot-100567197-primary.idge.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/01_linux_penguin_shoot-100567197-primaryidgejpg_22334173954_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/01_linux_penguin_shoot-100567197-primaryidgejpg_22334173954_o_opt.jpg&#34; alt=&#34;01_linux_penguin_shoot-100567197-primary.idge.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Linux.Encoder.1 es un &lt;em&gt;ransomware&lt;/em&gt; (&lt;em&gt;malware&lt;/em&gt; que &amp;ldquo;rapta&amp;rdquo;/encripta tus ficheros y que chantajea de forma económica típicamente si quieres recuperar tus datos) que está siendo noticia últimamente. No porque este tipo de malware sea nuevo, sino porque parece ser que es el primero (que se sepa hasta la fecha) que ataca sistemas Linux.&lt;/p&gt;&#xA;&lt;p&gt;Éste concretamente se aprovecha de una vulnerabilidad en &lt;a href=&#34;http://magento.com/&#34;&gt;Magento&lt;/a&gt;, un carrito de la compra electrónico. Una vez dentro de tu sistema, Linux.Encoder.1 busca los directorios &lt;em&gt;/home&lt;/em&gt;, &lt;em&gt;/root&lt;/em&gt; y&lt;em&gt;/var/lib/mysql, &lt;/em&gt;y encripta su contenido usando &lt;a href=&#34;https://es.wikipedia.org/wiki/Advanced_Encryption_Standard&#34;&gt;AES&lt;/a&gt;, un algoritmo de clave simétrica. Dicha clave luego es encriptada con &lt;a href=&#34;https://es.wikipedia.org/wiki/RSA&#34;&gt;RSA&lt;/a&gt;. Una vez hecho esto, el &lt;em&gt;malware&lt;/em&gt; empieza a encriptar el directprio raíz (/), excluyendo algunos ficheros críticos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Beef on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/beef/</link>
+		<description>Recent content in Beef on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 02 Jul 2012 13:16:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/beef/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BeEF en el mundo real</title>
+				<link>https://www.cyberhades.com/2012/07/02/beef-en-el-mundo-real/</link>
+				<pubDate>Mon, 02 Jul 2012 13:16:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/02/beef-en-el-mundo-real/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/logojpg_7486455900_o_opt.jpg&#34; alt=&#34;beef&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://beefproject.com/&#34;&gt;BeEF&lt;/a&gt; o The Browser Exploitation Framework es básicamente un conjunto de librerías o marco de trabajo que nos facilita las cosas cuando tenemos que aprovecharnos de alguna vulnerbilidad desde el navegador. Hoy en día todas las miradas a la hora de fortificar una red se hacen hacia los servidores, pero se deja a un lado el que quizás sea el mayor problema de una empresa en cuestiones de seguridad: el usuario y por lo tanto las aplicaciones que éste usa para acceder a internet: el navegador.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

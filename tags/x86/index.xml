@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>X86 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/x86/</link>
+		<description>Recent content in X86 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 04 Aug 2015 22:02:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/x86/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Destripando una instrucción en lenguaje ensamblador X86</title>
+				<link>https://www.cyberhades.com/2015/08/04/destripando-una-instruccion-en-lenguaje-ensamblador-x86/</link>
+				<pubDate>Tue, 04 Aug 2015 22:02:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/08/04/destripando-una-instruccion-en-lenguaje-ensamblador-x86/</guid>
+				<description>&lt;a title=&#34;CheatSheet.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cheatsheetpng_20302696621_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cheatsheetpng_20302696621_o_opt.png&#34; alt=&#34;CheatSheet.png&#34; width=&#34;351&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La función más importante en un desensamblador es la conversión o recomposición de las instrucciones en lenguaje ensamblador a partir de los códigos de operacion (OP / operation code).&lt;/p&gt;&#xA;&lt;p&gt;En la arquitectura X86, a diferencia de otras, la longitud en bytes de una instrucción, varía dependiendo de la instrucción en sí y de los operandos sobre las que ésta actúa.&lt;/p&gt;&#xA;&lt;p&gt;Últimamente, gracias en entre otros a proyectos como &lt;a href=&#34;http://www.capstone-engine.org/&#34;&gt;Capstone&lt;/a&gt; hemos visto el lanzamiento de desensambladores de todo tipo, así como la migración o adaptación de desensambladores previamente existentes a este motor.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Referencia rápida al conjunto de instrucciones x86</title>
+				<link>https://www.cyberhades.com/2014/07/05/referencia-rapida-al-conjunto-de-instrucciones-x86/</link>
+				<pubDate>Sat, 05 Jul 2014 15:32:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/05/referencia-rapida-al-conjunto-de-instrucciones-x86/</guid>
+				<description>&lt;a title=&#34;x86_opcode_structure_and_instruction_overview.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/x86_opcode_structure_and_instruction_overviewpng_14392753868_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/x86_opcode_structure_and_instruction_overviewpng_14392753868_o_opt.png&#34; alt=&#34;x86_opcode_structure_and_instruction_overview.png&#34; width=&#34;500&#34; height=&#34;354&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Aunque Intel &lt;a href=&#34;http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html?iid=tech_vt_tech+64-32_manuals&#34;&gt;provee&lt;/a&gt; de toda la documentación del conjunto de instrucciones de procesadores x86, 64 y 32 bits, los documentos pdfs son un poco grandes y quizás no la opción más versátil como fuente de consulta.&lt;/p&gt;&#xA;&lt;p&gt;HTML es sin duda un formato mucho más flexible y ligero que PDF, por lo que una versión en HTML del conjunto de de instrucciones de los procesadores x86 de Intel, puede ser mucho más conveniente de tener a mano.&#xA;Aunque hay varias webs que ofrecen este tipo de información (mi web favorita es &lt;a href=&#34;http://ref.x86asm.net/&#34;&gt;ref.x86asm.net&lt;/a&gt;), exista otra &lt;a href=&#34;http://www.felixcloutier.com/x86/&#34;&gt;página web&lt;/a&gt; que no conocía, dónde podemos consultar dicha documentación de una forma rápida. La información es presentada de una forma muy simple. Toda la lista de las instrucciones disponibles en una página, con un enlace a otra página más específica con toda la documentación referente a dicha instrucción.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Simulador de ensamblador de 8 bits</title>
+				<link>https://www.cyberhades.com/2014/03/28/simulador-de-ensamblador-de-8-bits/</link>
+				<pubDate>Fri, 28 Mar 2014 18:07:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/03/28/simulador-de-ensamblador-de-8-bits/</guid>
+				<description>&lt;a title=&#34;8bitsimulator.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/8bitsimulatorpng_13470461874_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;8bitsimulator.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/8bitsimulatorpng_13470461874_o_opt.png&#34; width=&#34;500&#34; height=&#34;271&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esta es otra pequeña joyita con la que me he topado y que a alguno le traerá buenos recuerdos del pasado.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://schweigi.github.io/assembler-simulator/&#34;&gt;Simple 8-bit Assembler Simulator&lt;/a&gt; es pues eso, un simulador de ensamblador de 8 bits. Está basado en NASM, provee una sintaxis simplificada y emula el funcionamiento de un procesador x86. La CPU obviamente es de 8 bits y además disponemos de un mapa de memoria de 256 bytes, así como de 4 registros de propósito general. Las instrucciones y los operadores ocupan 1 byte.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Repositorio de información técnica sobre x86 y x86-64</title>
+				<link>https://www.cyberhades.com/2010/09/15/repositorio-de-informacion-tecnica-sobre-x86-y-x86-64/</link>
+				<pubDate>Wed, 15 Sep 2010 13:15:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/15/repositorio-de-informacion-tecnica-sobre-x86-y-x86-64/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;4967331 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/4967331_4992422131_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/4967331_4992422131_o_opt.gif&#34; alt=&#34;4967331&#34; width=&#34;470&#34; height=&#34;312&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Tecnología también conocida como IA-32 (x86 - 32bits) y AA-64 (x86 - 64bits). La &lt;a href=&#34;http://sandpile.org/&#34;&gt;web&lt;/a&gt; está llena de documentos técnicos sobre dichas arquitecturas. No sólo incluye información técnica sobre microprocesadores Intel o AMD, sino también sobre Cytrix, Centaur, Transeta, etc. También puedes encontrar gran cantidad de documentos técnicos sobre plataformas como IBM, NEC, etc.</description>
+			</item>
+			<item>
+				<title>Referencia de Instrucciones y Códigos de Operación (OPCodes) x86</title>
+				<link>https://www.cyberhades.com/2009/12/18/referencia-de-instrucciones-y-codigos-de-operacion-opcodes-x86/</link>
+				<pubDate>Fri, 18 Dec 2009 03:34:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/18/referencia-de-instrucciones-y-codigos-de-operacion-opcodes-x86/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10692  aligncenter&#34; title=&#34;assembly&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/assembly.jpg&#34; alt=&#34;assembly&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En el siguiente &lt;a href=&#34;http://ref.x86asm.net/&#34;&gt;enlace&lt;/a&gt; podemos encontrar una de las mejores referencias de instrucciones y códigos de operación para x86 que he visto. Casi toda la información está en los micros de Intel. Además a esta referencia también le han añadido instrucciones no documentadas.&lt;/p&gt;&#xA;&lt;p&gt;Ofrecen distintos formatos y versiones de la documentación. Ofrecen una versión &lt;a href=&#34;http://ref.x86asm.net/coder.html&#34;&gt;coder&lt;/a&gt;, para uso más común y una versión &lt;a href=&#34;http://ref.x86asm.net/geek.html&#34;&gt;geek&lt;/a&gt;, dónde la documentación es un poco más amplia y técnica. También ofrecen dicha documentación para micros de 32 y 64 bits. Y no sólo esto, sino que la información base de todo esto la tienen en un &lt;a href=&#34;http://ref.x86asm.net/x86reference.xml&#34;&gt;fichero XML &lt;/a&gt;, lo cual da mucho juego en caso de que queramos hacer algo con dicha documentación.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Chuleta de ingeniería inversa para x86/Win32 </title>
+				<link>https://www.cyberhades.com/2009/11/25/chuleta-de-ingenieria-inversa-para-x86win32/</link>
+				<pubDate>Wed, 25 Nov 2009 19:14:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/25/chuleta-de-ingenieria-inversa-para-x86win32/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10169  aligncenter&#34; title=&#34;reverse_engineer&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/reverse_engineer.jpg&#34; alt=&#34;reverse_engineer&#34; width=&#34;448&#34; height=&#34;336&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pues como por aquí nos encantan las chuletas, desde &lt;a href=&#34;http://www.rnicrosoft.net/docs/X86_Win32_Reverse_Engineering_Cheat_Sheet.pdf&#34;&gt;aquí&lt;/a&gt; (formato PDF) os podéis descargar una para los que nos gusta jugar de vez en cuando con algún &lt;a href=&#34;http://en.wikipedia.org/wiki/Crackme&#34;&gt;crackme&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La evolución de los x86</title>
+				<link>https://www.cyberhades.com/2009/04/19/la-evolucion-de-los-x86/</link>
+				<pubDate>Sun, 19 Apr 2009 15:35:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/19/la-evolucion-de-los-x86/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;img class=&#34;size-medium wp-image-5840  aligncenter&#34; title=&#34;historiacpu021&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/04/historiacpu021-300x214.jpg&#34; alt=&#34;historiacpu021&#34; width=&#34;300&#34; height=&#34;214&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Excelente artículo visto en &lt;a href=&#34;http://muycomputer.com/FrontOffice/ZonaPractica/Especiales/especialDet/_wE9ERk2XxDB4IWnyZExnSlT-ATTgrMSSmwpZrne-zFZj_kg98VtVcthI0v6Ozalm&#34;&gt;MuyComputer&lt;/a&gt; (resumido en español) y fuente original de &lt;a href=&#34;http://www.maximumpc.com/article/features/cpu_retrospective_the_life_and_times_x86?page=0%2C0&#34;&gt;MaximumPC&lt;/a&gt; (más completo en inglés), donde reapasan los 31 años de historia de las CPUs basados en el &lt;a href=&#34;http://es.wikipedia.org/wiki/Arquitectura_x86&#34;&gt;Intel x86&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

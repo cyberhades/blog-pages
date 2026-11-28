@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Toy Story 2 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/toy-story-2/</link>
+		<description>Recent content in Toy Story 2 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 27 May 2012 21:47:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/toy-story-2/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MicroHistorias: Galyn Susman, la heroína de Toy Story 2 que no conocías</title>
+				<link>https://www.cyberhades.com/2012/05/27/microhistorias-galyn-susman-la-heroina-de-toy-story-2-que-no-conocias/</link>
+				<pubDate>Sun, 27 May 2012 21:47:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/27/microhistorias-galyn-susman-la-heroina-de-toy-story-2-que-no-conocias/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screen-shot-2012-05-21-at-121208-pmpng_7281932048_o_opt.png&#34; alt=&#34;ToyStory2Backup&#34; /&gt;&#xA;&lt;p&gt;Esta es una pequeña anécdota contada en uno de los vídeos extras de la película de Pixar &lt;a href=&#34;http://www.imdb.com/title/tt0120363/&#34;&gt;Toy Story 2&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Según nos cuenta el vídeo esto fue un hecho 99% real. En la creación de dicha película entre otros sistemas usaron sistemas Linux y Unix. Aunque el vídeo no da detalles de la forma de trabajo, deduzco que todos los archivos de la película se guardaban en un único servidor central cuyo sistema era Unix o Linux. Lo que sí nos cuenta el vídeo es que alguien del equipo le dio por ejecutar: &lt;strong&gt;&lt;em&gt;rm *&lt;/em&gt;&lt;/strong&gt; (este comando borra todos los ficheros del directorio actual), en el sistema dónde se almacenaba el proyecto de Toy Story 2. Cuando dicha persona (no dan detalles de la identidad de la misma) se dio cuenta de lo que había hecho, inmediatamente le dijeron que tirara del cable de alimentación, para cortar la operación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

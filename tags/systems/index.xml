@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Systems on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/systems/</link>
+		<description>Recent content in Systems on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 08 Mar 2011 03:53:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/systems/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Infografía: Historia de los sistemas operativos</title>
+				<link>https://www.cyberhades.com/2011/03/08/infografia-historia-de-los-sistemas-operativos/</link>
+				<pubDate>Tue, 08 Mar 2011 03:53:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/08/infografia-historia-de-los-sistemas-operativos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;muo-history-operating-systems2.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/muo-history-operating-systems2jpg_5504355879_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/muo-history-operating-systems2jpg_5504355879_o_opt.jpg&#34; alt=&#34;muo-history-operating-systems2.jpg&#34; width=&#34;500&#34; height=&#34;2584&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.makeuseof.com/tag/history-operating-systems-infographic/&#34;&gt;makeuseof&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Blit</title>
+				<link>https://www.cyberhades.com/2009/08/09/blit/</link>
+				<pubDate>Sun, 09 Aug 2009 22:01:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/09/blit/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/waTL1abCm9I&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/waTL1abCm9I&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Blit, el primer terminal multiprogramación. Básicamente es lo que hoy conocemos como un sistema de ventanas e incluso el uso del ratón. El vídeo data de 1982.&#xA;Aquí vemos lo importante que es el ¡marketing!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

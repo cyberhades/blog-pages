@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Abreviador on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/abreviador/</link>
+		<description>Recent content in Abreviador on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 16 Dec 2009 12:01:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/abreviador/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Compresor de URLs de Google</title>
+				<link>https://www.cyberhades.com/2009/12/16/compresor-de-urls-de-google/</link>
+				<pubDate>Wed, 16 Dec 2009 12:01:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/16/compresor-de-urls-de-google/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-10655&#34; title=&#34;google_url_shortener&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/google_url_shortener.jpg&#34; alt=&#34;google_url_shortener&#34; width=&#34;371&#34; height=&#34;71&#34; /&gt;&#xA;&lt;p&gt;Google, dominante sin duda alguna de servicios en Internet, sigue acaparando más y más. Después de entrar en la pelea por controlar el tráfico DNS, de la cual nos &lt;a href=&#34;http://www.cyberhades.com/2009/12/10/las-nuevas-dns-de-google/&#34;&gt;habló&lt;/a&gt; nuestro compañero &lt;a href=&#34;http://www.cyberhades.com/author/cybercaronte/&#34;&gt;Cybercaronte&lt;/a&gt;, ahora nos traen un sistema de abreviación/compresión de URLs, tipo &lt;a href=&#34;http://tinyurl.com/&#34;&gt;TinyURL&lt;/a&gt;, &lt;a href=&#34;http://bit.ly/&#34;&gt;bit.ly&lt;/a&gt;, etc. Este nuevo servicio lo han bautizado como &lt;a href=&#34;http://goo.gl/&#34;&gt;goo.gl&lt;/a&gt;. Aunque ahora mismo este servicio sólo está disponible para usarlo con productos Google y no para un uso externo. Veremos a ver cuanto tardan en ponerlo a disposición del público para uso general.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

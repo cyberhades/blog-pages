@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>32bits on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/32bits/</link>
+		<description>Recent content in 32bits on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2009 03:34:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/32bits/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Referencia de Instrucciones y Códigos de Operación (OPCodes) x86</title>
+				<link>https://www.cyberhades.com/2009/12/18/referencia-de-instrucciones-y-codigos-de-operacion-opcodes-x86/</link>
+				<pubDate>Fri, 18 Dec 2009 03:34:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/18/referencia-de-instrucciones-y-codigos-de-operacion-opcodes-x86/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10692  aligncenter&#34; title=&#34;assembly&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/assembly.jpg&#34; alt=&#34;assembly&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En el siguiente &lt;a href=&#34;http://ref.x86asm.net/&#34;&gt;enlace&lt;/a&gt; podemos encontrar una de las mejores referencias de instrucciones y códigos de operación para x86 que he visto. Casi toda la información está en los micros de Intel. Además a esta referencia también le han añadido instrucciones no documentadas.&lt;/p&gt;&#xA;&lt;p&gt;Ofrecen distintos formatos y versiones de la documentación. Ofrecen una versión &lt;a href=&#34;http://ref.x86asm.net/coder.html&#34;&gt;coder&lt;/a&gt;, para uso más común y una versión &lt;a href=&#34;http://ref.x86asm.net/geek.html&#34;&gt;geek&lt;/a&gt;, dónde la documentación es un poco más amplia y técnica. También ofrecen dicha documentación para micros de 32 y 64 bits. Y no sólo esto, sino que la información base de todo esto la tienen en un &lt;a href=&#34;http://ref.x86asm.net/x86reference.xml&#34;&gt;fichero XML &lt;/a&gt;, lo cual da mucho juego en caso de que queramos hacer algo con dicha documentación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

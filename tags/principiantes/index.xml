@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Principiantes on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/principiantes/</link>
+		<description>Recent content in Principiantes on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 29 Jul 2016 16:23:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/principiantes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Reverse Engineering for Beginners, libro gratuito</title>
+				<link>https://www.cyberhades.com/2016/07/29/reverse-engineering-for-beginners-libro-gratuito/</link>
+				<pubDate>Fri, 29 Jul 2016 16:23:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/07/29/reverse-engineering-for-beginners-libro-gratuito/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xA;&lt;a title=&#34;BookReverse&#34; href=&#34;http://beginners.re/RE4B-EN.pdf&#34; data-flickr-embed=&#34;true&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/bookreverse_28014038904_o_opt.jpg&#34; alt=&#34;BookReverse&#34; width=&#34;394&#34; height=&#34;493&#34; /&gt;&lt;/a&gt;&lt;script src=&#34;//embedr.flickr.com/assets/client-code.js&#34; async=&#34;&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&#xA;&lt;em&gt;  (Click en la imagen para descargar la versión en inglés PDF)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;strong&gt;URL del autor:&lt;/strong&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;http://yurichev.com/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://yurichev.com/&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;URL del libro:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;http://beginners.re/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://beginners.re/&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Perfecto para estas tardes de Verano &amp;hellip;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía para principiantes de Shell Script</title>
+				<link>https://www.cyberhades.com/2011/07/05/guia-para-principiantes-de-shell-script/</link>
+				<pubDate>Tue, 05 Jul 2011 16:46:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/05/guia-para-principiantes-de-shell-script/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;banner-011 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/banner-011_5904705385_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/banner-011_5904705385_o_opt.png&#34; alt=&#34;banner-011&#34; width=&#34;600&#34; height=&#34;286&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Excelente tutorial para iniciarte al maravilloso mundo del &lt;a href=&#34;http://en.wikipedia.org/wiki/Shell_script&#34;&gt;Shell Scripting &lt;/a&gt; Si usas de vez en cuando Linux, sabrás que a veces pierdes bastante tiempo teclando comandos para realizar algunas tareas que podrías automatizar. &lt;strong&gt;Con el Shell Scripting podrás escribir comandos en forma de programas y ejecutarlos&lt;/strong&gt; (como el &lt;strong&gt;BAT de Windows&lt;/strong&gt;, pero más potente). Programar copias de seguridad, tareas administrativas, etc son sólo algunas de las cosas que puedes llegar a hacer. Puedes  usar los típicos comandos de programación para bucles (loop), condiciones if/then, for, etc, por lo tanto &lt;strong&gt;los script son en sí mismos auténticos programas&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Postgresql on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/postgresql/</link>
+		<description>Recent content in Postgresql on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 11 Dec 2012 13:48:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/postgresql/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ejercicio práctico: desde la inyección de SQL hasta el terminal, versión PostgreSQL</title>
+				<link>https://www.cyberhades.com/2012/12/11/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal-version-postgresql/</link>
+				<pubDate>Tue, 11 Dec 2012 13:48:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/12/11/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal-version-postgresql/</guid>
+				<description>&lt;a title=&#34;from_sqli_to_shell_pg_edition.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shell_pg_editionpng_8263242765_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shell_pg_editionpng_8263242765_o_opt.png&#34; alt=&#34;from_sqli_to_shell_pg_edition.png&#34; width=&#34;500&#34; height=&#34;348&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;¿Os acordáis de la entrada &lt;a href=&#34;http://www.cyberhades.com/2012/09/10/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal/&#34;&gt;Ejercicio práctico: desde la inyección de SQL hasta el terminal&lt;/a&gt;? Pues el equipo de &lt;a href=&#34;https://www.pentesterlab.com/&#34;&gt;Pentesterlab&lt;/a&gt;, los creadores del origen de la misma, han vuelto a hacer los mismo pero con un pequeño cambio: la base de datos en el servidor a atacar es PostgreSQL.&lt;/p&gt;&#xA;&lt;p&gt;Aunque la idea de una inyección de sql es la misma, dependiendo de la base de datos con la que tengamos que lidiar, sí que hacen que los detalles del ataque sean distintos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

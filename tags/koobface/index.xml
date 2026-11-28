@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Koobface on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/koobface/</link>
+		<description>Recent content in Koobface on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 25 May 2009 12:00:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/koobface/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Análisis al &#34;Koobface&#34; (el virus/gusano del Facebook) </title>
+				<link>https://www.cyberhades.com/2009/05/25/analisis-al-koobface-el-virusgusano-del-facebook/</link>
+				<pubDate>Mon, 25 May 2009 12:00:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/25/analisis-al-koobface-el-virusgusano-del-facebook/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6493  aligncenter&#34; title=&#34;mensaje_facebook&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/mensaje_facebook-300x185.jpg&#34; alt=&#34;mensaje_facebook&#34; width=&#34;300&#34; height=&#34;185&#34; /&gt; &lt;/p&gt;&#xA;&lt;p&gt;Ya comentamos en CyberHades &lt;a href=&#34;http://www.cyberhades.com/2009/05/17/facebook-atacada/&#34;&gt;el ataque a Facebook&lt;/a&gt;, pues los chicos de &lt;a href=&#34;http://blog.s21sec.com&#34;&gt;S21sec&lt;/a&gt; han realizado un análisis detallado al &lt;a href=&#34;http://en.wikipedia.org/wiki/Koobface&#34;&gt;Koobface&lt;/a&gt;, uno de los virus/gusanos que atacaron a dicha red social.&lt;/p&gt;&#xA;&lt;p&gt;No os lo perdáis: &lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.s21sec.com/2009/05/koobface-tirando-del-hilo.html&#34;&gt;Koobface: tirando del hilo (S21sec Blog)&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

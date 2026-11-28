@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fritzing on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fritzing/</link>
+		<description>Recent content in Fritzing on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Mar 2009 19:08:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fritzing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fritzing</title>
+				<link>https://www.cyberhades.com/2009/03/11/fritzing/</link>
+				<pubDate>Wed, 11 Mar 2009 19:08:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/11/fritzing/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;http://fritzing.org/media/uploads/fritzing_fritzmas_screenshot330.png&#34; alt=&#34;&#34; width=&#34;330&#34; height=&#34;258&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://fritzing.org/&#34;&gt;Fritzing &lt;/a&gt;es un programa Open source que sigue la iniciativa de &lt;a href=&#34;http://processing.org/&#34;&gt;Processing&lt;/a&gt; y &lt;a href=&#34;http://arduino.cc/&#34;&gt;Arduino&lt;/a&gt;. Pretende ser una herramienta simple y a la vez eficaz para poder visualizar los proyectos en protoboard y realizar placas de circuito impreso (PCB) de la forma más fácil. Permite exportar a pdf los proyectos que hagamos.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p&gt;Dispone de tres vistas diferentes:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Protoboard: &lt;/strong&gt;Muy útil, nos permite realizar y visualizar los montajes.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Esquema: &lt;/strong&gt;Muestra el esquema eléctrico del proyecto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

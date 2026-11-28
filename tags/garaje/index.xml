@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Garaje on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/garaje/</link>
+		<description>Recent content in Garaje on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 20 Sep 2018 05:28:04 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/garaje/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Controlando las puertas de un garaje con un ESP32 - Parte 1</title>
+				<link>https://www.cyberhades.com/2018/09/20/controlando-las-puertas-de-un-garaje-con-un-esp32-parte-1/</link>
+				<pubDate>Thu, 20 Sep 2018 05:28:04 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2018/09/20/controlando-las-puertas-de-un-garaje-con-un-esp32-parte-1/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg&#34; alt=&#34;Garage&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Garage*&lt;/center&gt;&#xA;&lt;p&gt;Hace cuatro años que cableé un Raspberry Pi con un relé de dos canales y un par de sensores, y lo conecté a las puertas de mi garaje. Aquí tenéis la entrada donde expliqué entonces este proyecto:&#xA;&#xA;&lt;a href=&#34;https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Este montaje con el tiempo sufrió algunos cambios, como: el uso de un servidor MQTT (&#xA;&lt;a href=&#34;https://mosquitto.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   mosquitto&#xA;&lt;/a&gt;), una aplicación Android nativa, e incluso una aplicación para mi viejo relog Pebble. Nunca escribí sobre ello, pero aquí podéis ver un vídeo dónde uso el reloj para abrir la puerta del garaje (como podéis ver la casa es también distinta, he sufrido varias mudanzas desde entonces):&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Controlando las puertas del garaje con un Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/</link>
+				<pubDate>Tue, 04 Feb 2014 05:12:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;2014-02-02_13-48-45_462.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;2014-02-02_13-48-45_462.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta entrada os voy a detallar un pequeño proyecto en el que trabajé la semana pasada aprovechando la helada que tuvimos.&lt;/p&gt;&#xA;&lt;p&gt;El proyecto consiste en poder abrir y cerrar las puertas del garaje de forma remota, así como saber el estado (abierta o cerrada) de cada una de las puertas. En mi caso, hablo de puertas en plural porque como podéis ver en la foto que encabeza esta entrada mi garaje tiene dos puertas. El proyecto es perfectamente válido para garajes de una o más de dos puertas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo cablear el control de apertura de un garaje</title>
+				<link>https://www.cyberhades.com/2011/10/17/como-cablear-el-control-de-apertura-de-un-garaje/</link>
+				<pubDate>Mon, 17 Oct 2011 03:48:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/17/como-cablear-el-control-de-apertura-de-un-garaje/</guid>
+				<description>&lt;p&gt;Material que necesitas:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&#34;Musho&#34; cable&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cinta aislante o lo que te coja más a mano&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Un par de co**nes&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/XKZUFu97vus?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

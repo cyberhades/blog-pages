@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Genetic Algorithms on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/genetic-algorithms/</link>
+		<description>Recent content in Genetic Algorithms on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 27 Jun 2013 22:31:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/genetic-algorithms/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Creando un algoritmo genético para principiantes (tutorial en inglés)</title>
+				<link>https://www.cyberhades.com/2013/06/27/creando-un-algoritmo-genetico-para-principiantes-tutorial-en-ingles/</link>
+				<pubDate>Thu, 27 Jun 2013 22:31:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/27/creando-un-algoritmo-genetico-para-principiantes-tutorial-en-ingles/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;GeneticAlgorithm&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/geneticalgorithm_9152324713_o_opt.gif&#34; width=&#34;420&#34; height=&#34;297&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Imagen vista &lt;a class=&#34;vt-p&#34; href=&#34;http://www.c-sharpcorner.com/UploadFile/mgold/GeneticAlgorithm12032005044205AM/GeneticAlgorithm.aspx&#34;&gt;aquí&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Los &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Algoritmo_gen%C3%A9tico&#34;&gt;algoritmos genéticos&lt;/a&gt; son muy utilizados en computación para resolver todo tipo de problemas complejos.&lt;strong&gt; Funcionan imitando la forma de resolver problemas en el mundo real usando como base la evolución&lt;/strong&gt;. Esto los convierte en algoritmos muy potentes para resolver problemas muy complejos pero basándose en soluciones simples.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En &lt;a class=&#34;vt-p&#34; href=&#34;http://www.theprojectspot.com/tutorial-post/creating-a-genetic-algorithm-for-beginners/3&#34;&gt;este enlace &lt;/a&gt;tienes un tutorial para principiantes.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Otros enlaces de interés sobre este tema:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.obitko.com/tutorials/genetic-algorithms/&#34;&gt;Tutorial de Obitko&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.ai-junkie.com/ga/intro/gat1.html&#34;&gt;Ai-Junkie Tutorial &lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.sc.ehu.es/ccwbayes/docencia/mmcc/docs/temageneticos.pdf&#34;&gt;PDF en español&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

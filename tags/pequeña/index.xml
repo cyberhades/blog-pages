@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pequeña on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/peque%C3%B1a/</link>
+		<description>Recent content in Pequeña on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 15 Oct 2011 11:01:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/peque%C3%B1a/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutorial paso a paso para construir tu propia máquina arcade en miniatura</title>
+				<link>https://www.cyberhades.com/2011/10/15/tutorial-paso-a-paso-para-construir-tu-propia-maquina-arcade-en-miniatura/</link>
+				<pubDate>Sat, 15 Oct 2011 11:01:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/15/tutorial-paso-a-paso-para-construir-tu-propia-maquina-arcade-en-miniatura/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/BiO08w9Y558?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este tutorial te ayudará a &lt;strong&gt;construir paso a paso una máquina recreativa totalmente funcional (además en Linux)&lt;/strong&gt;, pero si como yo, no tienes espacio en casa para montarte una de las grandes, a&lt;strong&gt;quí se explica la construcción de una pequeña, exactamente de 20x40x23&lt;/strong&gt;. ¿El secreto?, pues que el corazón es una fantástica &lt;a href=&#34;http://www.cyberhades.com/2010/05/19/dingoo-a320/&#34;&gt;Dingoo&lt;/a&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Overclock&#34;&gt;overcloked&lt;/a&gt;) &lt;strong&gt;A320&lt;/strong&gt; (yo tengo una y es espectacular) y la pantalla es un &lt;strong&gt;LCD de PS&lt;/strong&gt; (que se obtiene muy barato por eBay).&lt;/p&gt;&#xA;&lt;a title=&#34;arc_front_dingux by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/arc_front_dingux_6246015144_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/arc_front_dingux_6246015144_o_opt.jpg&#34; alt=&#34;arc_front_dingux&#34; width=&#34;640&#34; height=&#34;428&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Software Libre para la PYME</title>
+				<link>https://www.cyberhades.com/2010/03/08/software-libre-para-la-pyme/</link>
+				<pubDate>Mon, 08 Mar 2010 13:53:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/08/software-libre-para-la-pyme/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12602  aligncenter&#34; title=&#34;pyme_42B86C51&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/pyme_42B86C51.jpg&#34; alt=&#34;&#34; width=&#34;283&#34; height=&#34;232&#34; /&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&lt;a href=&#34;http://openpyme.osl.ull.es/&#34;&gt;OpenPYME&lt;/a&gt; es un proyecto promovido por la &lt;a href=&#34;http://osl.ull.es/&#34; target=&#34;_blank&#34;&gt;Oficina de Software Libre de la Universidad de La Laguna&lt;/a&gt;,  bajo el marco de colaboración científico-tecnológico entre la &lt;a href=&#34;http://aciisi.itccanarias.org/agencia/&#34; target=&#34;_blank&#34;&gt;Agencia  Canaria de Investigación, Innovación y Sociedad de la Información&lt;/a&gt; del Gobierno de Canarias y la &lt;a href=&#34;http://www.ull.es/&#34;&gt;Universidad de  La Laguna&lt;/a&gt;. El objetivo fundamental del proyecto OpenPYME es acercar  las herramientas TIC a las PYMEs para mejorar su gestión y  competitividad incorporando, para ello, tecnología open source. Además,  se pretende una activación de la demanda de asesoramiento especializado  de empresas TIC.&lt;/blockquote&gt;&#xA;Visto en &lt;a href=&#34;http://www.javahispano.org/contenidos/es/los_tweets_mas_populares_de_febrero/&#34;&gt;Javahispano&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

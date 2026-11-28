@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Edicacion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/edicacion/</link>
+		<description>Recent content in Edicacion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 24 Jun 2015 03:12:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/edicacion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Material para enseñar a desarrollar aplicaciones iOS con Swift</title>
+				<link>https://www.cyberhades.com/2015/06/24/material-para-ensenar-a-desarrollar-aplicaciones-ios-con-swift/</link>
+				<pubDate>Wed, 24 Jun 2015 03:12:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/06/24/material-para-ensenar-a-desarrollar-aplicaciones-ios-con-swift/</guid>
+				<description>&lt;a title=&#34;swift_teaching.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/swift_teachingpng_18480019004_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/swift_teachingpng_18480019004_o_opt.png&#34; alt=&#34;swift_teaching.png&#34; width=&#34;500&#34; height=&#34;153&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Apple a través de &lt;a href=&#34;https://itunes.apple.com/us/course/app-development-teaching-swift/id1003406963&#34;&gt;iTunes&lt;/a&gt; facilita una serie de diapositivas organizadas para la enseñanza del desarrollo de aplicaciones para iOS escritas en Swift.&#xA;El curso está orientado al profesorado y no al estudiante.&lt;/p&gt;&#xA;&lt;p&gt;El programa está organizado en 99 lecciones, a través de las cuales el profesor educará a los estudiantes de forma práctica. A lo largo del curso se crearán varios proyectos, en otras palabras, se crearán aplicaciones escritas en Swift. En total, el curso abarca el desarrollo de diez aplicaciones dividas de en tres niveles de dificultad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

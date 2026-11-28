@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Windows 7 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/windows-7/</link>
+		<description>Recent content in Windows 7 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 20 Dec 2010 22:45:31 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/windows-7/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>0day CSS exploit en IE sobre Windows 7</title>
+				<link>https://www.cyberhades.com/2010/12/20/0day-css-exploit-en-ie-sobre-windows-7/</link>
+				<pubDate>Mon, 20 Dec 2010 22:45:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/20/0day-css-exploit-en-ie-sobre-windows-7/</guid>
+				<description>&lt;p&gt;Aquí os dejo un vídeo que acaban de publicar en la web de &lt;a href=&#34;http://www.offensive-security.com&#34;&gt;Offensive Security&lt;/a&gt;, donde muestran como sobre un Windows 7 totalmente actualizado, ejecutan código local a través de un ataque CSS contra IE, en esta caso abren la calculadora.&lt;/p&gt;&#xA;&lt;iframe src=&#34;http://player.vimeo.com/video/18023495&#34; width=&#34;400&#34; height=&#34;250&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/18023495&#34;&gt;Internet Explorer CSS 0day on Windows 7&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/user3671545&#34;&gt;Offensive Security&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;Esta es la &lt;a href=&#34;http://www.offensive-security.com/offsec/internet-explorer-css-0day-on-windows-7/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=internet-explorer-css-0day-on-windows-7&#34;&gt;entrada original&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>Guía para eliminar errores de sombras con LightScape 3.2</title>
+				<link>https://www.cyberhades.com/2010/10/22/guia-para-eliminar-errores-de-sombras-con-lightscape-3-2/</link>
+				<pubDate>Fri, 22 Oct 2010 15:45:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/22/guia-para-eliminar-errores-de-sombras-con-lightscape-3-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lightscape_5056981631_o_opt.jpg&#34; alt=&#34;lightscape&#34; width=&#34;350&#34; height=&#34;212&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Algunos diseñadores, Gerardo Lucas, Noxxot, Rocío... me han preguntado a través de &lt;a href=&#34;http://www.cyberhades.com/2009/08/12/lightscape-3-2-porque-para-muchos-de-nosotros-sigue-siendo-el-mejor/&#34; target=&#34;_blank&#34;&gt;un post&lt;/a&gt; de este blog soluciones a los problemas que genera Lightscape con algunas caras y con booleanas o &lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;elementos de formación avanzada como Primitivas Extendidas y Solevados&lt;/strong&gt;&lt;/span&gt; usados para arquitectura o ingeniería de piezas. Lo primero que tengo que decir es que a pesar de haber estado un año y medio trabajando-estudiando esta herramienta de la mano de Autodesk los problemas que esta posee son exasperantes ya que cuando aparece un error de radiosidad se suele atajar recurriendo a la imaginación, al engaño y al efecto óptico :-) Estas técnicas son fruto del ensayo-error en mi trabajo y de las clases con mis alumnos. No son perfectas ya que no existe manual alguno de este tema pero si alguien sabe algún truco más estaré encantado de publicarlo o rectificarlo. Intentaré utilizar un lenguaje sencillo alejándome de los tecnicismo que en estos casos no suelen ayudar en nada.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>FixWin, arregla problemas comunes de Windows 7 y Vista</title>
+				<link>https://www.cyberhades.com/2010/01/18/fixwin-arregla-problemas-comunes-de-windows-7-y-vista/</link>
+				<pubDate>Mon, 18 Jan 2010 15:00:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/18/fixwin-arregla-problemas-comunes-de-windows-7-y-vista/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/fixwin.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11413 aligncenter&#34; title=&#34;fixwin&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/fixwin.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;318&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿A&lt;span style=&#34;text-decoration: underline;&#34;&gt;lguna vez has borrado la papelera de reciclaje&lt;/span&gt; ó &lt;span style=&#34;text-decoration: underline;&#34;&gt;de repente no puedes abrir ficheros de ayuda&lt;/span&gt;?, pues aquí tienes la solución, &lt;a href=&#34;http://www.thewindowsclub.com/repair-fix-windows-7-vista-problems-with-fixwin-utility&#34;&gt;FixWin&lt;/a&gt;. Es una aplicación portable que &lt;strong&gt;permite reparar 50 errores típicos en Windows 7 y Windows Vista&lt;/strong&gt; con un solo click.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para descargar FixWin pulsa &lt;a href=&#34;http://www.thewindowsclub.com/downloads/FixWin.zip&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;Visto en&lt;a href=&#34;http://4sysops.com/archives/free-fixwin-fix-common-windows-7-and-vista-problems/&#34;&gt; 4SysOps&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>Crea tu DVD de Windows 7 genérico</title>
+				<link>https://www.cyberhades.com/2010/01/03/crea-tu-dvd-de-windows-7-generico/</link>
+				<pubDate>Sun, 03 Jan 2010 09:39:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/03/crea-tu-dvd-de-windows-7-generico/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/windows_7.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-1344  aligncenter&#34; title=&#34;windows_7&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/windows_7.jpg&#34; alt=&#34;&#34; width=&#34;324&#34; height=&#34;274&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En los tiempos de Windows XP, para cada edición de dicho sistema tenias distintos CDs. Con la llegada de Windows Vista, la cosa cambió a tener un DVD con todas las ediciones y dependiendo de tu clave de registro, se instalaba la edición correspondiente.&#xA;&lt;p&gt;Parece que a Microsoft no le dio muy buen resultado esa estrategia y con la salida del nuevo Windows 7 ha vuelto a distribuir las distintas ediciones en distintos CDs o DVDs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MinWin o la revolución del Kernel de Microsoft</title>
+				<link>https://www.cyberhades.com/2009/11/19/minwin-o-la-revolucion-del-kernel-de-microsoft/</link>
+				<pubDate>Thu, 19 Nov 2009 15:00:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/19/minwin-o-la-revolucion-del-kernel-de-microsoft/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9926 aligncenter&#34; title=&#34;miniwin&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/miniwin.jpg&#34; alt=&#34;miniwin&#34; width=&#34;300&#34; height=&#34;169&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Microsoft creó un proyecto en 2003&lt;/span&gt; para intentar evitar en el futuro problemas de seguridad con sus sistemas operativos, sobre todo Windows 2000 y Windows XP. &lt;span style=&#34;text-decoration: underline;&#34;&gt;Uno de esos grandes problemas fueron los virus&lt;/span&gt; &lt;a href=&#34;http://en.wikipedia.org/wiki/Nimda&#34;&gt;Nimda&lt;/a&gt;, &lt;a href=&#34;http://en.wikipedia.org/wiki/Code_Red_(computer_worm)&#34;&gt;Code Red&lt;/a&gt;, etc... Parte de ellos se beneficiaban de &lt;a href=&#34;http://es.wikipedia.org/wiki/Error_de_software&#34;&gt;bugs&lt;/a&gt;, errores o &lt;a href=&#34;http://es.wikipedia.org/wiki/Exploit&#34;&gt;exploits&lt;/a&gt; en el desarrollo del código fuente de su &lt;a href=&#34;http://es.wikipedia.org/wiki/N%C3%BAcleo_(inform%C3%A1tica)&#34;&gt;kernel&lt;/a&gt;. Gracias a los sucesivos &lt;a href=&#34;http://es.wikipedia.org/wiki/Service_pack&#34;&gt;Services Packs &lt;/a&gt;&lt;strong&gt;la mayoría de estos problemas se solucionaron&lt;/strong&gt;, pero sólo  parcialmente.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La guía completa de Windows 7, por LifeHacker</title>
+				<link>https://www.cyberhades.com/2009/10/24/la-guia-completa-de-windows-7-por-lifehacker/</link>
+				<pubDate>Sat, 24 Oct 2009 15:19:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/24/la-guia-completa-de-windows-7-por-lifehacker/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9255 aligncenter&#34; title=&#34;win7life&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/win7life.jpg&#34; alt=&#34;win7life&#34; width=&#34;316&#34; height=&#34;175&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;El jueves pasado se lanzó al mercado el Windows 7&lt;/strong&gt; (seguro que te has enterado). Ahora en &lt;em&gt;&lt;strong&gt;LifeHacker&lt;/strong&gt;&lt;/em&gt; nos ofrecen una &lt;strong&gt;guía completa&lt;/strong&gt; sobre funcionamiento, nuevas características, trucos, y mucho más.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/5386953/lifehackers-complete-guide-to-windows-7&#34;&gt;LifeHacker, Complete Guide to Windows 7&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Broma? ¿Montaje? ¿Verdad?</title>
+				<link>https://www.cyberhades.com/2009/10/23/%c2%bfbroma-%c2%bfmontaje-%c2%bfverdad/</link>
+				<pubDate>Fri, 23 Oct 2009 12:55:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/23/%c2%bfbroma-%c2%bfmontaje-%c2%bfverdad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-9233&#34; title=&#34;linus_win7&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/linus_win7.jpg&#34; alt=&#34;linus_win7&#34; width=&#34;518&#34; height=&#34;346&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Para el que no sepa de que va la película, el de la foto, no el que está detrás del mostrador, sino el otro con el pulgar hacia arriba es &lt;a href=&#34;http://es.wikipedia.org/wiki/Linus_Torvalds&#34;&gt;Linus Torvalds&lt;/a&gt;, creador del kernel de Linux.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Fuente &lt;a href=&#34;http://www.linux-mag.com/id/7585/&#34;&gt;LinuxMagazine&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Antivirus gratuito de Microsoft, Security Essentials</title>
+				<link>https://www.cyberhades.com/2009/09/30/antivirus-gratuito-de-microsoft-security-essentials/</link>
+				<pubDate>Wed, 30 Sep 2009 13:31:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/30/antivirus-gratuito-de-microsoft-security-essentials/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-8682&#34; title=&#34;windowssecurity3&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/windowssecurity31.jpg&#34; alt=&#34;windowssecurity3&#34; width=&#34;421&#34; height=&#34;240&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Microsoft ha lanzado un antivirus gratuito llamado &lt;strong&gt;&lt;em&gt;Security Essentials&lt;/em&gt;&lt;/strong&gt;. Aunque hay &lt;a href=&#34;http://mashable.com/2007/11/09/90-antivirus-tools/&#34;&gt;muchos otros antivirus &lt;/a&gt;gratuitos (yo recomiendo &lt;a href=&#34;http://www.free-av.com/&#34;&gt;Avira&lt;/a&gt;), este tiene la ventaja de la integración del mismo con el entorno Windows, la transparencia de funcionamiento y la sencillez (sólo falta que sea efectivo). Microsoft comenta que &lt;span style=&#34;text-decoration: underline;&#34;&gt;está diseñado para funcionar de forma silenciosa en background&lt;/span&gt; y &lt;span style=&#34;text-decoration: underline;&#34;&gt;sin consumos exagerados de CPU o de memoria&lt;/span&gt;. Además ofrecen un sistema llamado &lt;strong&gt;Dynamic Signature Service&lt;/strong&gt;, el cual se supone asegura al usuario de estar siempre actualizado con la última firma de definición de virus.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo ver la descripción de equipos en una red bajo Windows Vista o Windows 7</title>
+				<link>https://www.cyberhades.com/2009/09/18/como-ver-la-descripcion-de-equipos-en-una-red-bajo-windows-vista-o-windows-7/</link>
+				<pubDate>Fri, 18 Sep 2009 14:25:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/18/como-ver-la-descripcion-de-equipos-en-una-red-bajo-windows-vista-o-windows-7/</guid>
+				<description>&lt;p&gt;Los que a diario gestionamos redes y tenemos que hacerlo bajo Windows Vista o Windows 7, probablemente nos hayamos encontrado con el inconveniente de no ver la descripción de los equipos de la red y tener que recurir a ejecutar en la consola de comandos &amp;ldquo;net view&amp;rdquo; para ello.&lt;/p&gt;&#xA;&lt;p&gt;Con este sencillo truco, conseguiremos ver la red como en Windows XP:&lt;/p&gt;&#xA;&lt;p&gt;En un equipo bajo Windows XP de la red, vamos a:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Comprobar si tu procesador puede con el &#34;Modo Windows XP&#34; de Windows 7</title>
+				<link>https://www.cyberhades.com/2009/05/21/comprobar-si-tu-procesador-puede-con-el-modo-windows-xp-de-windows-7/</link>
+				<pubDate>Thu, 21 May 2009 10:34:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/21/comprobar-si-tu-procesador-puede-con-el-modo-windows-xp-de-windows-7/</guid>
+				<description>&lt;img alt=&#34;&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34; class=&#34;alignnone&#34; width=&#34;431&#34; height=&#34;257&#34; /&gt;&#xA;&lt;p&gt;Ya hemos hablado en cyberhades del &lt;a href=&#34;http://www.cyberhades.com/2009/04/28/windows-7-llevara-un-modo-windows-xp/&#34;&gt;&amp;ldquo;Modo Windows XP&amp;rdquo;&lt;/a&gt; que trae  Windows 7. Para funcionar necesita que el procesador sea compatible con la virtualización por Hardware.&lt;/p&gt;&#xA;&lt;p&gt;Mediante el sencillo programa de &lt;a href=&#34;http://www.grc.com/securable.htm&#34;&gt;SecurAble &lt;/a&gt;podemos comprobar si va a funcionar o no el &lt;em&gt;Modo Windows XP&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&#xA;&lt;a href=&#34;http://lifehacker.com/5244434/secureable-tells-you-if-your-processor-will-support-windows-7s-xp-mode&#34;&gt;Lifehacker&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

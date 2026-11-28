@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>1 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/1/</link>
+		<description>Recent content in 1 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Mar 2011 03:35:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Comparando todas las versiones de IE</title>
+				<link>https://www.cyberhades.com/2011/03/29/comparando-todas-las-versiones-de-ie/</link>
+				<pubDate>Tue, 29 Mar 2011 03:35:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/29/comparando-todas-las-versiones-de-ie/</guid>
+				<description>&lt;p&gt;Andrew Tait lo ha vuelto a hacer. Cybercaronte &lt;a href=&#34;http://www.cyberhades.com/2011/03/03/actualizando-un-ordenador-desde-msdos-a-windows-7-video/&#34;&gt;publicó&lt;/a&gt; un vídeo dónde dicho individuo había instalado Windows 7 desde MSDOS.&lt;/p&gt;&#xA;&lt;p&gt;Ahora lo que ha hecho es un vídeo donde instala y compara todas las versiones de Internet Explorer, desde la 1 a la recién salida versión 9.&lt;/p&gt;&#xA;&lt;p&gt;Aquí os dejo el vídeo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;500&#34; height=&#34;405&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.youtube.com/v/k5QqYVurImY?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; /&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;500&#34; height=&#34;405&#34; src=&#34;http://www.youtube.com/v/k5QqYVurImY?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.winrumors.com/man-upgrades-internet-explorer-1-0-to-9-0-video/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>HITB Ezine</title>
+				<link>https://www.cyberhades.com/2010/01/13/hitb-ezine/</link>
+				<pubDate>Wed, 13 Jan 2010 22:11:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/13/hitb-ezine/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/hitb_001.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11296  aligncenter&#34; title=&#34;hitb_001&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/hitb_001.jpg&#34; alt=&#34;&#34; width=&#34;462&#34; height=&#34;446&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;HITB es una nueva revista creada por los chicos de &lt;a href=&#34;https://www.hackinthebox.org/index.php&#34;&gt;Hack In The Box&lt;/a&gt;. Este mismo grupo ya empezó en su día a publicar un ezine mensual, pero que por falta de tiempo tuvieron que dejar. Y ahora han vuelto de nuevo con esta nueva serie llamada HITB Ezine Reloaded.&#xA;&lt;p&gt;El contenido de este &lt;a href=&#34;https://www.hackinthebox.org/misc/HITB-Ezine-Issue-001.pdf&#34;&gt;primer número&lt;/a&gt; (PDF) es muy jugoso:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Inyección de código en LDAP. Ataque y defensa.&lt;/li&gt;&#xA;&lt;li&gt;Detección de excepciones en Windows.&lt;/li&gt;&#xA;&lt;li&gt;El arte de inyectar código en DLLs.&lt;/li&gt;&#xA;&lt;li&gt;Xprobe2-NG. Herramienta de recolección de información en redes.&lt;/li&gt;&#xA;&lt;li&gt;Ofuscación de malware. Trucos y trampas.&lt;/li&gt;&#xA;&lt;li&gt;Reconstruyendo aplicaciones DALVIK usando UNDX.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Happy reading!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

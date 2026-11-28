@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cinta Perforada on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cinta-perforada/</link>
+		<description>Recent content in Cinta Perforada on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Feb 2011 16:30:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cinta-perforada/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sintetizador de cinta perforada</title>
+				<link>https://www.cyberhades.com/2011/02/20/sintetizador-de-cinta-perforada/</link>
+				<pubDate>Sun, 20 Feb 2011 16:30:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/20/sintetizador-de-cinta-perforada/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;467&#34; height=&#34;289&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/FyiECb2k7d8&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;467&#34; height=&#34;289&#34; src=&#34;http://www.youtube.com/v/FyiECb2k7d8&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Más retro imposible, se consigue gracias al &lt;a href=&#34;http://es.wikipedia.org/wiki/Circuito_integrado_555&#34;&gt;temporizador 555 &lt;/a&gt;que lleva integrado.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Cinta_perforada&#34;&gt;Cinta perforada&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

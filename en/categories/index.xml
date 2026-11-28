@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on Cyberhades</title>
+		<link>https://www.cyberhades.com/en/categories/</link>
+		<description>Recent content in Categories on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 29 Aug 2026 01:00:42 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/en/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kubernetes</title>
+				<link>https://www.cyberhades.com/en/categories/kubernetes/</link>
+				<pubDate>Sat, 29 Aug 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/kubernetes/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Spiffe</title>
+				<link>https://www.cyberhades.com/en/categories/spiffe/</link>
+				<pubDate>Sat, 29 Aug 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/spiffe/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Criptografia</title>
+				<link>https://www.cyberhades.com/en/categories/criptografia/</link>
+				<pubDate>Sun, 10 May 2020 02:23:28 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/criptografia/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Docker</title>
+				<link>https://www.cyberhades.com/en/categories/docker/</link>
+				<pubDate>Sun, 12 Apr 2020 08:18:50 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/docker/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Security</title>
+				<link>https://www.cyberhades.com/en/categories/security/</link>
+				<pubDate>Sun, 12 Apr 2020 08:18:50 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/security/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cyberhades</title>
+				<link>https://www.cyberhades.com/en/categories/cyberhades/</link>
+				<pubDate>Sun, 03 Feb 2019 08:08:39 -0500</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/cyberhades/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cyberlab</title>
+				<link>https://www.cyberhades.com/en/categories/cyberlab/</link>
+				<pubDate>Sat, 06 Oct 2018 10:57:29 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/cyberlab/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ESP32</title>
+				<link>https://www.cyberhades.com/en/categories/esp32/</link>
+				<pubDate>Sat, 06 Oct 2018 10:57:29 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/esp32/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>IoT</title>
+				<link>https://www.cyberhades.com/en/categories/iot/</link>
+				<pubDate>Wed, 19 Sep 2018 21:04:56 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/categories/iot/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

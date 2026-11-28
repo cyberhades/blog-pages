@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Yasp on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/yasp/</link>
+		<description>Recent content in Yasp on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Feb 2014 03:55:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/yasp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aprende ensamblador de una manera fácil y segura</title>
+				<link>https://www.cyberhades.com/2014/02/22/aprende-ensamblador-de-una-manera-facil-y-segura/</link>
+				<pubDate>Sat, 22 Feb 2014 03:55:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/02/22/aprende-ensamblador-de-una-manera-facil-y-segura/</guid>
+				<description>&lt;a title=&#34;debugger.gif, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/debuggergif_12687978224_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;debugger.gif&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/debuggergif_12687978224_o_opt.gif&#34; width=&#34;500&#34; height=&#34;399&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Para aprender a programar en ensamblador y sentir el hardware un poco más cerca, nada mejor que empezar con una arquitectura sencilla, con pocas instrucciones y simple.&lt;/p&gt;&#xA;&lt;p&gt;El proyecto &lt;a href=&#34;http://yasp.me/&#34;&gt;YASP&lt;/a&gt; es un entorno de desarrollo de ensamblador totalmente funcional basado en la web, es decir, todo lo que necesitas es un navegador para poder usarlo.&lt;/p&gt;&#xA;&lt;p&gt;YASP provee de un ensamblador real, emulador y depurador, además de simulador de hardware sencillo. Es un entorno ideal para aprender y practicar sin temor a romper nada.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

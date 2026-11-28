@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bespin on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bespin/</link>
+		<description>Recent content in Bespin on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 14 Feb 2009 15:54:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bespin/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bespin</title>
+				<link>https://www.cyberhades.com/2009/02/14/bespin/</link>
+				<pubDate>Sat, 14 Feb 2009 15:54:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/14/bespin/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://labs.mozilla.com/projects/bespin/&#34;&gt;Bespin&lt;/a&gt; es un proyecto de Mozilla Labs cuya idea es crear un editor de programación extensible y abierto. Dicho editor está desarrollado sobre la web, es decir, lo único que necesitas es un navegador. Es un proyecto en versión alfa, con lo cual tiene mucho camino por delante, pero viendo el vídeo introductorio, parece un proyecto muy prometedor.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;400&#34; height=&#34;225&#34; data=&#34;http://vimeo.com/moogaloop.swf?clip_id=3195079&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=3195079&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; /&gt;&lt;/object&gt;&#xA;&lt;a href=&#34;http://vimeo.com/3195079&#34;&gt;&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Algunas de las características de esta versión son:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

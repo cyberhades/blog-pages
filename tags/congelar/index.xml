@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Congelar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/congelar/</link>
+		<description>Recent content in Congelar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Mar 2012 04:31:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/congelar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Congelar una aplicación en Android</title>
+				<link>https://www.cyberhades.com/2012/03/01/congelar-una-aplicacion-en-android/</link>
+				<pubDate>Thu, 01 Mar 2012 04:31:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/01/congelar-una-aplicacion-en-android/</guid>
+				<description>&lt;a title=&#34;ss-320-2-2.jpeg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ss-320-2-2jpeg_6942783859_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ss-320-2-2jpeg_6942783859_o_opt.jpg&#34; alt=&#34;ss-320-2-2.jpeg&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;strong&gt;¿Qué significa eso de congelar (freeze) una aplicación?&lt;/strong&gt;&#xA;La idea es muy sencilla y se trata de deshabilitar una apliación en el sistema. Es una especie de desinstalación de la misma sin borrarla del sistema. Es decir, la aplicación todavía se encuentra en nuestro sistema ocupando espacio de almacenamiento, pero el sistema ignora dicha aplicación, por lo tanto lo que si ganamos es memoria RAM.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;¿Por qué quiere uno congelar una aplicación en vez de desinstalarla o borrarla?&lt;/strong&gt;&#xA;Como decía antes una de las mayores ventajas de congelar una aplicación es ahorrar memoria y por lo tanto hacer que nuestro sistema vaya más rápido. No sólo eso, si no que las aplicaciones que congelemos tampoco apareceran en nuestro terminal, o sea como si no estuvieran.&#xA;La razón principal de congelar y no desisintalar o borrar las aplicaciones es la de poder &amp;ldquo;restaurar&amp;rdquo; nuestro sistema a como vino de fábrica. De hecho, por experiencia propia, cuando borras o desinstalas ciertas aplicaciones el sistema se vuelve inestable. Incluso si lo que desinstalas no es un componente del sistema, que como veremos más adelante también puedes congelar.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

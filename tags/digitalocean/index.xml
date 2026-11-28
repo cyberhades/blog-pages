@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>DigitalOcean on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/digitalocean/</link>
+		<description>Recent content in DigitalOcean on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Feb 2019 10:08:39 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/digitalocean/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Moviendo las imágenes de Flickr a Digital Ocean Spaces</title>
+				<link>https://www.cyberhades.com/2019/02/02/moviendo-las-im%C3%A1genes-de-flickr-a-digital-ocean-spaces/</link>
+				<pubDate>Sat, 02 Feb 2019 10:08:39 -0500</pubDate>
+				<guid>https://www.cyberhades.com/2019/02/02/moviendo-las-im%C3%A1genes-de-flickr-a-digital-ocean-spaces/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/spaces_opt.png&#34; alt=&#34;Cyberhades Digital Ocean Spaces&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Cyberhades Digital Ocean Spaces*&lt;/center&gt;&#xA;&lt;p&gt;En Cyberhades hemos estado usando Flickr como repositorio de imágenes desde el 2008. Incluso en los años 2015 y 2016 pagamos por una cuenta profesional, que honestamente no recuerdo la differencia entre la cuenta &lt;em&gt;pro&lt;/em&gt; y la gratuita &lt;em&gt;free&lt;/em&gt;, cuyo coste era de $24.95 al año. A partir del año 2017 volvimos a usar la cuenta &lt;em&gt;free&lt;/em&gt;, porque no le estábamos sacando ningún beneficio a la cuenta de pago.&#xA;Nuestra experiencia con Flickr siempre ha sido muy positiva, nunca hemos tenido problemas con el servicio, pero el año pasado &#xA;&lt;a href=&#34;https://www.theverge.com/2018/4/20/17264226/flickr-acquired-by-smugmug&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Flickr fue adquirida por SmugMug&#xA;&lt;/a&gt;, y recientemente anunciaron que las cuentas gratuitas de Flickr estarían limitadas a un máximo de 1000 imágenes, y el resto serían borradas, a menos que pagues por una cuenta &lt;em&gt;pro&lt;/em&gt;, $50 al año, o $6 al mes. En nuestro caso, tenemos en Flickr 3.997 imágenes, con lo cual si Flickr nos borra 2.997 imágenes, tendría un gran impacto en el blog. La cuenta &lt;em&gt;pro&lt;/em&gt; de Flickr provee de otros beneficios más allá del número ilimitado de fotos, y si eres fotógrafo lo mismo te interesa, pero en nuestro caso, quitando el &#xA;&lt;a href=&#34;https://es.wikipedia.org/wiki/Red_de_distribuci%C3%B3n_de_contenidos&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   &lt;em&gt;CDN&lt;/em&gt;&#xA;&lt;/a&gt;, no nos aporta ningún valor extra que beneficie el blog.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

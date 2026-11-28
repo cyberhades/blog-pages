@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Resumen on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/resumen/</link>
+		<description>Recent content in Resumen on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 03 Nov 2009 08:00:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/resumen/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Grafícos de películas, por xkcd</title>
+				<link>https://www.cyberhades.com/2009/11/03/graficos-de-peliculas-por-xkcd/</link>
+				<pubDate>Tue, 03 Nov 2009 08:00:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/03/graficos-de-peliculas-por-xkcd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;http://xkcd.com/657/large/&#34;&gt;&lt;img class=&#34;size-full wp-image-9489 aligncenter&#34; title=&#34;movie_narrative_charts&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/movie_narrative_charts.jpg&#34; alt=&#34;movie_narrative_charts&#34; width=&#34;448&#34; height=&#34;283&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos conocemos las fantásticas historias de humor de &lt;a href=&#34;http://xkcd.com/&#34;&gt;xkcd&lt;/a&gt;. Pues ahora se han currado &lt;strong&gt;cuatro gráficos espectaculares&lt;/strong&gt; donde explican la interacción &lt;strong&gt;de los personajes y la historia&lt;/strong&gt; de las películas &lt;em&gt;&lt;strong&gt;El Señor de los Anillos&lt;/strong&gt;&lt;/em&gt;, &lt;em&gt;&lt;strong&gt;La Guerra de las Galaxias&lt;/strong&gt;&lt;/em&gt;, &lt;em&gt;&lt;strong&gt;Doce Hombres sin Piedad, Jurassic Park &lt;/strong&gt;&lt;/em&gt;y &lt;em&gt;&lt;strong&gt;Primer&lt;/strong&gt;&lt;/em&gt; (sin duda el mejor resúmen).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Haz click sobre el gráfico&lt;/span&gt; para verlo a tamaño completo.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Fantástico, &lt;strong&gt;de un plumazo toda la historia resumida con sentido del humor y todo.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TraceMonkey</title>
+				<link>https://www.cyberhades.com/2009/07/18/tracemonkey/</link>
+				<pubDate>Sat, 18 Jul 2009 05:05:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/18/tracemonkey/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-7325  aligncenter&#34; title=&#34;complexity&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/07/complexity-300x222.png&#34; alt=&#34;complexity&#34; width=&#34;300&#34; height=&#34;222&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como ya publicamos &lt;a href=&#34;http://www.cyberhades.com/2009/06/30/firefox-35/&#34;&gt;aquí&lt;/a&gt; hace un tiempo, una de las características de la nueva versión de Firefox, es el uso de un nuevo motor llamado TraceMonkey, el cual, acelera bastante la ejecución de código JavaScript.&#xA;Pues bien, en el &lt;a href=&#34;http://hacks.mozilla.org/&#34;&gt;Blog de Mozilla Hacks&lt;/a&gt;, han publicado un artículo de como funciona este nuevo motor, como mejora el rendimiento y da algunas pistas de como optimizar nuestro código JavaScript para que corra más rápido sobre el mismo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

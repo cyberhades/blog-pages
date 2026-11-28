@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Grabar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/grabar/</link>
+		<description>Recent content in Grabar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 20 Jan 2011 15:14:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/grabar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Soundminer te escucha</title>
+				<link>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</link>
+				<pubDate>Thu, 20 Jan 2011 15:14:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</guid>
+				<description>&lt;p&gt;Soundminer es el resultado de un trabajo de investigación sobre seguridad en sistemas Android.&#xA;Esto es una prueba de concepto de como con unos permisos mínimos en el sistema, una aplicación podría robar datos confidenciales del usuario y trasmitirlos a algún servidor malicioso.&lt;/p&gt;&#xA;&lt;p&gt;En este caso Soundminer es capaz de robar números de tarjetas de crédito, tanto hablado (en una llamada de teléfono), como introducido desde el teclado (capturando los tonos). Esta aplicación usa el micrófono del terminal para grabar los sonidos (voz y tonos), analizarlos y luego transmitirlos. La transmisión la hace usando otro programa como puente.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Grabando streaming de video</title>
+				<link>https://www.cyberhades.com/2009/08/06/grabando-streaming-de-video/</link>
+				<pubDate>Thu, 06 Aug 2009 10:57:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/06/grabando-streaming-de-video/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7639  aligncenter&#34; title=&#34;mplayer&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/mplayer.png&#34; alt=&#34;mplayer&#34; width=&#34;234&#34; height=&#34;166&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;A modo de recordatorio, el otro día necesité, más bien quise, grabar unos de los partidos de fútbol de &lt;a href=&#34;http://www.lasexta.com&#34;&gt;la Sexta&lt;/a&gt;, así que eché mano del magnifico mplayer.Mplayer no es sólo una herramienta para ver vídeos o escuchar música, sino que también provee de una infinidad de opciones, entre otras la conversión de formatos de vídeo o la grabación del streaming que estemos descargando en un momento dado.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

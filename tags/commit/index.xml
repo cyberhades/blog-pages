@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Commit on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/commit/</link>
+		<description>Recent content in Commit on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 28 Nov 2011 05:44:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/commit/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo comentar un commit según Linus Torvalds</title>
+				<link>https://www.cyberhades.com/2011/11/28/como-comentar-un-commit-segun-linus-torvalds/</link>
+				<pubDate>Mon, 28 Nov 2011 05:44:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/28/como-comentar-un-commit-segun-linus-torvalds/</guid>
+				<description>&lt;a title=&#34;git-commit-a.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/git-commit-ajpg_6416419747_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/git-commit-ajpg_6416419747_o_opt.jpg&#34; alt=&#34;git-commit-a.jpg&#34; width=&#34;338&#34; height=&#34;185&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando hablamos de hacer un commit en un sistema de control de versiones, no es más que subir los cambios que hemos hecho localmente a nuestro repositorio. Aunque cuando hablamos de repositorios descentralizados como el caso de Git, el repositorio de código también vive en nuestro sistema local, con la posibilidad de sincronizar con repositorios remotos.&lt;/p&gt;&#xA;&lt;p&gt;Hecha una pequeña y vaga definición de la acción commit, decir también, que cuando subimos nuestros cambios al repositorio, tenemos la posibilidad de añadir un comentario explicando los cambios realizados. Esto, al ser una buena práctica, quizás sea el motivo por el cual Git, por defecto, no te deje hacer un commit sin introducir una explicación. Otros repositorios como Subversion por ejemplo, dicho comentario es opcional.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

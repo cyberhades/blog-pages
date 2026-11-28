@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Firefox 3.1 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/firefox-3.1/</link>
+		<description>Recent content in Firefox 3.1 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 Feb 2009 16:00:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/firefox-3.1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Novedades en Firefox 3.1</title>
+				<link>https://www.cyberhades.com/2009/02/26/novedades-en-firefox-31/</link>
+				<pubDate>Thu, 26 Feb 2009 16:00:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/26/novedades-en-firefox-31/</guid>
+				<description>&lt;p&gt;En la Linux expo que se celebró en el sur de California (SCALE), el evangelista de Mozilla, Chirs Blizzard, hizo una presentación sobre algunas de las nuevas características que se incorporarán en la nueva versión de Firefox.&#xA;Un parseador nativo de &lt;a href=&#34;http://json.org/&#34; target=&#34;_self&#34;&gt;JSON&lt;/a&gt; (Javascript Object Notation) será incluido en el navegador. Ya que en las aplicaciones AJAX, se está haciendo más uso de esta tecnología que de otras como XML o el propio HTML. Esta puede ser una muy interesante aportación y los programadores empezarán a hacer uso de ella pronto, ya que Microsoft parece tener intención de hacer los mismo con su IE 8.&#xA;Otro aporte interesante, será la ejecución concurrente en JavaScript.&#xA;El soporte del elemento de vídeo HTML 5, es otra de las novedades que nos deparará esta  nueva versión. Facilitándonos el manejo de los vídeos desde Javascript a través de la arquitectura DOM. Firefox soportará de &amp;ldquo;fábrica&amp;rdquo; los formatos abiertos de audio y vídeo Ogg y Theora respectivamente.&#xA;Y para finalizar aquí enlazo un fragmento de vídeo de lo que fue la presentación. El vídeo muestra un sistema de sensor de movimientos escrito en Javascript.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SGI on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sgi/</link>
+		<description>Recent content in SGI on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Sep 2009 11:30:31 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sgi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SGI desvela el Octane III, el superordenador personal</title>
+				<link>https://www.cyberhades.com/2009/09/24/sgi-desvela-el-octane-iii-el-superordenador-personal/</link>
+				<pubDate>Thu, 24 Sep 2009 11:30:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/24/sgi-desvela-el-octane-iii-el-superordenador-personal/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;img class=&#34;size-full wp-image-8528 aligncenter&#34; title=&#34;octaneiii&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/octaneiii.jpg&#34; alt=&#34;octaneiii&#34; width=&#34;459&#34; height=&#34;321&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Alucinante maquinita&lt;/strong&gt;, lista para acomodar &lt;span style=&#34;text-decoration: underline;&#34;&gt;hasta 80 cores y 1 TB de memoria&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Más información:&lt;/p&gt;&#xA;&lt;ul style=&#34;text-align: justify;&#34;&gt;&#xA;&#x9;&lt;li&gt;10 dual-socket, Quad-Core Intel® Xeon® 5500 series-based nodes&lt;/li&gt;&#xA;&#x9;&lt;li&gt; 1 dual-socket, Quad-Core Intel® Xeon® processor 5500 series-based workstation with advanced NVIDIA graphics and/or GP-GPU card support&lt;/li&gt;&#xA;&#x9;&lt;li&gt; 19 single-socket, Quad-Core Intel® Xeon® processor 3400 series-based nodes.&lt;/li&gt;&#xA;&#x9;&lt;li&gt; 19 single-socket, Dual-Core Intel® Atom™ processor-based nodes&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Mejor echa un vistazo a &lt;a href=&#34;http://www.sgi.com/pdfs/4177.pdf&#34;&gt;este PDF &lt;/a&gt;con todas las características.`&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

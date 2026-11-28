@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Theory on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/theory/</link>
+		<description>Recent content in Theory on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 Dec 2009 19:49:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/theory/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Generación de laberintos a partir de una imagen</title>
+				<link>https://www.cyberhades.com/2009/12/30/generacion-de-laberintos-a-partir-de-una-imagen/</link>
+				<pubDate>Wed, 30 Dec 2009 19:49:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/30/generacion-de-laberintos-a-partir-de-una-imagen/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/mazetux.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-10991  aligncenter&#34; title=&#34;mazetux&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/mazetux.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;458&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Eso es lo que hace el algoritmos que he encontrado en esta &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegeneration.htm&#34;&gt;página&lt;/a&gt;. Está muy curioso y a ver quien tiene &lt;span style=&#34;text-decoration: line-through;&#34;&gt;co..nes&lt;/span&gt; tiempo de encontrar el camino en el laberinto del &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegen/code/mazebig.jpg&#34;&gt;Tux&lt;/a&gt;.&#xA;&lt;p&gt;En la &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegeneration.htm&#34;&gt;página&lt;/a&gt; podréis encontrar también más información sobre la generación de laberintos, así como el &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegen/code/mazetexturegen.zip&#34;&gt;código fuente&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La teoría y realidad de Google Wave</title>
+				<link>https://www.cyberhades.com/2009/12/01/la-teoria-y-realidad-de-google-wave/</link>
+				<pubDate>Tue, 01 Dec 2009 22:22:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/01/la-teoria-y-realidad-de-google-wave/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10268  aligncenter&#34; title=&#34;googlewave&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/googlewave.png&#34; alt=&#34;googlewave&#34; width=&#34;336&#34; height=&#34;448&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a href=&#34;http://www.makeuseof.com/tech-fun/1700-google-wavegoogle-wave-theory-reality/&#34;&gt;Foto original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

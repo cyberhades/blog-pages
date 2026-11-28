@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Decss on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/decss/</link>
+		<description>Recent content in Decss on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 18 Aug 2009 17:22:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/decss/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>New York City Hackers</title>
+				<link>https://www.cyberhades.com/2009/08/18/new-york-city-hackers/</link>
+				<pubDate>Tue, 18 Aug 2009 17:22:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/18/new-york-city-hackers/</guid>
+				<description>&lt;p&gt;&lt;object id=&#34;VideoPlayback&#34; style=&#34;width: 400px; height: 326px;&#34; classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;100&#34; height=&#34;100&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;src&#34; value=&#34;http://video.google.com/googleplayer.swf?docid=8378101651263635398&amp;amp;hl=en&amp;amp;fs=true&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed id=&#34;VideoPlayback&#34; style=&#34;width: 400px; height: 326px;&#34; type=&#34;application/x-shockwave-flash&#34; width=&#34;100&#34; height=&#34;100&#34; src=&#34;http://video.google.com/googleplayer.swf?docid=8378101651263635398&amp;amp;hl=en&amp;amp;fs=true&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;El documental, de una media hora, trata un poco de la ética hacker y de los problemas legales que tuvo el grupo &lt;a href=&#34;http://www.2600.com&#34;&gt;2600&lt;/a&gt; después de la publicación del código fuente de &lt;a href=&#34;http://en.wikipedia.org/wiki/DeCSS&#34;&gt;DeCSS&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

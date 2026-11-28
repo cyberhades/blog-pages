@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Musical on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/musical/</link>
+		<description>Recent content in Musical on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 01 Jun 2012 09:51:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/musical/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Er docu der finde: Cerebro Musical (Sting)</title>
+				<link>https://www.cyberhades.com/2012/06/01/er-docu-der-finde-cerebro-musical-sting-2/</link>
+				<pubDate>Fri, 01 Jun 2012 09:51:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/01/er-docu-der-finde-cerebro-musical-sting-2/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Nota: el vídeo aunque marca 1 hora 35 minutos, en realidad sólo dura 47 minutos.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/eQGqNlevh2o?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Cifrado en forma de melodía</title>
+				<link>https://www.cyberhades.com/2011/05/17/cifrado-en-forma-de-melodia/</link>
+				<pubDate>Tue, 17 May 2011 09:05:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/17/cifrado-en-forma-de-melodia/</guid>
+				<description>&lt;a title=&#34;atbash_cipher_complete.gif, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/atbash_cipher_completegif_5728926128_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/atbash_cipher_completegif_5728926128_o_opt.gif&#34; alt=&#34;atbash_cipher_complete.gif&#34; width=&#34;500&#34; height=&#34;204&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Otra forma de llevar texto cifrado encima y disimularlo es ser capaz de oirlo como si de una canción se tratara. En este caso no vamos a hablar de &lt;a href=&#34;http://es.wikipedia.org/wiki/Esteganograf%C3%ADa&#34;&gt;esteganografía&lt;/a&gt;, sino de &lt;strong&gt;&lt;a href=&#34;http://cs.oswego.edu/~ebelling/hon301/mcsystem/&#34;&gt;MC System&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;MC System es un sistema capaz de, a partir de un mensaje de texto y de un archivo &lt;a href=&#34;http://es.wikipedia.org/wiki/MIDI&#34;&gt;MIDI&lt;/a&gt;, crear otro archivo &lt;a href=&#34;http://es.wikipedia.org/wiki/MIDI&#34;&gt;MIDI&lt;/a&gt; con los datos del mensaje de texto.&lt;/p&gt;&#xA;&lt;p&gt;A ver me explico, o lo voy a intentar. El sistema se basa en un cifrado por sustitución. Lo que hace es mapear las letras más frecuentes del &lt;a href=&#34;http://gutenberg.org/&#34;&gt;Proyecto Gutenberg&lt;/a&gt; con las notas más frecuentes de la clave (nuestro fichero MIDI) y luego sustituyendo las notas originales por las correspondientes a las letras de nuestro texto. El proceso sería lo opuesto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

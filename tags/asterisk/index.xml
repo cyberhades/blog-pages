@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Asterisk on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/asterisk/</link>
+		<description>Recent content in Asterisk on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 22 Jan 2012 14:30:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/asterisk/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Usando Wolfram Alpha como asistente personal</title>
+				<link>https://www.cyberhades.com/2012/01/22/usando-wolfram-alpha-como-asistente-personal/</link>
+				<pubDate>Sun, 22 Jan 2012 14:30:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/22/usando-wolfram-alpha-como-asistente-personal/</guid>
+				<description>&lt;p&gt; &lt;/p&gt;&#xA;&lt;img class=&#34;aligncenter&#34; title=&#34;20120115-qcyawspq6c4aay1tpxm8tnchpr&#34; src=&#34;http://hackadaycom.files.wordpress.com/2012/01/20120115-qcyawspq6c4aay1tpxm8tnchpr-e1326818890797.jpg&#34; alt=&#34;&#34; width=&#34;470&#34; height=&#34;189&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En concreto, usando &lt;a href=&#34;http://es.wikipedia.org/wiki/Asterisk&#34;&gt;Asterisk &lt;/a&gt;y combinándolo con esta &lt;a href=&#34;http://zaf.github.com/asterisk-speech-recog/&#34;&gt;API que usa &lt;strong&gt;Google Translator &lt;/strong&gt;&lt;/a&gt;(&lt;strong&gt;incluye idioma español&lt;/strong&gt;), &lt;strong&gt;puedes llamar por teléfono y preguntar lo que quieras y luego enviar los resultados o las órdenes, en formato texto a Internet o lo que quieras&lt;/strong&gt; (incluso programar algún script para que haga algo). Para conseguir esto, necesitas una cuenta de &lt;em&gt;Wolfram Alpha&lt;/em&gt; y un sistema de voz &lt;em&gt;Asterisk&lt;/em&gt; implementado. Es un poco complejo pero poder llamar por teléfono, dar una orden y luego ver la salida para hacer cualquier tarea, merece la pena probarlo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

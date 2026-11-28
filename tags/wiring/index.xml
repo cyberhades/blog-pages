@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Wiring on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wiring/</link>
+		<description>Recent content in Wiring on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 04 Dec 2008 12:00:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wiring/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arduino, la plataforma &#34;Open Hardware&#34;</title>
+				<link>https://www.cyberhades.com/2008/12/04/arduino-la-plataforma-open-hardware/</link>
+				<pubDate>Thu, 04 Dec 2008 12:00:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/04/arduino-la-plataforma-open-hardware/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/arduino_basic.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2885  aligncenter&#34; title=&#34;arduino_basic&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/arduino_basic-300x209.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;209&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Arduino&#34;&gt;Arduino&lt;/a&gt; es un proyecto de &lt;a href=&#34;http://es.wikipedia.org/wiki/Hardware_libre&#34;&gt;hardware libre &lt;/a&gt;cuyo objetivo es conectar el ordenador con el mundo real, ya que se trata de una plataforma de &lt;a href=&#34;http://es.wikipedia.org/wiki/I/O&#34;&gt;I/O (entrada y salida) &lt;/a&gt;basada en un microcontrolador &lt;a href=&#34;http://es.wikipedia.org/wiki/AVR&#34;&gt;Atmel AVR &lt;/a&gt;(Atmeg168 en las versiones actuales). Esta placa consta de un &lt;a href=&#34;http://es.wikipedia.org/wiki/Regulador_lineal&#34;&gt;regulador lineal &lt;/a&gt;de 5v y un cristal &lt;a href=&#34;http://es.wikipedia.org/wiki/Oscilador&#34;&gt;oscilador&lt;/a&gt; de 16Mhz.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La comunicación con el ordenador se hace a través de comunicaciones serie (RS232 o USB).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El IDE del Arduino es una plataforma java en la que se asienta el lenguaje &lt;a href=&#34;http://www.wiring.org.co/reference/compare/index.html&#34;&gt;Wiring&lt;/a&gt;, similar al C. Una de las ventajas de Arduino es que puede trabajar de forma independiente sin necesidad de estar conectado al PC, lo conectas para programarlo y luego puedes desconectarlo mientras realiza las funciones diseñadas, por lo tanto es un ideal para robots y componenes para los mismos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

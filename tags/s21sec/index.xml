@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>S21Sec on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/s21sec/</link>
+		<description>Recent content in S21Sec on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 31 Jan 2012 09:00:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/s21sec/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Libro &#34;Fraude online. Abierto 24 horas&#34;, colección de Informatica64</title>
+				<link>https://www.cyberhades.com/2012/01/31/libro-fraude-online-abierto-24-horas-coleccion-de-informatica64/</link>
+				<pubDate>Tue, 31 Jan 2012 09:00:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/31/libro-fraude-online-abierto-24-horas-coleccion-de-informatica64/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fraudeonline24_6791465369_o_opt.png&#34; alt=&#34;Fraudeonline24&#34; width=&#34;355&#34; height=&#34;500&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Me lo entregó en mano el &lt;em&gt;&lt;a href=&#34;http://www.elladodelmal.com/&#34;&gt;Maligno&lt;/a&gt;&lt;/em&gt; el jueves pasado y ya me lo leído enterito, aunque este es uno de esos libros que no puedes leer una sola vez (hay demasiada  información que asimilar en una sola lectura).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Cuando vimos a&lt;strong&gt; Mikel Gastesi&lt;/strong&gt; y &lt;strong&gt;Dani Creus&lt;/strong&gt; (de &lt;a href=&#34;http://www.s21sec.com/&#34;&gt;S21sec&lt;/a&gt;) en su charla &lt;a href=&#34;http://www.elladodelmal.com/2011/10/asegurit-camp-3-is-over-que-venga-el-4.html&#34;&gt;en el pasado Asegúr@IT Camp&lt;/a&gt; (&lt;a href=&#34;http://www.slideshare.net/eventoscreativos/fraude-online&#34;&gt;aquí&lt;/a&gt; puedes ver las diapositivas) ya teníamos fichado el libro &#34;&lt;a href=&#34;http://www.informatica64.com/libros.aspx?id=fonline&#34;&gt;Fraude online. Abierto 24 horas&lt;/a&gt;&#34;. La charla &lt;strong&gt;nos abrió los ojos y nos &#34;acojonó&#34; un poco a medida que iban explicando la infraestructura global que existe alrededor del &lt;a href=&#34;http://es.wikipedia.org/wiki/Malware&#34;&gt;malware&lt;/a&gt; y sus herramientas&lt;/strong&gt;. Eso sin hablar de lo sencillo que resulta alquilar servicios, para entre otras cosas, realizar &lt;a href=&#34;http://es.wikipedia.org/wiki/DoS&#34;&gt;ataques DoS&lt;/a&gt; a diestro y siniestro por una mísera cantidad de dinero o del tremendo negocio que existe con las tarjetas de créditos y como fluyen esos números por todas las cuentas de todas las mafias detrás del malware o el&lt;strong&gt; fraude online&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Análisis al &#34;Koobface&#34; (el virus/gusano del Facebook) </title>
+				<link>https://www.cyberhades.com/2009/05/25/analisis-al-koobface-el-virusgusano-del-facebook/</link>
+				<pubDate>Mon, 25 May 2009 12:00:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/25/analisis-al-koobface-el-virusgusano-del-facebook/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6493  aligncenter&#34; title=&#34;mensaje_facebook&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/mensaje_facebook-300x185.jpg&#34; alt=&#34;mensaje_facebook&#34; width=&#34;300&#34; height=&#34;185&#34; /&gt; &lt;/p&gt;&#xA;&lt;p&gt;Ya comentamos en CyberHades &lt;a href=&#34;http://www.cyberhades.com/2009/05/17/facebook-atacada/&#34;&gt;el ataque a Facebook&lt;/a&gt;, pues los chicos de &lt;a href=&#34;http://blog.s21sec.com&#34;&gt;S21sec&lt;/a&gt; han realizado un análisis detallado al &lt;a href=&#34;http://en.wikipedia.org/wiki/Koobface&#34;&gt;Koobface&lt;/a&gt;, uno de los virus/gusanos que atacaron a dicha red social.&lt;/p&gt;&#xA;&lt;p&gt;No os lo perdáis: &lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.s21sec.com/2009/05/koobface-tirando-del-hilo.html&#34;&gt;Koobface: tirando del hilo (S21sec Blog)&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cuando un bot recibe la orden de inutilizar Windows</title>
+				<link>https://www.cyberhades.com/2009/04/19/cuando-un-bot-recibe-la-orden-de-inutilizar-windows/</link>
+				<pubDate>Sun, 19 Apr 2009 03:30:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/19/cuando-un-bot-recibe-la-orden-de-inutilizar-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/programming.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5835  aligncenter&#34; title=&#34;bsod&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/04/bsod.jpg&#34; alt=&#34;bsod&#34; width=&#34;440&#34; height=&#34;283&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Fantástico artículo (en inglés que hemos traducido aquí) de los chicos de &lt;a href=&#34;http://blog.s21sec.com/&#34;&gt;s21Sec&lt;/a&gt; donde han analizado los siguientes troyanos, &lt;em&gt;&lt;strong&gt;InfoStealer, Zeus/Zbot&lt;/strong&gt;&lt;/em&gt; y &lt;em&gt;&lt;strong&gt;Nethell/Ambler&lt;/strong&gt;&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Cuáles son los motivos para que un bot inutilice el sistema operativo y deje el equipo fuera de conexión?. Pues por ejemplo para desaparecer y no dejar rastro haciendo más complicado un análisis posterior. Otro motivo, sobre todo para los troyanos que intentan robar cuentas de banco, sería dejar el equipo de la víctima inutilzado para ganar tiempo y de este modo hacer las transferencias o las operaciones que necesiten mientras la víctima está desconectada de Internet.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Informe Cibercrimen 2008</title>
+				<link>https://www.cyberhades.com/2009/03/14/informe-cibercrimen-2008/</link>
+				<pubDate>Sat, 14 Mar 2009 05:00:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/14/informe-cibercrimen-2008/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5119  aligncenter&#34; title=&#34;cibercrimen&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/cibercrimen-300x211.png&#34; alt=&#34;cibercrimen&#34; width=&#34;300&#34; height=&#34;211&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Los chicos de &lt;a href=&#34;http://blog.s21sec.com&#34;&gt;S21sec&lt;/a&gt; han creado un informe sobre el cibercrímen durante el año pasado. En él podrás encontrar un resúmen de las incidencias más importantes, una visión global del cibercrimen, las vulnerabilidades más explotadas y las tendencias para este 2009.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Interesante documento para hacernos una idea de lo que podríamos encontrarnos este año en seguridad informática, podéis descargalo desde:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.s21sec.com/2009/03/informe-de-cibercrimen-2008.html&#34;&gt;S21Sec - Informen Cibercrimen&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Protección del software Parte V,VI y VII, de S21sec</title>
+				<link>https://www.cyberhades.com/2008/11/27/proteccion-del-software-parte-vvi-y-vii-de-s21sec/</link>
+				<pubDate>Thu, 27 Nov 2008 10:30:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/27/proteccion-del-software-parte-vvi-y-vii-de-s21sec/</guid>
+				<description>&lt;p&gt;Había dejado un poco olvidado este fantástico artículo sobre la seguridad del software, pues aquí teneís:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.s21sec.com/2008/10/proteccin-del-software-parte-v.html&#34;&gt;Parte V&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.s21sec.com/2008/11/proteccin-del-software-parte-vi.html&#34;&gt;Parte VI&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.s21sec.com/2008/11/proteccin-del-software-parte-vii.html&#34;&gt;Parte VII&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Fantástico, gracias &lt;a href=&#34;http://blog.s21sec.com/&#34;&gt;S21sec&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Los otros capítulos en CyberHades, &lt;a href=&#34;http://www.cyberhades.com/?s=proteccion+del+software+S21sec&#34;&gt;aquí.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

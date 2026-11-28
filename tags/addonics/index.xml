@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Addonics on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/addonics/</link>
+		<description>Recent content in Addonics on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 15 Dec 2008 20:00:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/addonics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Convertir un disco externo en un NAS</title>
+				<link>https://www.cyberhades.com/2008/12/15/convertir-un-disco-externo-en-un-nas/</link>
+				<pubDate>Mon, 15 Dec 2008 20:00:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/15/convertir-un-disco-externo-en-un-nas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-3143  aligncenter&#34; title=&#34;addonics-nas-adapter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/addonics-nas-adapter.jpg&#34; alt=&#34;addonics-nas-adapter&#34; width=&#34;423&#34; height=&#34;293&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;He visto este fantástico gadget para convertir un disco duro externo USB (o un pendrive) en un &lt;a href=&#34;http://es.wikipedia.org/wiki/Network-attached_storage&#34;&gt;NAS&lt;/a&gt;. Por un lado tienes un puerto USB y por el otro un puerto de red Ethernet. También funciona como un servidor de impresión, un ftp, cliente bittorrent y servidor UPnP.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El coste del dispositivo es bastante menor que el coste de un NAS, unos 55$.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://blogs.zdnet.com/soho-networking/?p=322&#34;&gt;http://blogs.zdnet.com/soho-networking/?p=322&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Página oficial de producto:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

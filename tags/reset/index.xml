@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Reset on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/reset/</link>
+		<description>Recent content in Reset on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 20 Sep 2011 03:31:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/reset/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OS X Lion permite cambiar la contraseña de un usuario sin preguntar por la actual</title>
+				<link>https://www.cyberhades.com/2011/09/20/os-x-lion-permite-cambiar-la-contrasena-de-un-usuario-sin-preguntar-por-la-actual/</link>
+				<pubDate>Tue, 20 Sep 2011 03:31:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/20/os-x-lion-permite-cambiar-la-contrasena-de-un-usuario-sin-preguntar-por-la-actual/</guid>
+				<description>&lt;a title=&#34;Lion-Mad-e1311277683324.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lion-mad-e1311277683324jpg_6164845264_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lion-mad-e1311277683324jpg_6164845264_o_opt.jpg&#34; alt=&#34;Lion-Mad-e1311277683324.jpg&#34; width=&#34;500&#34; height=&#34;374&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En caso de que el título sea un poco confuso, según podemos leer en &lt;a href=&#34;http://www.defenceindepth.net/2011/09/cracking-os-x-lion-passwords.html&#34;&gt;esta entrada&lt;/a&gt; de Patrick Dunstan, la última versión del sistema operativo de Apple, OS X Lion, permite el cambio de la contraseña de un usuario sin preguntar por la contraseña actual, sino directamente preguntándote por la contraseña nueva.&lt;/p&gt;&#xA;&lt;p&gt;Esto se puede conseguir a través de Directory Services. Ejecutando:&lt;/p&gt;&#xA;&lt;p&gt;$ dscl localhost -passwd /Search/Users/usuario&lt;/p&gt;&#xA;&lt;p&gt;Dónde usuario es el nombre del usuario que esté logueado. Por lo tanto para poder llevar a cabo esto, necesitas acceder al sistema de forma local y que además haya un usuario logueado en el sistema. Además sólo puedes cambiar la contraseña de dicho usuario, a menos que dicho usuario ser root.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Agujero de Seguridad en WordPress</title>
+				<link>https://www.cyberhades.com/2009/08/12/agujero-de-seguridad-en-wordpress/</link>
+				<pubDate>Wed, 12 Aug 2009 22:37:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/12/agujero-de-seguridad-en-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/hack-300x198.jpg&#34; alt=&#34;hack&#34; width=&#34;300&#34; height=&#34;198&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Acaba de salir una nueva versión de Wordpress, la 2.8.4 y gran culpa la tiene el fallo de seguridad que se publicó ayer, el cual permitía resetear la contraseña del primer usuario que aparece en la base de datos, el cual suele ser &amp;ldquo;admin&amp;rdquo;.&#xA;&lt;a href=&#34;http://wordpress.org/development/2009/08/2-8-4-security-release/&#34;&gt;Aquí&lt;/a&gt; tenéis el anuncio oficial de Wordpress, en el que se recomienda encarecidamente la actualización a la última versión.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

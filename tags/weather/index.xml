@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Weather on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/weather/</link>
+		<description>Recent content in Weather on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 14 May 2012 16:31:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/weather/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El tiempo en la línea de comandos, usando la Weather API de Google</title>
+				<link>https://www.cyberhades.com/2012/05/14/el-tiempo-en-la-linea-de-comandos-usando-la-weather-api-de-google/</link>
+				<pubDate>Mon, 14 May 2012 16:31:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/14/el-tiempo-en-la-linea-de-comandos-usando-la-weather-api-de-google/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;TiempoCMD by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tiempocmd_7196575382_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tiempocmd_7196575382_o_opt.jpg&#34; alt=&#34;TiempoCMD&#34; width=&#34;318&#34; height=&#34;340&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://gist.github.com/2689784&#34;&gt;Este programa &lt;/a&gt;escrito en &lt;em&gt;&lt;strong&gt;Python&lt;/strong&gt;&lt;/em&gt; te permite &lt;strong&gt;acceder a la información del tiempo metereológico&lt;/strong&gt; y obtener el resultado desde la misma línea de comandos usando la &lt;strong&gt;Weather &lt;a href=&#34;http://en.wikipedia.org/wiki/Application_programming_interface&#34;&gt;API&lt;/a&gt; de &lt;em&gt;Google&lt;/em&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Para eso sólo tienes que teclear el programa y luego llamarlo de la siguiente manera:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt; ./weather.py London Bucharest &#34;New York&#34;&lt;/pre&gt;&#xA;&lt;p&gt; Obteniendo la &lt;strong&gt;salida por pantalla que encabeza este post&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://gist.github.com/gists/2689784/download&#34;&gt;Aquí&lt;/a&gt; puedes descargar el código fuente de la aplicación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

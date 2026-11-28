@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Malicioso on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/malicioso/</link>
+		<description>Recent content in Malicioso on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 Apr 2011 10:33:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/malicioso/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The truth about Malware and Linux (Kaspersky Lab)</title>
+				<link>https://www.cyberhades.com/2011/04/10/the-truth-about-malware-and-linux-kaspersky-lab/</link>
+				<pubDate>Sun, 10 Apr 2011 10:33:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/10/the-truth-about-malware-and-linux-kaspersky-lab/</guid>
+				<description>&lt;iframe title=&#34;YouTube video player&#34; width=&#34;450&#34; height=&#34;390&#34; src=&#34;http://www.youtube.com/embed/DCpKwLqbWLo&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;p&gt;(Recuerda activar los subtítulos usando &amp;ldquo;cc&amp;rdquo; en el video)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Un virus en tu hardware</title>
+				<link>https://www.cyberhades.com/2011/01/28/un-virus-en-tu-hardware/</link>
+				<pubDate>Fri, 28 Jan 2011 09:30:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/28/un-virus-en-tu-hardware/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;Intel-Unveils-16-Core-2-Extreme-and-Xeon-CPUs-From-the-Penryn-Family-2 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/intel-unveils-16-core-2-extreme-and-xeon-cpus-from-the-penryn-family-2_5393712298_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/intel-unveils-16-core-2-extreme-and-xeon-cpus-from-the-penryn-family-2_5393712298_o_opt.jpg&#34; alt=&#34;Intel-Unveils-16-Core-2-Extreme-and-Xeon-CPUs-From-the-Penryn-Family-2&#34; width=&#34;448&#34; height=&#34;336&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Hace unos meses, en &lt;em&gt;Octubre de 2010&lt;/em&gt;, leí un artículo de la fantástica revista &lt;a href=&#34;http://www.investigacionyciencia.es/&#34;&gt;Investigación y Ciencia&lt;/a&gt;, en concreto su &lt;strong&gt;número 409&lt;/strong&gt;, un artículo llamado “&lt;a href=&#34;http://www.investigacionyciencia.es/03065189000673/Microchips_piratas.htm&#34;&gt;Microchips piratas&lt;/a&gt;” donde se explicaba una nueva vulnerabilidad en la seguridad informática basada en &lt;strong&gt;el diseño y fabricación de microchips&lt;/strong&gt;.&#xA;&lt;p&gt;Ya había oido algo sobre este problema, pero pensaba que la fabricación de un chip era algo seguro y un proceso de una sóla empresa,  pero ahora entre la crisis y la globalización, parece que esto ha cambiado bastante. Antes &lt;span style=&#34;text-decoration: underline;&#34;&gt;sólo había algunas empresas muy especializadas en la creación, diseño y fabricación de microchips&lt;/span&gt; (Intel, AMD, etc.) pero ahora casi cualquier empresa puede fabricar su propio chip. Y además &lt;strong&gt;este proceso involucra a miles de personas, países  y empresas repartidas por todo el mundo&lt;/strong&gt;.  Antes era un proceso seguro, ya que se realizaba única y exclusivamente dentro de las instalaciones del fabricante en un entorno controlado, tanto el diseño como la fabricación.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Consejos para evitar ataques de código malicioso en GNU/Linux</title>
+				<link>https://www.cyberhades.com/2009/01/24/consejos-para-evitar-ataques-de-codigo-malicioso-en-gnulinux/</link>
+				<pubDate>Sat, 24 Jan 2009 08:00:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/24/consejos-para-evitar-ataques-de-codigo-malicioso-en-gnulinux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-502 aligncenter&#34; title=&#34;linux_tux&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/linux_tux-254x300.jpg&#34; alt=&#34;linux_tux&#34; width=&#34;254&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;De todos es sabido, que el tráfico de viruses en GNU/Linux es muy muy bajo. Esto no quita que nada pueda dañar nuestro sistema.&#xA;En &lt;a href=&#34;http://laptoplogic.com/resources/understanding-and-avoiding-malicious-code-attacks-in-linux&#34; target=&#34;_self&#34;&gt;Laptoplogic&lt;/a&gt; han publicado un artículo sobre algunas buenas prácticas para evitar ataques de código malicioso a nuestro sistema. Resumo a continuación los consejos que nos dan:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Nunca ejecutes un fichero script, a menos que entiendas lo que hace el código y confíes en la persona que te lo dio.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Si no estas seguro de lo que hace un comando, documéntate para ver si ha sido reportado como malicioso.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Si el comando tiene las letras &amp;lsquo;rm&amp;rsquo; probablemente va a borrar algo.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;No ejecutes nada como root. A menos que, como se indicó en el primer punto, sepas lo que estás ejecutando.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Delete on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/delete/</link>
+		<description>Recent content in Delete on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 18 Oct 2010 13:50:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/delete/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Borrando aplicaciones en tu Android</title>
+				<link>https://www.cyberhades.com/2010/10/18/borrando-aplicaciones-en-tu-android/</link>
+				<pubDate>Mon, 18 Oct 2010 13:50:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/18/borrando-aplicaciones-en-tu-android/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;Android-Market-300x300 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/android-market-300x300_5093367780_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/android-market-300x300_5093367780_o_opt.jpg&#34; alt=&#34;Android-Market-300x300&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;No sé si en España cuando te compras un nuevo terminal con cualquiera de las operadoras de telefonía, estas te cargan el móvil con lo que por aquí (EEUU) se conoce como &lt;a href=&#34;http://es.wikipedia.org/wiki/Software_inflado&#34;&gt;bloatware&lt;/a&gt;, muchas aplicaciones que no necesitas, versiones demos y que lo único que hacen es consumir memoria en tu terminal y claro desinstalarlas no es una opción, porque no puedes a menos que &#34;rootees&#34; tu terminal y sigas estos sencillos pasos (en este momento asumo que tienes correctamente instaladas las SDK de Android y que tu terminal está &#34;rooteado&#34;):&#xA;&lt;p&gt;1.- Conectamos el terminal a nuestro equipo. Asegúrate que tienes activado el modo debugging.&#xA;2.- Nos aseguramos que teléfono ha sido reconocido:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cuidado con Songbird y tu iPod</title>
+				<link>https://www.cyberhades.com/2009/03/18/cuidado-con-songbird-y-tu-ipod/</link>
+				<pubDate>Wed, 18 Mar 2009 16:43:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/18/cuidado-con-songbird-y-tu-ipod/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5207 aligncenter&#34; title=&#34;songbird-logo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/songbird-logo.png&#34; alt=&#34;songbird-logo&#34; width=&#34;146&#34; height=&#34;36&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos que uséis songbird como vuestro gestor de música, tened cuidado a la hora de sincronizar vuestro iPod. Parece ser que se ha encontrado un error en el plugin que nos permite la conexión con nuestro iPod, que podría borrar las canciones del mismo. La fundación Mozilla recomienda encarecidamente que deshabilites (ya que este plugin, viene en el paquete de instalación por defecto) o que desinstales el dicho plugin.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

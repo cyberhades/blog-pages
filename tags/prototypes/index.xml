@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Prototypes on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/prototypes/</link>
+		<description>Recent content in Prototypes on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 07 Oct 2009 15:08:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/prototypes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>5 nuevos conceptos de ratón</title>
+				<link>https://www.cyberhades.com/2009/10/07/5-nuevos-conceptos-de-raton/</link>
+				<pubDate>Wed, 07 Oct 2009 15:08:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/07/5-nuevos-conceptos-de-raton/</guid>
+				<description>&lt;p&gt;En el siguiente vídeo, Microsoft muestra 5 proyectos de investigación basado en 5 nuevos conceptos del ratón.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/SLw1MXTDlAE&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/SLw1MXTDlAE&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;El primer ratón (0:00), podemos ver lo que más se parece al ratón convencional, pero en este caso dicho ratón es táctil. No dispone de botones y es sensible en distintas partes.&lt;/p&gt;&#xA;&lt;p&gt;En el segundo caso (1:52), este prototipo incluye una cámara que envía al ordenador la imagen de la posición de nuestra mano y dedos. Él controlador que corresponda, interpretará las imágenes enviada por la cámara y generará los eventos necesarios.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

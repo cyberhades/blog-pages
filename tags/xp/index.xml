@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>XP on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/xp/</link>
+		<description>Recent content in XP on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Jul 2014 03:22:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/xp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Generador de número de licencias de Windows XP</title>
+				<link>https://www.cyberhades.com/2014/07/11/generador-de-numero-de-licencias-de-windows-xp/</link>
+				<pubDate>Fri, 11 Jul 2014 03:22:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/11/generador-de-numero-de-licencias-de-windows-xp/</guid>
+				<description>&lt;a title=&#34;cod-sticker.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cod-stickerjpg_14622415044_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cod-stickerjpg_14622415044_o_opt.jpg&#34; alt=&#34;cod-sticker.jpg&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Como ya Microsoft terminó de dar soporte a Windows XP y ya [sarcasmo]nadie lo usa[/sarcasmo], para aquellos curiosos que quieran saber como se pueden generar los números de licencia para dicho sistema operativo, &lt;a href=&#34;http://antiwpa.planet-dl.org/Other/tmp/xpkey-0.03.cpp.txt&#34;&gt;aquí&lt;/a&gt; puedes encontrar la implementación de un algortimo en C++ capaz de ello. Si lo prefieres en javascript, desde este otro &lt;a href=&#34;http://pastehtml.com/view/5ucd3ts.html&#34;&gt;enlace&lt;/a&gt;, puedes incluso ejecutarlo y generar las claves desde el propio navegador.&lt;/p&gt;&#xA;&lt;p&gt;Y si te interesa conocer como se pueden generar dichos números para Windows 2003, visita este &lt;a href=&#34;http://antiwpa.planet-dl.org/Other/tmp/win2k3key.c.txt&#34;&gt;enlace&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Solucionando algunos problemas de memoria en Windows 32-bit</title>
+				<link>https://www.cyberhades.com/2012/02/03/solucionando-algunos-problemas-de-memoria-en-windows-de-32-bits/</link>
+				<pubDate>Fri, 03 Feb 2012 10:55:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/03/solucionando-algunos-problemas-de-memoria-en-windows-de-32-bits/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;RAM by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ram_6811381455_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ram_6811381455_o_opt.png&#34; alt=&#34;RAM&#34; width=&#34;356&#34; height=&#34;365&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Imágen obtenida de &lt;a href=&#34;http://blogs.technet.com/b/markrussinovich/archive/2008/07/21/3092070.aspx&#34;&gt;aquí&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una aclaración, un sistema operativo de 32-bit,&lt;strong&gt; en principio&lt;/strong&gt;, sólo puede acceder a una memoria de &lt;strong&gt;4GB: 2^32=4,3 GB&lt;/strong&gt;. Sin embargo existe una característica que lleva implementándose desde 1995 que es la llamada &lt;strong&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Physical_Address_Extension&#34;&gt;PAE&lt;/a&gt;&lt;/strong&gt; &lt;strong&gt;(Physical Address Extension) &lt;/strong&gt;además de incluirse en los microprocesadores &lt;a href=&#34;http://es.wikipedia.org/wiki/X86&#34;&gt;x86&lt;/a&gt; una ampliación de&lt;strong&gt; las líneas de direcciones de 32 a 36 bits&lt;/strong&gt;. Esto, en teoría, &lt;strong&gt;incrementaría la cantidad de memoria accesible de 4 a 64GB&lt;/strong&gt; (usando por ejemplo las &lt;a href=&#34;http://en.wikipedia.org/wiki/Page_table&#34;&gt;page tables&lt;/a&gt;). Linux &lt;a href=&#34;http://kerneltrap.org/node/2450&#34;&gt;puede utilizar esta función&lt;/a&gt; desde el&lt;em&gt; Kernel 2.3.23&lt;/em&gt;, en cambio en Windows tenemos que hacer algunas operaciones para poder activarlo (aunque al menos en Windows XP, Vista y Windows 7, nunca podrás pasar el límite físico de 4GB, pero sí podrás aprovecharla más y te reconocerá los 4GB íntegros).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Truco: Liberando la memoria caché en Vista y XP</title>
+				<link>https://www.cyberhades.com/2009/02/08/truco-liberando-la-memoria-cache-en-vista-y-xp/</link>
+				<pubDate>Sun, 08 Feb 2009 09:41:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/08/truco-liberando-la-memoria-cache-en-vista-y-xp/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;&lt;strong&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/microsoft.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/microsoft.jpg&#34; alt=&#34;microsoft.jpg&#34; /&gt;&lt;/a&gt;&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows Vista y XP&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Cuantas veces se ha quedado el equipo frito cuando has abierto muchas aplicaciones en Vista y XP?. La única solución es reiniciarlo, ya que el equipo se vuelve inestable y no puedes trabajar con comodidad.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes crear este acceso directo en tu equipo para eliminar correctamente la memoria del sistema y todos los recursos que provocan esa inestabilidad:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En el escritorio, botón derecho, &#34;Nuevo&#34; &#34;Acceso Directo&#34;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Servicios innecesarios en Windows XP</title>
+				<link>https://www.cyberhades.com/2009/01/25/4143/</link>
+				<pubDate>Sun, 25 Jan 2009 14:00:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/25/4143/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-1584 aligncenter&#34; title=&#34;microsoft_logo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/microsoft_logo-300x240.jpg&#34; alt=&#34;microsoft_logo&#34; width=&#34;300&#34; height=&#34;240&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.devotedgeek.com&#34; target=&#34;_self&#34;&gt;DevotedGeek&lt;/a&gt; acaban de publicar un &lt;a href=&#34;http://www.devotedgeek.com/the-ultimate-guide-to-tweaking-useless-windows-xp-services/&#34; target=&#34;_self&#34;&gt;artículo&lt;/a&gt;, donde hablan sobre los servicios que por defecto corren en Windows XP SP2 y que en circunstancias normales no son necesario y lo único que hacen es consumir memoria y ciclos de de cpu. Así que si te interesa saber como desahogar un poco tu máquina o simplemente saber que servicios corren en tu sistema y que hacen, este puede ser un buen punto de partida.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microsoft jubilará el Windows XP el 30 de junio</title>
+				<link>https://www.cyberhades.com/2008/02/08/microsoft-jubilara-el-windows-xp-el-30-de-junio/</link>
+				<pubDate>Fri, 08 Feb 2008 20:04:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/02/08/microsoft-jubilara-el-windows-xp-el-30-de-junio/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://bp1.blogger.com/_KIHzJgNGZN0/R6ybRB43D2I/AAAAAAAAAqY/MHu73BsEnzc/s1600-h/cambiar-pantalla-de-inicio-windows-xp.jpg&#34;&gt;&lt;img id=&#34;BLOGGER_PHOTO_ID_5164673589554122594&#34; style=&#34;DISPLAY: block; MARGIN: 0px auto 10px; CURSOR: hand; TEXT-ALIGN: center&#34; src=&#34;http://bp1.blogger.com/_KIHzJgNGZN0/R6ybRB43D2I/AAAAAAAAAqY/MHu73BsEnzc/s320/cambiar-pantalla-de-inicio-windows-xp.jpg&#34; border=&#34;0&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;div&gt;No tiene piedad Microsoft con el Windows XP, lo retirará del mercado el 30 de junio (o sea en 142 días) con lo cual a partir de esa fecha no habrá parches ni se venderá ... alternativa ... Vista o Linux.&lt;/div&gt;&#xA;&lt;div&gt;Si quieres salvarlo, hay una iniciativa donde firmar, ya son casi 80.000:&lt;/div&gt;&#xA;&lt;div&gt;&lt;a href=&#34;http://weblog.infoworld.com/save-xp/archives/2008/01/sign_the_save_x.html&#34;&gt;http://weblog.infoworld.com/save-xp/archives/2008/01/sign_the_save_x.html&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;Noticia original de:&lt;/div&gt;&#xA;&lt;div&gt;&lt;a href=&#34;http://4sysops.com/archives/microsoft-shows-no-mercy-for-windows-xp/&#34;&gt;http://4sysops.com/archives/microsoft-shows-no-mercy-for-windows-xp/&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;Yo no voy a firmar ;) pero tengo que reconocer que es el mejor (y más estable) sistema operativo hasta la fecha creado por Microsoft.&lt;/div&gt;&#xA;&lt;div class=&#34;blogger-post-footer&#34;&gt;www.cyberhades.com&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

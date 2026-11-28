@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>EyeOs on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/eyeos/</link>
+		<description>Recent content in EyeOs on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 22 Aug 2008 01:36:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/eyeos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>eyeOS, el Sistema Operativo Web</title>
+				<link>https://www.cyberhades.com/2008/08/22/eyeos-el-sistema-operativo-web/</link>
+				<pubDate>Fri, 22 Aug 2008 01:36:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/08/22/eyeos-el-sistema-operativo-web/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/08/eyeos_1.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-1105  aligncenter&#34; title=&#34;eyeos_1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/08/eyeos_1.jpg&#34; alt=&#34;&#34; width=&#34;134&#34; height=&#34;132&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Página oficial del proyecto:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://eyeos.org&#34;&gt;&#xA;&lt;a href=&#34;http://eyeos.org&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://eyeos.org&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Magnífica implementación de un S.O. desde el navegador Web. Todo estará disponible desde el navegador, aplicaciones, multimedia, etc &amp;hellip; y desde cualquier lugar que te conectes. Otras de las ventajas es la posibildad de crear proyectos, documentación, etc &amp;hellip; conjuntos con otros usuarios. Puedes registrarte y usar uno de los servidores que eyeOs tiene , y esto es lo mejor, o también puedes crearte uno propio.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

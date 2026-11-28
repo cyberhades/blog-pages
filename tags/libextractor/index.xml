@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>LibExtractor on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/libextractor/</link>
+		<description>Recent content in LibExtractor on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 06 Mar 2009 12:00:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/libextractor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Algunas herramientas para analizar los metadatos</title>
+				<link>https://www.cyberhades.com/2009/03/06/algunas-herramientas-para-analizar-los-metadatos/</link>
+				<pubDate>Fri, 06 Mar 2009 12:00:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/06/algunas-herramientas-para-analizar-los-metadatos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4881  aligncenter&#34; title=&#34;foca&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/foca.jpg&#34; alt=&#34;foca&#34; width=&#34;220&#34; height=&#34;202&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La primera es FOCA online, creada por &lt;a href=&#34;www.informatica64.com&#34;&gt;Informatica64&lt;/a&gt; para analizar los &lt;a href=&#34;http://www.cyberhades.com/2009/02/26/metadatos-en-microsoft-office-por-chema-alonso/&#34;&gt;metadatos&lt;/a&gt; de muchos tipos de ficheros:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span id=&#34;lblExt&#34;&gt;.sxw .odt .ods .odg .odp .docx .xlsx .pptx .ppsx .doc .xls .ppt .pps .pdf &lt;/span&gt;&#xA;&lt;/strong&gt;&#xA;Para acceder a la aplicación:&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.informatica64.com/foca/&#34;&gt;http://www.informatica64.com/foca/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Otra herramienta gratuita espectacular es LibExtractor:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://gnunet.org/libextractor/&#34;&gt;http://gnunet.org/libextractor/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esta soporta los siguientes ficheros: HTML, PDF, PS, OLE2 (DOC, XLS, PPT), OpenOffice (sxw), StarOffice (sdw), DVI, MAN, FLAC, MP3 (ID3v1 y ID3v2), NSF(E) (NES music), SID (C64 music), OGG, WAV, EXIV2, JPEG, GIF, PNG, TIFF, DEB, RPM, TAR(.GZ), ZIP, ELF, S3M (Scream Tracker 3), XM (eXtended Module), IT (Impulse Tracker), FLV, REAL, RIFF (AVI), MPEG, QT y ASF.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

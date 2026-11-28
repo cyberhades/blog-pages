@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Autentuficacion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/autentuficacion/</link>
+		<description>Recent content in Autentuficacion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Sep 2009 13:49:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/autentuficacion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vulnerabilidad en la API de atentificación de Flickr</title>
+				<link>https://www.cyberhades.com/2009/09/29/vulnerabilidad-en-la-api-de-atentificacion-de-flickr/</link>
+				<pubDate>Tue, 29 Sep 2009 13:49:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/29/vulnerabilidad-en-la-api-de-atentificacion-de-flickr/</guid>
+				<description>&lt;p&gt;Como muchos otros servicios de la llamada web 2.0, &lt;a href=&#34;http://www.flickr.com/&#34;&gt;Flickr&lt;/a&gt; también pone a disposición de los desarrolladores su API de programación, para que estos puedan integrar los servicios ofrecidos por esta web en sus aplicaciones.&lt;/p&gt;&#xA;&lt;p&gt;Para poder desarrollar y usar dicha API, el programador tiene que adquirir una clave generada por Flickr para poder autentificarse contra este servicio. Pues bien, en la web de &lt;a href=&#34;http://netifera.com/&#34;&gt;netifera.com&lt;/a&gt; han publicado un &lt;a href=&#34;http://netifera.com/research/&#34;&gt;artículo&lt;/a&gt; donde explican como saltarse este sistema de autentificación e incluso acceder a las cuentas de otros usuarios.&#xA;Pero aquí no queda la cosa, según el documento publicado, otros servicios bien conocidos, también son vulnerables a este ataque. Algunos de estos otros servicios son:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

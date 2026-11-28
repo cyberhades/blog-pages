@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Write on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/write/</link>
+		<description>Recent content in Write on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 27 Mar 2012 03:52:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/write/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutoriales sobre como escribir shellcodes</title>
+				<link>https://www.cyberhades.com/2012/03/27/tutoriales-sobre-como-escribir-shellcodes/</link>
+				<pubDate>Tue, 27 Mar 2012 03:52:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/27/tutoriales-sobre-como-escribir-shellcodes/</guid>
+				<description>&lt;a title=&#34;shellcodeb.GIF, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/shellcodebgif_7019682525_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/shellcodebgif_7019682525_o_opt.gif&#34; alt=&#34;shellcodeb.GIF&#34; width=&#34;485&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;De acuerdo con la &lt;a href=&#34;http://es.wikipedia.org/wiki/Shellcode&#34;&gt;wikipedia&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;blockquote&gt;Una &lt;strong&gt;shellcode&lt;/strong&gt; es un conjunto de órdenes programadas generalmente en &lt;a title=&#34;Lenguaje ensamblador&#34; href=&#34;http://es.wikipedia.org/wiki/Lenguaje_ensamblador&#34;&gt;lenguaje ensamblador&lt;/a&gt; y trasladadas a opcodes que suelen ser inyectadas en la &lt;a title=&#34;Pila (programación)&#34; href=&#34;http://es.wikipedia.org/wiki/Pila_(programaci%C3%B3n)&#34;&gt;pila&lt;/a&gt; (o stack) de ejecución de un programa para conseguir que la máquina en la que reside se ejecute la operación que se haya programado.&#xA;&lt;p&gt;El término shellcode deriva de su propósito general, esto era una porción de un exploit utilizada para obtener una shell. Este es actualmente el propósito más común con que se utilizan&amp;hellip;&lt;/blockquote&gt;&#xA;Normalmente uno no se suele crear sus propios shellcodes y se suele acudir a sitios como shell-storm dónde tienen shellcodes para todos los gustos, sistemas y tamaños (en este caso suele importar).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los 10 mandamientos para escribir buen código</title>
+				<link>https://www.cyberhades.com/2009/08/14/los-10-mandamientos-para-escribir-buen-codigo/</link>
+				<pubDate>Fri, 14 Aug 2009 22:57:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/14/los-10-mandamientos-para-escribir-buen-codigo/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1931  aligncenter&#34; title=&#34;programming&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/programming.jpg&#34; alt=&#34;programming&#34; width=&#34;240&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;1.- DRY(Don´t Repeat Yourself). No te repitas a ti mismo. Intenta no repetir código. Hazlo abstracto de forma que puedas usar el mismo código en sitios distintos.&lt;/p&gt;&#xA;&lt;p&gt;2.- Escribe métodos cortos. Tu código será más legible, fácil de probar y de reusar.&lt;/p&gt;&#xA;&lt;p&gt;3.- Nombra tus clases, métodos y variables con sentido. De esta forma tu código será mucho más comprensible.&lt;/p&gt;&#xA;&lt;p&gt;4.- Defina claramente la tarea de cada clase. Así conseguirás reducir el número de errores y la reutilización de dicha clase en otras partes de tu aplicación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

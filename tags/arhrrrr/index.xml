@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>ARHRRRR on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/arhrrrr/</link>
+		<description>Recent content in ARHRRRR on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 17 Jun 2009 11:30:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/arhrrrr/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Alucinante juego shooter, &#34;ARHRRRR&#34; usando realidad aumentada </title>
+				<link>https://www.cyberhades.com/2009/06/17/alucinante-juego-shooter-arhrrrr-usando-realidad-aumentada/</link>
+				<pubDate>Wed, 17 Jun 2009 11:30:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/06/17/alucinante-juego-shooter-arhrrrr-usando-realidad-aumentada/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;511&#34; height=&#34;301&#34; data=&#34;http://www.youtube.com/v/cNu4CluFOcw&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/cNu4CluFOcw&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Aprovechando los giroscopios, acelerómetros y la cámara de muchos dispositivos, este juego nos &lt;span style=&#34;text-decoration: underline;&#34;&gt;muestra un escenario virtual sobre la imágen real de la cámara&lt;/span&gt;. En el video puedes ver como se acerca la cámara a un dibujo de la ciudad que luego se recrea en 3D sobre la pantalla del dipositivo ...  El objetivo es defenderla de zombies y &lt;strong&gt;para moverte&lt;/strong&gt; &lt;strong&gt;tienes que hacerlo de verdad&lt;/strong&gt; (en el caso del video, alrededor de la mesa donde en el centro está un plano de la ciudad), tienes que ir moviéndote para colocarte en los lugares estratégicos para poder disparar a los zombies a la vez que esquivas las minas de proximidad (puntos naranjas). Sobre el plano también se coloca otros maracadores que suponemos serán para objetivos, enemigos, etc ... El código está desarrollado usando la plataforma  &lt;a href=&#34;http://en.wikipedia.org/wiki/Nvidia_Tegra&#34;&gt;&lt;span style=&#34;color: #0077ff;&#34;&gt;Tegra mobile chip&lt;/span&gt;&lt;/a&gt;, de &lt;strong&gt;NVidia&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

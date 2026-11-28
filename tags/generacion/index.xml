@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Generacion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/generacion/</link>
+		<description>Recent content in Generacion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 05 Jul 2011 09:00:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/generacion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>TDL-4, la nueva generación de botnets</title>
+				<link>https://www.cyberhades.com/2011/07/05/tdl-4-la-nueva-generacion-de-botnets/</link>
+				<pubDate>Tue, 05 Jul 2011 09:00:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/05/tdl-4-la-nueva-generacion-de-botnets/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;30-06-2011-15-51-44 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/30-06-2011-15-51-44_5901993628_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/30-06-2011-15-51-44_5901993628_o_opt.png&#34; alt=&#34;30-06-2011-15-51-44&#34; width=&#34;610&#34; height=&#34;241&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt; (Imágen de &lt;a href=&#34;http://blogs.eset-la.com/laboratorio/2011/07/01/nueva-generacion-de-botnets-tdl4-tdss/&#34;&gt;ESET&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un nuevo ente está alterando la seguridad de Internet. Se llama &lt;a href=&#34;http://www.viruslist.com/sp/analysis?pubid=207271132&#34;&gt;TDL-4&lt;/a&gt; y la empiezan a llamar la botnet indestructible. Pero ¿qué la hace tan especial y poderosa?, pues básicamente porque &lt;strong&gt;es una mejora de varias generaciones &lt;/strong&gt;(en concreto esta es la cuarta) a lo largo de muchos años de una típica botnet. Los creadores del código han cambiado el algoritmo (por otro mucho más complejo) usado para cifrar las comunicaciones entre los bots zombies y los servidores del centro de mando (usa P2P) para &lt;strong&gt;asegurarse que tienen acceso a dichos equipos aunque el centro de mando esté caid&lt;/strong&gt;o.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Generación de laberintos a partir de una imagen</title>
+				<link>https://www.cyberhades.com/2009/12/30/generacion-de-laberintos-a-partir-de-una-imagen/</link>
+				<pubDate>Wed, 30 Dec 2009 19:49:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/30/generacion-de-laberintos-a-partir-de-una-imagen/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/mazetux.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-10991  aligncenter&#34; title=&#34;mazetux&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/mazetux.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;458&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Eso es lo que hace el algoritmos que he encontrado en esta &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegeneration.htm&#34;&gt;página&lt;/a&gt;. Está muy curioso y a ver quien tiene &lt;span style=&#34;text-decoration: line-through;&#34;&gt;co..nes&lt;/span&gt; tiempo de encontrar el camino en el laberinto del &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegen/code/mazebig.jpg&#34;&gt;Tux&lt;/a&gt;.&#xA;&lt;p&gt;En la &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegeneration.htm&#34;&gt;página&lt;/a&gt; podréis encontrar también más información sobre la generación de laberintos, así como el &lt;a href=&#34;http://hernan.moraldo.com.ar/mazegen/code/mazetexturegen.zip&#34;&gt;código fuente&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Generación aleatoria de claves</title>
+				<link>https://www.cyberhades.com/2009/07/14/generacion-aleatoria-de-claves/</link>
+				<pubDate>Tue, 14 Jul 2009 16:16:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/14/generacion-aleatoria-de-claves/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-833  aligncenter&#34; title=&#34;password_star&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/08/password_star-300x214.jpg&#34; alt=&#34;password_star&#34; width=&#34;300&#34; height=&#34;214&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aquí os dejo una pequeña nota sobre la generación de aleatoria de contraseñas desde bash.&#xA;Cuando le configuraba a alguien el router para codificar la red inalámbrica, siempre tenía el problema de la contraseña. ¿Qué contraseña le pongo? Al final acababa aporreando el teclado hasta conseguir una secuencia de 26 caracteres (WEP), pero con cuidado de sólo introducir números y letras de la A la F. Pero como buen geek, nada mejor que un comandito en la shell para generar dicha clave. Algunos se quedan con la boca abierta :-)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

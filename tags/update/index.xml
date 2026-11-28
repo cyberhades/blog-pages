@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Update on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/update/</link>
+		<description>Recent content in Update on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 17 May 2014 14:28:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/update/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Enlaces directos para actualizar tus credenciales</title>
+				<link>https://www.cyberhades.com/2014/05/17/enlaces-directos-para-actualizar-tus-credenciales/</link>
+				<pubDate>Sat, 17 May 2014 14:28:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/05/17/enlaces-directos-para-actualizar-tus-credenciales/</guid>
+				<description>&lt;a title=&#34;password.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/passwordjpg_14225274613_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/passwordjpg_14225274613_o_opt.jpg&#34; alt=&#34;password.jpg&#34; width=&#34;275&#34; height=&#34;183&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Son muchos sitios en los que un usuario a día de hoy tiene cuenta y mucho de estos ya no sólo proveen un sistema de autenticación usuario/contraseña, sino también autenticación de dos factores. Y, cada vez vemos más a menudo cómo muchos de estos sitios con comprometidos y por consiguiente requiere que actualicemos nuestras credenciales.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://updateyourpasswords.com/&#34;&gt;Update Your Passwords&lt;/a&gt; es un sitio web que recoge una lista de sitios web populares, con un enlace directo a la página desde la que puedes actualizar tu y usuario/contraseña, y otro para actualizar tus datos de autenticación de dos factores (para aquellos que ofrecen esta funcionalidad).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>404: Not found... actualizando CentOS</title>
+				<link>https://www.cyberhades.com/2012/03/11/404-not-found-actualizando-centos/</link>
+				<pubDate>Sun, 11 Mar 2012 04:04:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/11/404-not-found-actualizando-centos/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/centospng_6825129380_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/centospng_6825129380_o_opt.png&#34; alt=&#34;&#34; /&gt;&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Actualizando (yum update) uno de mis sistemas CentOS, concretamente la version 2.8 final, me encontré con la siguiente sorpresa:&#xA;&amp;hellip;&#xA;&amp;hellip;&#xA;[Errno 14] HTTP Error 404: Not Found&#xA;Trying other mirror.&#xA;&#xA;&lt;a href=&#34;http://mirrors.servercentral.net/fedora/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://mirrors.servercentral.net/fedora/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#xA;&lt;/a&gt;: [Errno 14] HTTP Error 404: Not Found&#xA;Trying other mirror.&#xA;&#xA;&lt;a href=&#34;http://mirror.us.leaseweb.net/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://mirror.us.leaseweb.net/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#xA;&lt;/a&gt;: [Errno 14] HTTP Error 404: Not Found&#xA;Trying other mirror.&#xA;&amp;hellip;&#xA;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;La solución pasó por limpiar la información que yum guarda sobre los paquetes y su destino remote, básciamente la cache de yum. El comando en concreto:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualizando RubyGems en Ubuntu</title>
+				<link>https://www.cyberhades.com/2011/05/13/actualizando-rubygems-en-ubuntu/</link>
+				<pubDate>Fri, 13 May 2011 19:31:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/13/actualizando-rubygems-en-ubuntu/</guid>
+				<description>&lt;a title=&#34;rubygems.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rubygemspng_5716583986_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rubygemspng_5716583986_o_opt.png&#34; alt=&#34;rubygems.png&#34; width=&#34;256&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy necesitaba instalar una pequeña aplicación a través de rubygems, pero cuando ejecuté el comando:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ sudo gem i XXXX --source http://XXXX.org&#xA;ERROR:  Error installing XXXX:&#xA;XXXX requires RubyGems version &amp;gt;= 1.3.6&lt;/pre&gt;&#xA;&lt;p&gt;Crap! ¿Qué versión tengo?&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ gem --version&#xA;1.3.5&lt;/pre&gt;&#xA;&lt;p&gt;Bueno, gem tiene un parámetro para actualizar:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ gem update --system&#xA;ERROR:  While executing gem ... (RuntimeError)&#xA;gem update --system is disabled on Debian. RubyGems can be updated using the official Debian repositories by aptitude or apt-get.&lt;/pre&gt;&#xA;&lt;p&gt;Bueno que estaba. Vamos a probar con los pasos descritos en &lt;a href=&#34;http://thisworked.com/content/2009/03/update-ruby-gems-ubuntu&#34;&gt;esta entrada&lt;/a&gt;:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Instalando Virtual Box 4 en Ubuntu</title>
+				<link>https://www.cyberhades.com/2011/01/19/instalando-virtual-box-4-en-ubuntu/</link>
+				<pubDate>Wed, 19 Jan 2011 18:41:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/19/instalando-virtual-box-4-en-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;VirtualBox4_About.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/virtualbox4_aboutpng_5370607592_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/virtualbox4_aboutpng_5370607592_o_opt.png&#34; alt=&#34;VirtualBox4_About.png&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En esta entrada os dejo los comandos que he ejecutado para actualizar mi Virtual Box 3.2 a la última versión estable 4.0.&#xA;&lt;p&gt;Lo primero que vamos a hacer es añadir el repositorio de Oracle a nuestro sistema, así como la clave para validarnos contra dicho repositorio:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;sudo echo &#34;deb http://download.virtualbox.org/virtualbox/debian $(lsb_release -sc) contrib&#34; | sudo tee -a /etc/apt/sources.list&#xA;sudo wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -&lt;/pre&gt;&#xA;&lt;p&gt;Ahora refrescamos nuestro apt-get para que lea los paquetes disponibles en el nuevo repositorio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualización falsa para Windows</title>
+				<link>https://www.cyberhades.com/2011/01/04/actualizacion-falsa-para-windows/</link>
+				<pubDate>Tue, 04 Jan 2011 15:16:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/04/actualizacion-falsa-para-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;fake-ms-update by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fake-ms-update_5323920708_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fake-ms-update_5323920708_o_opt.jpg&#34; alt=&#34;fake-ms-update&#34; width=&#34;498&#34; height=&#34;475&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Parece ser que se está extendiendo un email suplantando a Microsoft en el cual dice que tienes que actualizar tu Windows. En dicho email también se adjunta un fichero .zip con el supuesto parche, el cual obviamente no es ningún parche, sino un gusano.&#xA;&lt;p&gt;Ni que decir tiene que Microsoft nunca manda ningún tipo de actualización por correo electrónico. Así que ojito!&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://nakedsecurity.sophos.com/2011/01/04/fake-microsoft-update-spreads-worm/?utm_source=feedburner&amp;amp;utm_medium=feed&amp;amp;utm_campaign=Feed%3A+nakedsecurity+%28Naked+Security+-+Sophos%29&#34;&gt;Fuente&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualizando a Android 1.5</title>
+				<link>https://www.cyberhades.com/2009/05/06/actualizando-a-android-15/</link>
+				<pubDate>Wed, 06 May 2009 02:47:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/06/actualizando-a-android-15/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151 aligncenter&#34; title=&#34;android&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;A continuación voy a explicar los pasos que seguí para actualizar mi Android Dev Phone a la versión 1.5 de &lt;a href=&#34;http://developer.android.com/index.html&#34;&gt;Android&lt;/a&gt;. En general, según explica la &lt;a href=&#34;http://www.htc.com/www/support/android/adp.html&#34;&gt;página de HTC&lt;/a&gt;, hay 2 métodos de actualización.&lt;/p&gt;&#xA;&lt;p&gt;1.- Usando una imagen de recuperación.&#xA;2.- Usando comandos fastboot.&lt;/p&gt;&#xA;&lt;p&gt;Según la página oficial, el primero de los métodos es el más sencillo, por lo tanto es el que yo he sguido. Una última aclaración, el sistema que corre mi portatil es un &lt;a href=&#34;http://www.ubuntu.com/&#34;&gt;Ubuntu 9.04&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

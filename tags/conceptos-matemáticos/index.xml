@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Conceptos Matemáticos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/conceptos-matem%C3%A1ticos/</link>
+		<description>Recent content in Conceptos Matemáticos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Oct 2012 11:37:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/conceptos-matem%C3%A1ticos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Matemáticas y programación</title>
+				<link>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</link>
+				<pubDate>Sun, 07 Oct 2012 11:37:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cavernas_8062273155_o_opt.jpg&#34; alt=&#34;Cavernas&#34; width=&#34;526&#34; height=&#34;527&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Creación de una &#34;cueva&#34; usando un algoritmo explicado en el artículo llamado: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;Excelente blog llamado:&#xA;&lt;p id=&#34;site-title&#34;&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Math ∩ Programming&#34; href=&#34;http://jeremykun.wordpress.com/&#34; rel=&#34;home&#34;&gt;Math ∩ Programming&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En él puedes encontrar artículos donde explican primero &lt;strong&gt;conceptos y algoritmos matemáticos y luego  su respectiva implementación en un lenguaje de programación&lt;/strong&gt;.&lt;/p&gt;&#xA;Desde &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/09/16/trees-a-primer/&#34;&gt;árboles de decisión&lt;/a&gt; pasando teoría sobre el &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/PageRank&#34;&gt;Page Rank&lt;/a&gt; de Google y también con artículos curiosos como este llamado &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/03/15/learning-programming-zombies/&#34;&gt;Learning Programming-Finger Painting and Killing Zombies&lt;/a&gt;.&#xA;&lt;p&gt;Pero el que más me ha gustado es: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;. En él se explica cómo realizar cuevas para mazmorras de juegos de aventuras usando&lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2011/06/29/conways-game-of-life/&#34;&gt; autómatas celulares&lt;/a&gt;. Genial.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

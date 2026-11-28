@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Drivers on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/drivers/</link>
+		<description>Recent content in Drivers on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 11 Dec 2011 14:49:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/drivers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo escribir drivers para sistemas basados en Windows NT</title>
+				<link>https://www.cyberhades.com/2011/12/11/como-escribir-drivers-para-sistemas-basados-en-windows-nt/</link>
+				<pubDate>Sun, 11 Dec 2011 14:49:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/11/como-escribir-drivers-para-sistemas-basados-en-windows-nt/</guid>
+				<description>&lt;a title=&#34;kmd1-1.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/kmd1-1png_6492381209_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/kmd1-1png_6492381209_o_opt.png&#34; alt=&#34;kmd1-1.png&#34; width=&#34;500&#34; height=&#34;276&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si te inquieta este campo o simplemente te de dedicas a ellos, la información que a continuación enlazo te va a resultar de gran interés.&lt;/p&gt;&#xA;&lt;p&gt;De la mano de &lt;a href=&#34;mailto:four-f@mail.ru&#34;&gt;&#xA;&lt;a href=&#34;mailto:four-f@mail.ru&#34;&#xA;   &gt;&#xA;   four-f@mail.ru&#xA;&lt;/a&gt;&lt;/a&gt; podemos acceder a un conjunto de tutoriales que nos enseñan a escribir drivers para sistemas basados en Windows NT como: NT4, 2000, XP y 2003. Aunque estos no son las últimas versiones, la mayor parte de la información contenida en estos textos todavía es válida. Y aunque los los tutoriales se basen en ensamblador para &lt;a href=&#34;http://www.masm32.com/&#34;&gt;MASM32&lt;/a&gt;, de nuevo, la mayoría de los conceptos son aplicables al desarrollo de drivers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Double Drivers, herramienta para hacer copia de seguridad de tus drivers</title>
+				<link>https://www.cyberhades.com/2008/07/23/double-drivers-herramienta-para-hacer-copia-de-seguridad-de-tus-drivers/</link>
+				<pubDate>Wed, 23 Jul 2008 19:14:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/07/23/double-drivers-herramienta-para-hacer-copia-de-seguridad-de-tus-drivers/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/dd.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-692  aligncenter&#34; title=&#34;dd&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/dd.jpg&#34; alt=&#34;&#34; width=&#34;158&#34; height=&#34;215&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Windows.&lt;/p&gt;&#xA;&lt;p&gt;Perfecta solución para tener siempre una copia de los drivers de tu ordenador sin tener que hacer una copia de seguridad completa del sistema:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://boozet.org/dd.htm&#34;&gt;&#xA;&lt;a href=&#34;http://boozet.org/dd.htm&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://boozet.org/dd.htm&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esto es muy útil cuando no tienes forma de conseguir algunos drivers que no están actualizados (por ejemplo de equipos viejos), o quieres sacar algunos para instalarlos en otras máquinas similares, etc &amp;hellip; Simplemente selecciona los que quieres hacer copia de seguridad y &lt;strong&gt;Double Driver&lt;/strong&gt; hará la copia.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

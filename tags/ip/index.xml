@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IP on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ip/</link>
+		<description>Recent content in IP on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 16 May 2015 01:50:49 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ip/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Envío manual de paquetes IP</title>
+				<link>https://www.cyberhades.com/2015/05/16/envio-manual-de-paquetes-ip/</link>
+				<pubDate>Sat, 16 May 2015 01:50:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/16/envio-manual-de-paquetes-ip/</guid>
+				<description>&lt;a title=&#34;packetsender.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/packetsenderpng_17517115138_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/packetsenderpng_17517115138_o_opt.png&#34; alt=&#34;packetsender.png&#34; width=&#34;500&#34; height=&#34;345&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando trabajas en redes, desarrollas alguna aplicación cliente/servidor, cuando quieres probar la seguridad de algún servicio mandándole paquetes mal formados, pruebas de estrés, etc, tener las herramientas adecuadas te harán la vida mucho más fácil.&lt;/p&gt;&#xA;&lt;p&gt;Quizás para los distintos escenarios que he enumerado anterioremente haya herramientas especializadas en cada caso, pero en esta entrada quería comentar &lt;a href=&#34;https://packetsender.com/&#34;&gt;Packet Sender&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://packetsender.com/&#34;&gt;Packet Sender&lt;/a&gt; es una utilidad multiplataforma (Windows, Mac y Linux) que nos permite la definición y el envío de paquetes &lt;a href=&#34;http://es.wikipedia.org/wiki/Transmission_Control_Protocol&#34;&gt;TCP&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/User_Datagram_Protocol&#34;&gt;UDP&lt;/a&gt;. Ésta nos permite definir la dirección IP destino, el puerto, el tipo (TCP o UDP) y el contenido del paquete en sí.&#xA;También nos ofrece la posibilidad de crear conexiones TCP persistente (envío de paquetes usando la misma conexión), podemos guardar los paquetes que hemos creado, incluso el tráfico generado. Además lleva integrado un servidor UDP y otro TCP, con el podemos hacer nuestras pruebas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿De dónde viene el malware? (Infografía)</title>
+				<link>https://www.cyberhades.com/2012/08/03/de-donde-viene-el-malware-infografia/</link>
+				<pubDate>Fri, 03 Aug 2012 03:34:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/03/de-donde-viene-el-malware-infografia/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/malware_aliendvault_infographicjpg_7701815806_o_opt.jpg&#34; title=&#34;malware_aliendvault_infographic.jpg by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/malware_aliendvault_infographicjpg_7701815806_o_opt.jpg&#34; width=&#34;610&#34; height=&#34;2333&#34; alt=&#34;malware_aliendvault_infographic.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.readwriteweb.com/archives/infographic-where-malware-comes-from.php&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Escáner de direcciones MAC (Windows)</title>
+				<link>https://www.cyberhades.com/2011/07/01/escaner-de-direcciones-mac-windows/</link>
+				<pubDate>Fri, 01 Jul 2011 19:48:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/01/escaner-de-direcciones-mac-windows/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;EMCO_Free__MAC__Address_Scanner_Applying_Alternate_Credentials by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/emco_free__mac__address_scanner_applying_alternate_credentials_5891496484_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/emco_free__mac__address_scanner_applying_alternate_credentials_5891496484_o_opt.png&#34; alt=&#34;EMCO_Free__MAC__Address_Scanner_Applying_Alternate_Credentials&#34; width=&#34;604&#34; height=&#34;458&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esta aplicación gratuita se llama &lt;a href=&#34;http://emcosoftware.com/mac-address-scanner&#34;&gt;MAC Address Scanner &lt;/a&gt;muestra &lt;strong&gt;las direcciones MAC de ordenadores ubicados en tu red local &lt;/strong&gt;(útil por ejemplo para hacer &lt;a href=&#34;http://es.wikipedia.org/wiki/Wake_on_LAN&#34;&gt;WakeUpLan&lt;/a&gt;). Hay una &lt;a href=&#34;http://www.cyberhades.com/2008/10/23/averiguar-direccion-mac-a-partir-de-una-ip-metodo-mas-sencillo/&#34;&gt;forma sencilla &lt;/a&gt;que ya pusimos en este post hace tiempo, pero con este escáner es más cómodo, muestra más información y además no necesitas saber la IP.&lt;/p&gt;&#xA;&lt;p&gt;Una herramienta que no viene mal para el kit del administrador de redes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Caribou, abriendo puertas con llaves de tarjeta desde el móvil</title>
+				<link>https://www.cyberhades.com/2011/03/18/caribou-abriendo-puertas-con-llaves-de-tarjeta-desde-tu-movil/</link>
+				<pubDate>Fri, 18 Mar 2011 07:47:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/18/caribou-abriendo-puertas-con-llaves-de-tarjeta-desde-tu-movil/</guid>
+				<description>&lt;a title=&#34;caribou.gif, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/caribougif_5536449670_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/caribougif_5536449670_o_opt.gif&#34; alt=&#34;caribou.gif&#34; width=&#34;326&#34; height=&#34;487&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hay sistemas de llaves de tarjetas instalados en puertas, como las los hoteles, que no sólo nos permita la entrada deslizando la tarjeta por el lector, sino usando otras tecnologías inalámbricas.&lt;/p&gt;&#xA;&lt;p&gt;En el caso que nos concierna, el sistema usado en el vídeo de demostración ofrece una interfaz IP.&lt;/p&gt;&#xA;&lt;p&gt;Caribou es una aplicación, que dada una IP y un puerto, usando un algoritmo por fuerza bruta es capaz de abrir las puertas dónde se encuentran instalados estos sistemas de llave por tarjeta.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El Router: símbolo de control en un mundo desordenado sin paz. El señor IP y los paquetes sanitos</title>
+				<link>https://www.cyberhades.com/2010/10/18/el-router-simbolo-de-control-en-un-mundo-desordenado-sin-paz-el-senor-ip-y-los-paquetes-sanitos/</link>
+				<pubDate>Mon, 18 Oct 2010 19:14:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/18/el-router-simbolo-de-control-en-un-mundo-desordenado-sin-paz-el-senor-ip-y-los-paquetes-sanitos/</guid>
+				<description>&lt;p&gt;No sé si es la traducción a Español, no he visto el corto original, pero que gracia me ha hecho.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;480&#34; height=&#34;385&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/2kezQTo57yM?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;480&#34; height=&#34;385&#34; src=&#34;http://www.youtube.com/v/2kezQTo57yM?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en un post de mi colega R. Sanchez.&lt;/p&gt;&#xA;&lt;p&gt;Sitio oficial: &lt;a href=&#34;http://www.warriorsofthe.net&#34;&gt;Warriors of the Net&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Libro gratuito en PDF &#34;TCP/IP Tutorial and Technical Overview&#34; de IBM/Redbooks</title>
+				<link>https://www.cyberhades.com/2010/09/17/libro-gratuito-en-pdf-tcpip-tutorial-and-technical-overview-de-ibmredbooks/</link>
+				<pubDate>Fri, 17 Sep 2010 10:06:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/17/libro-gratuito-en-pdf-tcpip-tutorial-and-technical-overview-de-ibmredbooks/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;libroIBMTCPIP by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libroibmtcpip_4996625871_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libroibmtcpip_4996625871_o_opt.png&#34; alt=&#34;libroIBMTCPIP&#34; width=&#34;421&#34; height=&#34;482&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Echando un vistazo al repositorio de documentación de&lt;a href=&#34;http://en.wikipedia.org/wiki/Ibm&#34;&gt; IBM&lt;/a&gt; llamado &lt;a href=&#34;http://www.redbooks.ibm.com/&#34;&gt;Redbooks&lt;/a&gt;, donde puedes encontrar muy buena documentación técnica sobre los productos de esta gran compañía (lugar que debes de conocer si trabajas con tecnología IBM), he encontrado este l&lt;strong&gt;ibro muy interesante sobre el protocolo de comunicaciones &lt;a href=&#34;http://en.wikipedia.org/wiki/TCP_IP&#34;&gt;TCP/IP&lt;/a&gt;&lt;span style=&#34;font-weight: normal;&#34;&gt; llamado &lt;em&gt;&#34;TCP/IP Tutorial and Technical Overview&lt;/em&gt;&#34; con &lt;/span&gt;&lt;span style=&#34;font-weight: normal;&#34;&gt;casi 1000 páginas&lt;/span&gt;&lt;/strong&gt;. Es del año 2006 pero sirve perfectamente para profundizar y aprender más sobre el pilar básico de las comunicaciones y el transporte de datos en Internet.&#xA;&lt;p&gt;Echa un vistazo al índice:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Sockstress, análisis de esta vulnerabilidad del protocolo TCP</title>
+				<link>https://www.cyberhades.com/2010/02/11/sockstress-analisis-de-esta-vulnerabilidad-del-protocolo-tcp/</link>
+				<pubDate>Thu, 11 Feb 2010 12:00:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/11/sockstress-analisis-de-esta-vulnerabilidad-del-protocolo-tcp/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/ddos.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-12019&#34; title=&#34;ddos&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/ddos.jpg&#34; alt=&#34;&#34; width=&#34;234&#34; height=&#34;330&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/Attack%20of%20the%20bots_1.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La &lt;strong&gt;vulnerabilidad Sockstress&lt;/strong&gt; es un nuevo tipo de ataque&lt;strong&gt; DoS&lt;/strong&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Ataques_de_denegaci%C3%B3n_de_servicio&#34;&gt;Denegación de Servicio&lt;/a&gt;) que puede ser &lt;strong&gt;realmente devastador&lt;/strong&gt;. Usando esta vulnerabilidad, &lt;span style=&#34;text-decoration: underline;&#34;&gt;se pueden parar servicios fundamentales en equipos con conexiones abiertas a Internet muy rápidamente&lt;/span&gt;, en los cuales incluso tendremos que hacer un reinicio para poder volver a funcionar (puede que para un PC no sea tan crítico hacer un reinicio, pero imagina reiniciar servidores...) . Afecta casi cualquier tipo de S.O., Windows, BSD, Linux, Mac, etc ... o sea cualquiera que implemente la&lt;a href=&#34;http://en.wikipedia.org/wiki/TCP/IP_model&#34;&gt; pila TCP/IP&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Conectando un Furby a Internet</title>
+				<link>https://www.cyberhades.com/2009/09/01/conectando-un-furby-a-internet/</link>
+				<pubDate>Tue, 01 Sep 2009 09:30:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/01/conectando-un-furby-a-internet/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8094 aligncenter&#34; title=&#34;furby&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/furby.jpg&#34; alt=&#34;furby&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Lo primero es pensar ¿para qué?, pues tiene su interés. Por ejemplo puedes hacer algo parecido al conejo &lt;a href=&#34;http://es.wikipedia.org/wiki/Nabaztag&#34;&gt;Nabaztag&lt;/a&gt; pero más geek (y puede que más barato). Podría avisarte de correos recibidos, lector de RSS, etc ... todo un universo se abre cuando puedes controlar el sintetizador de voz que lleva incorporado, los movimientos, etc ... conectado a Internet.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El creador de este proyecto le &lt;span style=&#34;text-decoration: underline;&#34;&gt;asigna una dirección IP&lt;/span&gt; al &lt;a href=&#34;http://es.wikipedia.org/wiki/Furby&#34;&gt;Furby&lt;/a&gt; (... qué raro ha sonado esto...) usando un &lt;a href=&#34;http://es.wikipedia.org/wiki/Arduino&#34;&gt;Arduino&lt;/a&gt; con una &lt;a href=&#34;http://www.lantronix.com/&#34;&gt;interface&lt;/a&gt; que convierte datos de ethernet a puerto serie.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

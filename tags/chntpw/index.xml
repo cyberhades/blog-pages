@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Chntpw on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/chntpw/</link>
+		<description>Recent content in Chntpw on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 18 Jul 2010 04:04:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/chntpw/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Modifica el registro de Windows desde Ubuntu</title>
+				<link>https://www.cyberhades.com/2010/07/18/modifica-el-registro-de-windows-desde-ubuntu/</link>
+				<pubDate>Sun, 18 Jul 2010 04:04:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/18/modifica-el-registro-de-windows-desde-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/microsoft_linux_windows_penguin_4803763986_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;Linux - windows&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/microsoft_linux_windows_penguin_4803763986_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;320&#34; height=&#34;376&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Quizás el uso más extendido de las utilidades para modificar el registro de Windows desde un sistema Linux, sea para cambiar la contraseña de algún usuario, normalmente la del administrador. Para esta tarea varias distribuciones en formato LiveCD o incluso en discos de 3,5&#34;, pero no conocía está utilidad llamada &lt;strong&gt;chntpw&lt;/strong&gt;, que no sólo nos permite cambiar la contraseña de un usuario, sino que nos permite modificar cualquier clave del registro. La instalación como siempre:&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;sudo aptitude install chntpw&lt;/pre&gt;&#xA;Aquí copio algunos ejemplos del &lt;a href=&#34;http://ubuntuforums.org/showthread.php?t=1527985&#34;&gt;foro de Ubuntu&lt;/a&gt;:&#xA;&lt;p&gt;Editar el registro:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

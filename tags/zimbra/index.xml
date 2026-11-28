@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Zimbra on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/zimbra/</link>
+		<description>Recent content in Zimbra on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 06 Aug 2010 12:50:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/zimbra/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Implementar Microsoft Exchange en servidores Linux</title>
+				<link>https://www.cyberhades.com/2010/08/06/implementar-microsoft-exchange-en-servidores-linux/</link>
+				<pubDate>Fri, 06 Aug 2010 12:50:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/06/implementar-microsoft-exchange-en-servidores-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;exchangeylinux by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/exchangeylinux_4865927414_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/exchangeylinux_4865927414_o_opt.jpg&#34; alt=&#34;exchangeylinux&#34; width=&#34;318&#34; height=&#34;143&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;a href=&#34;http://www.microsoft.com/spain/exchange/default.mspx&#34;&gt;Exchange&lt;/a&gt; &lt;strong&gt;es una de las estrellas del software de la familia Server de Microsoft&lt;/strong&gt;, aunque no es fácil de configurar al principio, luego se convierte una &lt;span style=&#34;text-decoration: underline;&#34;&gt;herramienta de correo/entorno colaborativo (no sólo correo, también calendario, taréas, sincronización, etc..)  muy completa, escalable y funcional&lt;/span&gt; que no tiene competencia a día de hoy en entornos Windows (&lt;a href=&#34;http://es.wikipedia.org/wiki/Microsoft_Outlook&#34;&gt;Microsoft Outlook&lt;/a&gt;). Por supuesto, &lt;strong&gt;sólo puedes instalarlos en servidores Windows&lt;/strong&gt;, aunque &lt;strong&gt;existen varias alternativas Linux para hacer algo parecido&lt;/strong&gt;.&#xA;&lt;p&gt;&lt;strong&gt;Como no todo lo que hace Microsoft es malo y funciona mal&lt;/strong&gt;, el mundo Linux ha implementado las funciones de Exchange adaptándolas a su entorno. La ventaja, por supuesto es el precio, &lt;strong&gt;aunque no creas que estas versiones Linux son grátis&lt;/strong&gt;, ya que el código fuente es &lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_abierto&#34;&gt;Open Source &lt;/a&gt;pero &lt;strong&gt;partes del programa son Licencias Propietarias&lt;/strong&gt;. Estas versiones Linux de Exchange pueden instalarse en un servidor/es Linux y dar servicio a entornos mixtos de clientes, tanto Windows (con Outlook) y Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Navegador on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/navegador/</link>
+		<description>Recent content in Navegador on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 26 May 2015 12:21:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/navegador/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>550 juegos de Atari 2600 en tu navegador</title>
+				<link>https://www.cyberhades.com/2015/05/26/550-juegos-de-atari-2600-en-tu-navegador/</link>
+				<pubDate>Tue, 26 May 2015 12:21:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/26/550-juegos-de-atari-2600-en-tu-navegador/</guid>
+				<description>&lt;a title=&#34;atari_emulador.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/atari_emuladorpng_18092198406_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/atari_emuladorpng_18092198406_o_opt.png&#34; alt=&#34;atari_emulador.png&#34; width=&#34;500&#34; height=&#34;494&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.virtualatari.org/&#34;&gt;Aquí&lt;/a&gt; tenemos otro emulador escrito en javascript, por lo que todo lo que necesitas es un navegador.&lt;/p&gt;&#xA;&lt;p&gt;Éste es un emulador sobre &lt;a href=&#34;http://es.wikipedia.org/wiki/Atari_2600&#34;&gt;Atari 2600&lt;/a&gt;, una consola de vídeo juegos que  fue lanzada en 1977 con el nombre de &lt;b&gt;Atari VCS (Video Computer System)&lt;/b&gt;. En 1982, tras el lanzamiento de la &lt;a href=&#34;http://es.wikipedia.org/wiki/Atari_5200&#34;&gt;Atari 5200&lt;/a&gt;, adoptó su nombre final, Atari 2600, basado en el número de catálogo que la identificaba (CX2600).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como ver una contraseña con asteriscos en el navegador de manera sencilla</title>
+				<link>https://www.cyberhades.com/2012/09/27/como-ver-una-contrasena-con-asteriscos-en-el-navegador-de-manera-sencilla/</link>
+				<pubDate>Thu, 27 Sep 2012 10:38:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/09/27/como-ver-una-contrasena-con-asteriscos-en-el-navegador-de-manera-sencilla/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/rxoAndiV4QE?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Este vídeo te lo explica de forma sencilla con &lt;strong&gt;Google Chrome.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Simplemente tienes que seleccionar la contraseña, botón derecho y luego &amp;ldquo;&lt;em&gt;Inspeccionar elemento&lt;/em&gt;&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;Aparecerá el debugger de Chrome con una línea resaltada.&lt;/p&gt;&#xA;&lt;p&gt;Busca&lt;strong&gt;&lt;em&gt; type=&amp;ldquo;password&amp;rdquo;&lt;/em&gt;&lt;/strong&gt; y cámbialo por &lt;strong&gt;&lt;em&gt;type=&amp;ldquo;text&amp;rdquo;&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya podrás ver el texto de la contraseña en vez de los asteriscos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Todo lo que necesitas saber sobre la caché Web (Web Caching)</title>
+				<link>https://www.cyberhades.com/2012/05/21/todo-lo-que-necesitas-saber-sobre-la-cache-web-web-caching/</link>
+				<pubDate>Mon, 21 May 2012 10:00:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/21/todo-lo-que-necesitas-saber-sobre-la-cache-web-web-caching/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/servidor_7235992214_o_opt.png&#34; alt=&#34;servidor&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Foto: &lt;a href=&#34;http://www.idownloadblog.com/2010/07/28/site-info-did-you-notice-how-fast-the-blog-is-now/&#34;&gt;idownloadblog.com&lt;/a&gt;) &lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Genial documento (&lt;a href=&#34;http://www.mnot.net/cache_docs/&#34;&gt;aquí&lt;/a&gt; la web original) muy bien explicado y organizado donde nos explican &lt;strong&gt;el funcionamiento del &lt;em&gt;Web Caching&lt;/em&gt; o &lt;a href=&#34;http://es.wikipedia.org/wiki/Cach%C3%A9_web&#34;&gt;Caché Web&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Un servidor de caché Web&lt;/strong&gt; está situado entre uno o varios servidores web y los clientes, monitorizando las peticiones y almacenando copias de las respuestas (como páginas &lt;em&gt;HTML&lt;/em&gt;, imágenes, ficheros, etc). Entonces cuando se hace una nueva petición a la misma &lt;em&gt;URL&lt;/em&gt;,  el servidor de la caché Web mostrará los datos que tiene almacenados en vez de conectar de nuevo con el servidor Web original. &lt;strong&gt;Esto tiene dos consecuencias positivas para la red, se reduce la lantencia y también se reduce el tráfico de red&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Juego creado íntegramente en CSS</title>
+				<link>https://www.cyberhades.com/2012/01/19/juego-creado-integramente-en-css/</link>
+				<pubDate>Thu, 19 Jan 2012 18:44:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/19/juego-creado-integramente-en-css/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://jsrun.it/GeckoTang/4rXg/&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/juegocss_6726509673_o_opt.jpg&#34; alt=&#34;JuegoCSS&#34; width=&#34;338&#34; height=&#34;393&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Este sencillo juego que puedes ver aquí, está creado íntegramente en &lt;a href=&#34;http://es.wikipedia.org/wiki/Hojas_de_estilo_en_cascada&#34;&gt;CSS&lt;/a&gt; (no hay javascript). Puedes echarle un &lt;a href=&#34;view-source:http://jsrun.it/GeckoTang/4rXg/&#34;&gt;vistazo al código&lt;/a&gt; (enlace al código con &lt;em&gt;Chrome&lt;/em&gt;) y verás que es cierto. Podríamos catalogar este programa de &lt;strong&gt;programación CSS extrema&lt;/strong&gt;, ya que el sistema de funcionamiento es bastante ingenioso. Por ejemplo, las imágenes utilizadas para los elementos gráficos, están incorporadas en formato&lt;a href=&#34;http://es.wikipedia.org/wiki/Png&#34;&gt; png&lt;/a&gt; y codificados en&lt;a href=&#34;http://es.wikipedia.org/wiki/Base64&#34;&gt; base64&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Un código fuente muy interesante para echarle un vistazo y aprender un poco más sobre CSS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Firefox 5 </title>
+				<link>https://www.cyberhades.com/2011/06/21/firefox-5/</link>
+				<pubDate>Tue, 21 Jun 2011 18:34:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/21/firefox-5/</guid>
+				<description>&lt;a title=&#34;firefox5.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/firefox5jpg_5856727229_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/firefox5jpg_5856727229_o_opt.jpg&#34; alt=&#34;firefox5.jpg&#34; width=&#34;350&#34; height=&#34;316&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;3 meses después de que la fundación Mozilla liberar Firefox 4, ha liberado esta nueva quinta versión.&lt;/p&gt;&#xA;&lt;p&gt;En ésta podremos encontrar muchas mejoras tanto en temas de rendimiento como de estabilidad y seguridad.&lt;/p&gt;&#xA;&lt;p&gt;Entre muchas de sus novedades podemos encontrar:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Implementación de &lt;strong&gt;&lt;a href=&#34;https://developer.mozilla.org/en/CSS/CSS_animations&#34;&gt;animaciones con CSS3&lt;/a&gt;&lt;/strong&gt; con la que los programadores podrán crear aplicaciones mucho más ricas en lo que multimedia se refiere&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cambios en la API de programación&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Nuevos atributos y métodos&lt;/strong&gt; asociados a etiquetas &lt;strong&gt;HTML&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Soporte de &lt;strong&gt;UTF-7 y UTF-32&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;WebGL&lt;/strong&gt; evita la carga de texturas desde otros dominios que no sea el original&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muchas &lt;strong&gt;mejoras en el Canvas&lt;/strong&gt;, así como en el &lt;strong&gt;DOM&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;No manda&lt;/strong&gt; en la cabecera el campo &lt;strong&gt;Keep-Alive&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Pool de conexiones&lt;/strong&gt; para reusar conexiones previas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mejora en el tratamiento del campo &lt;strong&gt;Content-Disposition&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mejoras en la &lt;strong&gt;&lt;a href=&#34;https://developer.mozilla.org/en/Using_the_Web_Console#The_console_object&#34;&gt;consola web&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;a href=&#34;http://hacks.mozilla.org/2011/06/firefox5/&#34;&gt;Entrada&lt;/a&gt; oficial del anuncio, dónde podréis encontrar más información.</description>
+			</item>
+			<item>
+				<title>Editor HTML en tiempo real</title>
+				<link>https://www.cyberhades.com/2010/10/13/editor-html-en-tiempo-real/</link>
+				<pubDate>Wed, 13 Oct 2010 20:24:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/13/editor-html-en-tiempo-real/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;HTMLInstant by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/htmlinstant_5079234372_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/htmlinstant_5079234372_o_opt.jpg&#34; alt=&#34;HTMLInstant&#34; width=&#34;262&#34; height=&#34;43&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.htmlinstant.com/&#34;&gt;HTML Instant&lt;/a&gt; es un editor HTML en tiempo real y online, es decir, funciona desde tu navegador. Ideal para hacer pruebas y ver inmediatamente el resultado de tu código.</description>
+			</item>
+			<item>
+				<title>Dushare, sencilla herramienta P2P vía web para compartir ficheros </title>
+				<link>https://www.cyberhades.com/2010/09/04/dushare-sencilla-herramienta-p2p-via-web-para-compartir-ficheros/</link>
+				<pubDate>Sat, 04 Sep 2010 09:06:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/04/dushare-sencilla-herramienta-p2p-via-web-para-compartir-ficheros/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;dushare by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dushare_4956531742_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dushare_4956531742_o_opt.jpg&#34; alt=&#34;dushare&#34; width=&#34;500&#34; height=&#34;410&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Buena herramienta para transferir ficheros a quien quieras de una manera sencilla, ideal para casos urgentes y no tienes a mano un &lt;a href=&#34;http://es.wikipedia.org/wiki/File_Transfer_Protocol&#34;&gt;FTP&lt;/a&gt;. &lt;strong&gt;Si es demasiado grande para el email o si está detrás de un cortafuegos, esta puede ser la solución ya que la transferencia se hace vía navegador&lt;/strong&gt;. La velocidad de transferencia será tan rápida como la que tengas contratada con tu proveedor de Internet.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Quake 2 escrito en Javascript y HTML5</title>
+				<link>https://www.cyberhades.com/2010/04/03/quake-escrito-en-javascript-y-html5/</link>
+				<pubDate>Sat, 03 Apr 2010 03:30:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/03/quake-escrito-en-javascript-y-html5/</guid>
+				<description>&lt;p&gt;Originalmente los autores de este proyecto escribieron una versión en Java llamada &lt;a href=&#34;http://bytonic.de/html/jake2.html&#34;&gt;Jake2&lt;/a&gt;. Luego usaron &lt;a href=&#34;http://code.google.com/webtoolkit&#34;&gt;GWT&lt;/a&gt; para convertir el código de Java a Javascript y con la ayuda de WebGL, el API del Canvas y algunas otras novedades del nuevo HTML5 han llegado a esta impresionante versión de Quake 2 jugable desde el propio navegador.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;469&#34; height=&#34;303&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/XhMN0wlITLk&amp;amp;rel=0&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;469&#34; height=&#34;303&#34; src=&#34;http://www.youtube.com/v/XhMN0wlITLk&amp;amp;rel=0&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://code.google.com/p/quake2-gwt-port/&#34;&gt;Esta&lt;/a&gt; es la web del proyecto, desde la que entre otras cosas te puedes descargar el código fuente.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microsoft le da una vuelta de tuerca a su navegador</title>
+				<link>https://www.cyberhades.com/2010/03/16/microsoft-le-da-una-vuelta-de-tuerca-a-su-navegador/</link>
+				<pubDate>Tue, 16 Mar 2010 23:07:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/16/microsoft-le-da-una-vuelta-de-tuerca-a-su-navegador/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12807  aligncenter&#34; title=&#34;ie9&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/ie9.png&#34; alt=&#34;&#34; width=&#34;406&#34; height=&#34;156&#34; /&gt;&lt;/p&gt;&#xA;Últimamente todos los avances que más se escuchaban con respecto a las mejoras en los navegadores, eran sobre sus motores de javascript. Google nos trajo Chrome, presumiendo de que su motor, V8, era el más rápido. Luego nos llegó Firefox e integró TraceMonkey en su navegador, Opera en su última versión, parece que también han mejorado la velocidad de procesamiento de javascript, de Safari no se ha oído mucho desde mi punto de vista, al igual que Microsoft con su IE.&#xA;&lt;p&gt;Pero me entero por varios medios, que Microsoft acaba de poner a disposición del público una versión de prueba de su flamante &lt;a href=&#34;http://ie.microsoft.com/testdrive/&#34;&gt;IE9&lt;/a&gt;. Del que entre otras características, podríamos destacar la aceleración por hardware (GPU) del renderizado de gráficos, implementación del nuevo estándar HTML5 y ojo al dato, su motor de javascript, Hachamovitch, capaz de aprovechar los microprocesadores multi-núcleos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>A ver quién apunta mejor</title>
+				<link>https://www.cyberhades.com/2010/03/12/comparativa-navegadores/</link>
+				<pubDate>Fri, 12 Mar 2010 17:53:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/12/comparativa-navegadores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12702  aligncenter&#34; title=&#34;sputnik&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/sputnik.png&#34; alt=&#34;&#34; width=&#34;412&#34; height=&#34;412&#34; /&gt;&lt;/p&gt;&#xA;Opera 10.50: 78 fallos&#xA;Safari 4: 159 fallos&#xA;Chrome 4: 218 fallos&#xA;Firefox 3.6: 259 fallos&#xA;Internet Explorer 8: 463 fallos&#xA;&lt;p&gt;Estos son los números que han publicado en el &lt;a href=&#34;http://blog.chromium.org/2010/03/does-your-browser-behave.html&#34;&gt;blog de Chromium&lt;/a&gt; después de haber ejecutado una &lt;a href=&#34;http://code.google.com/p/sputniktests/&#34;&gt;batería de más de 5.000 tests&lt;/a&gt; de conformidad o cumplimiento de los estándares.&lt;/p&gt;&#xA;&lt;p&gt;Para la ejecución de estos tests, han usado &lt;a href=&#34;http://sputnik.googlelabs.com/&#34;&gt;Sputnik&lt;/a&gt;. Un proyecto de código abierto que trata de tocar todos los aspectos definidos en &lt;a href=&#34;http://www.ecma-international.org/publications/standards/Ecma-262.htm&#34;&gt;ECMA-262&lt;/a&gt;. Este proyecto se puede ver como un complemento a los tests de compatibilidad &lt;a href=&#34;http://acid3.acidtests.org/&#34;&gt;Acid3&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

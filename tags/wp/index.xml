@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Wp on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wp/</link>
+		<description>Recent content in Wp on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Jan 2011 10:40:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Plantillas Wordpress para fotógrafos</title>
+				<link>https://www.cyberhades.com/2011/01/10/plantillas-wordpress-para-fotografos/</link>
+				<pubDate>Mon, 10 Jan 2011 10:40:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/10/plantillas-wordpress-para-fotografos/</guid>
+				<description>&lt;p&gt;Es cierto que a día de hoy muchos de los fotógrafos punteros poseen páginas web basadas en flash por el simple motivo de ser &amp;ldquo;distintos&amp;rdquo; en este saturado mercado (&lt;em&gt;efectos slide especiales o velocidades de alpha específicos&amp;hellip; pobre diseñador&lt;/em&gt;) Esto ha cambiado bastante con wordpress ya que algunas de sus plantillas implementan efectos de pasada, degradados o efectos de transparencias muy buenos. Sé que a la mayoría de los fotógrafos amateur o semi no les importa tener una página parecida al de otro porque lo que les preocupa de verdad es que sus fotografías sí que lo sean. :-)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

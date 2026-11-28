@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>128KB on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/128kb/</link>
+		<description>Recent content in 128KB on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 08 Jan 2012 13:47:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/128kb/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Doom para ZX Spectrum 128KB (con disquetera)</title>
+				<link>https://www.cyberhades.com/2012/01/08/doom-para-zx-spectrum-128kb-y-disquetera/</link>
+				<pubDate>Sun, 08 Jan 2012 13:47:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/08/doom-para-zx-spectrum-128kb-y-disquetera/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;httpv://youtu.be/3v7cFGneuaw&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Según el autor, dice que funciona bien en un &lt;a href=&#34;http://es.wikipedia.org/wiki/Sinclair_ZX_Spectrum#Sinclair_ZX_Spectrum_128&#34;&gt;ZX Spectrum 128KB&lt;/a&gt; pero realmente este port está creado para los clones &lt;a href=&#34;http://en.wikipedia.org/wiki/Pentagon_(computer)&#34;&gt;Pentagon&lt;/a&gt; y &lt;a href=&#34;http://en.wikipedia.org/wiki/Scorpion_(computer)#Scorpion&#34;&gt;Scorpion&lt;/a&gt; rusos del &lt;em&gt;ZX Spectrum&lt;/em&gt;. &lt;strong&gt;Estos ordenadores son similares al ZX Spectrum pero con algunas mejoras&lt;/strong&gt; como por ejemplo en la RAM. Pero según los desarrolladores, esta versión fuciona bien en un ZX  Spectrum 128KB con disquetera (siempre podemos recurrir a un emulador para probarlo). También necesitas el &lt;a href=&#34;http://es.wikipedia.org/wiki/TR-DOS&#34;&gt;TR-DOS&lt;/a&gt;, un sistema operativo de disco para los ordenadores ZX Spectrum.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

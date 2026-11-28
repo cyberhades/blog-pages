@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>OpeniBoot on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/openiboot/</link>
+		<description>Recent content in OpeniBoot on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 19 Nov 2010 12:30:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/openiboot/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo instalar Android en un iPhone (también dual boot iOS y Android)</title>
+				<link>https://www.cyberhades.com/2010/11/19/como-instalar-android-en-un-iphone-o-ios-y-android-con-dual-boot/</link>
+				<pubDate>Fri, 19 Nov 2010 12:30:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/19/como-instalar-android-en-un-iphone-o-ios-y-android-con-dual-boot/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;458&#34; height=&#34;296&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/o_NUKxjBlKI?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;458&#34; height=&#34;296&#34; src=&#34;http://www.youtube.com/v/o_NUKxjBlKI?fs=1&amp;amp;hl=es_ES&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esto puede que sea un sacrilegio para los fan-boys de Apple, de todas formas en &lt;strong&gt;LifeHacker&lt;/strong&gt; nos muestran &lt;a href=&#34;http://lifehacker.com/5693309/how-to-install-android-on-an-iphone-in-six-easy-steps&#34;&gt;este tutorial &lt;/a&gt;para &lt;strong&gt;instalar en seis pasos un sistema dual Android / iOS en tu iPhone&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Estos son los seis pasos:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Jailbreak a tu iPhone:&lt;/strong&gt; tienes muchas opciones como &lt;a href=&#34;http://blog.iphone-dev.org/&#34;&gt;PwnageTool&lt;/a&gt;, &lt;strong&gt;Redsnow, Blackrain&lt;/strong&gt;, etc. Como estos métodos cambian muy rápido, mejor que busques en la red el último método para hacerlo.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Instalar Bootlace en Cydia&lt;/strong&gt;: lanza &lt;a href=&#34;http://en.wikipedia.org/wiki/Cydia_(application)&#34;&gt;Cydia&lt;/a&gt; y pulsa en el botón &#34;&lt;em&gt;Manage&lt;/em&gt;&#34;, selecciona &#34;&lt;em&gt;Sources&lt;/em&gt;&#34;, &#34;&lt;em&gt;Edit&lt;/em&gt;&#34; y luego &#34;&lt;em&gt;Add&lt;/em&gt;&#34;. El repositorio que tienes que añadir es &lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;repo.neonkoala.co.uk&lt;/span&gt;&lt;/strong&gt;. Marca &#34;&lt;em&gt;Add source&lt;/em&gt;&#34;, pulsa en el nuevo repositorio e instala &lt;strong&gt;Bootlace&lt;/strong&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Ejecuta Bootlace&lt;/strong&gt;: si no aparece Bootlace en la pantalla principal, reinicia el iPhone y aparecerá. Luego sólo tienes que ejecutarlo y dejarlo que actualice el kernel. Luego pulsa en &#34;&lt;em&gt;Reboot&lt;/em&gt;&#34;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Instala OpeniBoot:&lt;/strong&gt; ejecuta de nuevo Bootlace y pulsa en el botón &#34;&lt;em&gt;OpeniBoot&lt;/em&gt;&#34;, luego &#34;&lt;em&gt;Install&lt;/em&gt;&#34; y &#34;&lt;em&gt;Continue&lt;/em&gt;&#34;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Instala iDroid&lt;/strong&gt;: una vez insatlado OpeniBoot, pulsa en el botón&lt;a href=&#34;http://www.idroidproject.org/wiki/Main_Page&#34;&gt; iDroid &lt;/a&gt;y luego &#34;&lt;em&gt;Install&lt;/em&gt;&#34;, se descargará y se instalará. Tomará un rato, ten paciencia (un consejo, es mejor tener conectado el iPhone a la red).&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Reinicia y prueba tu Android&lt;/strong&gt;: una vez instalado pulsa en &#34;&lt;em&gt;QuickBoot&lt;/em&gt;&#34; de Bootlace, pulsa en el icono &#34;&lt;em&gt;Android&lt;/em&gt;&#34; y confirma que quieres reiniciar con sistema Android.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Ya tengo un motivo para comprarme un iPhone }:)</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Libre on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/libre/</link>
+		<description>Recent content in Libre on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 27 Jun 2013 20:16:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/libre/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Emulador OpenRisc 1000 en Javascript ejecutando Linux</title>
+				<link>https://www.cyberhades.com/2013/06/27/emulador-openrisc-1000-en-javascript-ejecutando-linux/</link>
+				<pubDate>Thu, 27 Jun 2013 20:16:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/27/emulador-openrisc-1000-en-javascript-ejecutando-linux/</guid>
+				<description>&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://s-macke.github.io/jor1k/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;OpenRiscEmulator&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/openriscemulator_9152219219_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;312&#34; /&gt;&lt;/a&gt;&#xA;Genial emulador de &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/OpenRISC&#34;&gt;OpenRisc 1000&lt;/a&gt; programado en &lt;strong&gt;Javascript&lt;/strong&gt; que además está ejecutando un &lt;em&gt;Linux&lt;/em&gt; para que podáis ir trasteando con el funcionamiento de esta estupenda iniciativa de crear &lt;em&gt;&amp;ldquo;open hardware&lt;/em&gt;&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En &lt;a class=&#34;vt-p&#34; href=&#34;https://github.com/s-macke/jor1k/wiki/Explore-the-emulator&#34;&gt;este enlace&lt;/a&gt; el autor nos hace una breve visita guiada al funcionamiento del emulador.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;OpenRisc&lt;/strong&gt; es una arquitectura &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Open_source&#34;&gt;Código Abierto&lt;/a&gt; pero de &lt;strong&gt;hardware&lt;/strong&gt; creada por la comunidad &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/OpenCores&#34;&gt;OpenCores&lt;/a&gt; bajo licencia &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License&#34;&gt;LGPL&lt;/a&gt; para crear CPU&#39;s tipo &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/RISC&#34;&gt;Risc&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;https://github.com/s-macke/jor1k/&#34;&gt;Aquí en este enlace&lt;/a&gt; está el código fuente del emulador.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Free Music Archive, música libre y de calidad</title>
+				<link>https://www.cyberhades.com/2012/01/26/free-music-archive-musica-libre-y-de-calidad/</link>
+				<pubDate>Thu, 26 Jan 2012 15:37:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/26/free-music-archive-musica-libre-y-de-calidad/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://freemusicarchive.org/&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fma_6765659939_o_opt.jpg&#34; alt=&#34;fma&#34; width=&#34;329&#34; height=&#34;141&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Hemos leido en la web &lt;a href=&#34;http://sawsquarenoise.blogspot.com/&#34;&gt;SawSquareNoise &lt;/a&gt;este genial artículo donde nos hablan de &lt;a href=&#34;http://freemusicarchive.org/&#34;&gt;Free Music Archive&lt;/a&gt;, un &lt;strong&gt;portal web donde puedes encontrar todo tipo de contenido musical libre&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Su principal misión es &lt;strong&gt;proveer de contenido musical libre para cualquier uso (menos comercial),&lt;/strong&gt; por ejemplo para &lt;em&gt;podcast &lt;/em&gt;o cualquier otro contenido multimedia.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pero mejor le echáis un vistazo al &lt;a href=&#34;http://sawsquarenoise.blogspot.com/2012/01/free-music-archive-musica-de-calidad.html&#34;&gt;artículo original&lt;/a&gt;, está en castellano y obtendrás más información.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Publicado el código fuente de Symbian</title>
+				<link>https://www.cyberhades.com/2011/04/04/publicado-el-codigo-fuente-de-symbian/</link>
+				<pubDate>Mon, 04 Apr 2011 19:53:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/04/publicado-el-codigo-fuente-de-symbian/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;aplicaciones-symbian by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aplicaciones-symbian_5589290481_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aplicaciones-symbian_5589290481_o_opt.jpg&#34; alt=&#34;aplicaciones-symbian&#34; width=&#34;454&#34; height=&#34;267&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya vi esta noticia en el &lt;a href=&#34;http://twitter.com/#!/tuxotron&#34;&gt;twitter de mi compañero y gran amigo tuxotron &lt;/a&gt;pero creo interesante postearlo. No todos los días tienes acceso al código fuente de un sistema operativo móvil completo. Posiblemente algo mucho más grande e interesante salga de esta iniciativa.&lt;/p&gt;&#xA;&lt;p&gt;Puedes acceder a todo el código fuente registrándote &lt;a href=&#34;http://symbian.nokia.com/registration/register&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;No hay mucha documentación pero  poco a poco se está añadiendo a varios sitios webs:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Curso de desarrollo de aplicaciones libre y código abierto</title>
+				<link>https://www.cyberhades.com/2010/03/21/curso-de-desarrollo-de-aplicaciones-libre-y-codigo-abierto/</link>
+				<pubDate>Sun, 21 Mar 2010 12:27:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/21/curso-de-desarrollo-de-aplicaciones-libre-y-codigo-abierto/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12878  aligncenter&#34; title=&#34;foss&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/foss.jpg&#34; alt=&#34;&#34; width=&#34;386&#34; height=&#34;291&#34; /&gt;&lt;/p&gt;&#xA;Desde la Universidad Nacional Australiana nos regalan un &lt;a href=&#34;http://cs.anu.edu.au/students/comp8440/lectures.php&#34;&gt;curso de desarrollo de aplicaciones FOSS&lt;/a&gt; (Free and Open Source Software) o aplicaciones libres y de código abierto totalmente gratuito.&#xA;&lt;p&gt;El curso está compuesto de 15 clases que, además del vídeo de la clase, también disponemos para descarga la documentación en la que se basa dicha charla.&lt;/p&gt;&#xA;&lt;p&gt;¡Muchas gracias!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Barrelfish ¿Sistema Operativo gratuito y libre de Microsoft?</title>
+				<link>https://www.cyberhades.com/2009/09/27/barrelfish-%c2%bfsistema-operativo-gratuito-y-libre-de-microsoft/</link>
+				<pubDate>Sun, 27 Sep 2009 09:11:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/27/barrelfish-%c2%bfsistema-operativo-gratuito-y-libre-de-microsoft/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-none   aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/microsoft.jpg&#34; alt=&#34;microsoft.jpg&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;He leido en &lt;a href=&#34;http://www.muycomputer.com/Actualidad/Noticias/Barrelfishnuevo-SO-de-Microsoft/_wE9ERk2XxDCK5jAFoIf8l3an_tu0b5EpkMd0W3pmJPljJ8s8khwOiODRf4af1rhV&#34;&gt;MuyComputer&lt;/a&gt; sobre &lt;a href=&#34;http://www.barrelfish.org/&#34;&gt;Barrelfish&lt;/a&gt;, un proyecto de un sistema operativo &lt;strong&gt;multicore, open source&lt;a href=&#34;http://es.wikipedia.org/wiki/Berkeley_Software_Distribution&#34;&gt; (lleva librerías BSD)&lt;/a&gt; y gratuito&lt;/strong&gt;, creado por &lt;em&gt;Microsoft&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes incluso bajarte ya la primera versión del código fuente, &lt;a href=&#34;http://www.barrelfish.org/release_20090914.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Será un híbrido entre &lt;strong&gt;Linux/Windows&lt;/strong&gt;?&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estaremos atentos.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://tech.slashdot.org/story/09/09/24/238251/Microsoft-Releases-Prototype-of-Research-OS-Barrelfish&#34;&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

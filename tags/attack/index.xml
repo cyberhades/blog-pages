@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Attack on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/attack/</link>
+		<description>Recent content in Attack on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Sep 2009 13:49:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/attack/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vulnerabilidad en la API de atentificación de Flickr</title>
+				<link>https://www.cyberhades.com/2009/09/29/vulnerabilidad-en-la-api-de-atentificacion-de-flickr/</link>
+				<pubDate>Tue, 29 Sep 2009 13:49:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/29/vulnerabilidad-en-la-api-de-atentificacion-de-flickr/</guid>
+				<description>&lt;p&gt;Como muchos otros servicios de la llamada web 2.0, &lt;a href=&#34;http://www.flickr.com/&#34;&gt;Flickr&lt;/a&gt; también pone a disposición de los desarrolladores su API de programación, para que estos puedan integrar los servicios ofrecidos por esta web en sus aplicaciones.&lt;/p&gt;&#xA;&lt;p&gt;Para poder desarrollar y usar dicha API, el programador tiene que adquirir una clave generada por Flickr para poder autentificarse contra este servicio. Pues bien, en la web de &lt;a href=&#34;http://netifera.com/&#34;&gt;netifera.com&lt;/a&gt; han publicado un &lt;a href=&#34;http://netifera.com/research/&#34;&gt;artículo&lt;/a&gt; donde explican como saltarse este sistema de autentificación e incluso acceder a las cuentas de otros usuarios.&#xA;Pero aquí no queda la cosa, según el documento publicado, otros servicios bien conocidos, también son vulnerables a este ataque. Algunos de estos otros servicios son:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Mercenarios en Halo 3?</title>
+				<link>https://www.cyberhades.com/2009/02/21/%c2%bfmercenarios-en-halo-3/</link>
+				<pubDate>Sat, 21 Feb 2009 20:35:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/21/%c2%bfmercenarios-en-halo-3/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-1362 aligncenter&#34; title=&#34;xbox&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/xbox-299x299.jpg&#34; alt=&#34;xbox&#34; width=&#34;299&#34; height=&#34;299&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Según informan en &lt;a href=&#34;http://us.lrd.yahoo.com/_ylt=AiwN.fGoS0Lwi3dUkxNrv1JwMJA5/SIG=11mbfibqu/**http%3A//news.bbc.co.uk/1/hi/technology/7888369.stm&#34; target=&#34;_self&#34;&gt;The BBC&lt;/a&gt; y &lt;a href=&#34;http://us.lrd.yahoo.com/_ylt=AmV7NuKf8cTrd9SZmLCX3ntwMJA5/SIG=13np644fg/**http%3A//www.dailytech.com/Halo%2B3%2BGriefers%2BCounter%2BDefeat%2Bwith%2BBotnets%2BDDoS%2BAttacks/article14165.htm&#34; target=&#34;_self&#34;&gt;Daily Tech&lt;/a&gt;, algunos jugadores de Halo 3 (Xbox) están siendo atacados a través de DDoS, dejándolos sin conexión. Parece ser que estos ataques se están vendiendo entre $20 y $100. Hay disponibles tanto herramientas para llevar a cabo al ataque o &amp;ldquo;alquiler&amp;rdquo; de tiempo de botnets.&#xA;Visto &lt;a href=&#34;http://tech.yahoo.com/blogs/patterson/39267/hackers-using-ddos-attacks-against-xbox-live-rivals/&#34; target=&#34;_self&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

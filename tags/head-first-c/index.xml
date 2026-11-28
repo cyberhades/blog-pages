@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Head First C on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/head-first-c/</link>
+		<description>Recent content in Head First C on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 30 Jun 2012 17:05:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/head-first-c/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Por qué tenemos que aprender a programar en C</title>
+				<link>https://www.cyberhades.com/2012/06/30/por-que-tenemos-que-aprender-a-programar-en-c/</link>
+				<pubDate>Sat, 30 Jun 2012 17:05:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/30/por-que-tenemos-que-aprender-a-programar-en-c/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/hHySVnJzADM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Siempre he sido un gran defensor del &lt;a href=&#34;http://es.wikipedia.org/wiki/Ansi_c&#34;&gt;lenguaje de programación C&lt;/a&gt;. Es el que siempre he programado y estudiado en la universidad. En  este análisis de &lt;a href=&#34;http://books.google.es/books/about/Head_First_C.html?id=WaYatLKywDYC&amp;amp;redir_esc=y&#34;&gt;David Griffiths&lt;/a&gt; refuerza aún más esta opinión en esta entrevista. &lt;em&gt;David Griffiths&lt;/em&gt; es el coautor del un libro llamado &amp;ldquo;&lt;a href=&#34;http://shop.oreilly.com/product/0636920015482.do&#34;&gt;Head First C&lt;/a&gt;&amp;rdquo; y utiliza estas preguntas y respuestas, por supuesto, para promocionarlo, pero de todas formas son totalmente válidas y creo que no se equivoca en ninguna de ellas. Voy a hacer un pequeño resumen (en español) de algunas de las preguntas y respuesta, si quieres verlas todas en su versión original (con más extensión y detalle) pulsa &lt;a href=&#34;http://radar.oreilly.com/2012/06/why-learn-c.html&#34;&gt;aquí&lt;/a&gt; para ver el post original:&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

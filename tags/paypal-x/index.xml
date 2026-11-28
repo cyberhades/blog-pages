@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Paypal X on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/paypal-x/</link>
+		<description>Recent content in Paypal X on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Nov 2009 13:35:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/paypal-x/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>PayPal X</title>
+				<link>https://www.cyberhades.com/2009/11/11/paypal-x/</link>
+				<pubDate>Wed, 11 Nov 2009 13:35:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/11/paypal-x/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9690  aligncenter&#34; title=&#34;paypal.cards&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/paypal.cards.jpg&#34; alt=&#34;paypal.cards&#34; width=&#34;413&#34; height=&#34;341&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.paypal.com/ie/mrb/pal=MVP2MJTSUCWMU&#34;&gt;PayPal X&lt;/a&gt; es la nueva plataforma de pago que &lt;a href=&#34;http://es.wikipedia.org/wiki/PayPal&#34;&gt;Paypal&lt;/a&gt;, que nos permite el manejo de transacciones monetarias en nuestras aplicaciones. Entre otros, esta plataforma nos ofrece la posibilidad de:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Cambio de moneda usando los porcentajes actuales.&lt;/li&gt;&#xA;&lt;li&gt;Pagar a cualquiera, sin que éste sea usuario de PayPal.&lt;/li&gt;&#xA;&lt;li&gt;Pre-aprobación. Permite crear entre vendedor y comprador distintos acuerdos a la hora del pago.&lt;/li&gt;&#xA;&lt;li&gt;Envío de dinero.&lt;/li&gt;&#xA;&lt;li&gt;Pagos en cadena, permite que el pago de un individuo sea indirectamente repartido entre varias entidades, por ejemplo que algún intermediario se lleve su porcentaje.&lt;/li&gt;&#xA;&lt;li&gt;Pagos paralelos, es parecido al anterior, un pago se puede dividir en varios, pero este vez el pagador tiene conocimiento de que cantidad va a cada entidad.&lt;/li&gt;&#xA;&lt;li&gt;Cuentas PayPal adaptadas, permite al desarrollador integrar en su aplicación el proceso de autentificación de PayPal.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.webpayments.ie/blog/paypal-offically-launch-adaptive-payment-apis.html&#34;&gt;Fuente original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

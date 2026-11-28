@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Preguntas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/preguntas/</link>
+		<description>Recent content in Preguntas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 28 Nov 2013 11:57:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/preguntas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Cuánto sabes de C&#43;&#43;11?</title>
+				<link>https://www.cyberhades.com/2013/11/28/cuanto-sabes-de-c11/</link>
+				<pubDate>Thu, 28 Nov 2013 11:57:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/28/cuanto-sabes-de-c11/</guid>
+				<description>&lt;a title=&#34;quiz_fond.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/quiz_fondjpg_11099161863_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;quiz_fond.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/quiz_fondjpg_11099161863_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Pues eso, ¿Cuánto sabes de &lt;a href=&#34;http://es.wikipedia.org/wiki/C%2B%2B11&#34;&gt;C++11&lt;/a&gt;? Si quieres poner a prueba tus conocimientos, en &lt;a href=&#34;http://cppquiz.org&#34;&gt;cppquiz.org&lt;/a&gt; tienes un buen número de preguntas o &lt;em&gt;quizzes&lt;/em&gt; que te pondrán a prueba.&lt;/p&gt;&#xA;&lt;p&gt;Las preguntas se presentan como pequeños fragmentos de código, en los que tienes averiguar cual es la salida de los mismos o si hay algún tipo de error. Idealmente debes responder de memoria, es decir, sin copiar, compilar y ejecutar el código en tu sistema. Esto te dará una buena idea de la solidez de tus conocimientos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Y tú de qué vas?: Chema Alonso</title>
+				<link>https://www.cyberhades.com/2013/05/19/y-tu-de-que-vas-chema-alonso/</link>
+				<pubDate>Sun, 19 May 2013 12:47:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/19/y-tu-de-que-vas-chema-alonso/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ES_Chema Alonso by CyberHades, on Flickr&#34; href=&#34;http://mvp.microsoft.com/es-es/spotlight/Chema%20Alonso%20-20130319223223&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;ES_Chema Alonso&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/es_chema-alonso_8753981368_o_opt.jpg&#34; width=&#34;467&#34; height=&#34;382&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Foto:&lt;a href=&#34;http://mvp.microsoft.com/es-es/spotlight/Chema%20Alonso%20-20130319223223&#34;&gt; MVP Microsoft&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para nuestra primera entrada en esta &lt;a href=&#34;http://www.cyberhades.com/2013/05/19/nueva-seccion-cyberhades-y-tu-de-que-vas/&#34;&gt;nueva sección&lt;/a&gt;, nadie mejor que nuestro querido amigo &lt;a href=&#34;http://www.elladodelmal.com/&#34;&gt;Chema Alonso&lt;/a&gt;, que nos va a contar un poco más sobre él y sus herramientas de software y hardware que utiliza en su día a día.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;1) ¿Quién eres y a qué te dedicas?&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Soy &lt;strong&gt;Chema Alonso&lt;/strong&gt;, un ingeniero informático que ha terminado su doctorado este martes 21 de Mayo. Me dedico a seguridad informática y hacking. Monté &lt;a href=&#34;http://www.informatica64.com/&#34;&gt;Informática 64&lt;/a&gt; hace 14 años y ahora trabajo en &lt;a href=&#34;http://www.telefonica.com/es/digital/html/home/&#34;&gt;Telefónica Digital&lt;/a&gt;. Escribo a diario en &lt;a href=&#34;http://www.elladodelmal.com/&#34;&gt;mi blog Un informático en el lado del mal&lt;/a&gt;, doy decenas de conferencias al año en donde me da la agenda, llevo una editorial de libros que ahora se llama &lt;a href=&#34;http://www.informatica64.com/libros.aspx&#34;&gt;0xWord Computing&lt;/a&gt; y cuido de &lt;a href=&#34;http://www.calicoelectronico.com/&#34;&gt;Cálico Electrónico&lt;/a&gt; para conseguir que se siga realizando la serie.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nueva sección CyberHades: &#34;¿Y tú de qué vas?&#34;</title>
+				<link>https://www.cyberhades.com/2013/05/19/nueva-seccion-cyberhades-y-tu-de-que-vas/</link>
+				<pubDate>Sun, 19 May 2013 12:01:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/19/nueva-seccion-cyberhades-y-tu-de-que-vas/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;ytudequevas&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ytudequevas_8728481688_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;368&#34; /&gt;&#xA;&lt;span style=&#34;text-align: justify;&#34;&gt;Queremos presentaros una nueva sección en &lt;strong&gt;Cyberhades&lt;/strong&gt; que hemos llamado &#34;&lt;/span&gt;&lt;strong style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;¿Y tú de qué vas?&lt;/em&gt;&lt;/strong&gt;&lt;span style=&#34;text-align: justify;&#34;&gt;&#34; ;) en la que  nuestros amigos de todos los campos de la Informática, Arte, cualquier Ciencia, etc. &lt;/span&gt;&lt;strong style=&#34;text-align: justify;&#34;&gt;nos contarán qué ordenadores, sistemas operativos, gadgets, programas, etc utilizan en el día a día, tanto en su trabajo como en casa&lt;/strong&gt;&lt;span style=&#34;text-align: justify;&#34;&gt;.&lt;/span&gt;&#xA;&lt;p&gt;No es una entrevista larga, sólo hacemos estas 4 preguntas:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;b&gt;1) ¿Quién eres y a qué te dedicas?&lt;/b&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;b&gt;2) ¿Qué hardware utilizas en el trabajo y en casa?&lt;/b&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;b&gt;3) ¿Qué software usas en el trabajo y en casa?&lt;/b&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;b&gt;4) ¿Qué libros estás leyendo ahora?&lt;/b&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Hoy publicaremos nuestra primera entrevista y os podemos asegurar que tenemos muchas sorpresas en esta sección.&#xA;&lt;p&gt;Un saludo a todos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tuxotron y Cybercaronte, face to face, en Un Informático en el lado del Mal</title>
+				<link>https://www.cyberhades.com/2013/05/14/tuxotron-y-cybercaronte-face-to-face-en-un-informatico-en-el-lado-del-mal/</link>
+				<pubDate>Tue, 14 May 2013 18:04:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/14/tuxotron-y-cybercaronte-face-to-face-en-un-informatico-en-el-lado-del-mal/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.elladodelmal.com/2013/05/cybercaronte-vs-tuxotron-cyberhades.html&#34;&gt;&lt;img alt=&#34;BlogChema&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/blogchema_8739068442_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;441&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Nuestro buen amigo &lt;/strong&gt;&lt;em&gt;&lt;strong&gt;Chema&lt;/strong&gt;, &lt;/em&gt; quería hacernos una entrevista un poco especial.&lt;/p&gt;&#xA;&lt;p&gt;Yo le hacía 10 preguntas a tuxotron y él a mi otras 10.&lt;/p&gt;&#xA;&lt;p&gt;Bueno pues el resultado lo podéis ver en el &lt;strong&gt;Blog de Chema&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.elladodelmal.com/2013/05/cybercaronte-vs-tuxotron-cyberhades.html&#34;&gt;Un informático en el lado del mal: Cybercaronte vs Tuxotron: Cyberhades face to face.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si queréis preguntarnos algo más ya sabéis donde encontrarnos ;)&lt;/p&gt;&#xA;&lt;p&gt;Gracias por seguir con nosotros.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>140 preguntas que deberías repasar si tienes una entrevista de trabajo con Google</title>
+				<link>https://www.cyberhades.com/2011/09/16/140-preguntas-que-deberias-repasar-si-tienes-una-entrevista-de-trabajo-con-google/</link>
+				<pubDate>Fri, 16 Sep 2011 03:34:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/16/140-preguntas-que-deberias-repasar-si-tienes-una-entrevista-de-trabajo-con-google/</guid>
+				<description>&lt;a title=&#34;want-in-better-study-up-for-your-interview.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/want-in-better-study-up-for-your-interviewjpg_6151834760_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/want-in-better-study-up-for-your-interviewjpg_6151834760_o_opt.jpg&#34; alt=&#34;want-in-better-study-up-for-your-interview.jpg&#34; width=&#34;400&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El simple hecho de conseguir una entrevista de trabajo con Google ya es todo un lujo. Así que si tienes dicha oportunidad prepárate bien para la entrevista y si no sabes por dónde empezar, &lt;a href=&#34;http://www.impactinterview.com/2009/10/140-google-interview-questions/&#34;&gt;aquí&lt;/a&gt; tienes un recopilatorio de 140 preguntas que te pueden tocar responder en el entrevista.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>stackoverflow sobre hacking y seguridad</title>
+				<link>https://www.cyberhades.com/2010/03/21/stackoverflow-sobre-hacking-y-seguridad/</link>
+				<pubDate>Sun, 21 Mar 2010 17:35:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/21/stackoverflow-sobre-hacking-y-seguridad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/hack.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&lt;/p&gt;&#xA;En la web de &lt;a href=&#34;http://www.securitytube.net/&#34;&gt;SecurityTube.net&lt;/a&gt;, un sitio que alberga una gran cantidad de vídeos sobre seguridad y hacking, han creado un subproyecto llamado &lt;a href=&#34;http://questions.securitytube.net/&#34;&gt;Questions&lt;/a&gt;, que para aquellos que conozcan la magnífica &lt;a href=&#34;http://stackoverflow.com/&#34;&gt;stackoverflow&lt;/a&gt;, les resultará muy familiar.&#xA;&lt;p&gt;&lt;a href=&#34;http://questions.securitytube.net/&#34;&gt;Questions&lt;/a&gt; es prácticamente una copia de &lt;a href=&#34;http://stackoverflow.com/&#34;&gt;stackoverflow&lt;/a&gt;, pero orientado sólo a la seguridad y hacking. Otro gran recurso para tener en nuestros marcadores y visitar a menudo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Conocimientos de Java</title>
+				<link>https://www.cyberhades.com/2009/09/30/conocimientos-de-java/</link>
+				<pubDate>Wed, 30 Sep 2009 16:24:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/30/conocimientos-de-java/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1931  aligncenter&#34; title=&#34;programming&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/programming.jpg&#34; alt=&#34;programming&#34; width=&#34;240&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;¿Cuánto sabes sobre Java? ¿Tienes alguna entrevista de trabajo para programar en Java? Entonces esta &lt;a href=&#34;http://www.interviewjava.com/2007/06/master-list-of-core-java-questions.html&#34;&gt;lista&lt;/a&gt; de preguntas sobre dicho lenguaje te puede ser de gran ayuda. Incluso si tienes pensamiento de obtener alguna certificación sobre Java, también te puede servir.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Preguntas a grandes programadores (y sus respuestas)</title>
+				<link>https://www.cyberhades.com/2008/09/22/preguntas-a-grandes-programadores-y-sus-respuestas/</link>
+				<pubDate>Mon, 22 Sep 2008 19:51:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/09/22/preguntas-a-grandes-programadores-y-sus-respuestas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/real_programmers_binary.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-1447&#34; title=&#34;real_programmers_binary&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/real_programmers_binary.jpg&#34; alt=&#34;&#34; width=&#34;277&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Preguntas muy interesantes las realizadas a estos auténticos gurus de la informática:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Linus_Torvalds&#34;&gt;Linus Torvalds&lt;/a&gt;&lt;/strong&gt; - Autor del &lt;a href=&#34;http://www.linux.org/&#34;&gt;Kernel de Linux&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://pragdave.pragprog.com/&#34;&gt;Dave Thomas&lt;/a&gt;&lt;/strong&gt; - “Pragmmatic Programmer”, “Programming Ruby”, autor de estos libros de culto.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://www.loudthinking.com/&#34;&gt;David Heinemeier Hansson&lt;/a&gt;&lt;/strong&gt; - autor de &amp;ldquo;Rails Framework&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://steve-yegge.blogspot.com/&#34;&gt;Steve Yegge&lt;/a&gt;&lt;/strong&gt; - Autor del juego &amp;ldquo;Wyvern”.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://www.norvig.com/&#34;&gt;Peter Norvig&lt;/a&gt;&lt;/strong&gt; - Director de investigación de Google&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Guido_van_Rossum&#34;&gt;Guido Van Rossum&lt;/a&gt;&lt;/strong&gt; - creador del lenguaje Python&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://www.research.att.com/~bs/&#34;&gt;Bjarne Stroustrup&lt;/a&gt;&lt;/strong&gt; - creador del C++&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

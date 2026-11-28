@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Helicopter on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/helicopter/</link>
+		<description>Recent content in Helicopter on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 07 Jan 2010 15:39:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/helicopter/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Parrot AR.Drone</title>
+				<link>https://www.cyberhades.com/2010/01/07/parrot-ar-drone/</link>
+				<pubDate>Thu, 07 Jan 2010 15:39:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/07/parrot-ar-drone/</guid>
+				<description>&lt;p&gt;El &lt;a href=&#34;http://ardrone.parrot.com/parrot-ar-drone/&#34;&gt;Parrot AR.Drone&lt;/a&gt; es un helicóptero teledirigido por WiFI y que además incorpora 2 cámaras. Aquí no queda todo, está controlado por un iPhone. Aquí os dejo un vídeo del aparato funcionando. Me recordó la película de Avatar.&lt;/p&gt;&#xA;&lt;div id=&#34;_mcePaste&#34; style=&#34;position: absolute; width: 1px; height: 1px; overflow: hidden; top: 0px; left: -10000px;&#34;&gt;http://ardrone.parrot.com/parrot-ar-drone/&lt;/div&gt;&#xA;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;481&#34; height=&#34;329&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/V3KrFV0-WFw&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;481&#34; height=&#34;329&#34; src=&#34;http://www.youtube.com/v/V3KrFV0-WFw&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;</description>
+			</item>
+	</channel>
+</rss>

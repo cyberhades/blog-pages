@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Colecciones on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/colecciones/</link>
+		<description>Recent content in Colecciones on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 07 Jun 2012 09:06:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/colecciones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Diagramas UML de la API de colecciones de Java</title>
+				<link>https://www.cyberhades.com/2012/06/07/diagramas-uml-de-la-api-de-colecciones-de-java/</link>
+				<pubDate>Thu, 07 Jun 2012 09:06:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/07/diagramas-uml-de-la-api-de-colecciones-de-java/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/collections_partpng_7347090742_o_opt.png&#34; alt=&#34;collections&#34; /&gt;&#xA;&lt;p&gt;Una de las librarías más potentes de Java, es la Java Collections API o librería de colecciones. Ello conlleva que esta librería sea bastante amplia y en muchas ocasiones los desarrolladores desconozcan muchas de sus funcionalidades.&lt;/p&gt;&#xA;&lt;p&gt;Aparte de tener Google, también es muy bueno tener a mano una buena documentación y si es en forma gráfica, en muchas ocasiones, mejor que mejor. Si programas en Java estos diagramas deberías no sólo de tenerlos a mano, sino también entender lo que nos ofrece la Java Collections:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

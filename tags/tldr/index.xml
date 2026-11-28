@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tldr on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tldr/</link>
+		<description>Recent content in Tldr on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 28 Dec 2015 19:06:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tldr/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Versión TLDR de las páginas man</title>
+				<link>https://www.cyberhades.com/2015/12/28/version-tldr-de-las-paginas-man/</link>
+				<pubDate>Mon, 28 Dec 2015 19:06:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/28/version-tldr-de-las-paginas-man/</guid>
+				<description>&lt;a title=&#34;screenshot.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshotpng_23400191124_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshotpng_23400191124_o_opt.png&#34; alt=&#34;screenshot.png&#34; width=&#34;405&#34; height=&#34;350&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando llega la hora de usar un comando desde la línea de comandos que no uso forma habitual o simplemente necesito usar un comando que me resulta familiar, pero necesito usar alguno de esos parámetros que nunca usé o usé  muy poco, siempre acabo yendo a Google y no la ayuda del comando en sí o de las &lt;a href=&#34;https://es.wikipedia.org/wiki/Man_(Unix)&#34;&gt;páginas &lt;em&gt;man&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El problema con la ayuda de los comandos es que en la mayoría de los casos la información es muy escueta y con las páginas &lt;em&gt;man&lt;/em&gt;, se me hacen demasiada densas y me puedo llevar una media hora encontrar lo que busco, cuando lo que realmente necesito es quizás un pequeño ejemplo del comando.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

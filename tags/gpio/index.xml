@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gpio on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gpio/</link>
+		<description>Recent content in Gpio on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 23 May 2016 03:51:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gpio/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Proyectos IoT con Raspeberry Pi en contenedores Docker</title>
+				<link>https://www.cyberhades.com/2016/05/23/proyectos-iot-con-raspeberry-pi-en-contenedores-docker/</link>
+				<pubDate>Mon, 23 May 2016 03:51:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/05/23/proyectos-iot-con-raspeberry-pi-en-contenedores-docker/</guid>
+				<description>&lt;a title=&#34;DockerARM.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dockerarmpng_26578034164_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dockerarmpng_26578034164_o_opt.png&#34; alt=&#34;DockerARM.png&#34; width=&#34;500&#34; height=&#34;123&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con anterioridad hemos publicado varias &lt;a href=&#34;https://www.cyberhades.com/category/cyberlab/&#34;&gt;entradas&lt;/a&gt; dedicadas a proyectos con Raspberry Pi. Dependiendo del proyecto en si y la tecnología que uses, normalmente tienes que instalar ciertas dependencias y/o servicios. Y si por el motivo que sea necesitas tener diferentes versiones de dichas tecnologías, por ejemplo distintas versiones de ruby, python, etc aquello se puede convertir en un pequeño infierno. Para evitar este posible lío y poder fácilmente instalar tus proyectos de forma automática y sencilla, Docker es un perfecto candidato.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Raspberry Pi, interactuando con GPIO desde la línea de comandos</title>
+				<link>https://www.cyberhades.com/2013/01/18/raspberry-pi-interactuando-con-gpio-desde-la-linea-de-comandos/</link>
+				<pubDate>Fri, 18 Jan 2013 05:05:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/01/18/raspberry-pi-interactuando-con-gpio-desde-la-linea-de-comandos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;2013-01-12_23-14-50_804.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;2013-01-12_23-14-50_804.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;En esta nueva entrada vamos a hablar un poco del GPIO y como podemos interactuar con el hardware de nuestro dispositivo a través del sistema.&lt;/p&gt;&#xA;&lt;p&gt;Como ya hemos &lt;a href=&#34;http://www.cyberhades.com/2013/01/13/26294/&#34;&gt;comentado anteriormente&lt;/a&gt;, el sistema elegido por los ingenieros que crearon Raspberry Pi fue Linux. Inicialmente la “distribución por defecto” era simple y llanamente Debian Wheezy. Digo por defecto porque era la recomendada por la fundación Raspberry Pi, no porque viniera con el dispositivo. De hecho el dispositivo, a menos que compres algún tipo de “pack”, viene pelado, es decir, no viene con ningún tipo de cable, carcasa o tarjeta de memoria.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

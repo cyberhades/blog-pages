@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Auditorías on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/auditor%C3%ADas/</link>
+		<description>Recent content in Auditorías on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2009 18:21:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/auditor%C3%ADas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Caja de Herramientas de Seguridad en Linux</title>
+				<link>https://www.cyberhades.com/2009/12/25/caja-de-herramientas-de-seguridad-en-linux/</link>
+				<pubDate>Fri, 25 Dec 2009 18:21:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/25/caja-de-herramientas-de-seguridad-en-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-none   aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/linux_tux.jpg&#34; alt=&#34;linux_tux.jpg&#34; width=&#34;101&#34; height=&#34;136&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En nuestra web favorita de seguridad, &lt;a href=&#34;http://www.securitybydefault.com/&#34;&gt;Security By Default&lt;/a&gt;, nos han preparado &lt;strong&gt;dos tutoriales&lt;/strong&gt; sobre herramientas de seguridad para nuestras auditorías de seguridad. Ya sabemos que &lt;a href=&#34;http://www.securitybydefault.com/2009/10/livecds-de-seguridad-informatica.html&#34;&gt;existen multitud de distribuciones Linux de seguridad&lt;/a&gt;, pero en estos tutoriales nos explican cómo crear una sola distribución con todas las herramientas necesarias.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Imprescindible:&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.securitybydefault.com/2009/12/armandonos-para-el-ataque-1-de-2.html&#34;&gt;Armándonos para el ataque, Parte 1&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.securitybydefault.com/2009/12/armandonos-para-el-ataque-2-de-2_17.html&#34;&gt;Armándonos para el ataque, Parte 2&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Algunas distribuciones LiveCD de seguridad</title>
+				<link>https://www.cyberhades.com/2009/10/27/algunas-distribuciones-livecd-de-seguridad/</link>
+				<pubDate>Tue, 27 Oct 2009 11:30:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/27/algunas-distribuciones-livecd-de-seguridad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9320 aligncenter&#34; title=&#34;security&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/security.jpg&#34; alt=&#34;security&#34; width=&#34;345&#34; height=&#34;229&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Desde una de nuestras web favoritas, &lt;a href=&#34;http://www.securitybydefault.com/2009/10/livecds-de-seguridad-informatica.html&#34;&gt;Security by Default&lt;/a&gt;, nos ofrecen este &lt;strong&gt;listado de LiveCDs para auditorías de seguridad&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://remote-exploit.org/backtrack_download.html&amp;quot;&amp;gt;BackTrack 4&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.nubuntu.org/&amp;quot;&amp;gt;nUbuntu&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://samurai.inguardians.com/#&amp;quot;&amp;gt;Samurai Web Testing Framework&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.networksecuritytoolkit.org/nst/index.html&amp;quot;&amp;gt;Network Security Toolkit&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.owasp.org/index.php/Category:OWASP_Live_CD_Project&amp;quot;&amp;gt;OWASP Live CD&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://wifiway.org/&amp;quot;&amp;gt;WifiWay&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.wifislax.com/&amp;quot;&amp;gt;WifiSlax&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.caine-live.net/&amp;quot;&amp;gt;CAINE 0.5 - Forense&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.e-fense.com/products.php&amp;quot;&amp;gt;Helix - Forense&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://pentestit.com/tag/frhack/&amp;quot;&amp;gt;FRHACK&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://ophcrack.sourceforge.net/&amp;quot;&amp;gt;Ophcrack&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.ussysadmin.com/operator/&amp;quot;&amp;gt;Operator&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li&amp;gt;&amp;lt;a href=&amp;quot;http://www.phlak.org/modules/mydownloads/&amp;quot;&amp;gt;PHLACK&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+	</channel>
+</rss>

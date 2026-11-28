@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Los 25 errores más peligrosos del software según CWE/SANS 2011 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Los 25 errores más peligrosos del software según CWE/SANS 2011</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>2 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2011-07-09T05:27:31&#43;00:00">9 de julio de 2011</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/seguridad/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Seguridad
+    </a>
+    
+    <a href="/categories/programaci%C3%B3n/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Programación
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><a title="Selection_001.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_001png_5917590258_o_opt.png">
+<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_001png_5917590258_o_opt.png" alt="Selection_001.png" width="500" height="58" /></a>
+<p>Como el título indica, esta es la lista que este año han creado CWE/SANS sobre los errores más peligrosos que cometemos los programadores en este año 2011.</p>
+<table id="Detail" width="100%" border="2" cellspacing="2" cellpadding="2">
+<thead>
+<tr>
+<th>Pos</th>
+<th>Punt</th>
+<th>ID</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[1]</strong></td>
+<td>93.8</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-89">CWE-89</a></td>
+<td>No filtrar propiamente las sentencias SQL (Inyección SQL)</td>
+</tr>
+<tr>
+<td><strong>[2]</strong></td>
+<td>83.3</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-78">CWE-78</a></td>
+<td>No filtrar las llamadas al sistema de forma adecuada (Inyección en comandos del SO)</td>
+</tr>
+<tr>
+<td><strong>[3]</strong></td>
+<td>79.0</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-120">CWE-120</a></td>
+<td>No chequear el tamaño de la memoria reservada a la hora de copiar datos (desbordamiento de memoria)</td>
+</tr>
+<tr>
+<td><strong>[4]</strong></td>
+<td>77.7</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-79">CWE-79</a></td>
+<td>No detectar la inyección de scripting (XSS)</td>
+</tr>
+<tr>
+<td><strong>[5]</strong></td>
+<td>76.9</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-306">CWE-306</a></td>
+<td>No autentificar en llamada a funciones críticas</td>
+</tr>
+<tr>
+<td><strong>[6]</strong></td>
+<td>76.8</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-862">CWE-862</a></td>
+<td>No autorización</td>
+</tr>
+<tr>
+<td><strong>[7]</strong></td>
+<td>75.0</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-798">CWE-798</a></td>
+<td>Usar credenciales estáticos en el código</td>
+</tr>
+<tr>
+<td><strong>[8]</strong></td>
+<td>75.0</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-311">CWE-311</a></td>
+<td>No cifrado de datos sensibles</td>
+</tr>
+<tr>
+<td><strong>[9]</strong></td>
+<td>74.0</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-434">CWE-434</a></td>
+<td>No restringir la subida de ficheros a ciertos formatos</td>
+</tr>
+<tr>
+<td><strong>[10]</strong></td>
+<td>73.8</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-807">CWE-807</a></td>
+<td>Confiar en una fuente de datos no confiable a la hora de tomar una decisión de seguridad</td>
+</tr>
+<tr>
+<td><strong>[11]</strong></td>
+<td>73.1</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-250">CWE-250</a></td>
+<td>Ejecución con privilegios innecesarios</td>
+</tr>
+<tr>
+<td><strong>[12]</strong></td>
+<td>70.1</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-352">CWE-352</a></td>
+<td>Cross-Site Request Forgery (CSRF)</td>
+</tr>
+<tr>
+<td><strong>[13]</strong></td>
+<td>69.3</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-22">CWE-22</a></td>
+<td>No limitar el acceso al sistema de ficheros a directorios restringidos</td>
+</tr>
+<tr>
+<td><strong>[14]</strong></td>
+<td>68.5</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-494">CWE-494</a></td>
+<td>Descarga de código sin chequear la integridad del mismo</td>
+</tr>
+<tr>
+<td><strong>[15]</strong></td>
+<td>67.8</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-863">CWE-863</a></td>
+<td>Autorización incorrecta</td>
+</tr>
+<tr>
+<td><strong>[16]</strong></td>
+<td>66.0</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-829">CWE-829</a></td>
+<td>Permitir la integración de funcionalidades de fuentes no confiables</td>
+</tr>
+<tr>
+<td><strong>[17]</strong></td>
+<td>65.5</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-732">CWE-732</a></td>
+<td>Asignación de permisos incorrecta a recursos críticos</td>
+</tr>
+<tr>
+<td><strong>[18]</strong></td>
+<td>64.6</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-676">CWE-676</a></td>
+<td>Uso de funciones potencialmente peligrosas</td>
+</tr>
+<tr>
+<td><strong>[19]</strong></td>
+<td>64.1</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-327">CWE-327</a></td>
+<td>User un algoritmo de cifrado que ha sido comprometido o roto</td>
+</tr>
+<tr>
+<td><strong>[20]</strong></td>
+<td>62.4</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-131">CWE-131</a></td>
+<td>Cálculo incorrecto del tamaño de memoria</td>
+</tr>
+<tr>
+<td><strong>[21]</strong></td>
+<td>61.5</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-307">CWE-307</a></td>
+<td>No restricción a un número de intentos fallidos de acceso</td>
+</tr>
+<tr>
+<td><strong>[22]</strong></td>
+<td>61.1</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-601">CWE-601</a></td>
+<td>Redirección URL a sitios no confiables ('Open Redirect')</td>
+</tr>
+<tr>
+<td><strong>[23]</strong></td>
+<td>61.0</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-134">CWE-134</a></td>
+<td>Formato de cadena no controlado</td>
+</tr>
+<tr>
+<td><strong>[24]</strong></td>
+<td>60.3</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-190">CWE-190</a></td>
+<td>Desbordamiento de enterios</td>
+</tr>
+<tr>
+<td><strong>[25]</strong></td>
+<td>59.9</td>
+<td><a href="http://cwe.mitre.org/top25/?2011#CWE-759">CWE-759</a></td>
+<td>Aplicar una función hash sin usar la sal</td>
+</tr>
+</tbody>
+</table>
+<p><a href="http://cwe.mitre.org/top25/archive/2011/2011_cwe_sans_top25.pdf">Aquí</a> tienes toda la información en PDF</p>
+<p><a href="http://cwe.mitre.org/top25/?2011">Fuente</a></p>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/top-25/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Top 25
+      </a>
+        <a href="/tags/programming/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Programming
+      </a>
+        <a href="/tags/errores/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Errores
+      </a>
+        <a href="/tags/sans/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Sans
+      </a>
+        <a href="/tags/cwe/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Cwe
+      </a>
+        <a href="/tags/2011/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        2011
+      </a>
+        <a href="/tags/errors/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Errors
+      </a>
+        <a href="/tags/programaci%C3%B3n/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Programación
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

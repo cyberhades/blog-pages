@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Poo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/poo/</link>
+		<description>Recent content in Poo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Dec 2009 21:00:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/poo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Estructuras de datos y algoritmos en Programación Orientada a Objetos</title>
+				<link>https://www.cyberhades.com/2009/12/05/estructuras-de-datos-y-algoritmos-en-programacion-orientada-a-objetos/</link>
+				<pubDate>Sat, 05 Dec 2009 21:00:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/05/estructuras-de-datos-y-algoritmos-en-programacion-orientada-a-objetos/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-10389&#34; title=&#34;graph&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/graph.png&#34; alt=&#34;graph&#34; width=&#34;400&#34; height=&#34;400&#34; /&gt;&#xA;&lt;p&gt;Bruno R. Preiss nos regala en su &lt;a href=&#34;http://www.brpreiss.com/&#34;&gt;web&lt;/a&gt; una serie de libros sobre estructuras de datos y algoritmos en la programación orientada a objectos. No sólo eso, sino que además ha dispuesto dicha información basada en distintos lenguajes de programación tales como: C++, Python, Java, Ruby y C#. Prácticamente los lenguajes más usados en el desarrollo de aplicaciones de alto nivel.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

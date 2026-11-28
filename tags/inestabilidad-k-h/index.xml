@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Inestabilidad K-H on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/inestabilidad-k-h/</link>
+		<description>Recent content in Inestabilidad K-H on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 16 Oct 2009 18:07:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/inestabilidad-k-h/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Simulación del movimiento de 2 fluidos</title>
+				<link>https://www.cyberhades.com/2009/10/16/simulacion-del-movimiento-de-2-fluidos/</link>
+				<pubDate>Fri, 16 Oct 2009 18:07:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/16/simulacion-del-movimiento-de-2-fluidos/</guid>
+				<description>&lt;p&gt;En el video puede verse como  mediante el empleo de la dinámica molecular, ciencia que estudia el movimiento de átomos y moléculas, se ha simulado el comportamiento de dos fluidos (aluminio y cobre a 2000 K) en contacto. Los creadores del modelo han llegado a emplear 9 millones de átomos con la idea de simular un flujo a gran escala. Todo esto no hubiese sido posible sin las herramientas de cálculo computacional de las que se dispone en estos tiempos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

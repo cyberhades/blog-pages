@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Volcado on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/volcado/</link>
+		<description>Recent content in Volcado on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 27 May 2013 21:36:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/volcado/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ingeniería inversa y volcado de la ROM de un Tamagotchi</title>
+				<link>https://www.cyberhades.com/2013/05/27/ingenieria-inversa-y-volcado-de-la-rom-de-un-tamagotchi/</link>
+				<pubDate>Mon, 27 May 2013 21:36:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/27/ingenieria-inversa-y-volcado-de-la-rom-de-un-tamagotchi/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/WOJfUcCOhJ0?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Vídeo de Natalie Silvanovich en la &lt;a href=&#34;http://events.ccc.de/category/29c3/&#34;&gt;29c3&lt;/a&gt; de 2012&lt;/em&gt;&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esto nos mola ;) , &lt;em&gt;Retro + Hacking&lt;/em&gt;. Si quieres saber todos los secretos que escondía este legendario juguete, no te pierdas &lt;a href=&#34;http://www.kwartzlab.ca/2013/05/first-glimpse-soul-tamagotchi/&#34;&gt;este artículo de Natalie Silvanovich&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En él nos cuenta que ha escrito un programa en ensamblador &lt;a href=&#34;http://en.wikipedia.org/wiki/MOS_Technology_6502&#34;&gt;6502&lt;/a&gt; para &lt;strong&gt;volcar cada byte de la memoria &lt;em&gt;ROM&lt;/em&gt;&lt;/strong&gt; del &lt;a href=&#34;http://en.wikipedia.org/wiki/Tamagotchi&#34;&gt;Tamagotchi&lt;/a&gt; y sacarlos por el puerto A (un botón de entrada) usando &lt;a href=&#34;http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus&#34;&gt;SPI&lt;/a&gt;. &lt;em&gt;Natalie&lt;/em&gt; ya tiene experiencia en esto de programar para los Tamagotchi, &lt;a href=&#34;http://www.kwartzlab.ca/2013/05/code-execution-tamagotchi/&#34;&gt;aquí&lt;/a&gt; tienes otro artículo suyo donde explica cómo lo consigue.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MoonSols Windows Memory Toolkit, herramienta para analizar la memoria</title>
+				<link>https://www.cyberhades.com/2011/02/07/moonsols-windows-memory-toolkit-herramienta-para-analizar-la-memoria/</link>
+				<pubDate>Mon, 07 Feb 2011 09:00:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/07/moonsols-windows-memory-toolkit-herramienta-para-analizar-la-memoria/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2011/02/win32dd.jpg&#34;&gt;&lt;img class=&#34;alignleft size-full wp-image-17990&#34; title=&#34;win32dd&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2011/02/win32dd.jpg&#34; alt=&#34;&#34; width=&#34;480&#34; height=&#34;348&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://moonsols.com/blog/2-blog/9-moonsols-windows-memory-toolkit&#34;&gt;MoonSols&lt;/a&gt; es un &lt;strong&gt;kit de herramientas para analizar la memoria RAM del ordenador para Windows&lt;/strong&gt;. Está diseñado para comprobar el fichero de hibernación de Windows (en todas sus versiones), volcados de memoria provocados por errores y otros volcados de memoria asociados por ejemplo a programas de virtualización como &lt;strong&gt;VMWare&lt;/strong&gt;.  &lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;MoonSols&lt;/strong&gt; hace posible convertir todos los volcados de memoria (&lt;a href=&#34;http://en.wikipedia.org/wiki/Core_dump&#34;&gt;crashdumps&lt;/a&gt;) para poder ser analizados con &lt;a href=&#34;http://www.microsoft.com/whdc/devtools/debugging/default.mspxhttp://www.microsoft.com/whdc/devtools/debugging/default.mspx&#34;&gt;Windows Debugger (WinDbg).&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

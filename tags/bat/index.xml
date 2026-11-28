@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>BAT on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bat/</link>
+		<description>Recent content in BAT on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Dec 2010 12:36:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bat/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tres maneras gratuitas de convertir un fichero BAT a EXE</title>
+				<link>https://www.cyberhades.com/2010/12/06/tres-maneras-gratuitas-de-convertir-un-fichero-bat-a-exe/</link>
+				<pubDate>Mon, 06 Dec 2010 12:36:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/06/tres-maneras-gratuitas-de-convertir-un-fichero-bat-a-exe/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;Bat by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/bat_5237844444_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/bat_5237844444_o_opt.jpg&#34; alt=&#34;Bat&#34; width=&#34;500&#34; height=&#34;286&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Creo que esto &lt;strong&gt;es interesante por varias razones&lt;/strong&gt;, pero la principal es que &lt;strong&gt;nadie vea ni toque el código de tu &lt;a href=&#34;http://es.wikipedia.org/wiki/Batch&#34;&gt;fichero BAT&lt;/a&gt;&lt;/strong&gt;. Otra muy útil se aplica en entornos protegidos, por ejemplo, si tenemos &lt;strong&gt;un usuario sin derechos de administrador, podrá siempre ejecutar un BAT&lt;/strong&gt; sin solicitar elevación a administrador. En cambio, &lt;strong&gt;si convertimos el BAT a &lt;a href=&#34;http://es.wikipedia.org/wiki/Exe&#34;&gt;EXE&lt;/a&gt;, siempre se pedirá elevación de usuario a administrador&lt;/strong&gt;.&#xA;&lt;p&gt;En &lt;a href=&#34;http://4sysops.com/archives/free-bat-to-exe-converter-4-ways-to-convert-a-batch-file-to-an-exe-file/&#34;&gt;4SysOps&lt;/a&gt; nos muestran cuatro maneras de realizar esta conversión de forma gratuita,&lt;strong&gt; tres de ellas gratuitas&lt;/strong&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

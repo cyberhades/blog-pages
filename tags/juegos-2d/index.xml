@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Juegos 2D on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/juegos-2d/</link>
+		<description>Recent content in Juegos 2D on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 30 Aug 2013 11:26:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/juegos-2d/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Desarrollo de juegos 2D con Java</title>
+				<link>https://www.cyberhades.com/2013/08/30/desarrollo-de-juegos-2d-con-java/</link>
+				<pubDate>Fri, 30 Aug 2013 11:26:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/30/desarrollo-de-juegos-2d-con-java/</guid>
+				<description>&lt;a title=&#34;lrg.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lrgjpg_9629212118_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;lrg.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lrgjpg_9629212118_o_opt.jpg&#34; width=&#34;381&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Una de las formas más divertida de a aprender a programar es creando tus propios juegos. Para ello, obviamente además de los conceptos de programación básicos, necesitas también conocer los conceptos básicos del desarrollo de juegos y una vez tengas los conocimientos, nada como ponerlos en práctica creando cosas sencillitas.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://zetcode.com/tutorials/javagamestutorial/&#34;&gt;este sitio web&lt;/a&gt;, nos enseñan los conceptos necesarios para la programación de vídeo juegos en 2D usando Java. Comienzan con conceptos &lt;a href=&#34;http://zetcode.com/tutorials/javagamestutorial/basics/&#34;&gt;básicos&lt;/a&gt;, &lt;a href=&#34;http://zetcode.com/tutorials/javagamestutorial/animation/&#34;&gt;animaciones&lt;/a&gt;, &lt;a href=&#34;http://zetcode.com/tutorials/javagamestutorial/movingsprites/&#34;&gt;movimiento de sprites&lt;/a&gt; y &lt;a href=&#34;http://zetcode.com/tutorials/javagamestutorial/collision/&#34;&gt;detección de colisiones&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

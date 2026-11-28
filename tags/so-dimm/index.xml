@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SO-DIMM on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/so-dimm/</link>
+		<description>Recent content in SO-DIMM on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 07 Dec 2009 12:03:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/so-dimm/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ordenador completo ARM del tamaño de una memoria DIMM de portátil</title>
+				<link>https://www.cyberhades.com/2009/12/07/ordenador-completo-arm-del-tamano-de-una-memoria-dimm-de-portatil/</link>
+				<pubDate>Mon, 07 Dec 2009 12:03:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/07/ordenador-completo-arm-del-tamano-de-una-memoria-dimm-de-portatil/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10399 aligncenter&#34; title=&#34;triton&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/triton.jpg&#34; alt=&#34;triton&#34; width=&#34;364&#34; height=&#34;227&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Exactamente del tamaño&lt;strong&gt; SO-DIMM&lt;/strong&gt; (módulo RAM para portátiles), &lt;span style=&#34;text-decoration: underline;&#34;&gt;es un PC de 68x26mm&lt;/span&gt; cuyo microprocesador es el mismo que da potencia al iPhone, un &lt;strong&gt;ARM &lt;/strong&gt;de &lt;strong&gt;800 MHZ Cortex A8&lt;/strong&gt;. &lt;a href=&#34;http://www.directinsight.co.uk/products/karo/triton-tx51-imx51.html&#34;&gt;TRITON TX51 &lt;/a&gt;tendrá soporte para &lt;strong&gt;Windows CE 6.0&lt;/strong&gt; y &lt;strong&gt;Linux 2.6&lt;/strong&gt; y llevará un kit de desarrollo llamado &lt;strong&gt;StarterKit-5&lt;/strong&gt; con &lt;span style=&#34;text-decoration: underline;&#34;&gt;128MB de RAM&lt;/span&gt; de serie, USB y ethernet, que a su vez sirve de placa de entrada y salida.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

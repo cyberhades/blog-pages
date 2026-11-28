@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Syscan on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/syscan/</link>
+		<description>Recent content in Syscan on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 13 May 2011 20:25:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/syscan/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Presentaciones de la SyScan 2011 celebrada en Singapur</title>
+				<link>https://www.cyberhades.com/2011/05/13/presentaciones-de-la-syscan-2011-celebrada-en-singapur/</link>
+				<pubDate>Fri, 13 May 2011 20:25:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/13/presentaciones-de-la-syscan-2011-celebrada-en-singapur/</guid>
+				<description>&lt;a title=&#34;syscan.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/syscanjpg_5716706688_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/syscanjpg_5716706688_o_opt.jpg&#34; alt=&#34;syscan.jpg&#34; width=&#34;500&#34; height=&#34;177&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Listado de las presentaciones de la &lt;a href=&#34;http://www.syscan.org/&#34;&gt;SyScan&lt;/a&gt; 2011, celebrada el pasado 28 y 29 de Abril en Singapur. Hay otra programada para el 17 y 18 de Noviembre de este mismo año, pero ésta será en Taiwan.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/0c66aaae8becc39e75baa9e51e4ffb0c/Day1_Speaker_02_Stefan_Esser.zip&#34;&gt;Targeting the iOS Kernel&lt;/a&gt; (Stefan Esser)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/3a6e5b1f303449d9fdfd410b577c9cdf/Day1_Speaker_03_Ryan_MacArthur.zip&#34;&gt;Fine-Grained Tracing Without Binary Instrumentation&lt;/a&gt; (Ryan MacArthur)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/9866adb5fa224fcb824dd21ca952548e/Day1_Speaker_04_Udi_Shamir.zip&#34;&gt;Malware Classification&lt;/a&gt; (Udi Shamir)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/797037249461f847c35ddda46cd22434/Day1_Speaker_05_Grugq.zip&#34;&gt;Mobile Money is not a Ringtone&lt;/a&gt; (The Grugq)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/933e1aed1d6e1ec1016fe46134bbe189/Day1_Speaker_06_Don_Bailey.zip&#34;&gt;A Million Little Tracking Devices&lt;/a&gt; (Don Bailey)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/061bcbfc04d20a005938c93f08971a96/Day1_Speaker_07_Ben_Nagy.zip&#34;&gt;The Bug Shop&lt;/a&gt; (Ben Nagy)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/f4d9a94e2988881b93e293b44b8270cc/Day2_Speaker_01_Laurent_Oudot.zip&#34;&gt;Inglourious Hackerds Targeting Web Clients&lt;/a&gt; (Laurent Oudot&#x9;)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/4b2bc8fb8a93e1427ceb0f90dde2f9d4/Day2_Speaker_02_Moti_Joseph.zip&#34;&gt;The road of a bug hunter&lt;/a&gt; (Moti Joseph)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/22924ccfc191e54c145101b37b616587/Day2_Speaker_03_Assaf_Nativ.zip&#34;&gt;Looking Into the Eye of the Bits&lt;/a&gt; (Assaf Nativ)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/cf272427224c550a7f39ebaae737e5fa/Day2_Speaker_04_Philippe_Langlois.zip&#34;&gt;Telecom Signaling attacks on 3G and LTE networks&lt;/a&gt; (Philippe Langlois)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/a5a13fb6296c70b0095d89a5e309ee01/Day2_Speaker_05_Alfredo_Ortega.zip&#34;&gt;Fuzzing and Debugging Cisco IOS&lt;/a&gt; (Alfredo Ortega)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.syscan.org/index.php/download/get/ac134e2cbe7917bf2a8f3036e7b783b3/Day2_Speaker_06_Marc_Schonefeld.zip&#34;&gt;Gold or Amalgam&lt;/a&gt; (Marc Schonefeld)&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;a href=&#34;http://www.syscan.org/index.php/download&#34;&gt;Enlace original&lt;/a&gt;</description>
+			</item>
+	</channel>
+</rss>

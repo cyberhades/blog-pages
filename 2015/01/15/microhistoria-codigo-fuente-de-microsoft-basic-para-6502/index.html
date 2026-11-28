@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Microhistoria: Código fuente de Microsoft BASIC para 6502 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Microhistoria: Código fuente de Microsoft BASIC para 6502</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>2 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2015-01-15T04:10:55&#43;00:00">15 de enero de 2015</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/historia/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Historia
+    </a>
+    
+    <a href="/categories/microsoft/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microsoft
+    </a>
+    
+    <a href="/categories/microhistoria/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microhistoria
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><a title="Bill-Gates-and-Paul-Allen-19811.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/bill-gates-and-paul-allen-19811jpg_16282523982_o_opt.jpg">
+<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/bill-gates-and-paul-allen-19811jpg_16282523982_o_opt.jpg" alt="Bill-Gates-and-Paul-Allen-19811.jpg" width="500" height="346" /></a>
+<p>Ya <a href="http://0xword.com/es/libros/31-libro-microhistorias-informatica.html">sabemos</a> todos como fueron los inicios de Microsoft, o debería decir Micro-Soft.</p>
+<p>Básicamente el primer producto que Microsoft creó fue el <a href="http://es.wikipedia.org/wiki/Altair_BASIC">Altair Basic</a>, un intérprete de Basic para <a href="http://es.wikipedia.org/wiki/Altair_8800">Altair 8800</a>. A partir de éste, la empresa de Redmon empezó a crear versiones de dicho intérprete para otras arquitecturas como el 6800 de Motorola, Z80 o el <a href="http://es.wikipedia.org/wiki/MOS_6502">MOS 6502</a>, entre otros.</p>
+<p>La creación de Microsoft Basic, empezando con su versión para Altair 8800, fue creado en un PDP-10, por lo tanto Microsoft no sólo tenía que crear el propio intérprete sino también el código de emulación para cada una de las arquitecturas para las que lo desarrollaron.</p>
+<p>En el <a href="http://www.pagetable.com/docs/M6502.MAC.txt">código fuente de la versión para MOS 6502</a> fue escrito usando el <a href="http://en.wikipedia.org/wiki/MACRO-10">lenguaje ensamblador MACRO-10</a>. En el mismo se pueden ver las distintas rutinas o macros para facilitar ciertas partes del desarrollo del intérprete, ciertas constantes para personalizar la compilación del mismo, entre las que se encuentra una llamada: REALIO.</p>
+<code>
+REALIO=4 ;5=STM
+;4=APPLE.
+;3=COMMODORE.
+;2=OSI
+;1=MOS TECH,KIM
+;0=PDP-10 SIMULATING 6502</code>
+<p> </p>
+<p>Esta constante es donde definimos la plataforma para la que queremos compilar.</p>
+<p>Entre las distintas arquitecturas tenemos:</p>
+<table border="0">
+<tbody>
+<tr>
+<th>Valor</th>
+<th>Comentario</th>
+<th>Banner</th>
+<th>Máquina</th>
+</tr>
+<tr>
+<td>0</td>
+<td><tt>PDP-10 SIMULATING 6502</tt></td>
+<td><tt>SIMULATED BASIC FOR THE 6502 V1.1</tt></td>
+<td>Paul Allen’s Simulator on PDP-10</td>
+</tr>
+<tr>
+<td>1</td>
+<td><tt>MOS TECH,KIM</tt></td>
+<td><tt>KIM BASIC V1.1</tt></td>
+<td>MOS KIM-1</td>
+</tr>
+<tr>
+<td>2</td>
+<td><tt>OSI</tt></td>
+<td><tt>OSI 6502 BASIC VERSION 1.1</tt></td>
+<td>OSI Model 500</td>
+</tr>
+<tr>
+<td>3</td>
+<td><tt>COMMODORE</tt></td>
+<td><tt>### COMMODORE BASIC ###</tt></td>
+<td>Commodore PET 2001</td>
+</tr>
+<tr>
+<td>4</td>
+<td><tt>APPLE</tt></td>
+<td><tt>APPLE BASIC V1.1</tt></td>
+<td>Apple II</td>
+</tr>
+<tr>
+<td>5</td>
+<td><tt>STM</tt></td>
+<td><tt>STM BASIC V1.1</tt></td>
+<td>(unreleased)</td>
+</tr>
+</tbody>
+</table>
+Por lo que <a href="http://0xword.com/libros/31-libro-microhistorias-informatica.html">conocemos sobre el Altair Basic</a> y el de la <a href="http://harry-lewis.blogspot.com/2011/03/who-wrote-how-much-of-original.html">versión para 8080</a>, el código de este intérprete fue escrito por Bill Gates, Paul Allen y <a href="http://es.wikipedia.org/wiki/Monte_Davidoff">Monte Davidoff</a>. Paul Allen se encargó de las rutinas de emulación, las macros y código de soporte, Davidoff fue contratado para escribir principalmente las rutinas de operaciones en coma flotante y parece que escribió la librería matemáticas y Bill Gates escribió el resto con la ayuda de <a href="http://en.wikipedia.org/wiki/Ric_Weiland">Ric Weiland</a>, como se puede ver en los comentarios.
+<p>A través del código se pueden ver otras curiosidades, incluido el <a href="http://www.pagetable.com/?p=43">huevo de pascua introducido por Bill Gates</a> en la versión para Commodore PET, en la que si escribes “WAIT6502,1″, aparece MICROSOFT! en la parte superior izquierda, sobrescribiendo la palabra COMMODORE.</p>
+<a title="pet2.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pet2png_16281542251_o_opt.png">
+<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pet2png_16281542251_o_opt.png" alt="pet2.png" width="384" height="282" /></a>
+<a title="pet3.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pet3png_15663451843_o_opt.png">
+<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pet3png_15663451843_o_opt.png" alt="pet3.png" width="384" height="282" /></a>
+<p>En la web <a href="http://www.pagetable.com/?p=774">pagetable.com</a> hacen un repaso mucho más detallado y técnico, así que no dejes de visitar el enlace si quieres conocer más al respecto.</p>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/microsoft/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Microsoft
+      </a>
+        <a href="/tags/basic/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        BASIC
+      </a>
+        <a href="/tags/c%C3%B3digo-fuente/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Código Fuente
+      </a>
+        <a href="/tags/6502/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        6502
+      </a>
+        <a href="/tags/microhistoria/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Microhistoria
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

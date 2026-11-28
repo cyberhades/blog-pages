@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hackernews on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hackernews/</link>
+		<description>Recent content in Hackernews on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 06 Mar 2012 01:11:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hackernews/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aplicación móvil de Hacker News - The making of</title>
+				<link>https://www.cyberhades.com/2012/03/06/aplicacion-movil-de-hacker-news-the-making-of/</link>
+				<pubDate>Tue, 06 Mar 2012 01:11:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/06/aplicacion-movil-de-hacker-news-the-making-of/</guid>
+				<description>&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/apppng_6811304524_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/apppng_6811304524_o_opt.png&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con este título de película os traemos una &lt;a href=&#34;http://cheeaun.com/blog/2012/03/how-i-built-hacker-news-mobile-web-app&#34;&gt;entrada&lt;/a&gt; muy interesante, al menos para aquellos que desarrollen aplicaciones para dispositivos móviles o tengan la intención de hacerlo.&lt;/p&gt;&#xA;&lt;p&gt;Es una &lt;a href=&#34;http://cheeaun.github.com/hnmobile/landing/&#34;&gt;aplicación&lt;/a&gt; creada para iPhone/iPad (Safari Móvil) para leer las noticias del famoso portal &lt;a href=&#34;http://news.ycombinator.com/&#34;&gt;Hacker News&lt;/a&gt;. Hasta aquí nada del otro mundo. El reto real de dicho proyecto era el crear una aplicación web, no nativa, pero que cuyo parecido y comportamiento (look and feel) fuera el nativo. El artículo nos explica con todo detalle la generación de los gráficos/iconos y el CSS (hoja de estilos) para conseguir dicho parecido.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Busca on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/busca/</link>
+		<description>Recent content in Busca on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Nov 2011 16:25:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/busca/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google ya indexa comentarios de Facebook</title>
+				<link>https://www.cyberhades.com/2011/11/03/google-ya-indexa-comentarios-de-facebook/</link>
+				<pubDate>Thu, 03 Nov 2011 16:25:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/03/google-ya-indexa-comentarios-de-facebook/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;fb-comment-scoble by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fb-comment-scoble_6308812799_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fb-comment-scoble_6308812799_o_opt.jpg&#34; alt=&#34;fb-comment-scoble&#34; width=&#34;500&#34; height=&#34;308&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Imágen de &lt;a href=&#34;http://www.labnol.org/internet/google-indexes-facebook-comments/20295/&#34;&gt;DigitalInspirations&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya lo dijo &lt;a href=&#34;http://en.wikipedia.org/wiki/Matt_Cutts&#34;&gt;Matt Cutts&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;blockquote&gt;&lt;strong&gt;Googlebot es cada vez más inteligente.  Ahora tiene la habilidad de ejecutar AJAX/JavaScript para indexar algunos comentarios dinámicos..&lt;/strong&gt;&lt;/blockquote&gt;&#xA;&lt;div&gt;Antes no podía ya que estaban en&lt;strong&gt; JavaScript&lt;/strong&gt; y en un &lt;a href=&#34;http://es.wikipedia.org/wiki/Iframe&#34;&gt;iFrame&lt;/a&gt;, que lo hacía invisible al &lt;a href=&#34;http://es.wikipedia.org/wiki/Googlebot&#34;&gt;Bot de Google&lt;/a&gt;.&lt;/div&gt;&#xA;&lt;div&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.codigogeek.com/2011/11/02/google-indexa-comentarios-de-facebook/&#34;&gt;CodigoGeek&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: En busca de hackers</title>
+				<link>https://www.cyberhades.com/2011/02/04/er-docu-der-finde-en-busca-de-hackers/</link>
+				<pubDate>Fri, 04 Feb 2011 19:21:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/04/er-docu-der-finde-en-busca-de-hackers/</guid>
+				<description>&lt;p&gt;¿Algún lector que aparezca en el vídeo?&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;428&#34; height=&#34;346&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.webislam.com/flash/mediaplayer.swf?file=http://video.webislam.com/files/2008/05/en-busca-de-hackers.flv&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;428&#34; height=&#34;346&#34; src=&#34;http://www.webislam.com/flash/mediaplayer.swf?file=http://video.webislam.com/files/2008/05/en-busca-de-hackers.flv&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;a style=&#34;color: #548700; font-family: Helvetica,Arial,sans-serif; font-size: 12px; font-weight: bold; text-decoration: none;&#34; title=&#34;Webislam Video&#34; href=&#34;http://www.webislam.com/?idv=796&#34;&gt;&lt;em style=&#34;color: #313131;&#34;&gt;Web&lt;/em&gt;Islam&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

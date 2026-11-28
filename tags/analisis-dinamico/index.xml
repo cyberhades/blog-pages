@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Analisis Dinamico on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/analisis-dinamico/</link>
+		<description>Recent content in Analisis Dinamico on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 24 Aug 2014 19:18:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/analisis-dinamico/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Clase gratuita sobre análisis dinámico de malware</title>
+				<link>https://www.cyberhades.com/2014/08/24/clase-gratuita-sobre-analisis-dinamico-de-malware/</link>
+				<pubDate>Sun, 24 Aug 2014 19:18:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/08/24/clase-gratuita-sobre-analisis-dinamico-de-malware/</guid>
+				<description>&lt;a title=&#34;malware.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/malwarejpg_15019105821_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/malwarejpg_15019105821_o_opt.jpg&#34; alt=&#34;malware.jpg&#34; width=&#34;500&#34; height=&#34;261&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://opensecuritytraining.info&#34;&gt;una de mis webs favoritas&lt;/a&gt; acaban de publicar los vídeos de la clase sobre &lt;a href=&#34;http://opensecuritytraining.info/MalwareDynamicAnalysis.html&#34;&gt;análisis dinámico de malware&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;La clase está planificada para 3 días, pero desafortunadamente, debido a un problema técnico, los vídeos del tercer día no están disponibles. De todas formas hay bastante material publicado.&lt;/p&gt;&#xA;&lt;p&gt;Te puedes descargar todo el material en formato &lt;a href=&#34;http://opensecuritytraining.info/MalwareDynamicAnalysis_files/MalwareDynamicAnalysis_PDFslides_201403_1.zip&#34;&gt;PDF&lt;/a&gt; u &lt;a href=&#34;http://opensecuritytraining.info/MalwareDynamicAnalysis_files/MalwareDynamicAnalysis_ODFslides_201403_1.zip&#34;&gt;ODP&lt;/a&gt;. Dentro del archivo ZIP, hay otro archivo ZIP con malware, éste ZIP está protegido por la contraseña &amp;ldquo;infected&amp;rdquo; (sin las comillas).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Load on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/load/</link>
+		<description>Recent content in Load on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 21 Jun 2011 20:14:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/load/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>La web tarda demasiado (Infografía)</title>
+				<link>https://www.cyberhades.com/2011/06/21/la-web-tarda-demasiado-infografia/</link>
+				<pubDate>Tue, 21 Jun 2011 20:14:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/21/la-web-tarda-demasiado-infografia/</guid>
+				<description>&lt;p&gt;Interesante gráfico sobre donde se va el tiempo de carga de una página web, cuya media parece ser que son 6 segundos.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/6_seconds_page_loads_infographic_610x1348png_5857555810_o_opt.png&#34; title=&#34;6_Seconds_Page_Loads_Infographic_610x1348.png by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/6_seconds_page_loads_infographic_610x1348png_5857555810_o_opt.png&#34; width=&#34;463&#34; height=&#34;1024&#34; alt=&#34;6_Seconds_Page_Loads_Infographic_610x1348.png&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://news.cnet.com/8301-13846_3-20072653-62/the-web-is-taking-too-long-infographic/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

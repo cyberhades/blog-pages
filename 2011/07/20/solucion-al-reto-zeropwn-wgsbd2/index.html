@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Solución al reto zeropwn #wgsbd2 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Solución al reto zeropwn #wgsbd2</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>4 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2011-07-20T05:06:49&#43;00:00">20 de julio de 2011</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/seguridad/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Seguridad
+    </a>
+    
+    <a href="/categories/hacking/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hacking
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><a title="hashkey.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hashkeyjpg_5956170705_o_opt.jpg">
+<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hashkeyjpg_5956170705_o_opt.jpg" alt="hashkey.jpg" width="320" height="158" /></a>
+<p>Esta prueba, como parecía de las difíciles no la intenté hasta que vi que pusieron una pista :). Y vaya pista, el código fuente del programa que actuaba de servidor y un fichero de texto con muuuuuchas palabras. El típico fichero diccionario de claves.</p>
+<p>Lo que teníamos era un servicio escuchando por el puerto 8008 en wargame.securitybydefault.com. Cuando nos conectábamos a dicho puerto recibíamos algo como:</p>
+<pre class="brush: xml"><!--?xml version='1.0'?--><stream:stream from='war.game.sbd'><stream:features><mechanisms xmlns='urn:ietf:params:xml:ns:xmpp-sasl'><mechanism>DIGEST-MD5</mechanism></mechanisms></stream:features><challenge xmlns='urn:ietf:params:xml:ns:xmpp-sasl'>bm9uY2U9IjEzMTExMzA1NzAiLHFvcD0iYXV0aCIsY2hhcnNldD11dGYtOCxh
+bGdvcml0aG09bWQ1LXNlc3M=
+</challenge></pre>
+<p>El servidor nos está mandando algo codificado en Base64.</p>
+<pre class="brush: text">bm9uY2U9IjEzMTExMjI3OTMiLHFvcD0iYXV0aCIsY2hhcnNldD11dGYtOCxhbGdvcml0aG09bWQ1LXNlc3M=</pre>
+<p>Si lo decodificamos, obtenemos:</p>
+<pre class="brush: text">nonce="1311122793",qop="auth",charset=utf-8,algorithm=md5-sess</pre>
+<p>Si miramos el código fuente del servidor, vemos que los campos <strong>qop</strong>, <strong>charset</strong> y <strong>algorithm</strong> son constantes. El único campo que es variable es <strong>nonce</strong>, que es el tiempo (en segundos) en el que el servidor nos manda el mensaje. Como veremos más adelante, será el único valor que tenemos que sacar de la primera respuesta que recibimos.</p>
+<p>Una vez el servidor nos manda los datos arriba mencionados, espera respuesta por nuestra parte. De nuevo, mirando el código fuente del servidor, vemos que lo que espera es una cadena de texto codificada a Base64 con la siguiente estructura:</p>
+<pre class="brush: text">username="zero_cool",realm="war.game.sbd",nonce="XXXX",cnonce="XXXX",nc="XXX",qop="auth",digest-uri="xmpp/war.game.sbd",response="XXX",charset="utf-8"</pre>
+<p>Expliquemos cada campo:</p>
+<p>El <strong>username</strong> debe ser zero_cool, este dato se nos daba como parte inicial del reto.</p>
+<p>El <strong>realm</strong> lo podemos sacar de la respuesta inicial (&hellip;&hellip;), aunque al ser un valor constante, lo usaremos como tal en nuestro script.</p>
+<p>El campo <strong>nonce</strong> como dije antes es variable y lo tenemos que sacar de la primera respuesta del servidor. Este es el código que usaremos para extraer dicho dato:</p>
+<pre class="brush: ruby">chal = xml.xpath("//challenge").text
+dec_chal = Base64.decode64(chal)
+nonce = dec_chal.split(",")[0].split("=")[1].gsub("\"","")</pre>
+<p>Los campos <strong>cnonce</strong> y <strong>nc</strong> son dos datos que manda el cliente y que el servidor usa como tales, así que podemos mandarle lo que queramos. Los únicos requisitos son que cnonce debe ser del tipo numérico y nc del tipo texto.</p>
+<p>Los campos <strong>qop</strong>, <strong>digest-uri</strong> y <strong>charset</strong>, de nuevo deben tener los valores que mostramos más arriba, puesto que son los valores que espera el servidor.</p>
+<p>Y por último tenemos el campo <strong>response</strong>, que es el que tiene más miga de todos y es donde vamos a mandar nuestro password. Para calcular este campo tomé prestada la función que usa el servidor :) para comparar lo que mandamos. La función tiene esta pinta:</p>
+<pre class="brush: ruby">def sasl_md5_chall(uname, pass, realm, nonce, cnonce, nc, digest_uri, qop)
+
+    hA1data = Digest::MD5.digest("#{uname}:#{realm}:#{pass}")
+    hA1data = hA1data + ":#{nonce}:#{cnonce}".force_encoding("UTF-8")
+    hA1 = Digest::MD5.hexdigest(hA1data)
+    hA2 = Digest::MD5.hexdigest("AUTHENTICATE:#{digest_uri}")
+    hash = Digest::MD5.hexdigest("#{hA1}:#{nonce}:#{nc}:#{cnonce}:#{qop}:#{hA2}")
+
+    return hash
+end</pre>
+<p>Como podemos ver, tenemos todos los parámetros que la función espera, menos la contraseña (pass). Aquí es donde entra en juego el fichero de passwords que os comenté al principio.</p>
+<p>Veamos un ejemplo de la cadena que tendríamos que mandar con el password 12345 y nonce = 1311128886:</p>
+<pre class="brush: text"><response>ddXNlcm5hbWU9Inplcm9fY29vbCIscmVhbG09Indhci5nYW1lLnNiZCIsbm9u
+Y2U9IjEzMTExMjg4ODYiLGNub25jZT0iMSIsbmM9IjEiLHFvcD0iYXV0aCIs
+ZGlnZXN0LXVyaT0ieG1wcC93YXIuZ2FtZS5zYmQiLHJlc3BvbnNlPSI4ZTlh
+Yzc5YzFiNjViMmQ0Yjk2NDE2MWYwYTk2YmNjMCIsY2hhcnNldD0idXRmLTgi</response></pre>
+<p>Y si el password es incorrecto el servidor respondería con:</p>
+<pre class="brush: text"><error>Invalid password, keep trying</error></pre>
+<p>Y si fuera correcto:</p>
+<pre class="brush: text"><success xmlns='urn:ietf:params:xml:ns:xmpp-sasl'>XXXXXXXXXXX</success></pre>
+<p>Donde las Xs será nuestro token codificado en Base64.</p>
+<p>En resumidas cuentas, lo que tenemos que hacer es:</p>
+<ol>
+	<li>Leer password del fichero de texto</li>
+	<li>Conectamos al servidor</li>
+	<li>Leemos la primera respuesta para sacar el valor de <strong>nonce</strong></li>
+	<li>Preparar y mandar nuestra respuesta</li>
+	<li>Si el servidor responde con &lt;<strong>error</strong>&gt; volver a empezar con el siguiente password</li>
+	<li>Si responde con <strong>success</strong> decodificar el texto en Base64 y ya tenemos nuestro token.</li>
+</ol>
+Este es el script que yo usé:
+<pre class="brush: ruby">#!/usr/bin/env ruby
+<p>require &rsquo;nokogiri'
+require &ldquo;digest/md5&rdquo;
+require &ldquo;socket&rdquo;
+require &ldquo;base64&rdquo;
+require &ldquo;timeout&rdquo;</p>
+<p>$server = &ldquo;wargame.securitybydefault.com&rdquo;
+$port = &ldquo;8008&rdquo;
+$login_user = &ldquo;zero_cool&rdquo;
+$login_pass = &ldquo;12345&rdquo;
+$realm = &ldquo;war.game.sbd&rdquo;
+$qop = &ldquo;auth&rdquo;
+$charset = &ldquo;utf-8&rdquo;
+$digest_uri = &ldquo;xmpp/war.game.sbd&rdquo;
+$cnonce = 1
+$nc = &ldquo;1&rdquo;</p>
+<p>def sasl_md5_chall(uname, pass, realm, nonce, cnonce, nc, digest_uri, qop)</p>
+<pre><code>hA1data = Digest::MD5.digest(&quot;#{uname}:#{realm}:#{pass}&quot;)
+hA1data = hA1data + &quot;:#{nonce}:#{cnonce}&quot;.force_encoding(&quot;UTF-8&quot;)
+hA1 = Digest::MD5.hexdigest(hA1data)
+hA2 = Digest::MD5.hexdigest(&quot;AUTHENTICATE:#{digest_uri}&quot;)
+hash = Digest::MD5.hexdigest(&quot;#{hA1}:#{nonce}:#{nc}:#{cnonce}:#{qop}:#{hA2}&quot;)
+
+return hash
+</code></pre>
+<p>end</p>
+<p>def check(pass)
+s = TCPSocket.open($server, $port)
+response = s.gets
+response += s.gets</p>
+<pre><code>xml = Nokogiri::HTML(response)
+
+chal = xml.xpath(&quot;//challenge&quot;).text
+dec_chal = Base64.decode64(chal)
+nonce = dec_chal.split(&quot;,&quot;)[0].split(&quot;=&quot;)[1].gsub(&quot;\&quot;&quot;,&quot;&quot;)
+
+hashed_resp = sasl_md5_chall($login_user, pass, $realm, nonce, $cnonce, $nc, $digest_uri, $qop)
+
+resp_back = &quot;username=\&quot;zero_cool\&quot;,realm=\&quot;war.game.sbd\&quot;,nonce=\&quot;#{nonce}\&quot;,cnonce=\&quot;#{$cnonce}\&quot;,nc=\&quot;#{$nc}\&quot;,qop=\&quot;auth\&quot;,digest-uri=\&quot;xmpp/war.game.sbd\&quot;,response=\&quot;#{hashed_resp}\&quot;,charset=\&quot;utf-8\&quot;&quot;
+
+resp_back2 = &quot;&lt;response&gt;&quot;+Base64.encode64(resp_back)+&quot;&lt;/response&gt;&quot;
+s.write resp_back2 + &quot;\n&quot;
+response = &quot;&quot;
+while l = s.gets
+	response += l
+end
+return response
+</code></pre>
+<p>end</p>
+<p>f = File.new(&ldquo;password.txt&rdquo;, &ldquo;r&rdquo;)
+while (line = f.gets)
+$user_pass = line.chop
+puts &ldquo;Trying: #{$user_pass}&rdquo;
+result = check(line.chop)
+puts result
+if result.include?(&lsquo;success&rsquo;) then
+puts result
+break
+end
+end
+f.close
+</pre>
+Para concluir, decir que el password correcto era: <strong>unix</strong> y la repuesta recibida fue:</p>
+<pre class="brush: text"><success xmlns='urn:ietf:params:xml:ns:xmpp-sasl'>SGVyZSBpcyB5b3VyIGRhbW4gZmxhZzogSV9Mb1ZlX0FuZ2VsaW5hX0owTGllXw==</success></pre>
+<p>Y si decodificamos la cadena de texto obtenemos:</p>
+<p>Here is your damn flag: <strong>I_LoVe_Angelina_J0Lie_</strong></p>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/wgsbd/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Wgsbd
+      </a>
+        <a href="/tags/writeup/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Writeup
+      </a>
+        <a href="/tags/zeropwn/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Zeropwn
+      </a>
+        <a href="/tags/soluci%C3%B3n/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Solución
+      </a>
+        <a href="/tags/challenge/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Challenge
+      </a>
+        <a href="/tags/reto/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Reto
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

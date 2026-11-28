@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Disco Duro on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/disco-duro/</link>
+		<description>Recent content in Disco Duro on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 28 Feb 2016 15:08:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/disco-duro/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo recuperar los datos de un disco duro</title>
+				<link>https://www.cyberhades.com/2016/02/28/como-recuperar-los-datos-de-un-disco-duro/</link>
+				<pubDate>Sun, 28 Feb 2016 15:08:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/02/28/como-recuperar-los-datos-de-un-disco-duro/</guid>
+				<description>&lt;p&gt;&#xA;&lt;a href=&#34;https://www.youtube.com/watch?v=rH8yjkVCdsA&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   https://www.youtube.com/watch?v=rH8yjkVCdsA&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;No intentes esto en casa a menos que sepas verdaderamente lo que estás haciendo! :D&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>5MB de disco duro en 1956</title>
+				<link>https://www.cyberhades.com/2011/12/18/5mb-de-disco-duro-en-1956/</link>
+				<pubDate>Sun, 18 Dec 2011 18:22:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/18/5mb-de-disco-duro-en-1956/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;5mb by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/5mb_6532197369_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/5mb_6532197369_o_opt.jpg&#34; alt=&#34;5mb&#34; width=&#34;580&#34; height=&#34;1180&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.geeksaresexy.net/&#34;&gt;Geeks Are Sexy.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La forma más sencilla de convertir un disco FAT32 a NTFS</title>
+				<link>https://www.cyberhades.com/2011/04/16/la-forma-mas-sencilla-de-convertir-un-disco-fat32-a-ntfs/</link>
+				<pubDate>Sat, 16 Apr 2011 09:00:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/16/la-forma-mas-sencilla-de-convertir-un-disco-fat32-a-ntfs/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;convertfat32 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/convertfat32_5621662915_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/convertfat32_5621662915_o_opt.png&#34; alt=&#34;convertfat32&#34; width=&#34;510&#34; height=&#34;297&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Abre una línea de comandos y, suponiendo que la unidad G: es la que queremos convertir, escribe:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;convert G: /FS:NTFS&lt;/span&gt;&lt;/pre&gt;&#xA;&lt;p&gt;Tardará un rato pero &lt;strong&gt;no tienes que copiar tus datos &lt;/strong&gt;(yo de todas formas haría copia de seguridad por si acaso), este comando&lt;span style=&#34;text-decoration: underline;&#34;&gt; no debería borrarlos&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p&gt;No se puede hacer al revés, NTFS a FAT32, tendrías que volver a formatear el disco. Sencillo pero efectivo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Algunos consejos para usar de forma óptima un disco duro externo</title>
+				<link>https://www.cyberhades.com/2010/05/13/algunos-consejos-para-usar-un-disco-duro-externo/</link>
+				<pubDate>Thu, 13 May 2010 18:09:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/13/algunos-consejos-para-usar-un-disco-duro-externo/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13744 aligncenter&#34; title=&#34;500x_owc_external_hard_drive_by_miss__karen&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/05/500x_owc_external_hard_drive_by_miss__karen.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;255&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un disco duro externo lo usamos para guardar todo tipo de información, pero la pregunta es ¿lo hacemos correctamente aprovechando de forma efectiva su funcionamiento y espacio?. Si lo usamos bien &lt;strong&gt;podemos aumentar la velocidad del ordenador y usar los ficheros almacenados de una forma más eficiente&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estos son algunos ejemplos de optimización:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Mueve tus librerias:&lt;/span&gt;&lt;/strong&gt; &lt;strong&gt;iTunes, Lightroom, Windows Media Player&lt;/strong&gt; y otros programas multimedia están basados en librerías. Estos programas saben exactamente donde están tus ficheros y cómo acceder a ellos. Moviendo grandes librerías de música y video al disco extraible, tendrás más espacio en disco y todo funcionará exactamente igual.  Un ejemplo es &lt;a href=&#34;http://www.apple.com/es/itunes/&#34;&gt;iTunes&lt;/a&gt;, si sólo lo usas  para sincronizar las canciones funcionará mejor en un disco extraible.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Intentando recuperar un disco duro estropeado enfriándolo en el frigorífico</title>
+				<link>https://www.cyberhades.com/2010/04/13/intentando-recuperar-un-disco-duro-estropeado-enfriandolo-en-el-frigorifico/</link>
+				<pubDate>Tue, 13 Apr 2010 16:50:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/13/intentando-recuperar-un-disco-duro-estropeado-enfriandolo-en-el-frigorifico/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13299 aligncenter&#34; title=&#34;hd-in-freezer&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/hd-in-freezer.jpg&#34; alt=&#34;&#34; width=&#34;438&#34; height=&#34;248&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Así es, he oido ya casi de todo, desde&lt;em&gt; usar imanes&lt;/em&gt; para desbloquear el cabezal hasta el&lt;em&gt; golpe mágico&lt;/em&gt; (tirarlo contra el suelo) ;) pero no tenía ni idea de este método que según los chicos de &lt;strong&gt;Lifehacker&lt;/strong&gt;, puede funcionar. Al parecer tienes que introducirlo cuando veas que está empezando a dar problemas, estos son los pasos:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Quita el disco duro del ordenador...   O_o&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Coloca el disco duro dentro de una bolsa especial de congelar (de las buenas)&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Coloca el disco duro envuelto en esta bolsa dentro de otra bolsa igual (al parecer, esto es importante).&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Colócalo en el congelador donde más enfríe.&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Déjalo unas 12 horas por lo menos&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Una vez frío, instala el disco duro en el ordenador y empieza a salvar toda la información que puedas.&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Cuando falle de nuevo el disco duro, vuelve a repetir el proceso otras 12 horas más.&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Puede que tengas que repetirlo tantas veces como necesites para recuperar la información completa.&lt;/span&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Cómo puede funcionar esto?, bueno esta es la mejor teoría que he encontrado. Cuando se enfría la unidad de disco, &lt;strong&gt;las partes mecánicas se contráen y endurecen&lt;/strong&gt; (incluso sujeta las posibles partes aflojadas),&lt;strong&gt; mejora las zonas con posibles problemas eléctricos&lt;/strong&gt; (grietas de soldadura por ejemplo), y siempre teniendo en cuenta que en la electrónica, &lt;strong&gt;todo funciona mejor cuanto más frío esté&lt;/strong&gt;.&lt;span style=&#34;text-decoration: underline;&#34;&gt; Las bolsas de plástico son para evitar la humedad&lt;/span&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Disk Space Fan, para analizar el contenido de tu disco duro</title>
+				<link>https://www.cyberhades.com/2010/03/01/disk-space-fan-para-analizar-el-contenido-de-tu-disco-duro/</link>
+				<pubDate>Mon, 01 Mar 2010 18:30:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/01/disk-space-fan-para-analizar-el-contenido-de-tu-disco-duro/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/diskspacefan.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12445 aligncenter&#34; title=&#34;diskspacefan&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/diskspacefan.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;316&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&#xA;&lt;p&gt;Esta aplicación &lt;span style=&#34;text-decoration: underline;&#34;&gt;analiza el contenido del disco duro y luego te muestra en un gráfico el resultado&lt;/span&gt;.  Tiene dos características que lo hacen especial al resto de aplicaciones similares, la primera es la velocidad a la hora de analizar el disco duro y la segunda es la posibilidad de&lt;strong&gt; hacer click en cualquiera de los resultados mostrados&lt;/strong&gt; (sectores)  e ir &lt;strong&gt;avanzando&lt;/strong&gt; (haciendo un &lt;strong&gt;zoom con una animación espectacular&lt;/strong&gt;) hasta el nivel mismo del fichero.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>10 formas de destruir un disco duro</title>
+				<link>https://www.cyberhades.com/2009/08/22/10-formas-de-destruir-un-disco-duro/</link>
+				<pubDate>Sat, 22 Aug 2009 18:47:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/22/10-formas-de-destruir-un-disco-duro/</guid>
+				<description>&lt;p&gt;En Cyberhades ya hemos hablado alguna vez sobre &lt;a href=&#34;http://www.cyberhades.com/2009/02/21/destructora-de-discos-duros/&#34;&gt;destructoras de discos duros&lt;/a&gt;. En PC Pro, a raiz del post que publicaron sobre una &lt;a href=&#34;http://www.pcpro.co.uk/blogs/2009/08/14/meet-bustadrive-a-home-made-hard-disk-destroyer&#34;&gt;destructora de discos duros casero&lt;/a&gt; y todo el revuelo de &lt;a href=&#34;http://it.slashdot.org/comments.pl?sid=1338469&#34;&gt;comentarios&lt;/a&gt; que se produjo en Slashdot sobre el tema. Ahora veo a través de &lt;a href=&#34;http://it.slashdot.org/story/09/08/21/1233204/Ten-Ways-To-Destroy-a-Hard-Disk?from=rss&#34;&gt;Slashdot&lt;/a&gt;, que han vuelto  a publicar otro artículo con las &lt;a href=&#34;http://www.pcpro.co.uk/blogs/2009/08/20/pc-pros-top-10-hard-disk-destruction-methods/&#34;&gt;10 formas de destruir un disco duro&lt;/a&gt;, basada en los comentarios que se desprendieron de dicho hilo en Slashdot.&#xA;A continuación listo y traduzco los métodos:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>A-DATA anuncia un disco duro 512Gb XPG SSD</title>
+				<link>https://www.cyberhades.com/2009/03/05/a-data-anuncia-un-disco-duro-512gb-xpg-ssd/</link>
+				<pubDate>Thu, 05 Mar 2009 15:12:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/05/a-data-anuncia-un-disco-duro-512gb-xpg-ssd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4867  aligncenter&#34; title=&#34;3-5-09-a-data-512mb-ssd&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/3-5-09-a-data-512mb-ssd.jpg&#34; alt=&#34;3-5-09-a-data-512mb-ssd&#34; width=&#34;397&#34; height=&#34;309&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.adata.com.tw/EN/newscenter.php?news_id=351&#34;&gt;A-DATA&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Será presentado este año en el &lt;a href=&#34;http://es.wikipedia.org/wiki/Cebit&#34;&gt;Cebit&lt;/a&gt;. Formato de disco duro de 2,5 pulgadas con 512 Gb de capacidad, es el de más capacidad hasta el momento usando tecnología &lt;a href=&#34;http://es.wikipedia.org/wiki/SSD&#34;&gt;SSD&lt;/a&gt;. La velocidad de transferencia que se anuncia es de 230MB/s de lectura y 160MB/s en escritura (&lt;a href=&#34;http://es.wikipedia.org/wiki/SATA&#34;&gt;SATA II&lt;/a&gt;). &lt;/p&gt;&#xA;&lt;p&gt;El tamaño de la unidad de disco es alucinante, 100x70x9,2 mm.&lt;/p&gt;&#xA;&lt;p&gt;Se nos hace la boca agua &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como cambiar (por otro de más capacidad) el disco duro de la PlayStation 3 en pocos minutos</title>
+				<link>https://www.cyberhades.com/2008/09/28/como-cambiar-por-otro-de-mas-capacidad-el-disco-duro-de-la-playstation-3-en-pocos-minutos/</link>
+				<pubDate>Sun, 28 Sep 2008 21:40:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/09/28/como-cambiar-por-otro-de-mas-capacidad-el-disco-duro-de-la-playstation-3-en-pocos-minutos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/ps3-larger-hard-drive1.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-1621&#34; title=&#34;ps3-larger-hard-drive1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/ps3-larger-hard-drive1-300x214.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;214&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/ps3-larger-hard-drive.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya os dije en el post que escribió nuestro amigo &lt;a href=&#34;http://ecetia.com/author/villa/&#34;&gt;Jose María Villalobos&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.cyberhades.com/?p=1572&#34;&gt;&#xA;&lt;a href=&#34;http://www.cyberhades.com/?p=1572&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cyberhades.com/?p=1572&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;que echaríamos un vistazo a como cambiar el disco duro de la PS3, y menos mal que esta vez Sony nos lo pone más fácil que con la PS2. Es muy sencillo y las ventajas son enormes.&lt;/p&gt;&#xA;&lt;p&gt;Manos a la obra:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ffff99;&#34;&gt;1.&lt;/span&gt;&lt;/strong&gt;  La &lt;a href=&#34;http://es.wikipedia.org/wiki/PlayStation_3&#34;&gt;PS3&lt;/a&gt; es compatible con cualquier &lt;a href=&#34;http://search-desc.ebay.es/search/search.dll?from=R40&amp;amp;fts=2&amp;amp;_trksid=m37&amp;amp;satitle=disco+duro+2.5+pulgadas+SATA&amp;amp;category0=&#34;&gt;disco duro SATA de 2.5 pulgadas &lt;/a&gt;tipo de los que se usan en los portátiles, de otro modo no cabría físicamente en la PS3.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

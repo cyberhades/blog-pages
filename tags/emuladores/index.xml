@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Emuladores on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/emuladores/</link>
+		<description>Recent content in Emuladores on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Feb 2013 10:03:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/emuladores/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pugsy&#39;s Cheats, colección de trucos para tu emulador</title>
+				<link>https://www.cyberhades.com/2013/02/02/pugsys-cheats-coleccion-de-trucos-para-tu-emulador/</link>
+				<pubDate>Sat, 02 Feb 2013 10:03:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/02/pugsys-cheats-coleccion-de-trucos-para-tu-emulador/</guid>
+				<description>&lt;img alt=&#34;Atari-living-room-1024x576&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/atari-living-room-1024x576_8436372258_o_opt.jpg&#34; width=&#34;620&#34; height=&#34;340&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Foto vista &lt;a href=&#34;http://obsoletegamer.com/e3-2011-classic-gaming-museum/&#34;&gt;aquí&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En esta &lt;a href=&#34;http://cheat.retrogames.com/guides.htm&#34;&gt;web&lt;/a&gt; encontrarás toda una &lt;strong&gt;gran colección de &#34;cheats&#34;&lt;/strong&gt; (trucos o modificaciones)  para poder pasarte de una vez, ese juego infernal que desde tu juventud no te deja dormir por no haberlo acabado en tus años mozos cuando visitabas las salas recreativas.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Tiene un apartado especial para &lt;a href=&#34;http://mamedev.org/&#34;&gt;MAME&lt;/a&gt; pero puedes encontrar &lt;em&gt;cheats&lt;/em&gt; para todo tipo de emuladores.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No solo te ofrece trucos y modificaciones para pasarte los juegos, también tiene una &lt;a href=&#34;http://cheat.retrogames.com/guides.htm&#34;&gt;buena colección de guías&lt;/a&gt; sobre las instrucciones de varios microprocesadores utilizados en videoconsolas y máquinas recreativas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Introducción a la emulación (I y II) por Santiago Romero</title>
+				<link>https://www.cyberhades.com/2009/08/29/introduccion-a-la-emulacion-i-y-ii-por-santiago-romero/</link>
+				<pubDate>Sat, 29 Aug 2009 16:30:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/29/introduccion-a-la-emulacion-i-y-ii-por-santiago-romero/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8045 aligncenter&#34; title=&#34;BallBreaker&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/BallBreaker.gif&#34; alt=&#34;BallBreaker&#34; width=&#34;280&#34; height=&#34;246&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;He encontrado en la web &lt;a href=&#34;http://www.speccy.org/wiki/doku.php&#34;&gt;Speccy&lt;/a&gt; esta &lt;span style=&#34;text-decoration: underline;&#34;&gt;introducción a la creación de emuladores&lt;/span&gt; (en castellano) hecha por &lt;strong&gt;Santiago Romero&lt;/strong&gt; en 2003. Es una visión general y una iniciación a la forma de crear emuladores y su funcionamiento. Habla de varias plataformas pero se centra en el &lt;strong&gt;ZX Spectrum&lt;/strong&gt; (la parte II está exclusivamente centrada en la emulación del Spectrum).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Me ha parecido interesante y muy ilustrativo para comprender el funcionamiento básico de los emuladores existentes, tanto de ordenadores como de máquinas recreativas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

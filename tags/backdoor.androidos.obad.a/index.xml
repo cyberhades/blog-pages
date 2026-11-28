@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Backdoor.AndroidOS.Obad.a on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/backdoor.androidos.obad.a/</link>
+		<description>Recent content in Backdoor.AndroidOS.Obad.a on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 08 Jun 2013 17:30:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/backdoor.androidos.obad.a/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El troyano más sofisticado para Android se llama Backdoor.AndroidOS.Obad.a</title>
+				<link>https://www.cyberhades.com/2013/06/08/el-troyano-mas-sofisticado-para-android-se-llama-backdoor-androidos-obad-a/</link>
+				<pubDate>Sat, 08 Jun 2013 17:30:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/08/el-troyano-mas-sofisticado-para-android-se-llama-backdoor-androidos-obad-a/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;android_trojan_04 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/android_trojan_04_8987163659_o_opt.jpg&#34;&gt;&lt;img alt=&#34;android_trojan_04&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/android_trojan_04_8987163659_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;182&#34; /&gt;&lt;/a&gt;&#xA;&lt;em&gt; Imagen, &lt;a href=&#34;https://www.securelist.com/en/blog/8106/The_most_sophisticated_Android_Trojan&#34;&gt;SecureList&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;Al menos eso comenta &lt;em&gt;&lt;a href=&#34;https://www.securelist.com/en/blog/8106/The_most_sophisticated_Android_Trojan&#34;&gt;Roman Unuchek&lt;/a&gt;&lt;/em&gt; de los laboratorios de &lt;a href=&#34;http://www.kaspersky.com/sp/&#34;&gt;Kaspersky&lt;/a&gt;.&#xA;&lt;p&gt;Su nombre es:&lt;/p&gt;&#xA;&lt;p&gt;&amp;ldquo;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;&lt;em&gt;Backdoor.AndroidOS.Obad.a&lt;/em&gt;&lt;/strong&gt;&lt;/span&gt;&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;Lo que les llamó más la atención del &lt;a href=&#34;http://es.wikipedia.org/wiki/Virus_troyano&#34;&gt;troyano&lt;/a&gt; era que nada más prepararlo para su análisis fue que &lt;strong&gt;todas las cadenas en el fichero &lt;a href=&#34;http://source.android.com/tech/dalvik/dex-format.html&#34;&gt;DEX&lt;/a&gt; estaban cifradas y además el código estaba &lt;a href=&#34;http://es.wikipedia.org/wiki/Ofuscaci%C3%B3n&#34;&gt;ofuscado&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Se aprovecha de varios agujeros de seguridad (&lt;a href=&#34;http://es.wikipedia.org/wiki/Exploit&#34;&gt;exploits&lt;/a&gt;) aún no documentados de &lt;em&gt;Android&lt;/em&gt; lo que hace que sea muy difícil de analizar. Es capaz de enviar &lt;em&gt;SMS&lt;/em&gt; a números de servicios de pago, descargar otro malware e instalarlo en el dispositivo, enviar también &lt;a href=&#34;http://es.wikipedia.org/wiki/Malware&#34;&gt;malware&lt;/a&gt; vía &lt;em&gt;Bluetooh&lt;/em&gt;, ejecutar comandos remotos desde la consola, vamos toda una pesadilla. En cuanto se instala intenta obtener privilegios de administrador (&lt;em&gt;root&lt;/em&gt;)  y &lt;strong&gt;se oculta de forma que no se muestra como una aplicación con dichos derechos, pasando desapercibida al usuario&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Wordpress on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/wordpress/</link>
+		<description>Recent content in Wordpress on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 14 Mar 2017 18:39:41 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/wordpress/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nuevo cambio de look y nueva plataforma</title>
+				<link>https://www.cyberhades.com/2017/03/14/nuevo-cambio-de-look-y-plataforma/</link>
+				<pubDate>Tue, 14 Mar 2017 18:39:41 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/14/nuevo-cambio-de-look-y-plataforma/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/logofinals_8717831607_o_opt.jpg&#34;&gt;&#xA;&lt;p&gt;Una vez más, hemos decidido que no sólo era hora de actualizar el diseño del blog, sino también de plataforma.&#xA;Desde los comienzos del blog, hace ya casi diez años, Wordpress ha sido la plataforma elegida. Wordpress, en nuestro caso, siempre ha hecho su trabajo de forma decente. La administración del mismo es muy sencilla, es flexible y hoy en día es la plataforma más usada en la blogosfera, e incluso corporaciones. Todo esto es posible a una gran comunidad de usuarios que se dedica a crear de plugins, temas, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

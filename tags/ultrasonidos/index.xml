@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ultrasonidos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ultrasonidos/</link>
+		<description>Recent content in Ultrasonidos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 14 Mar 2009 10:35:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ultrasonidos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arduino: Sensor de Proximidad por Ultrasonidos</title>
+				<link>https://www.cyberhades.com/2009/03/14/arduino-sensor-de-proximidad-por-ultrasonidos/</link>
+				<pubDate>Sat, 14 Mar 2009 10:35:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/14/arduino-sensor-de-proximidad-por-ultrasonidos/</guid>
+				<description>&lt;img alt=&#34;&#34; src=&#34;http://www.bricogeek.com/shop/img/p/40-94-thickbox.jpg&#34; class=&#34;aligncenter&#34; width=&#34;250&#34; height=&#34;250&#34; /&gt;&#xA;&lt;p&gt;Siguiendo con la serie práctica sobre Arduino, veremos en este post como usar un Sensor de Proximidad por Ultrasonidos. En nuestro caso hemos usado el modelo &lt;a href=&#34;http://www.bricogeek.com/shop/40-sensor-de-proximidad-por-ultrasonidos-lv-ez3.html&#34;&gt;LV-EZ3 de la marca Maxbotix&lt;/a&gt;.  &lt;a href=&#34;http://www.maxbotix.com/uploads/LV-MaxSonar-EZ3-Datasheet.pdf&#34;&gt;Hoja Técnica&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Éste sensor por ultrasonidos proporciona una forma muy cómoda y fácil de localizar obstáculos con una distancia de hasta 6,45 metros de distancia (y con un mínimo de 15 cm, por debajo de ese valor marca la distancia como 15 cm). Su interfaz es sencilla y posee distintas formas de recuperar los valores, por puerto série RS-232, Valor analógico o PWM.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

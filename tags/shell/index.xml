@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Shell on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/shell/</link>
+		<description>Recent content in Shell on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 28 Dec 2015 19:06:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/shell/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Versión TLDR de las páginas man</title>
+				<link>https://www.cyberhades.com/2015/12/28/version-tldr-de-las-paginas-man/</link>
+				<pubDate>Mon, 28 Dec 2015 19:06:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/28/version-tldr-de-las-paginas-man/</guid>
+				<description>&lt;a title=&#34;screenshot.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshotpng_23400191124_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshotpng_23400191124_o_opt.png&#34; alt=&#34;screenshot.png&#34; width=&#34;405&#34; height=&#34;350&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando llega la hora de usar un comando desde la línea de comandos que no uso forma habitual o simplemente necesito usar un comando que me resulta familiar, pero necesito usar alguno de esos parámetros que nunca usé o usé  muy poco, siempre acabo yendo a Google y no la ayuda del comando en sí o de las &lt;a href=&#34;https://es.wikipedia.org/wiki/Man_(Unix)&#34;&gt;páginas &lt;em&gt;man&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El problema con la ayuda de los comandos es que en la mayoría de los casos la información es muy escueta y con las páginas &lt;em&gt;man&lt;/em&gt;, se me hacen demasiada densas y me puedo llevar una media hora encontrar lo que busco, cuando lo que realmente necesito es quizás un pequeño ejemplo del comando.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ejercicio práctico: desde la inyección de SQL hasta el terminal, versión PostgreSQL</title>
+				<link>https://www.cyberhades.com/2012/12/11/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal-version-postgresql/</link>
+				<pubDate>Tue, 11 Dec 2012 13:48:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/12/11/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal-version-postgresql/</guid>
+				<description>&lt;a title=&#34;from_sqli_to_shell_pg_edition.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shell_pg_editionpng_8263242765_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shell_pg_editionpng_8263242765_o_opt.png&#34; alt=&#34;from_sqli_to_shell_pg_edition.png&#34; width=&#34;500&#34; height=&#34;348&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;¿Os acordáis de la entrada &lt;a href=&#34;http://www.cyberhades.com/2012/09/10/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal/&#34;&gt;Ejercicio práctico: desde la inyección de SQL hasta el terminal&lt;/a&gt;? Pues el equipo de &lt;a href=&#34;https://www.pentesterlab.com/&#34;&gt;Pentesterlab&lt;/a&gt;, los creadores del origen de la misma, han vuelto a hacer los mismo pero con un pequeño cambio: la base de datos en el servidor a atacar es PostgreSQL.&lt;/p&gt;&#xA;&lt;p&gt;Aunque la idea de una inyección de sql es la misma, dependiendo de la base de datos con la que tengamos que lidiar, sí que hacen que los detalles del ataque sean distintos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ejercicio práctico: desde la inyección de SQL hasta el terminal</title>
+				<link>https://www.cyberhades.com/2012/09/10/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal/</link>
+				<pubDate>Mon, 10 Sep 2012 04:32:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/09/10/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal/</guid>
+				<description>&lt;a title=&#34;from_sqli_to_shell.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shellpng_7968107872_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shellpng_7968107872_o_opt.png&#34; alt=&#34;from_sqli_to_shell.png&#34; width=&#34;379&#34; height=&#34;280&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Nada como un ejercicio práctico para aprender por uno mismo. En cuestiones de explotación de aplicaciones web nada como jugar a algún wargame, montarte tu propio sistema vulnerable y &lt;a href=&#34;http://www.informatica64.com/libros.aspx?id=hwsql&#34;&gt;buen libro&lt;/a&gt;, asistir a alguna clase con algún laboratorio de prácticas, etc o buscarte algún tutorial por la web.&lt;/p&gt;&#xA;&lt;p&gt;Este último, es el caso de este ejercicio práctico titulado:&lt;a href=&#34;https://www.pentesterlab.com/from_sqli_to_shell.html&#34;&gt; From SQL Injection to shell&lt;/a&gt;, cuya traducción sería más o menos: Desde la inyección de SQL hasta el terminal.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los mejores comandos de commandlinefu.com</title>
+				<link>https://www.cyberhades.com/2012/06/26/los-mejores-comandos-de-commandlinefu-com/</link>
+				<pubDate>Tue, 26 Jun 2012 23:13:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/26/los-mejores-comandos-de-commandlinefu-com/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.commandlinefu.com/commands/browse/sort-by-votes&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/captura-de-pantalla-2012-06-27-a-las-000838_7450720388_o_opt.png&#34; alt=&#34;Captura de pantalla 2012-06-27 a la(s) 00.08.38&#34; width=&#34;610&#34; height=&#34;323&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Mi querido amigo &lt;em&gt;tuxotron&lt;/em&gt; &lt;a href=&#34;http://www.cyberhades.com/2009/02/05/command-line-fu/&#34;&gt;ya nos habló en su día&lt;/a&gt; de esta fantástica web donde &lt;strong&gt;los usuarios van publicando comandos Linux y la gente los vota en función de su utilidad ó espectacularidad.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os perdáis la &lt;strong&gt;clasificación de los más votados&lt;/strong&gt; os prometo que se aprende más echando un vistazo a esta lista que estudiar todo un libro de comandos Linux ;), espectacular:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Terminal móvil</title>
+				<link>https://www.cyberhades.com/2012/04/10/terminal-movil/</link>
+				<pubDate>Tue, 10 Apr 2012 13:04:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/10/terminal-movil/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/moshpng_7064108495_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/moshpng_7064108495_o_opt.png&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;O &lt;a href=&#34;http://mosh.mit.edu/&#34;&gt;Mobile shell (Mosh)&lt;/a&gt; es el nombre de este proyecto que clama ser una aplicaci&amp;rsquo;on de terminal remoto mejor que SSH. Es un proyecto libre disponible para GNU/Linux, FreeBSD y Mac OS X.&lt;/p&gt;&#xA;&lt;p&gt;De entre sus características y/o mejoras sobre el todopoderoso SSH se encuentran:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Conexión móvil. Esto te permite estar conectado al servidor permanentemente incluso si cambias de red, IP o trabajas con conexiones lentas en la que pierdes conectividad con la red. Más o menos lo que se conseguiría con la pareja de baile SSH-screen.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Con Mosh, puedes poner tu sistema a dormir (sleep), despertarlo y no perder la sesión remota.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Evita el retraso de red y por lo tanto mejora la interactividad usuario/terminal. En SSH cuando trabajamos con una conexión lenta y escribimos algo en el terminal puede tardar incluso varios segundos en aparecer. Esto es porque SSH, antes de aceptar lo que el usuario escribe espera respuesta del servidor.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;No necesitas ningún usuario con privilegios especiales para correr el cliente y/o el servidor.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Usa la misma forma de login que SSH.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Corre dentro de tu terminal y evita los problemas con Unicode ya que sólo implementa/soporta UTF-8.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Control-C funciona siempre. Mosh no llena los buffers de red y por lo tanto la combinación de teclas Control-C siempre funciona. Este es otro problema que tiene SSH.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Mosh esta escrito sobre un protocolo llamado Sincronización de estado (State Synchronization Protocol o SSP). Este protocolo se implementa sobre UDP. Los datagramas son cifrados usando &lt;a href=&#34;http://www.cs.ucdavis.edu/~rogaway/ocb/&#34;&gt;AES-128 en modo OCB&lt;/a&gt;. Mosh corre dos copias de SSP en ambas direcciones cliente-servidor (representa las teclas pulsadas) y servidor-cliente (representa el estado actual de la pantalla).&#xA;&lt;p&gt;Si quieres probarlo, lo puedes bajar desde &lt;a href=&#34;http://mosh.mit.edu/?#getting&#34;&gt;aquí&lt;/a&gt;. En la &lt;a href=&#34;http://mosh.mit.edu&#34;&gt;página oficial&lt;/a&gt; también tenemos una &lt;a href=&#34;http://mosh.mit.edu/?#usage&#34;&gt;introducción de como usarlo&lt;/a&gt;, &lt;a href=&#34;http://mosh.mit.edu/?#techinfo&#34;&gt;información técnica&lt;/a&gt;, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía de Bash-Scripting Avanzada</title>
+				<link>https://www.cyberhades.com/2011/12/12/guia-de-bash-scripting-avanzada/</link>
+				<pubDate>Mon, 12 Dec 2011 15:25:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/12/guia-de-bash-scripting-avanzada/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/shell_6499189157_o_opt.jpg&#34; alt=&#34;shell&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&#xA;&lt;p&gt;Genial &lt;strong&gt;guía de programación (completa y gratuita) avanzada&lt;/strong&gt; en &lt;a href=&#34;http://es.wikipedia.org/wiki/Bash&#34;&gt;Bash Scripting&lt;/a&gt;. Si utilizas este tipo de &lt;em&gt;scripts&lt;/em&gt;, tienes que echarle un vistazo.&lt;/p&gt;&#xA;&lt;p&gt;Podéis consultarla desde &lt;a href=&#34;http://www.tldp.org/LDP/abs/html/&#34;&gt;este enlace.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía para principiantes de Shell Script, segundo artículo</title>
+				<link>https://www.cyberhades.com/2011/07/20/guia-para-principiantes-de-shell-script-segundo-articulo/</link>
+				<pubDate>Wed, 20 Jul 2011 17:00:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/20/guia-para-principiantes-de-shell-script-segundo-articulo/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;banner-016 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/banner-016_5957521078_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/banner-016_5957521078_o_opt.png&#34; alt=&#34;banner-016&#34; width=&#34;570&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Otra entrega de &lt;a href=&#34;http://www.howtogeek.com/68184/the-beginners-guide-to-shell-scripting-2-for-loops/&#34;&gt;HowToGeek&lt;/a&gt; con un &lt;a href=&#34;http://www.howtogeek.com/68184/the-beginners-guide-to-shell-scripting-2-for-loops/&#34;&gt;nuevo tutorial sobre Shell Scripting&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;No te pierdas la &lt;a href=&#34;http://www.cyberhades.com/2011/07/05/guia-para-principiantes-de-shell-script/&#34;&gt;primera entrega&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Linux Shell con diccionario de comandos</title>
+				<link>https://www.cyberhades.com/2010/08/24/shell-con-diccionario-de-comandos/</link>
+				<pubDate>Tue, 24 Aug 2010 17:17:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/24/shell-con-diccionario-de-comandos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;500x_clicompanion by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/500x_clicompanion_4923948340_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/500x_clicompanion_4923948340_o_opt.jpg&#34; alt=&#34;500x_clicompanion&#34; width=&#34;500&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En &lt;a href=&#34;http://lifehacker.com/5617026/clicompanion-is-a-terminal-with-a-customizable-searchable-dictionary-of-commands&#34;&gt;lifehacker&lt;/a&gt; publicaron una entrada sobre un terminal que incluye un diccionario con los comandos disponibles así como una descripción de la función de cada uno. También parece que puedes añadir tus propios comandos personalizados a dicha lista/diccionario.&#xA;&lt;p&gt;Esto sin duda es muy útil para los usuarios novatos y los que como yo tienen muy mala memoria :-(&lt;/p&gt;&#xA;&lt;p&gt;El nombre del proyecto es &lt;a href=&#34;https://launchpad.net/clicompanion/&#34;&gt;CLIcompanion&lt;/a&gt;. Proveen de un paquete &lt;a href=&#34;http://launchpad.net/clicompanion/1.0/1.0rc/+download/clicompanion_1.0-1_all.deb&#34;&gt;.deb&lt;/a&gt;, con lo cual puedes instalarlo en cualquier distribución basada en Debian. Aunque siempre puedes bajarte el &lt;a href=&#34;https://code.launchpad.net/clicompanion&#34;&gt;código fuente&lt;/a&gt; y compilarlo en tu distribución favorita.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nueva interfaz de la tira geek xkcd</title>
+				<link>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</link>
+				<pubDate>Thu, 01 Apr 2010 22:31:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/xkcd.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-13088  aligncenter&#34; title=&#34;xkcd&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/xkcd.jpg&#34; alt=&#34;&#34; width=&#34;503&#34; height=&#34;131&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Impresionante la interfaz que han implementado en la web &lt;a href=&#34;http://xkcd.com/&#34;&gt;xkcd.com&lt;/a&gt;, la famosa tira geek.&#xA;&lt;p&gt;La nueva interfaz pretende emular una shell o línea de comandos a través de la cual podemos navegar por las distintas tiras o por la propia web en general.&lt;/p&gt;&#xA;&lt;p&gt;Ahora mismo dispones de los siguientes comandos:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;next &lt;/strong&gt;: te lleva a la siguiente tira. Si acabas de abrir la página y ejecutas este comando, te devolverá un error diciendo que la imagen no existe. Esto es porque ya estás viendo la última tira y no hay una siguiente.&#xA;&lt;strong&gt;prev &lt;/strong&gt;: visualiza la tira anterior&#xA;&lt;strong&gt;first &lt;/strong&gt;: muestra la primera tira.&#xA;&lt;strong&gt;last &lt;/strong&gt;: muestra la última.&#xA;&lt;strong&gt;display &lt;/strong&gt;: muestra una tira determinada.&#xA;&lt;strong&gt;random &lt;/strong&gt;: muestra una tira aleatoria.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Wordpress desde la línea de comandos</title>
+				<link>https://www.cyberhades.com/2010/03/05/wordpress-desde-la-linea-de-comandos/</link>
+				<pubDate>Fri, 05 Mar 2010 01:32:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/05/wordpress-desde-la-linea-de-comandos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/wpcli011a.png&#34;&gt;&lt;img class=&#34;size-full wp-image-12531  aligncenter&#34; title=&#34;wpcli011a&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/wpcli011a.png&#34; alt=&#34;&#34; width=&#34;506&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;wpCLI es un plugin para Wordpress que nos habilita una consola virtual desde la que podemos manajer nuestro blog. Es un proyecto muy nuevo y por lo tanto con mucho camino por delante.&#xA;&lt;p&gt;La idea es muy buena. Disponer de una consola virtual para poder administrar las tareas del administrador de un blog es genial, sobre todo, no sólo porque nos puede facilitar muchos las cosas a la hora de poder automatizar alguna tarea, sino que además nos permite ejecutar operaciones de forma muy rápida. Para ejemplo un botón, este plugin por ejemplo nos ofrece la posibilidad de borrar todos los comentarios que provengan desde cierta IP.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

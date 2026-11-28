@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lunar Lander on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lunar-lander/</link>
+		<description>Recent content in Lunar Lander on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 27 Mar 2009 14:00:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lunar-lander/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>&#34;Makers and Hackers&#34;, en la BBC</title>
+				<link>https://www.cyberhades.com/2009/03/27/makers-and-hackers-en-la-bbc/</link>
+				<pubDate>Fri, 27 Mar 2009 14:00:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/27/makers-and-hackers-en-la-bbc/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;498&#34; height=&#34;356&#34; type=&#34;application/x-shockwave-flash&#34; data=&#34;http://news.bbc.co.uk/player/emp/2.10.7938_7967/player.swf&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;FlashVars&#34; value=&#34;config_settings_language=default&amp;amp;config=http://news.bbc.co.uk/player/emp/config/default.xml?1.3.105_2.10.7938_7967_20090323125300&amp;amp;playlist=http://news.bbc.co.uk/media/emp/7960000/7962600/7962647.xml&amp;amp;config_settings_showUpdatedInFooter=true&amp;amp;config_settings_showFooter=true&amp;amp;config_plugin_fmtjLiveStats_pageType=eav6&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://news.bbc.co.uk/player/emp/2.10.7938_7967/player.swf&#34; /&gt;&lt;param name=&#34;flashvars&#34; value=&#34;config_settings_language=default&amp;amp;config=http://news.bbc.co.uk/player/emp/config/default.xml?1.3.105_2.10.7938_7967_20090323125300&amp;amp;playlist=http://news.bbc.co.uk/media/emp/7960000/7962600/7962647.xml&amp;amp;config_settings_showUpdatedInFooter=true&amp;amp;config_settings_showFooter=true&amp;amp;config_plugin_fmtjLiveStats_pageType=eav6&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;No os perdáis este video de la BBC.&lt;/p&gt;&#xA;&lt;p&gt;Sólo con ver la implementación al mundo real del juego &amp;ldquo;&lt;a href=&#34;http://en.wikipedia.org/wiki/Lunar_Lander_(computer_game)&#34;&gt;Lunar Lander&lt;/a&gt;&amp;rdquo; merece la pena, madre mía que guapo ;)&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.makezine.com/archive/2009/03/the_bbc_on_makers_and_hackers.html&#34;&gt;Make&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

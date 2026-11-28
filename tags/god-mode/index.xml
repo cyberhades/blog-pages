@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>God Mode on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/god-mode/</link>
+		<description>Recent content in God Mode on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 06 Apr 2010 12:45:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/god-mode/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El &#34;God Mode&#34; en Windows 7 (y en Vista 32 bits)</title>
+				<link>https://www.cyberhades.com/2010/04/06/el-god-mode-en-windows-7-y-en-vista-32-bits/</link>
+				<pubDate>Tue, 06 Apr 2010 12:45:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/06/el-god-mode-en-windows-7-y-en-vista-32-bits/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13177 aligncenter&#34; title=&#34;windows-7god-mode&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/windows-7god-mode.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;320&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Simplemente crea una carpeta en el escritorio con el nombre:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;code&gt;loquequieras.{ED7BA470-8E54-465E-825C-99712043E01C}&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Dentro podrás &lt;strong&gt;acceder a todas las opciones del panel de control&lt;/strong&gt; en una sóla lista.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No es más que una carpeta donde acceder a todas las opciones del Panel de Control, pero es interesante. Puede ser un buen método de emergencia para acceder al Panel de Control.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Funciona en Windows 7 y Vista 32 bits&lt;/strong&gt; (en la 64 genera un error).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

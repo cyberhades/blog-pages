@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Author on Cyberhades</title>
+		<link>https://www.cyberhades.com/author/</link>
+		<description>Recent content in Author on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 28 Nov 2026 01:00:42 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/author/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tuxotron</title>
+				<link>https://www.cyberhades.com/author/tuxotron/</link>
+				<pubDate>Sat, 28 Nov 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/author/tuxotron/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cybercaronte</title>
+				<link>https://www.cyberhades.com/author/cybercaronte/</link>
+				<pubDate>Sat, 13 May 2023 17:00:52 -0400</pubDate>
+				<guid>https://www.cyberhades.com/author/cybercaronte/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Duend</title>
+				<link>https://www.cyberhades.com/author/duend/</link>
+				<pubDate>Tue, 09 Feb 2016 08:48:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/author/duend/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Okajey</title>
+				<link>https://www.cyberhades.com/author/okajey/</link>
+				<pubDate>Mon, 05 Nov 2012 21:14:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/author/okajey/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Nop</title>
+				<link>https://www.cyberhades.com/author/nop/</link>
+				<pubDate>Tue, 22 Feb 2011 10:54:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/author/nop/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

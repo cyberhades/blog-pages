@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ubuntu 8.10 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ubuntu-8.10/</link>
+		<description>Recent content in Ubuntu 8.10 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 02 Nov 2008 21:10:49 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ubuntu-8.10/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>10 cosas que deberías hacer nada más instalar Ubuntu 8.10</title>
+				<link>https://www.cyberhades.com/2008/11/02/10-cosas-que-deberias-hacer-nada-mas-instalar-ubuntu-810/</link>
+				<pubDate>Sun, 02 Nov 2008 21:10:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/02/10-cosas-que-deberias-hacer-nada-mas-instalar-ubuntu-810/</guid>
+				<description>&lt;h4&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34;&gt;&lt;/a&gt; &lt;/h4&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34; alt=&#34;ubuntu-logo.gif&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;1.&lt;/span&gt;&lt;/strong&gt; Añadir el repositorio Medibuntu: por razones legales, Ubuntu no puede instalar &lt;strong&gt;M&lt;/strong&gt;ultimedia, &lt;strong&gt;E&lt;/strong&gt;ntertainment &amp;amp; &lt;strong&gt;Di&lt;/strong&gt;stractions In U&lt;strong&gt;buntu&lt;/strong&gt;. Esto es imprescindible para reproducir MP3, instalar codecs, reproducir DVDs, etc. Para instalarlo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;sudo wget &#xA;&lt;a href=&#34;http://www.medibuntu.org/sources.list.d/intrepid.list&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.medibuntu.org/sources.list.d/intrepid.list&#xA;&lt;/a&gt; &amp;ndash;output-document=/etc/apt/sources.list.d/medibuntu.list &amp;amp;&amp;amp; sudo apt-get update &amp;amp;&amp;amp; sudo apt-get install medibuntu-keyring &amp;amp;&amp;amp; sudo apt-get update&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;Y luego:&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;sudo sed -i -e &amp;ldquo;s/# deb/deb/g&amp;rdquo; /etc/apt/sources.list &amp;amp;&amp;amp; sudo apt-get update&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ya puedes descargar el nuevo Ubuntu 8.10 </title>
+				<link>https://www.cyberhades.com/2008/10/30/ya-puedes-descargar-el-nuevo-ubuntu-810/</link>
+				<pubDate>Thu, 30 Oct 2008 20:58:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/30/ya-puedes-descargar-el-nuevo-ubuntu-810/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/ubuntu_splash.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2304  aligncenter&#34; title=&#34;ubuntu_splash&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/ubuntu_splash-300x121.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;121&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para descargarlo en ISO:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ubuntu.com/getubuntu/download&#34;&gt;&#xA;&lt;a href=&#34;http://www.ubuntu.com/getubuntu/download&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.ubuntu.com/getubuntu/download&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Las mejoras más notables, se incluye soporte 3G, se mejora la gestión de la WiFi, utilidad para crear en un USB una versión de Ubuntu arrancable y también un fantástico System Cleaner para borrar todo lo que no necesites del sistema.&lt;/p&gt;&#xA;&lt;p&gt;Muy aconsejable.&lt;/p&gt;&#xA;&lt;p&gt;Nuevas funciones:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.alcancelibre.org/article.php/que-sera-lo-nuevo-en-ubuntu-810&#34;&gt;&#xA;&lt;a href=&#34;http://www.alcancelibre.org/article.php/que-sera-lo-nuevo-en-ubuntu-810&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.alcancelibre.org/article.php/que-sera-lo-nuevo-en-ubuntu-810&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

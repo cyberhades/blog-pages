@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ext3 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ext3/</link>
+		<description>Recent content in Ext3 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Jan 2010 02:28:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ext3/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Convertir una partición Ext3 a Ext4 en Ubuntu 9.10</title>
+				<link>https://www.cyberhades.com/2010/01/15/convertir-una-particion-ext3-a-ext4-en-ubuntu-9-10/</link>
+				<pubDate>Fri, 15 Jan 2010 02:28:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/15/convertir-una-particion-ext3-a-ext4-en-ubuntu-9-10/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/ext4.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11319  aligncenter&#34; title=&#34;ext4&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/ext4.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Si tienes alguna partición en algunos de tus discos duros que sea del tipo ext3 y la quieras convertir a ext4 y así usar las mejoras y novedades que este sistema ofrece, sigue estos pasos:&#xA;&lt;em&gt;&lt;strong&gt;Nota: como ejemplo vamos a tomar /dev/sda2, aquí debes usar la unidad que corresponda en tu caso.&lt;/strong&gt;&lt;/em&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Asegúrate que la partición está desmontada. umount es tu amigo.&lt;/li&gt;&#xA;&lt;li&gt;Ahora vamos a asegurarnos también de que la partición no está corrupta.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;code&gt;fsck.ext3 -pf /dev/sda2&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Normalizar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/normalizar/</link>
+		<description>Recent content in Normalizar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Sep 2009 10:46:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/normalizar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Normazlización de bases de datos</title>
+				<link>https://www.cyberhades.com/2009/09/29/normazlizacion-de-bases-de-datos/</link>
+				<pubDate>Tue, 29 Sep 2009 10:46:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/29/normazlizacion-de-bases-de-datos/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-8643&#34; title=&#34;SQL5rules&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/SQL5rules.gif&#34; alt=&#34;SQL5rules&#34; width=&#34;400&#34; height=&#34;621&#34; /&gt;&#xA;&lt;p&gt;Para aquellos que se dediquen a la programación de bases de datos, les sonará eso de &lt;a href=&#34;http://es.wikipedia.org/wiki/Normalizaci%C3%B3n_de_bases_de_datos&#34;&gt;normalizar&lt;/a&gt; una base de datos y si no te suena, vas por muy mal camino. &lt;a href=&#34;http://posters.msug.vn.ua/content/binary/rettigNormalizationPoster.pdf&#34;&gt;Aquí&lt;/a&gt; os dejo un póster dónde de forma muy resumida recoge las 5 formas normales a la hora de normalizar una base de datos.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://posters.msug.vn.ua/2009/09/17/SQLRulesOfDataNormalization.aspx&#34;&gt;Fuente original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

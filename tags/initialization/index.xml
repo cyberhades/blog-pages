@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Initialization on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/initialization/</link>
+		<description>Recent content in Initialization on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 26 May 2015 16:54:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/initialization/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Proceso de arranque e inicialización del núcleo Linux</title>
+				<link>https://www.cyberhades.com/2015/05/26/proceso-de-arranque-e-inicializacion-del-nucleo-linux/</link>
+				<pubDate>Tue, 26 May 2015 16:54:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/26/proceso-de-arranque-e-inicializacion-del-nucleo-linux/</guid>
+				<description>&lt;a title=&#34;linux_boot.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux_bootpng_17940131089_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux_bootpng_17940131089_o_opt.png&#34; alt=&#34;linux_boot.png&#34; width=&#34;500&#34; height=&#34;323&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Desde hace un tiempo estoy siguiendo una serie de artículos que han ido apareciendo en Github sobre el proceso de &lt;a href=&#34;https://github.com/0xAX/linux-insides/tree/master/Booting&#34;&gt;arranque&lt;/a&gt; e &lt;a href=&#34;https://github.com/0xAX/linux-insides/tree/master/Initialization&#34;&gt;inicialización&lt;/a&gt; del núcleo Linux.&lt;/p&gt;&#xA;&lt;p&gt;Hace un par de días se publicó un nuevo artículo, el décimo de la serie de inicialización, con el que su autor parece ser que pone fin a la misma. Ya puso fin a la seria sobre arranque.&lt;/p&gt;&#xA;&lt;p&gt;Los artículos son muy técnicos y muy informativos al mismo tiempo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

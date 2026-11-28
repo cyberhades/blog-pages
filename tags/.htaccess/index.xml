@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>.Htaccess on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/.htaccess/</link>
+		<description>Recent content in .Htaccess on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 28 Jan 2010 21:01:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/.htaccess/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Más de 20 trucos que todo administrador de Apache debería saber sobre .htaccess</title>
+				<link>https://www.cyberhades.com/2010/01/28/mas-de-20-trucos-que-todo-administrador-de-apache-deberia-saber-sobre-htaccess/</link>
+				<pubDate>Thu, 28 Jan 2010 21:01:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/28/mas-de-20-trucos-que-todo-administrador-de-apache-deberia-saber-sobre-htaccess/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/htaccess-sign.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-4724  aligncenter&#34; title=&#34;htaccess-sign&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/htaccess-sign.jpg&#34; alt=&#34;&#34; width=&#34;180&#34; height=&#34;180&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;El fichero de configuración de Apache .htaccess es mucho más potente de lo muchos podemos pensar. Haciendo un uso apropiado del mismo, nos podemos quitar mucho trabajo de programación intentando conseguir algo que este fichero puede hacer por nosotros. A continuación os dejo algunos de los trucos que me han parecido más interesantes que he visto en &lt;a href=&#34;http://devmoose.com/coding/20-htaccess-hacks-every-web-developer-should-know-about&#34;&gt;esta&lt;/a&gt; entrada.&#xA;&lt;p&gt;&lt;strong&gt;Evitar el hotlinking&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;pre&gt;Options +FollowSymlinks&#xA;#Protect against hotlinking&#xA;RewriteEngine On&#xA;RewriteCond %{HTTP_REFERER} !^$&#xA;RewriteCond %{HTTP_REFERER} !^http://(www.)?domainname.com/ [nc]&#xA;RewriteRule .*.(gif|jpg|png)$ http://domainname.com/img/stop_stealin&#xA;&lt;/pre&gt;&#xA;&lt;p&gt;&lt;strong&gt;Bloquear peticiones por Agentes de Ususario (User-agents)&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como crear y editar .htaccess</title>
+				<link>https://www.cyberhades.com/2009/02/25/como-crear-y-editar-htaccess/</link>
+				<pubDate>Wed, 25 Feb 2009 11:30:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/25/como-crear-y-editar-htaccess/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4724 aligncenter&#34; title=&#34;htaccess-sign&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/htaccess-sign.jpg&#34; alt=&#34;htaccess-sign&#34; width=&#34;180&#34; height=&#34;180&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El fichero .htaccess (también conocido como Acceso Hipertexto), es un fichero de configuración de un servidor Web, que es usado para controlar el comportamiento, la seguridad y el rendimiento de un sitio web.&lt;/p&gt;&#xA;&lt;p&gt;Mientras que muchas maneras de las cuales puedes configurar un fichero .htaccess, los usos más comunes se pueden dividir en estos 5 apartados:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Autorización y autentificación.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Personalización de respuestas de error.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Redirección.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Simplificado de URLs.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Rendimiento&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ubuntu 9.04 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ubuntu-9.04/</link>
+		<description>Recent content in Ubuntu 9.04 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 Mar 2009 21:11:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ubuntu-9.04/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Primeras impresiones Ubuntu 9.04 &#34;Jaunty Jackalope&#34;</title>
+				<link>https://www.cyberhades.com/2009/03/26/primeras-impresiones-ubuntu-904-jaunty-jackalope/</link>
+				<pubDate>Thu, 26 Mar 2009 21:11:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/26/primeras-impresiones-ubuntu-904-jaunty-jackalope/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34; alt=&#34;ubuntu-logo.gif&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Algunas de las nuevas características son, sistema de ficheros ext4 más rápido, nuevos temas, nueva versión de Gnome y un tiempo de arranque (boot) muy optimizado.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Echa un vistazo a este enlace si quieres más información:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://news.softpedia.com/news/Ubuntu-9-04-Alpha-6-Screenshot-Tour-106631.shtml&#34;&gt;Softpedia&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://lifehacker.com/5180833/first-look-at-ubuntu-904-jaunty-jackalope-beta&#34;&gt;LifeHacker&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

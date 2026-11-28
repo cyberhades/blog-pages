@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Flipper on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/flipper/</link>
+		<description>Recent content in Flipper on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 02 Mar 2012 04:14:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/flipper/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Escribiendo un clon de Twitter en Python</title>
+				<link>https://www.cyberhades.com/2012/03/02/escribiendo-un-clon-de-twitter-en-python/</link>
+				<pubDate>Fri, 02 Mar 2012 04:14:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/02/escribiendo-un-clon-de-twitter-en-python/</guid>
+				<description>&lt;a title=&#34;twython.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/twythonjpg_6945412833_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/twythonjpg_6945412833_o_opt.jpg&#34; alt=&#34;twython.jpg&#34; width=&#34;320&#34; height=&#34;220&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La forma más fácil y divertida de aprender a programar es empezar un proyecto desde cero y crearte todas las partes del mismo.&lt;/p&gt;&#xA;&lt;p&gt;Si eres un entusiasta de Python &lt;a href=&#34;http://www.s7labs.com/learn/ewa/flipper.html&#34;&gt;este tutorial&lt;/a&gt; te gustará. Se llama Flipper y es un proyecto escrito en Python para crear un clon o copia del archiconocido &lt;a href=&#34;https://twitter.com&#34;&gt;Twitter&lt;/a&gt;. Al final del mismo no sólo te habrás creado el proyecto en sí, sino también todas las partes del mismo. Ideal para saber que se ocultan detrás de esas librerías web (frameworks) que todos usamos en algún momento.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Controlando ua máquina de pinball con la mente</title>
+				<link>https://www.cyberhades.com/2010/03/04/controlando-ua-maquina-de-pinball-con-la-mente/</link>
+				<pubDate>Thu, 04 Mar 2010 09:04:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/04/controlando-ua-maquina-de-pinball-con-la-mente/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/brainpinball.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-12512&#34; title=&#34;brainpinball&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/brainpinball.jpg&#34; alt=&#34;&#34; width=&#34;299&#34; height=&#34;448&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En el &lt;a href=&#34;http://www.cebit.de/homepage_e?ns_campaign=sea_spain&amp;amp;ns_mchannel=keyword_allg_spain&amp;amp;ns_source=google_int&amp;amp;ns_linkname=cebit&amp;amp;ns_fee=0&#34;&gt;ceBIT&lt;/a&gt; se ha probado una vez más, que podemos controlar juegos con la mente, esta vez con uno de los juegos más clásicos, &lt;strong&gt;el pinball&lt;/strong&gt;. El &lt;strong&gt;brain-controlled pinball machine&lt;/strong&gt; es un trabajo del &lt;a href=&#34;http://www.bbci.de/&#34;&gt;Berlin Brain Computer Interface&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La foto es realmente impresionante.&lt;/p&gt;&#xA;Visto en &lt;a href=&#34;http://io9.com/5484135/is-there-some-way-to-be-a-telekinetic-pinball-wizard-without-looking-demented/gallery/&#34;&gt;io9&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

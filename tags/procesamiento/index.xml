@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Procesamiento on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/procesamiento/</link>
+		<description>Recent content in Procesamiento on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 08 Jul 2009 10:09:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/procesamiento/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>bashreduce</title>
+				<link>https://www.cyberhades.com/2009/07/08/bashreduce/</link>
+				<pubDate>Wed, 08 Jul 2009 10:09:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/08/bashreduce/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-533&#34; title=&#34;300px-bash_screenshot&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/300px-bash_screenshot.png&#34; alt=&#34;300px-bash_screenshot&#34; width=&#34;300&#34; height=&#34;292&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://github.com/erikfrey/bashreduce/tree/master&#34;&gt;bashreduce &lt;/a&gt;es un proyecto relativamente nuevo el cual provee a la shell de bash de procesamiento paralelo. Basándose en la idea de &lt;a href=&#34;http://en.wikipedia.org/wiki/MapReduce&#34;&gt;mapreduce&lt;/a&gt;.&#xA;Esta enfocado al procesamiento de datos. A groso modo, la idea es dividir los datos en fragmentos más pequeños y distribuirlos por distintos sistemas. De esta forma el proceso X correrá en cada máquina/procesador, pero sólo con una parte de los datos a procesar.&lt;/p&gt;&#xA;&lt;p&gt;Para su instalación debemos bajarnos los fuentes y compilarlos:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

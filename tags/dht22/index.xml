@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dht22 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dht22/</link>
+		<description>Recent content in Dht22 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 09 Apr 2013 03:57:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dht22/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Monitor de temperatura y humedad con Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2013/04/09/monitor-de-temperatura-y-humedad-con-raspberry-pi/</link>
+				<pubDate>Tue, 09 Apr 2013 03:57:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/09/monitor-de-temperatura-y-humedad-con-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;2013-04-08_21-26-18_738.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;2013-04-08_21-26-18_738.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Otro de los proyectitos con los que estuve jugando hace algún tiempo, pero que nunca tuve la oportunidad de compartir en el blog, fue un monitor de temperatura y humedad con Raspberry Pi.&lt;/p&gt;&#xA;&lt;p&gt;La idea es muy sencilla. Es el poder saber la temperatura y humedad que hace en una habitación (o donde se encuentre nuestro Raspberry Pi) en todo momento.&lt;/p&gt;&#xA;&lt;p&gt;Para este proyecto, además de un Raspberry Pi con su conector de corriente y tu tarjeta con Raspbian, usé &lt;a href=&#34;http://www.adafruit.com/products/385&#34;&gt;este sensor&lt;/a&gt;. Este sensor tiene una precisión bastante buena:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

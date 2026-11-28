@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Broswsers on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/broswsers/</link>
+		<description>Recent content in Broswsers on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 19 Aug 2009 03:11:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/broswsers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pantallazo de tu web en más de 90 navegadores</title>
+				<link>https://www.cyberhades.com/2009/08/19/pantallazo-de-tu-web-en-mas-de-90-navegadores/</link>
+				<pubDate>Wed, 19 Aug 2009 03:11:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/19/pantallazo-de-tu-web-en-mas-de-90-navegadores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7849  aligncenter&#34; title=&#34;browsershotslogo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/browsershotslogo.gif&#34; alt=&#34;browsershotslogo&#34; width=&#34;348&#34; height=&#34;62&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;La peor pesadilla del programador web es la compatibilidad entre de los navegadores, especialmente si usas Internet Explorer, que según el test de compatibilidad &lt;a href=&#34;http://en.wikipedia.org/wiki/Acid3&#34;&gt;Acid3&lt;/a&gt;, la versión 8 no llega ni al 30 por ciento. Algunos, como siempre dando la nota.&#xA;En fin, a lo que iba, la idea es que cuando diseñes tu web, tengas la posibilidad de probarla en cuantos más navegadores mejor, para así ver si se ve correctamente en todos ellos o por lo menos en los que a ti te interese. En el sitio web &lt;a href=&#34;http://browsershots.org/&#34;&gt;browsershots.org&lt;/a&gt;, nos ofrecen la posibilidad de poder elegir entre más de 90 navegadores distintos, sólo tienes que introducir la URL de tu web, seleccionar en que navegadores quieres que se renderice tu siti, tamaño del pantallazo de tu web en cada navegador, número de colores, si quieres o no javascript y que versión y lo mismo con Java y Flash.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

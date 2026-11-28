@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Opencl on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/opencl/</link>
+		<description>Recent content in Opencl on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 25 Dec 2010 01:06:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/opencl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>gDEBugger, gratis por un año</title>
+				<link>https://www.cyberhades.com/2010/12/25/gdebugger-gratis-por-un-ano/</link>
+				<pubDate>Sat, 25 Dec 2010 01:06:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/25/gdebugger-gratis-por-un-ano/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/12/gdebugger.gif&#34;&gt;&lt;img class=&#34;size-full wp-image-17331  aligncenter&#34; title=&#34;gdebugger&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/12/gdebugger.gif&#34; alt=&#34;&#34; width=&#34;474&#34; height=&#34;148&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.gremedy.com/&#34;&gt;gDEBugger&lt;/a&gt; es un depurador multiplataforma (&lt;a href=&#34;http://www.gremedy.com/products.php&#34;&gt;Wiundows&lt;/a&gt;, &lt;a href=&#34;http://www.gremedy.com/gDEBuggerGLLinux.php&#34;&gt;Linux&lt;/a&gt; y &lt;a href=&#34;http://www.gremedy.com/gDEBuggerGLMac.php&#34;&gt;MacOS X&lt;/a&gt;) que te permite depurar aplicaciones &lt;a href=&#34;http://www.gremedy.com/openGL.php&#34;&gt;OpenGL&lt;/a&gt; (Open Graphics Library) y &lt;a href=&#34;http://www.gremedy.com/openCL.php&#34;&gt;OpenCL&lt;/a&gt; (Open ), analizar su rendimiento (profiling) y la memoria de dichas aplicaciones.&#xA;&lt;p&gt;Este depurador es capaz de mostrarnos de forma detallada de la actividad de las llamadas a la API de las librerías mencionadas anteriormente.&lt;/p&gt;&#xA;&lt;p&gt;Una vez te hayas descargado e instalado este debugger, puedes bajarte la &lt;a href=&#34;http://www.gremedy.com/free_license.php&#34;&gt;licencia&lt;/a&gt; para poder usarlo de forma totalmente gratuita por un año.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

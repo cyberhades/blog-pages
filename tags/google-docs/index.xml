@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Google Docs on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/google-docs/</link>
+		<description>Recent content in Google Docs on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 23 Aug 2012 18:55:56 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/google-docs/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Haciendo phishing artesanal con Google Docs </title>
+				<link>https://www.cyberhades.com/2012/08/23/haciendo-phishing-artesanal-con-google-docs/</link>
+				<pubDate>Thu, 23 Aug 2012 18:55:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/23/haciendo-phishing-artesanal-con-google-docs/</guid>
+				<description>&lt;p&gt;Me ha hecho mucha gracia este correo que ha recibido mi novia hoy mismo y que os detallo (haz click para ampliarlo):&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; title=&#34;CorreoPhising by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/correophising_7845681458_o_opt.jpgsizes/o/in/photostream/&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/correophising_7845681458_o_opt.jpg&#34; alt=&#34;CorreoPhising&#34; width=&#34;620&#34; height=&#34;159&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ella tiene un buzón de correo relacionado con organismos de la &lt;em&gt;Generalitat Valenciana&lt;/em&gt; y como ya la tengo avisada de que siempre que vea algo raro en su correo me lo diga ;) , rápidamente me lo ha hecho llegar para que le echara un vistazo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Animación con una presentación de Google docs de 450 páginas</title>
+				<link>https://www.cyberhades.com/2010/12/21/animacion-con-una-presentacion-de-google-docs-de-450-paginas/</link>
+				<pubDate>Tue, 21 Dec 2010 03:21:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/21/animacion-con-una-presentacion-de-google-docs-de-450-paginas/</guid>
+				<description>&lt;p&gt;Impresionante el vídeo de una animación que han creado 3 grafistas durante 3 días.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;513&#34; height=&#34;313&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/bt9F7tKcZcU&amp;amp;hl=en_GB&amp;amp;feature=player_embedded&amp;amp;version=3&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;513&#34; height=&#34;313&#34; src=&#34;http://www.youtube.com/v/bt9F7tKcZcU&amp;amp;hl=en_GB&amp;amp;feature=player_embedded&amp;amp;version=3&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.geek.com/articles/geek-cetera/450-page-google-docs-presentation-makes-for-awesome-animation-20101218/&#34;&gt;geek.com&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vulnerabilidad en Gmail - Google docs</title>
+				<link>https://www.cyberhades.com/2009/05/11/vulnerabilidad-en-gmail-google-docs/</link>
+				<pubDate>Mon, 11 May 2009 17:30:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/11/vulnerabilidad-en-gmail-google-docs/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4431 aligncenter&#34; title=&#34;pdf&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/pdf.jpg&#34; alt=&#34;pdf&#34; width=&#34;246&#34; height=&#34;244&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aditya K Sood ha publicado un documento donde explica como se puede vulnerar GMail - Google Docs a través de documentos PDF. Aunque según parece el problema de seguridad está más bien en el plugin de Adobe para abrir documentos PDF.&#xA;Según el autor del artículo, a lo más que ha llegado es al robo de datos en la parte del cliente, como son las cookies. Y según comenta el mismo, debido a las restricciones de seguridad que Adobe aplica s su plugin, es difícil llegar a más.&#xA;Aquí tenéis el &lt;a href=&#34;http://secniche.org/gmd_hijack/gc_hijack.xhtml&#34;&gt;aviso&lt;/a&gt;, su &lt;a href=&#34;http://secniche.org/gmd_hijack/advisory_gmail_google_docs_pdf_repurposing_attack.pdf&#34;&gt;versión PDF&lt;/a&gt; y un &lt;a href=&#34;http://secniche.org/papers/SNS_09_03_PDF_Silent_Form_Re_Purp_Attack.pdf&#34;&gt;documento &lt;/a&gt;donde se detalla el problema.&#xA;Google parece que ya ha tomado cartas en el asunto y ha deshabilitado el plugin de Adobe.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

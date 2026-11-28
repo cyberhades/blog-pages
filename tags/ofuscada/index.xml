@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ofuscada on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ofuscada/</link>
+		<description>Recent content in Ofuscada on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 03 Oct 2011 23:12:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ofuscada/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mandelbrot en alta resolución, programado en Python ofuscado</title>
+				<link>https://www.cyberhades.com/2011/10/03/mandelbrot-en-alta-resolucion-programado-en-python-ofuscado/</link>
+				<pubDate>Mon, 03 Oct 2011 23:12:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/03/mandelbrot-en-alta-resolucion-programado-en-python-ofuscado/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ofuscado_6209032748_o_opt.jpg&#34; alt=&#34;ofuscado&#34; width=&#34;331&#34; height=&#34;290&#34; /&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esto es dominio de la programación (el &lt;a href=&#34;http://es.wikipedia.org/wiki/Ofuscaci%C3%B3n&#34;&gt;código ofuscado&lt;/a&gt; es su máxima expresión), el código que encabeza este post es un &lt;a href=&#34;http://es.wikipedia.org/wiki/Python&#34;&gt;programa en Python&lt;/a&gt; &lt;strong&gt;para crear un &lt;a href=&#34;http://es.wikipedia.org/wiki/Fractal&#34;&gt;fractal&lt;/a&gt; tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Conjunto_de_Mandelbrot&#34;&gt;Mandelbrot&lt;/a&gt;&lt;/strong&gt; en alta resolución como este (click para verlo en alta resolución ):&lt;/p&gt;&#xA;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/m_6208519085_o_opt.jpgsizes/o/in/photostream/&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/m_6208519085_o_opt.jpg&#34; alt=&#34;M&#34; width=&#34;620&#34; height=&#34;407&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;No necesita librerías externas&lt;/span&gt;, &lt;strong&gt;es puro Python&lt;/strong&gt;. Eso sí, sólo funciona en versiones menores o iguales a la 2.7, &lt;strong&gt;no funciona en Python 3&lt;/strong&gt;. El fichero de salida que tiene &lt;strong&gt;el dibujo está en formato bitmap (&lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_bitmap&#34;&gt;bmp&lt;/a&gt;)&lt;/strong&gt;, llamado &#34;&lt;em&gt;M.bmp&lt;/em&gt;&#34; con una resolución de &lt;em&gt;1500x1000 píxeles&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

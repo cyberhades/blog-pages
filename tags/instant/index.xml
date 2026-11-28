@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Instant on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/instant/</link>
+		<description>Recent content in Instant on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 26 Sep 2009 20:00:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/instant/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BIOS de arranque instantáneo</title>
+				<link>https://www.cyberhades.com/2009/09/26/bios-de-arranque-instantaneo/</link>
+				<pubDate>Sat, 26 Sep 2009 20:00:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/26/bios-de-arranque-instantaneo/</guid>
+				<description>&lt;p&gt;La compañía Phoenix ha presentado en la &lt;a href=&#34;http://www.intel.com/IDF/&#34;&gt;IDF 2009&lt;/a&gt; su primera BIOS de arranque instantáneo. Tal y como se puede ver en el siguiente vídeo, usando esta nueva tecnología basada en &lt;a href=&#34;http://www.uefi.org/home&#34;&gt;UEFI&lt;/a&gt;, arrancan un Windows 7 en 1 segundo. Wow!&lt;/p&gt;&#xA;&lt;p&gt;&lt;object id=&#34;viddler&#34; classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;437&#34; height=&#34;370&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.viddler.com/player/1afd549d/&#34; /&gt;&lt;param name=&#34;name&#34; value=&#34;viddler&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed id=&#34;viddler&#34; type=&#34;application/x-shockwave-flash&#34; width=&#34;437&#34; height=&#34;370&#34; src=&#34;http://www.viddler.com/player/1afd549d/&#34; name=&#34;viddler&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.engadget.com/2009/09/24/video-phoenix-instant-boot-bios-starts-loading-windows-in-under/&#34;&gt;Engadget&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tinyclr on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tinyclr/</link>
+		<description>Recent content in Tinyclr on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 26 Feb 2010 21:06:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tinyclr/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A Arduino le sale competencia</title>
+				<link>https://www.cyberhades.com/2010/02/26/a-arduino-le-sale-competencia/</link>
+				<pubDate>Fri, 26 Feb 2010 21:06:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/26/a-arduino-le-sale-competencia/</guid>
+				<description>&lt;p&gt;Se llaman &lt;a href=&#34;http://www.tinyclr.com/hardware/1/fez-domino/&#34;&gt;FEZ Domino&lt;/a&gt; y &lt;a href=&#34;http://www.tinyclr.com/hardware/2/fez-mini/&#34;&gt;FEZ Mini&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/26EcJS4aKNs&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/26EcJS4aKNs&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Son placas hardware de código abierto diseñada para principiantes y basadas en el chipset USBizi. Ofrecen interfaz SD y host USB. &lt;strong&gt;Ojo al dato&lt;/strong&gt;: basado en el framework de Microsoft .NET Micro. El circuito se programa en C# desde Microsoft Visual Studio 2008 C# Express Edition. Me pregunto si se podría programar desde Mono.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/SEQBtZQ5AJk&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/SEQBtZQ5AJk&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Más información en la &lt;a href=&#34;http://www.tinyclr.com/&#34;&gt;web oficial&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

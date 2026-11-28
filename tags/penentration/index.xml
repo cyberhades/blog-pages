@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Penentration on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/penentration/</link>
+		<description>Recent content in Penentration on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 18 Jun 2011 05:17:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/penentration/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ubuntu Laika, distribución de pen testing para Android</title>
+				<link>https://www.cyberhades.com/2011/06/18/ubuntu-laika-distribucion-de-pen-testing-para-android/</link>
+				<pubDate>Sat, 18 Jun 2011 05:17:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/18/ubuntu-laika-distribucion-de-pen-testing-para-android/</guid>
+				<description>&lt;a title=&#34;laika_screenshot.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/laika_screenshotjpg_5843774293_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/laika_screenshotjpg_5843774293_o_opt.jpg&#34; alt=&#34;laika_screenshot.jpg&#34; width=&#34;470&#34; height=&#34;293&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya hace algún tiempo hablamos &lt;a href=&#34;http://www.cyberhades.com/2010/09/12/convierte-tu-telefono-android-en-una-plataforma-de-pentesting/&#34;&gt;aquí&lt;/a&gt; sobre &lt;a href=&#34;http://www.ribadeohacklab.com.ar/drupal/&#34;&gt;Ribadeo&lt;/a&gt;, una distribución Linux basada en Gentoo orientada a la auditoría de seguridad.&lt;/p&gt;&#xA;&lt;p&gt;En esta entrada os introduciremos &lt;a href=&#34;http://blog.androidclone.com/?page_id=5&#34;&gt;Laika&lt;/a&gt;, una distribución Linux basada esta vez en Ubuntu. En ella podemos encontrar joyas como:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;nmap&lt;/li&gt;&#xA;&#x9;&lt;li&gt;wireshark&lt;/li&gt;&#xA;&#x9;&lt;li&gt;ettercap&lt;/li&gt;&#xA;&#x9;&lt;li&gt;w3af&lt;/li&gt;&#xA;&#x9;&lt;li&gt;aireplay-ng&lt;/li&gt;&#xA;&#x9;&lt;li&gt;dsniff&lt;/li&gt;&#xA;&#x9;&lt;li&gt;hping3&lt;/li&gt;&#xA;&#x9;&lt;li&gt;netcat&lt;/li&gt;&#xA;&#x9;&lt;li&gt;etc&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Ésta está basada en la versión 10.10 de Ubuntu. Su autor nos da &lt;a href=&#34;http://forums.androidclone.com/showthread.php?tid=23&#34;&gt;instrucciones&lt;/a&gt; detalladas de instalación. También apunte que este sistema no sustituye o sobreescribe el sistema de tu terminal, sino que conviven en paz y armonía.&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hackaday.com/2011/06/09/ubuntu-laika-an-android-phone-pen-testing-platform&#34;&gt;Hackaday&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Magpi on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/magpi/</link>
+		<description>Recent content in Magpi on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 04 Apr 2013 02:05:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/magpi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The MagPi número 11</title>
+				<link>https://www.cyberhades.com/2013/04/04/the-magpi-numero-11/</link>
+				<pubDate>Thu, 04 Apr 2013 02:05:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/04/the-magpi-numero-11/</guid>
+				<description>&lt;a title=&#34;11.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/11jpg_8618289750_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;11.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/11jpg_8618289750_o_opt.jpg&#34; width=&#34;320&#34; height=&#34;452&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya está disponible la revista técnica especializada en Raspberry Pi. En este &lt;a href=&#34;http://www.themagpi.com/en/issue/11&#34;&gt;número de abril&lt;/a&gt; podemos encontrar el siguiente contenido:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;HOME HEATING SYSTEM&lt;/li&gt;&#xA;&#x9;&lt;li&gt;POWER AND I/O EXPANSION BOARD&lt;/li&gt;&#xA;&#x9;&lt;li&gt;THIS MONTH&#39;S PC SUPPLIES COMPETITION&lt;/li&gt;&#xA;&#x9;&lt;li&gt;WIFI ACCESS POINT&lt;/li&gt;&#xA;&#x9;&lt;li&gt;THIS MONTH&#39;S EVENTS GUIDE&lt;/li&gt;&#xA;&#x9;&lt;li&gt;MINECRAFT: PI EDITION&lt;/li&gt;&#xA;&#x9;&lt;li&gt;CONFIGURING PRINTERS&lt;/li&gt;&#xA;&#x9;&lt;li&gt;QUICK2WIRE COMPETITION&lt;/li&gt;&#xA;&#x9;&lt;li&gt;SIMPLE INTRANET&lt;/li&gt;&#xA;&#x9;&lt;li&gt;ASSEMBLY PROGRAMMING WITH RISCOS&lt;/li&gt;&#xA;&#x9;&lt;li&gt;AN INTRODUCTION TO CHARM - PART 2&lt;/li&gt;&#xA;&#x9;&lt;li&gt;CONSOLE COLOURS&lt;/li&gt;&#xA;&#x9;&lt;li&gt;WIN YOUR OWN BLUE PI&lt;/li&gt;&#xA;&#x9;&lt;li&gt;SCRATCH PATCH - HEAP SORT&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Puedes descargar el PDF desde &lt;a href=&#34;http://raspberrypi.mythic-beasts.com/magpi/The-MagPi-issue-11-en.pdf&#34;&gt;aquí&lt;/a&gt; o leerla desde online en &lt;a href=&#34;http://issuu.com/themagpi/docs/issue11final?mode=window&#34;&gt;issuu.com&lt;/a&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Zenmap on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/zenmap/</link>
+		<description>Recent content in Zenmap on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 07 Jan 2012 09:23:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/zenmap/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Zenmap, GUI Open Source para nmap</title>
+				<link>https://www.cyberhades.com/2012/01/07/zenmap-gui-open-source-para-nmap/</link>
+				<pubDate>Sat, 07 Jan 2012 09:23:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/07/zenmap-gui-open-source-para-nmap/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/a-sample-nmap-output-window-from-an-intense-scanpng_6649710911_o_opt.png&#34; alt=&#34;A-sample-Nmap-output-window-from-an-Intense-scan.png&#34; width=&#34;563&#34; height=&#34;640&#34; /&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows, Linux y Mac&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://nmap.org/zenmap/&#34;&gt;Zenmap &lt;/a&gt;es una &lt;a href=&#34;http://es.wikipedia.org/wiki/Graphical_User_Interface&#34;&gt;GUI&lt;/a&gt; para nuestro querido amigo de aventuras &lt;a href=&#34;http://es.wikipedia.org/wiki/Nmap&#34;&gt;nmap&lt;/a&gt;. Gracias a &lt;em&gt;Zenmap&lt;/em&gt; podemos construir fácilmente parámetros para escanear, obtener informes de resultados y también &lt;strong&gt;incluso una representación gráfica de los datos obtenidos&lt;/strong&gt; (crea un pequeño diagrama de la red y los equipos que la integran)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Otra ventaja que tiene es que permite &lt;strong&gt;almacenar los parámetros que hemos construido para nuestra llamada a nmap&lt;/strong&gt; así como los &lt;strong&gt;resultados obtenidos (estos datos obtenidos se almacenan en&lt;a href=&#34;http://www.google.es/url?sa=t&amp;amp;rct=j&amp;amp;q=wiki%20xml&amp;amp;source=web&amp;amp;cd=1&amp;amp;ved=0CCEQFjAA&amp;amp;url=http%3A%2F%2Fes.wikipedia.org%2Fwiki%2FExtensible_Markup_Language&amp;amp;ei=foQHT7vWC5C4hAfrsfSgCQ&amp;amp;usg=AFQjCNG_EDVOIR2soOxrq8JAzcpwy5nQyw&#34;&gt; XML&lt;/a&gt;).&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>JiJi on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/jiji/</link>
+		<description>Recent content in JiJi on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 31 Mar 2010 08:23:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/jiji/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>JiJi, comprime ficheros autoextraibles </title>
+				<link>https://www.cyberhades.com/2010/03/31/jiji-comprime-ficheros-autoextraibles/</link>
+				<pubDate>Wed, 31 Mar 2010 08:23:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/31/jiji-comprime-ficheros-autoextraibles/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;491&#34; height=&#34;332&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/n5D1aczBtmE&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;491&#34; height=&#34;332&#34; src=&#34;http://www.youtube.com/v/n5D1aczBtmE&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Me explico mejor, con &lt;a href=&#34;http://www.jijitechnologies.com/&#34;&gt;JiJi&lt;/a&gt; puedes &lt;strong&gt;unir múltiples ficheros en uno sólo autoextraible&lt;/strong&gt;. Estos ficheros se comprimen y luego tienen una autoextracción automática. Soporta más de 15 tipos diferentes de formatos de compresión como &lt;strong&gt;tar, 7zip, iso, arj, lzma, cab, z, rar, bz2, gz, jar, nsis, chm&lt;/strong&gt;, ... etc.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Muy útil para &lt;strong&gt;enviar programas empaquetados por email&lt;/strong&gt; o incluso para &lt;strong&gt;distribuir programas en máquinas clientes&lt;/strong&gt; de nuestra red.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

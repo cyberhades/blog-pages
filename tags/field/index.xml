@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Field on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/field/</link>
+		<description>Recent content in Field on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 18 Oct 2009 12:47:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/field/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Visualizando RFIDs</title>
+				<link>https://www.cyberhades.com/2009/10/18/visualizando-los-rfid/</link>
+				<pubDate>Sun, 18 Oct 2009 12:47:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/18/visualizando-los-rfid/</guid>
+				<description>&lt;p&gt;Como muchos sabrán &lt;a href=&#34;http://es.wikipedia.org/wiki/RFID&#34;&gt;RFID&lt;/a&gt; es un sistema de identificación por radio frecuencia. Es un sistema que está levantando mucha polémica, por el uso que las grandes corporaciones y gobiernos le quieren dar.&#xA;En esto post lo que quiero compartir es la noticia que leí en &lt;a href=&#34;http://yro.slashdot.org/story/09/10/13/0059241/Visualizing-RFID?from=rss&#34;&gt;Slashdot&lt;/a&gt; sobre un nuevo &lt;a href=&#34;http://berglondon.com/blog/2009/10/12/the-ghost-in-the-field/&#34;&gt;método capaz de fotografiar el campo de acción de un componente RFID&lt;/a&gt;. Mejor que veáis el vídeo, es muy interesante.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;400&#34; height=&#34;225&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=7022707&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=0&amp;amp;show_portrait=0&amp;amp;color=ffffff&amp;amp;fullscreen=1&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;400&#34; height=&#34;225&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=7022707&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=0&amp;amp;show_portrait=0&amp;amp;color=ffffff&amp;amp;fullscreen=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

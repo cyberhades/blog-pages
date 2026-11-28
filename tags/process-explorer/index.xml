@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Process Explorer on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/process-explorer/</link>
+		<description>Recent content in Process Explorer on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 05 Feb 2014 09:19:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/process-explorer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Process Explorer 16 ahora integrado con VirusTotal</title>
+				<link>https://www.cyberhades.com/2014/02/05/process-explorer-16-ahora-integrado-con-virustotal/</link>
+				<pubDate>Wed, 05 Feb 2014 09:19:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/02/05/process-explorer-16-ahora-integrado-con-virustotal/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;Process-Explorer-VirusTotal-result&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/process-explorer-virustotal-result_12294646176_o_opt.png&#34; width=&#34;640&#34; height=&#34;354&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Integración de VirusTotal (fíjate en la última columna) en Process Explorer&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todo conocemos la fantástica herramienta de &lt;em&gt;&lt;strong&gt;SysInternals&lt;/strong&gt;&lt;/em&gt;, &lt;a class=&#34;vt-p&#34; href=&#34;http://technet.microsoft.com/en-us/sysinternals/bb896653.aspx&#34;&gt;Process Explorer&lt;/a&gt; (creado por&lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Mark_Russinovich&#34;&gt; Mark Russinovich&lt;/a&gt;). Pues ahora la revista &lt;a class=&#34;vt-p&#34; href=&#34;http://windowsitpro.com/&#34;&gt;WindowsITPro&lt;/a&gt; anuncia que ahora &lt;strong&gt;se puede enviar directamente desde la aplicación, información sobre el proceso sospechoso a &lt;a class=&#34;vt-p&#34; href=&#34;https://www.virustotal.com/&#34;&gt;VirusTotal&lt;/a&gt;&lt;/strong&gt;. En concreto no envía el fichero completo, supuestamente se envía sólo &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Funci%C3%B3n_hash&#34;&gt;el hash&lt;/a&gt; del mismo. Esto facilita realmente el análisis de procesos maliciosos en el ordenador con dos click de ratón.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>10&#43;1 Herramientas útiles y gratuitas para tu sistema Windows</title>
+				<link>https://www.cyberhades.com/2011/09/24/101-herramientas-utiles-y-gratuitas-para-tu-sistema-windows/</link>
+				<pubDate>Sat, 24 Sep 2011 11:14:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/24/101-herramientas-utiles-y-gratuitas-para-tu-sistema-windows/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/windows-vista-tools-icon_6176992611_o_opt.jpg&#34; alt=&#34;windows-vista-tools-icon&#34; width=&#34;250&#34; height=&#34;198&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos conocéis &lt;a href=&#34;http://technet.microsoft.com/en-US/sysinternals&#34;&gt;Sysinternals&lt;/a&gt; posiblemente por el famoso e indispensable &lt;strong&gt;&lt;em&gt;Process Explorer&lt;/em&gt;&lt;/strong&gt; del que luego hablaremos. Pues en&lt;a href=&#34;http://4sysops.com/archives/my-favorite-sysinternals-utilities/&#34;&gt; 4Sysops &lt;/a&gt;han hecho una &lt;strong&gt;recopilación de las más interesantes&lt;/strong&gt; para ellos y &lt;strong&gt;nosotros la hemos ampliado con alguna más&lt;/strong&gt;. La verdad es que son realmente útiles para cualquier usuario de Windows. Aparte de ser &lt;strong&gt;aplicaciones que apenan consumen recursos del sistema&lt;/strong&gt;, todas &lt;strong&gt;puedes ejecutarlas directamente&lt;/strong&gt; (no tienen instalador, son perfectas para un usb) y sobre todo &lt;strong&gt;son gratuitas&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>YAPM: ¿mejor que Process Explorer de SysInternals?</title>
+				<link>https://www.cyberhades.com/2010/03/06/yapm-%c2%bfmejor-que-process-explorer-de-sysinternals/</link>
+				<pubDate>Sat, 06 Mar 2010 11:25:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/06/yapm-%c2%bfmejor-que-process-explorer-de-sysinternals/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12558 aligncenter&#34; title=&#34;YetAnotherProcessMonitor&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/YetAnotherProcessMonitor.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;298&#34; /&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&#xA;&lt;p&gt;Todos conocemos el &lt;a href=&#34;http://www.cyberhades.com/2008/03/29/process-explorer-no-podras-vivir-sin-el-nunca-mas/&#34;&gt;Process Explorer de SysInternals &lt;/a&gt;(herramienta fundamental e imprescindible para analizar tu sistema), pues en &lt;a href=&#34;http://4sysops.com/archives/free-yapm-yet-another-remote-process-monitor/&#34;&gt;4SysOps&lt;/a&gt; nos comentan que &lt;a href=&#34;http://yaprocmon.sourceforge.net/&#34;&gt;YAPM &lt;/a&gt;(gratuito) incluso es mejor &amp;hellip; pero eso tienen que demostrarlo.&lt;/p&gt;&#xA;&lt;p&gt;Vamos a ver alguna de sus características:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Mejor diseño de los botones e interface&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Control de procesos en equipos remotos (vía &lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_Management_Instrumentation&#34;&gt;WMI &lt;/a&gt;ó servidor YAPM propio)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;No sólo podrás monitorizar procesos, también tareas, trabajos y servicios (task, jobs &amp;amp; services).&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Varios métodos de matar (kill) un proceso y sus hilos.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Ver dependencias, podrás ver las &lt;a href=&#34;http://es.wikipedia.org/wiki/Dll&#34;&gt;DLL&lt;/a&gt; de las que depende un proceso. Sólo funciona en Vista y XP, pero no en Windows 7.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Método avanzado de búsqueda.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Monitor de red integrado, ideal para saber qué procesos tiene alguna conexión establecida.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Yo de momento tengo los dos, pero me está gustando este &lt;strong&gt;YAPM&lt;/strong&gt;.&#xA;&lt;p&gt;Descárgalo de su web oficial &lt;a href=&#34;http://yaprocmon.sourceforge.net/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

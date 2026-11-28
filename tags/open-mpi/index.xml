@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Open MPI on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/open-mpi/</link>
+		<description>Recent content in Open MPI on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 03 Jan 2010 13:29:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/open-mpi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Instalando un Cluster Beowulf usando Open MPI en Linux</title>
+				<link>https://www.cyberhades.com/2010/01/03/instalando-un-cluster-beowulf-usando-open-mpi-en-linux/</link>
+				<pubDate>Sun, 03 Jan 2010 13:29:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/03/instalando-un-cluster-beowulf-usando-open-mpi-en-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/Beowulf-cluster-the-borg.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11059 aligncenter&#34; title=&#34;Beowulf-cluster-the-borg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/Beowulf-cluster-the-borg.jpg&#34; alt=&#34;&#34; width=&#34;349&#34; height=&#34;336&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;em&gt;&lt;strong&gt;Linux&lt;/strong&gt;&lt;/em&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un &lt;a href=&#34;http://es.wikipedia.org/wiki/Cluster_(inform%C3%A1tica)&#34;&gt;cluster&lt;/a&gt; es un &lt;span style=&#34;text-decoration: underline;&#34;&gt;grupo de ordenadores que actúan como si fueran uno solo, pero sumando su poder de proceso&lt;/span&gt;. Se conectan por &lt;strong&gt;red local&lt;/strong&gt; y se pueden usar para múltiples funciones de &lt;strong&gt;supercomputación&lt;/strong&gt; para ingeniería, comercio, etc ... O simplemente si tienes equipos un poco viejos y quieres darle una nueva vida creando un cluster con ellos, este tutorial te ayudará a montarlo.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un cluster &lt;a href=&#34;http://en.wikipedia.org/wiki/Beowulf_(computing)&#34;&gt;Beowulf&lt;/a&gt; (parecido al que usa la &lt;em&gt;NASA&lt;/em&gt;) consiste en un número de ordenadores conectados por red para &lt;a href=&#34;http://es.wikipedia.org/wiki/Computaci%C3%B3n_paralela&#34;&gt;procesamiento en paralelo&lt;/a&gt;. Todos tienen Linux o &lt;a href=&#34;http://es.wikipedia.org/wiki/Berkeley_Software_Distribution&#34;&gt;BSD&lt;/a&gt;, a menudo usando librerías &lt;a href=&#34;http://es.wikipedia.org/wiki/PVM&#34;&gt;PVM&lt;/a&gt; o &lt;a href=&#34;http://es.wikipedia.org/wiki/MPI&#34;&gt;MPI&lt;/a&gt; (en este caso &lt;a href=&#34;http://www.open-mpi.org/&#34;&gt;Open MPI&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

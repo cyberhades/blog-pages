@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Zero on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/zero/</link>
+		<description>Recent content in Zero on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Dec 2015 03:51:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/zero/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Batería portable Lumsing, compañera perfecta para tu Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2015/12/11/bateria-portable-lumsing-companera-perfecta-para-tu-raspberry-pi/</link>
+				<pubDate>Fri, 11 Dec 2015 03:51:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/11/bateria-portable-lumsing-companera-perfecta-para-tu-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;20151204_133518.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151204_133518jpg_23665327195_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151204_133518jpg_23665327195_o_opt.jpg&#34; alt=&#34;20151204_133518.jpg&#34; width=&#34;424&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los que seguís el blog, ya habréis leído sobre varios &lt;a href=&#34;http://www.cyberhades.com/category/cyberlab/&#34;&gt;proyectos&lt;/a&gt; que hemos hecho usando Raspberry Pi. Concretamente, con el último proyecto que publicamos, ese del &lt;a href=&#34;http://www.cyberhades.com/2015/04/21/termometro-para-barbacoa-ahumador-horno-con-raspberry-pi/&#34;&gt;termómetro usando un par térmico&lt;/a&gt;, cuando me lo llevé a casa de un amigo para usarlo, nos encontramos con un problema: la alimentación. Este amigo mío tenía la barbacoa en el patio de la casa en el cual no había un enchufe cerca, con lo que tuvimos que hacer malabares, además de encontrar un alargador de corriente para finalmente poder usarlo. En ese momento empecé a masticar la idea de conectarle una batería externa al Raspberry Pi. La pregunta del millón: ¿Cuánta autonomía tendría?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Raspberry PI ZERO</title>
+				<link>https://www.cyberhades.com/2015/11/26/raspberry-pi-zero/</link>
+				<pubDate>Thu, 26 Nov 2015 14:49:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/26/raspberry-pi-zero/</guid>
+				<description>&lt;a title=&#34;rpizero.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpizerojpg_23241115891_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpizerojpg_23241115891_o_opt.jpg&#34; alt=&#34;rpizero.jpg&#34; width=&#34;500&#34; height=&#34;349&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Desde que la fundación &lt;a href=&#34;https://www.raspberrypi.org/&#34;&gt;Raspberry Pi&lt;/a&gt; lanzó su famoso mini ordenador, han sido muchos los que han &amp;ldquo;copiado&amp;rdquo; la idea y el mercado de este tipo de ordenadores tuvo bastante movimiento. Algunos eran más caros, pero a su vez más potentes, y otros muchos más baratos, como fue el caso de &lt;a href=&#34;https://www.kickstarter.com/projects/1598272670/chip-the-worlds-first-9-computer&#34;&gt;C.H.I.P&lt;/a&gt;., un mini ordenador que tan sólo cuesta 9 dólares.&lt;/p&gt;&#xA;&lt;p&gt;La fundación Raspberry Pi le ha dado una nueva vuelta de tuerca a dicho mercado y acaba de anunciar &lt;a href=&#34;https://www.raspberrypi.org/blog/raspberry-pi-zero&#34;&gt;Raspberry PI ZERO&lt;/a&gt;. Un versión recortada y más barata de su barco insignia. Cuando digo más barata, me refiero que es incluso más barata que C.H.I.P., éste sólo cuesta ¡&lt;strong&gt;5 dólares&lt;/strong&gt;! Y las características no dejan de impresionar:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ChromiumOS Zero, Google Chrome OS en un pendrive</title>
+				<link>https://www.cyberhades.com/2010/01/12/chromiumos-zero-google-chrome-os-en-un-pendrive/</link>
+				<pubDate>Tue, 12 Jan 2010 16:29:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/12/chromiumos-zero-google-chrome-os-en-un-pendrive/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/chromeos_zero.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11252 aligncenter&#34; title=&#34;chromeos_zero&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/chromeos_zero.jpg&#34; alt=&#34;&#34; width=&#34;253&#34; height=&#34;257&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;ChromiumOS Zero&lt;/strong&gt; es una distribución creada por &lt;a href=&#34;http://blog.hexxeh.net/&#34;&gt;Hexxeh&lt;/a&gt; &lt;a href=&#34;http://es.wikipedia.org/wiki/Google_Chrome_OS&#34;&gt;nuevo sistema operativo de Google &lt;/a&gt;(aún por llegar de forma definitiva) que se instala en un pendrive. En uno de 1GB no tienes problemas para instalarlo y puedes &lt;a href=&#34;http://blog.hexxeh.net/post/328117465/its-zero-hour&#34;&gt;actualizarlo&lt;/a&gt; automáticamente o por torrents.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Funciona en cualquier equipo que no sea un Mac.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;De paso &lt;a href=&#34;http://lifehacker.com/5416968/the-humans-guide-to-running-google-chrome-os&#34;&gt;aquí &lt;/a&gt;tienes otra guía completa para instalar desde cero el Chrome OS en un pendrive.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Web para descargarlo de forma grauita:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

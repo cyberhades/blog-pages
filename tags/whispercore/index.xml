@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Whispercore on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/whispercore/</link>
+		<description>Recent content in Whispercore on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 04 May 2011 04:26:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/whispercore/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>WhisperMonitor, filtrado de tráfico saliente para Android</title>
+				<link>https://www.cyberhades.com/2011/05/04/whispermonitor-filtrado-de-trafico-saliente-para-android/</link>
+				<pubDate>Wed, 04 May 2011 04:26:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/04/whispermonitor-filtrado-de-trafico-saliente-para-android/</guid>
+				<description>&lt;a title=&#34;dialog_doubleclick.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dialog_doubleclickpng_5685935454_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dialog_doubleclickpng_5685935454_o_opt.png&#34; alt=&#34;dialog_doubleclick.png&#34; width=&#34;240&#34; height=&#34;400&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Tal y como están las cosas por el Market de Android y el tema del filtrado de datos personales en  nuestro sistemas Android, esta aplicación nos viene como anillo al dedo.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.whispersys.com/whispermonitor.html&#34;&gt;WhisperMonitor&lt;/a&gt; es una aplicación para Android que es capaz de monitorizar el tráfico saliente de nuestro terminal e incluso controlar las conexiones que tenemos activa.&lt;/p&gt;&#xA;&lt;p&gt;Cuando dicha aplicación detecta tráfico saliente, nos avisa y nos pregunta si lo queremos permitir, dándonos la opción de permitirlo una vez, hasta que reiniciemos el sistema o permitirlo para siempre.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Human on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/human/</link>
+		<description>Recent content in Human on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 13 Feb 2010 00:08:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/human/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tetris humano</title>
+				<link>https://www.cyberhades.com/2010/02/13/tetris-humano/</link>
+				<pubDate>Sat, 13 Feb 2010 00:08:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/13/tetris-humano/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;425&#34; height=&#34;344&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.youtube.com/v/G0LtUX_6IXY&amp;hl=en_US&amp;fs=1&amp;&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.youtube.com/v/G0LtUX_6IXY&amp;hl=en_US&amp;fs=1&amp;&#34; type=&#34;application/x-shockwave-flash&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34; width=&#34;425&#34; height=&#34;344&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Interfaz humano</title>
+				<link>https://www.cyberhades.com/2009/12/14/interfaz-humano/</link>
+				<pubDate>Mon, 14 Dec 2009 04:18:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/14/interfaz-humano/</guid>
+				<description>&lt;p&gt;¿Qué es lo que realmente ocurre dentro de nuestro ordenador?&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;400&#34; height=&#34;300&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=4697849&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;400&#34; height=&#34;300&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=4697849&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/4697849&#34;&gt;Hi&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/multitouchbcn&#34;&gt;Multitouch Barcelona&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

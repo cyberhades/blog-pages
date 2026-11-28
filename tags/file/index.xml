@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>File on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/file/</link>
+		<description>Recent content in File on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 29 May 2013 02:44:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/file/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Archivo de formatos de fichero</title>
+				<link>https://www.cyberhades.com/2013/05/29/archivos-de-formatos-de-fichero/</link>
+				<pubDate>Wed, 29 May 2013 02:44:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/29/archivos-de-formatos-de-fichero/</guid>
+				<description>&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/standardspng_8873806364_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/standardspng_8873806364_o_opt.png&#34; /&gt;&#xA;&lt;/a&gt;&#xA;&lt;p&gt;El mantener un sitio web con todos los distintos formatos de ficheros es una tarea casi imposible. Hay muchos sitios que empezaron a recopilar dicha información, pero que al final se han ido quedando algo obsoletos porque dejaron de mantenerse.&lt;/p&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://fileformats.archiveteam.org/wiki/Main_Page&#34;&gt;wiki File Formats&lt;/a&gt; es un nuevo intento de no sólo recopilar los formatos de ficheros actuales, sino los que ya están obsoletos o en desuso, con el fin de crear un archivo que quede para la posteridad con dicha información.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rarezas del acceso a ficheros en PHP bajo Windows</title>
+				<link>https://www.cyberhades.com/2011/01/12/rarezas-del-acceso-a-ficheros-en-php-bajo-windows/</link>
+				<pubDate>Wed, 12 Jan 2011 14:17:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/12/rarezas-del-acceso-a-ficheros-en-php-bajo-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;php_windows by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/php_windows_5349124862_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/php_windows_5349124862_o_opt.jpg&#34; alt=&#34;php_windows&#34; width=&#34;500&#34; height=&#34;173&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En la lista de correo full disclousere de seclist.org apareció esta mañana un &lt;a href=&#34;http://seclists.org/fulldisclosure/2011/Jan/136&#34;&gt;correo&lt;/a&gt; sobre una pequeña investigación realizada por Vladimir Vorontsov y Arthur Gerkis.&#xA;&lt;p&gt;En dicha investigación, se demuestra el comportamiento, en ciertos casos, un poco extraño del acceso a ficheros del interprete de PHP bajo Windows. Específicamente, éste se produce con la llamada a la función FindFirstFile() de la API de Windows. Dichos investigadores apuntan a que este comportamiento o error, a día de hoy sigue presente en todas las versiones de PHP/ Windows.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Introducción al análisis de datos binario</title>
+				<link>https://www.cyberhades.com/2011/01/07/introduccion-al-analisis-de-datos-binario/</link>
+				<pubDate>Fri, 07 Jan 2011 02:11:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/07/introduccion-al-analisis-de-datos-binario/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/reverse_engineer.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-10169  aligncenter&#34; title=&#34;reverse_engineer&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/reverse_engineer.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;336&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;The Binary Auditor es el título de un corto, pero conciso &lt;a href=&#34;http://www.binary-auditing.com/downloads/binary-auditing-beginners-guide.pdf&#34;&gt;documento&lt;/a&gt; escrito por Thorsten Schneider, dónde nos hace una introducción al análisis de ficheros o datos binario.&#xA;&lt;p&gt;Este caballero es dueño y señor de &lt;a href=&#34;http://www.binary-auditing.com/&#34;&gt;&#xA;&lt;a href=&#34;https://www.binary-auditing.com&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   www.binary-auditing.com&#xA;&lt;/a&gt;&lt;/a&gt; y &lt;a href=&#34;http://crackmes.de/&#34;&gt;crackmes.de&lt;/a&gt;. El documento consta de 22 páginas (21, la última está vacía) y el primer ejercicio trata sobre la identificación de las variables en el binario que analizamos.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.binary-auditing.com/beginners-guide/&#34;&gt;Entrada&lt;/a&gt; original.&#xA;&lt;a href=&#34;http://www.binary-auditing.com/downloads/latest.zip&#34;&gt;Fichero&lt;/a&gt; con los ejercicios.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Google Hacking Database is back</title>
+				<link>https://www.cyberhades.com/2010/11/10/google-hacking-database-is-back/</link>
+				<pubDate>Wed, 10 Nov 2010 04:25:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/10/google-hacking-database-is-back/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;ghdb-logoFinal-digip by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ghdb-logofinal-digip_5162666647_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ghdb-logofinal-digip_5162666647_o_opt.png&#34; alt=&#34;ghdb-logoFinal-digip&#34; width=&#34;500&#34; height=&#34;151&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Hoy ha aparecido la &lt;a href=&#34;http://www.exploit-db.com/google-hacking-database-reborn/&#34;&gt;noticia&lt;/a&gt; en &lt;a href=&#34;http://www.exploit-db.com/&#34;&gt;www.exploit-db.com&lt;/a&gt;. La GHDB o &lt;a href=&#34;http://www.exploit-db.com/google-dorks/&#34;&gt;Google Hacking DataBase&lt;/a&gt; es un repositorio con búsquedas específicas que puedes hacer en Google y cuyo resultado son datos confidenciales de servidores, por ejemplo ficheros de configuración con información detallada de como está montado un servidor, nombres de usuarios, contraseñas, etc.&#xA;&lt;p&gt;La información recogida en esta base de datos está un poco anticuada en este momento, pero resulta escalofriante la cantidad de resultado que todavía devuelven esas búsquedas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>5 herremientas para acceder a tu partición Linux desde Windows</title>
+				<link>https://www.cyberhades.com/2009/10/16/5-herremientas-para-acceder-a-tu-particion-linux-desde-windows/</link>
+				<pubDate>Fri, 16 Oct 2009 10:58:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/16/5-herremientas-para-acceder-a-tu-particion-linux-desde-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-8978  aligncenter&#34; title=&#34;diskintern&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/diskintern-300x270.png&#34; alt=&#34;diskintern&#34; width=&#34;300&#34; height=&#34;270&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Mucho de vosotros pueden que tengan el disco particionado con Window y Linux y arranque dual. Acceder a las particiones de Windows desde Linux, hoy en día es algo trivial y el propio sistema por defecto, posiblemente te monte automáticamente las particiones de Windows que encuentre. El caso inverso no es tan trivial, es decir, acceder a las particiones de Linux desde Windows, ya que Windows por defecto no incluye ningún driver que reconozca los sistemas de ficheros típicos de Linux (extXX).&#xA;Así para aquellos interesados, aquí os dejo un pequeño listado con 5 herramientas que nos permitirán precisamente eso, acceder a nuestras particiones de Linux desde Windows.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

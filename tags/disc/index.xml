@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Disc on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/disc/</link>
+		<description>Recent content in Disc on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 03 Mar 2009 15:35:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/disc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ripeando discos Blu-ray</title>
+				<link>https://www.cyberhades.com/2009/03/03/ripeando-discos-blu-ray/</link>
+				<pubDate>Tue, 03 Mar 2009 15:35:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/03/ripeando-discos-blu-ray/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4813 aligncenter&#34; title=&#34;blu-ray&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/blu-ray.jpg&#34; alt=&#34;blu-ray&#34; width=&#34;124&#34; height=&#34;124&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://gizmodo.com/&#34; target=&#34;_self&#34;&gt;Guizmodo&lt;/a&gt; han publicado un artÍculo donde se explica paso a paso y a base de de pantallazos, el proceso de copia de discos Blu-ray. El autor usa el siguiente material:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Un ordenador corriendo Windows 7.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.videohelp.com/tools/AnyDVD&#34; target=&#34;_self&#34;&gt;AnyDVD HD&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.videohelp.com/tools/RipBot264&#34; target=&#34;_self&#34;&gt;RipBot264 &lt;/a&gt;con los siguientes CoDecs: &lt;a href=&#34;http://www.videohelp.com/tools/Avisynth&#34;&gt;avisynth&lt;/a&gt;, &lt;a href=&#34;http://www.videohelp.com/tools/ffdshow&#34;&gt;ffdshow&lt;/a&gt; y &lt;a href=&#34;http://www.videohelp.com/tools/Haali_Media_Splitter&#34;&gt;Haali media splitter&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.videohelp.com/tools/tsMuxeR&#34;&gt;tsMuxe.&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Un dispositivo Blu-ray obviamente.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Y al menos 80Gb de disco disponible.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;En la noticia, el autor comenta el proceso y además como dije antes proporciona varios pantallazos, de forma que podréis seguir mejor el proceso de como hacer vuestras copias de seguridad.</description>
+			</item>
+	</channel>
+</rss>

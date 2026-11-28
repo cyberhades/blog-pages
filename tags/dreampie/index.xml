@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dreampie on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dreampie/</link>
+		<description>Recent content in Dreampie on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 24 Feb 2010 03:47:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dreampie/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>DreamPie, un nuevo concepto de consola para Python</title>
+				<link>https://www.cyberhades.com/2010/02/24/dreampie-un-nuevo-concepto-de-consola-para-python/</link>
+				<pubDate>Wed, 24 Feb 2010 03:47:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/24/dreampie-un-nuevo-concepto-de-consola-para-python/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/dreampie.png&#34;&gt;&lt;img class=&#34;size-full wp-image-12325  aligncenter&#34; title=&#34;dreampie&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/dreampie.png&#34; alt=&#34;&#34; width=&#34;380&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Como dice el título, DreamPie es un nuevo concepto de consola para Python y según define su &lt;a href=&#34;http://dreampie.sourceforge.net/&#34;&gt;web&lt;/a&gt;, una consola que pretende ser fiable y divertida.&#xA;&lt;p&gt;Entre sus características cuenta:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;La consola se divide en 2 partes, la parte dónde puedes introducir los comandos y otra dónde puedes ver histórico de los comandos que has ejecutado y sus resultados.&lt;/li&gt;&#xA;&lt;li&gt;Tiene una opción llamada &lt;em&gt;Copy Code only&lt;/em&gt; (copia sólo el código) que te permite copiar el código que has ejecutado y guardarlo en un fichero, previamente formateado.&lt;/li&gt;&#xA;&lt;li&gt;Auto completado de nombres de ficheros y atributos.&lt;/li&gt;&#xA;&lt;li&gt;Visualización de los parámetros de las funciones, así como su documentación.&lt;/li&gt;&#xA;&lt;li&gt;Te permite guardar el histórico completo en una fichero HTML para uso posterior.&lt;/li&gt;&#xA;&lt;li&gt;Tiene soporte de &lt;a href=&#34;http://matplotlib.sourceforge.net/&#34;&gt;matplotlib&lt;/a&gt;, el cual te permite dibujar gráficas.&lt;/li&gt;&#xA;&lt;li&gt;Soporta Python 2.5, 2.6 y 3.1, Jython 2.5 y IronPython 2.6.&lt;/li&gt;&#xA;&lt;li&gt;Funciona bajo Windows y Linux.&lt;/li&gt;&#xA;&lt;li&gt;Licencia GPL V3.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

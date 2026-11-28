@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lenguajes Programación on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lenguajes-programaci%C3%B3n/</link>
+		<description>Recent content in Lenguajes Programación on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 12 Nov 2009 03:10:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lenguajes-programaci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Consejos para empezar a programar</title>
+				<link>https://www.cyberhades.com/2009/11/12/consejos-para-empezar-a-programar/</link>
+				<pubDate>Thu, 12 Nov 2009 03:10:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/12/consejos-para-empezar-a-programar/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9711 aligncenter&#34; title=&#34;coding1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/coding1.jpg&#34; alt=&#34;coding1&#34; width=&#34;270&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En la fantástica &lt;a href=&#34;http://lifehacker.com/&#34;&gt;LifeHacker&lt;/a&gt; nos ofrecen algunos &lt;strong&gt;consejos para aprender a construir nuestros propios programas y sobre todo cómo empezar a programar&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Lo primero de todo un consejo, &lt;strong&gt;no te atasques al elegir un lenguaje de programación&lt;/strong&gt;. Es un error común para principiantes pensar y complicarse en no saber qué lenguaje utilizar. La respuesta es simple, &lt;strong&gt;NO IMPORTA DEMASIADO&lt;/strong&gt;. &lt;span style=&#34;text-decoration: underline;&#34;&gt;Comprender la estructura de los datos, control de flujo y patrones de diseño es mucho más importante&lt;/span&gt;. Todos los lenguajes de programación tienen algunos de estos  componentes que utilizarás en otros. Resumiendo, &lt;span style=&#34;text-decoration: underline;&#34;&gt;cambiar o usar otro lenguaje de programación se reduce a cambiar de sintáxis&lt;/span&gt;. Si tienes clara la &lt;a href=&#34;http://www.pdf-search-engine.com/metodolog%C3%ADa-de-programaci%C3%B3n)-pdf.html&#34;&gt;metodología de programación&lt;/a&gt;, la elección de los lenguajes en secundaria. De todas formas, yo personalmente recomiendo siempre el &lt;strong&gt;&lt;a href=&#34;http://www.tecnun.es/asignaturas/Informat1/ayudainf/aprendainf/AnsiC/leng_c.pdf&#34;&gt;lenguaje C&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;¿Qué puedo programar y en qué plataforma/entorno?&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;</description>
+			</item>
+	</channel>
+</rss>

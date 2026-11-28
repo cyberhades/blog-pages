@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Administracion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/administracion/</link>
+		<description>Recent content in Administracion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 08 May 2015 02:04:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/administracion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Conjunto de herramientas para la gestión de sistemas Linux</title>
+				<link>https://www.cyberhades.com/2015/05/08/conjunto-de-herramientas-para-la-gestion-de-sistemas-linux/</link>
+				<pubDate>Fri, 08 May 2015 02:04:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/08/conjunto-de-herramientas-para-la-gestion-de-sistemas-linux/</guid>
+				<description>&lt;a title=&#34;usecase-default.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/usecase-defaultpng_17225982658_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/usecase-defaultpng_17225982658_o_opt.png&#34; alt=&#34;usecase-default.png&#34; width=&#34;500&#34; height=&#34;399&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://machinery-project.org/&#34;&gt;Machinery&lt;/a&gt; es un proyecto open source mantenido por &lt;a href=&#34;http://suse.com/&#34;&gt;SUSE&lt;/a&gt;, que provee de un conjunto de utilidades a los administradores de sistemas para hacerles la vida más fácil a la hora de gestionar estos.&lt;/p&gt;&#xA;&lt;p&gt;Machinery es capaz de extraer la configuración existente (configuration discovery), validación de un sistema (system validation) y migración de servicios (service migration).&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt; Configuration discovery &lt;/strong&gt;&#xA;Inspección de sistemas, extracción de la configuración y software instalado. Dichos datos pueden ser usados para replicar un sistema, monitorizar el historial de cambios y pueden ser usados en referencia hacia otros sistemas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Administra tu VirtualBox remotamente</title>
+				<link>https://www.cyberhades.com/2010/07/20/administra-tu-virtualbox-remotamente/</link>
+				<pubDate>Tue, 20 Jul 2010 16:23:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/20/administra-tu-virtualbox-remotamente/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/500x_sshot-2010-07-19-1-15-11-52_4811981041_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;371&#34; /&gt;&lt;/p&gt;&#xA;Siempre podemos tirar de algún software de administración remota para conectarnos a nuestra máquina y hacer lo que tengamos que hacer, pero si necesitamos administrar cierto software de forma remota y además lo podemos hacer a través de una interfaz web mejor que mejor. Eso implica que podríamos conectarnos desde cualquier parte del mundo y un navegador controlar nuestro servidor.&#xA;&lt;p&gt;Leyendo &lt;a href=&#34;http://lifehacker.com/5590935/phpvirtualbox-manages-your-virtual-machines-remotely&#34;&gt;lifehacker&lt;/a&gt;, conocí este proyecto llamado &lt;a href=&#34;http://code.google.com/p/phpvirtualbox/&#34;&gt;phpVirtualBox&lt;/a&gt;. Este proyecto precisamente nos permita controlar de forma remota a través de una interfaz web nuestro &lt;a href=&#34;www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt;. Dicha interfaz requiere el uso de un navegador moderno.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SoftPerfect Network Scanner, otra herramienta para administradores</title>
+				<link>https://www.cyberhades.com/2009/05/24/softperfect-network-scanner-otra-herramienta-para-administradores/</link>
+				<pubDate>Sun, 24 May 2009 12:00:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/24/softperfect-network-scanner-otra-herramienta-para-administradores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6458  aligncenter&#34; title=&#34;softperfectnetworkscanner&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/softperfectnetworkscanner-300x107.png&#34; alt=&#34;softperfectnetworkscanner&#34; width=&#34;300&#34; height=&#34;107&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hemos probado muchos escáners de redes, pero este parece bastante interesante y merece la pena echarle un vistazo. Algunas diferencias con los demás son, muestra información sobre el S.O., ver recursos compartidos (y acceder), enviar &lt;a href=&#34;http://technet.microsoft.com/es-es/library/cc783479.aspx&#34;&gt;peticiones WMI&lt;/a&gt;, etc &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Es gratuito y puedes descargarlo desde &lt;a href=&#34;http://www.softperfect.com/products/networkscanner/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://4sysops.com/archives/free-softperfect-network-scanner-network-scanning-for-windows/&#34;&gt;4SsysOps&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lansweeper, herramienta para inventario de software y hardware gratuita</title>
+				<link>https://www.cyberhades.com/2009/05/14/lansweeper-herramienta-para-inventario-de-software-y-hardware-gratuita/</link>
+				<pubDate>Thu, 14 May 2009 15:39:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/14/lansweeper-herramienta-para-inventario-de-software-y-hardware-gratuita/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6258  aligncenter&#34; title=&#34;lansweeper&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/lansweeper.jpg&#34; alt=&#34;lansweeper&#34; width=&#34;448&#34; height=&#34;322&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esta herramienta administrativa te permite crear un inventario de software y hardware de un equipo en el momento que un usuario hace &lt;strong&gt;logon, &lt;/strong&gt;introduciendo una simple línea de código en el script de inicio de sesión.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Características:&lt;/span&gt;&lt;/p&gt;&#xA;&lt;ul style=&#34;text-align: justify;&#34;&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Datos del usuario, fotos, grupos, número de logons, … &lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Toda la información del hardware&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Todo el software instalado, parches y licencias&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Toda la información sobre la configuración del equipo&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Toda la información sobre la configuración del Windows&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Todo los usuarios del Directorio Activo y el detalle de sus equipos&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Todos los procesos en ejecución&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Las entradas de registro que configures&lt;/span&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Y bastante más.&#xA;&lt;p&gt;Para descargarla:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Administración y distribución remota de programas</title>
+				<link>https://www.cyberhades.com/2009/04/06/administracion-y-distribucion-remota-de-programas/</link>
+				<pubDate>Mon, 06 Apr 2009 23:30:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/06/administracion-y-distribucion-remota-de-programas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5594  aligncenter&#34; title=&#34;adminarsenalsoftwaredeployment&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/04/adminarsenalsoftwaredeployment-222x300.png&#34; alt=&#34;adminarsenalsoftwaredeployment&#34; width=&#34;222&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Sólo tienes que seleccionar unos ficheros MSI, MSU o EXE y podrás instalarlos de forma remota en un ordenador o en varios. Con Admin Arsenal podrás hacer instalaciones desatendidas, desinstalar o reparar programas, incluso es posible reiniciar el ordenador después de la instalación si es necesario.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una cosa que debes tener en cuenta antes de hacer la distribución es tener todos tus equipos en línea. De todas formas tienes la opción &lt;a href=&#34;http://es.wikipedia.org/wiki/Wake_on_LAN&#34;&gt;Wake On Lan&lt;/a&gt; para arrancar tus equipos vía remota.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Descargas adicionales para Windows 7 (herramientas para administradores &#43; antivirus)</title>
+				<link>https://www.cyberhades.com/2009/01/16/descargas-adicionales-para-windows-7-herramientas-para-administradores-antivirus/</link>
+				<pubDate>Fri, 16 Jan 2009 19:45:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/16/descargas-adicionales-para-windows-7-herramientas-para-administradores-antivirus/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34; alt=&#34;windows7.jpg&#34; width=&#34;260&#34; height=&#34;152&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;Si estas probando Windows 7 (como yo y de momento me gusta lo que estoy viendo), pero también necesitas herramientas a nivel de administrador de sistemas no te pierdas estos enlaces que te pueden ser de mucha utilidad&amp;hellip;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

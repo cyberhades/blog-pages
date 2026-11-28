@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>John on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/john/</link>
+		<description>Recent content in John on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Jan 2012 17:48:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/john/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF #nullcon 2012: Programación 5</title>
+				<link>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-programacion-5/</link>
+				<pubDate>Mon, 30 Jan 2012 17:48:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-programacion-5/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Bueno llegamos a la quinta prueba de la categoría y que como veremos no tiene nada de programación, a menos que te quieras crear tu propio crackeador de MD5.&lt;/p&gt;&#xA;&lt;p&gt;La prueba consistía en lo siguiente: tenemos una &lt;a href=&#34;http://www.nullcon.net//challenge/plevel-5-salt.asp&#34;&gt;página&lt;/a&gt; dónde introducimos cualquier texto y nos devolvía un hash. Si miramos el código fuente de dicha página una vez nos ha dado el hash, encontramos una pista:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: html&#34;&gt;&lt;!-- password + salt = md5 hash --&gt;&lt;/pre&gt;&#xA;&lt;p&gt;Es decir, password en este case es el texto que nosotros introducimos, a éste se le añade un texto que no conocemos (&lt;em&gt;salt&lt;/em&gt;) y se calcula el MD5. Nuestro objetivo es averiguar dicha &lt;em&gt;salt&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

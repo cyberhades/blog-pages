@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Aircrack on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/aircrack/</link>
+		<description>Recent content in Aircrack on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 10 Jul 2012 19:36:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/aircrack/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Instalando aircrack-ng en Ubuntu 12.04</title>
+				<link>https://www.cyberhades.com/2012/07/10/instalando-aircrack-ng-en-ubuntu-12-04/</link>
+				<pubDate>Tue, 10 Jul 2012 19:36:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/10/instalando-aircrack-ng-en-ubuntu-12-04/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/terminal_006png_7544617370_o_opt.png&#34; alt=&#34;aircrack&#34; /&gt;&#xA;&lt;p&gt;Ayer por la noche me llevé otro pequeño disgusto con mi nueva Ubuntu 12.04. Cuando iba a echar mano de aircrack para hacer alguna pruebecilla, me percaté de que no tenía instalas dichas herramientas, así que me fui a la líne de comandos:&lt;/p&gt;&#xA;&lt;pre&gt;apt-get install aircrack-ng&lt;/pre&gt;&#xA;&lt;p&gt;Y para mi sorpresa, me encuentro con:&lt;/p&gt;&#xA;&lt;pre&gt;Package aircrack-ng is not available, but is referred to by another package.&#xA;This may mean that the package is missing, has been obsoleted, or&#xA;is only available from another source&#xA;However the following packages replace it:&#xA;  iw:i386 iw&lt;/pre&gt;&#xA;&lt;p&gt;Después de buscar un poco para asegurarme de que no era el sueño el que me estaba jugando una mala pasada, parece que el paquete aircrack-ng ya no está en los repositorios de Ubuntu. Por lo tanto mis opciones son añadir algún repositorio de terceros, cosa que no me hace mucha gracia, bajarnos los binarios e instalarlos o bajarnos los fuentes, compilar e instalar, opción por la que me decanté.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

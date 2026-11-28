@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AES on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/aes/</link>
+		<description>Recent content in AES on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 22 Nov 2013 17:26:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/aes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Implementación de AES en una hoja de cálculo</title>
+				<link>https://www.cyberhades.com/2013/11/22/implementacion-de-aes-en-una-hoja-de-calculo/</link>
+				<pubDate>Fri, 22 Nov 2013 17:26:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/22/implementacion-de-aes-en-una-hoja-de-calculo/</guid>
+				<description>&lt;a title=&#34;aes128-internals-screenshot.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aes128-internals-screenshotpng_10995962824_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;aes128-internals-screenshot.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aes128-internals-screenshotpng_10995962824_o_opt.png&#34; width=&#34;500&#34; height=&#34;461&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si la criptografía ya es complicada entenderla de por sí, aún más complicado es explicarla. Por lo que cuantos más herramientas de &amp;ldquo;uso común&amp;rdquo; podamos usar para su estudio mejor que mejor.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://nayuki.eigenstate.org/&#34;&gt;Nayuki Minase&lt;/a&gt;, usando una &lt;a href=&#34;http://nayuki.eigenstate.org/page/aes-cipher-internals-in-excel&#34;&gt;hoja de cálculo&lt;/a&gt; ha sido capaz de implementar el algoritmo de &lt;a href=&#34;http://es.wikipedia.org/wiki/Advanced_Encryption_Standard&#34;&gt;cifrado AES&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Dicha implementación soporta claves de 128, 192 y 256 bit. En la hoja de cálculo podemos ver los cálculos realizados en cada pasada (fases). Modificando las celdas de la cadena y clave, vemos como la hoja se actualiza mostrando el resultado final, así como los valores en cada fase.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rijndael Cipher (AES) - Tutorial Visual </title>
+				<link>https://www.cyberhades.com/2010/10/12/rijndael-cipher-aes-tutorial-visual/</link>
+				<pubDate>Tue, 12 Oct 2010 14:50:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/12/rijndael-cipher-aes-tutorial-visual/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;800px-AES-SubBytes.svg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/800px-aes-subbytessvg_5075331850_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/800px-aes-subbytessvg_5075331850_o_opt.png&#34; alt=&#34;800px-AES-SubBytes.svg&#34; width=&#34;500&#34; height=&#34;259&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;El algoritmo de cifrado o encriptación &lt;a href=&#34;http://es.wikipedia.org/wiki/Advanced_Encryption_Standard&#34;&gt;Rijndael&lt;/a&gt; o también conocido como AES (Advanced Encryption Standard), es un algoritmo de clave simétrica que fue aceptado en 2001 como un estándar por el gobierno de los EEUU.&#xA;&lt;p&gt;Este algoritmo fue inventado por 2 Belgas, &lt;a href=&#34;http://es.wikipedia.org/wiki/Joan_Daemen&#34;&gt;Joan Daemen&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Vincent_Rijmen&#34;&gt;Vincent Rijmen&lt;/a&gt;. De ahí su nombre Rijndael (Rij and Dae, no sé de dónde sale la &amp;ldquo;l&amp;rdquo; :-()&lt;/p&gt;&#xA;&lt;p&gt;Y esta pequeña y muy reducida introducción, sólo para dejaros este &lt;a href=&#34;http://www.cs.bc.edu/~straubin/cs381-05/blockciphers/rijndael_ingles2004.swf&#34;&gt;enlace&lt;/a&gt; con una animación hecha en flash dónde nos enseña de forma visual el funcionamiento de dicho algoritmo en su versión de 128 bits.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Explicando el AES (Advanced Encryption Standard)</title>
+				<link>https://www.cyberhades.com/2009/11/22/explicando-el-aes-advanced-encryption-standard/</link>
+				<pubDate>Sun, 22 Nov 2009 11:43:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/22/explicando-el-aes-advanced-encryption-standard/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10051 aligncenter&#34; title=&#34;aes_act_3_scene_20_decrypting_576&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/aes_act_3_scene_20_decrypting_576.jpg&#34; alt=&#34;aes_act_3_scene_20_decrypting_576&#34; width=&#34;334&#34; height=&#34;261&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Usando el estilo de monigotes de &lt;a href=&#34;http://xkcd.com/&#34;&gt;xcdc&lt;/a&gt;, el autor (&lt;a href=&#34;http://www.blogger.com/profile/16074905903060665396&#34;&gt;Jeff Moser&lt;/a&gt;)  muestra la evolución hacia el &lt;a href=&#34;http://es.wikipedia.org/wiki/Advanced_Encryption_Standard&#34;&gt;AES o Rijndael &lt;/a&gt;y luego incluso explica bastante bien detallado  &lt;strong&gt;el funcionamiento del algoritmo de encriptación&lt;/strong&gt;, en teoría, &lt;span style=&#34;text-decoration: underline;&#34;&gt;más seguro a día de hoy&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p&gt;También puedes acceder al código fuente &lt;a href=&#34;http://github.com/moserware/AES-Illustrated&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.formaestudio.com/rijndaelinspector/&#34;&gt;este enlace &lt;/a&gt;hay una &lt;strong&gt;animación Flash en Castellano&lt;/strong&gt; explicando también el funcionamiento.&lt;/p&gt;&#xA;&lt;p&gt;Y para ver toda la explicación completa:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.moserware.com/2009/09/stick-figure-guide-to-advanced.html&#34;&gt;Moserware&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Usando Cryptool para visualizar DES y AES</title>
+				<link>https://www.cyberhades.com/2009/08/04/usando-cryptool-para-visualizar-des-y-aes/</link>
+				<pubDate>Tue, 04 Aug 2009 16:00:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/04/usando-cryptool-para-visualizar-des-y-aes/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7617 aligncenter&#34; title=&#34;Board300&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/Board3001.jpg&#34; alt=&#34;Board300&#34; width=&#34;336&#34; height=&#34;352&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/EFF_DES_cracker&#34;&gt;EFF DES Cracker&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Antes de nada, pasaros por:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://tuxed.serveblog.net/crypto-series-block-ciphers-des&#34;&gt;Cómo funciona DES&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://tuxed.serveblog.net/crypto-series-aes&#34;&gt;Cómo funciona AES&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Del mismo autor, &lt;a href=&#34;http://tuxed.serveblog.net&#34;&gt;/var/log/TuXed&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En ella nos muestra cómo visualizar ambos algoritmos de encriptación usando una herramienta que no conocía,&lt;a href=&#34;http://www.cryptool.com/&#34;&gt; Cryptool&lt;/a&gt;, que por cierto está genial &lt;strong&gt;para entender los principios de la Criptografía&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os perdáis el artículo en:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://tuxed.serveblog.net/crypto-series-des-and-aes-visualization&#34;&gt;/var/log/TuXed Visualizando DES y AES&#xA;&lt;/a&gt;</description>
+			</item>
+	</channel>
+</rss>

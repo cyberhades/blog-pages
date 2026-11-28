@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Wspring on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wspring/</link>
+		<description>Recent content in Wspring on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 09 May 2009 07:21:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wspring/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Wspring, protocolo de comunicaciones de datos por radio</title>
+				<link>https://www.cyberhades.com/2009/05/09/wspring-el-nuevo-protocolo-de-comunicaciones-de-datos-por-radio/</link>
+				<pubDate>Sat, 09 May 2009 07:21:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/09/wspring-el-nuevo-protocolo-de-comunicaciones-de-datos-por-radio/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6188  aligncenter&#34; title=&#34;radios&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/radios-212x300.jpg&#34; alt=&#34;radios&#34; width=&#34;212&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Creado por el premio Nobel &lt;a href=&#34;http://en.wikipedia.org/wiki/Joseph_Hooton_Taylor,_Jr.&#34;&gt;Joe Taylor&lt;/a&gt;, &lt;strong&gt;wspring&lt;/strong&gt; es un nuevo protocolo de comunicaciones por radio que permite la recepción de señales que están muy por debajo del nivel de &lt;a href=&#34;http://es.wikipedia.org/wiki/Ruido_(f%C3%ADsica)&#34;&gt;ruido de radio&lt;/a&gt;. La velocidad de transmisión es lenta y poco potente pero permite una fuerte corrección de errores y fiabilidad.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La última noticia es que se ha conseguido comunicar atravesando el Océano Atlantico desde EEUU a Italia, usando sólo &lt;a href=&#34;http://soldersmoke.blogspot.com/2009/05/k1jt-spots-my-dsb-qrpp-wspr-signal.html&#34;&gt;un trasmisor casero de 20 mw&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

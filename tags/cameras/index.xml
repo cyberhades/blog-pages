@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cameras on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cameras/</link>
+		<description>Recent content in Cameras on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Mar 2010 02:07:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cameras/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Inyección de código SQL en los sistemas de tráfico</title>
+				<link>https://www.cyberhades.com/2010/03/22/inyeccion-de-codigo-sql-en-los-sistemas-de-trafico/</link>
+				<pubDate>Mon, 22 Mar 2010 02:07:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/22/inyeccion-de-codigo-sql-en-los-sistemas-de-trafico/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/for_traffic_cameras.jpg&#34;&gt;&lt;img class=&#34;size-large wp-image-12886  aligncenter&#34; title=&#34;for_traffic_cameras&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/for_traffic_cameras-1024x768.jpg&#34; alt=&#34;&#34; width=&#34;491&#34; height=&#34;369&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Cuando vi la foto por primera vez, me lo tomé con humor, pero después de meditar un poco esto podría ser perfectamente válido.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;La regla de oro para evitar la inyección de SQL es limpiar los datos datos de entrada. Claro cuando un piensa en la entrada de datos, piensa en un usuario detrás de un teclado, aunque los datos no provengan directamente de un formulario, un usuario puede esnifar tráfico, modificarlo y reenviarlo, etc. Al final es un usuario detrás de un teclado.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Referencia on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/referencia/</link>
+		<description>Recent content in Referencia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Jul 2014 15:32:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/referencia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Referencia rápida al conjunto de instrucciones x86</title>
+				<link>https://www.cyberhades.com/2014/07/05/referencia-rapida-al-conjunto-de-instrucciones-x86/</link>
+				<pubDate>Sat, 05 Jul 2014 15:32:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/05/referencia-rapida-al-conjunto-de-instrucciones-x86/</guid>
+				<description>&lt;a title=&#34;x86_opcode_structure_and_instruction_overview.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/x86_opcode_structure_and_instruction_overviewpng_14392753868_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/x86_opcode_structure_and_instruction_overviewpng_14392753868_o_opt.png&#34; alt=&#34;x86_opcode_structure_and_instruction_overview.png&#34; width=&#34;500&#34; height=&#34;354&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Aunque Intel &lt;a href=&#34;http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html?iid=tech_vt_tech+64-32_manuals&#34;&gt;provee&lt;/a&gt; de toda la documentación del conjunto de instrucciones de procesadores x86, 64 y 32 bits, los documentos pdfs son un poco grandes y quizás no la opción más versátil como fuente de consulta.&lt;/p&gt;&#xA;&lt;p&gt;HTML es sin duda un formato mucho más flexible y ligero que PDF, por lo que una versión en HTML del conjunto de de instrucciones de los procesadores x86 de Intel, puede ser mucho más conveniente de tener a mano.&#xA;Aunque hay varias webs que ofrecen este tipo de información (mi web favorita es &lt;a href=&#34;http://ref.x86asm.net/&#34;&gt;ref.x86asm.net&lt;/a&gt;), exista otra &lt;a href=&#34;http://www.felixcloutier.com/x86/&#34;&gt;página web&lt;/a&gt; que no conocía, dónde podemos consultar dicha documentación de una forma rápida. La información es presentada de una forma muy simple. Toda la lista de las instrucciones disponibles en una página, con un enlace a otra página más específica con toda la documentación referente a dicha instrucción.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Descarga de forma gratuita algunas guías rápidas de PowerShell creadas por Microsoft</title>
+				<link>https://www.cyberhades.com/2013/08/07/descarga-de-forma-gratuita-algunas-guias-rapidas-de-powershell-creadas-por-microsoft/</link>
+				<pubDate>Wed, 07 Aug 2013 22:15:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/07/descarga-de-forma-gratuita-algunas-guias-rapidas-de-powershell-creadas-por-microsoft/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;PSCheatSheetM&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pscheatsheetm_9459187379_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;387&#34; /&gt;&#xA;&lt;p&gt;Hay muchas &amp;ldquo;&lt;em&gt;cheat sheet&lt;/em&gt;&amp;rdquo; por Internet sobre &lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_PowerShell&#34;&gt;PowerShell&lt;/a&gt;, pero &lt;strong&gt;estas en concreto son directamente ofrecidas por Microsoft.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;La primera nos muestra un listado de los comandos más utilizados (en formato .doc).&lt;/p&gt;&#xA;&lt;p&gt;El otro enlace permite la descarga de seis ficheros en formato PDF con trucos, atajos y operaciones comunes en PowerShell 3.0, PowerShell WorkFlow, PowerShell ISE, Windows PowerShell Web Access, Server Manager for Windows Server 2012, WinRM, WMI, y WS-Man.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Referencia completa de las librerías estándar de C y C&#43;&#43;</title>
+				<link>https://www.cyberhades.com/2012/09/14/referencia-completa-de-las-librerias-estandar-de-c-y-c/</link>
+				<pubDate>Fri, 14 Sep 2012 03:42:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/09/14/referencia-completa-de-las-librerias-estandar-de-c-y-c/</guid>
+				<description>&lt;a title=&#34;cplusplus.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cplusplusjpg_7984349286_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cplusplusjpg_7984349286_o_opt.jpg&#34; alt=&#34;cplusplus.jpg&#34; width=&#34;315&#34; height=&#34;314&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://en.cppreference.com/w/Main_Page&#34;&gt;Esta web&lt;/a&gt; es posiblemente una de las mejores referencias que podemos encontrar online cuando buscamos información sobre alguna función de alguna de las librerías estándar de C o C++, incluyendo el nuevo C11.&lt;/p&gt;&#xA;&lt;p&gt;Una referencia para tener a mano, incluso si tocas C o C++ de vez en cuando.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Colección de plantillas sobre seguridad en aplicaciones web</title>
+				<link>https://www.cyberhades.com/2012/08/17/coleccion-de-plantillas-sobre-seguridad-en-aplicaciones-web/</link>
+				<pubDate>Fri, 17 Aug 2012 06:29:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/17/coleccion-de-plantillas-sobre-seguridad-en-aplicaciones-web/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ologopng_7798693154_o_opt.png&#34; alt=&#34;owasp&#34; /&gt;&#xA;&lt;p&gt;Ya todos conocemos el magnífico proyecto dedicado a la seguridad de aplicaciones web &lt;a href=&#34;https://www.owasp.org/index.php/Main_Page&#34;&gt;OWASP (The Open Source Web Application Project)&lt;/a&gt;. Si desarrollas aplicaciones web y no lo conoces o trabajas en el campo de seguridad y tienes que auditar aplicaciones web, ya estás tardando en añadirlo a tus favoritos.&lt;/p&gt;&#xA;&lt;p&gt;De entre muchas de las páginas e información que nos ofrece este wiki, &lt;a href=&#34;https://www.owasp.org/index.php/Cheat_Sheets&#34;&gt;esta página&lt;/a&gt; en concreto contiene una serie de plantillas sobre temas muy específicos con los que nos vamos a encontrar mientras desarrollamos nuetra aplicación. Además también tienen un par de referencias sobre la seguridad en móviles, más algunas otras que no están aún terminadas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tabla de referencia comparando con todo detalle PHP, Perl, Python y Ruby</title>
+				<link>https://www.cyberhades.com/2012/02/29/tabla-de-referencia-comparando-con-todo-detalle-php-perl-python-y-ruby/</link>
+				<pubDate>Wed, 29 Feb 2012 11:02:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/29/tabla-de-referencia-comparando-con-todo-detalle-php-perl-python-y-ruby/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://hyperpolyglot.org/scripting&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/comparapppr_6794567030_o_opt.jpg&#34; alt=&#34;ComparaPPPR&#34; width=&#34;620&#34; height=&#34;248&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(click para ampliar)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Casi podrías aprender a programar en estos cuatro lenguajes de programación simplemente mirando esta hoja de referencia&lt;/strong&gt; (formato tabla) donde nos muestran con todo nivel de detalle desde los &lt;em&gt;operadores&lt;/em&gt;, &lt;em&gt;separadores&lt;/em&gt;, &lt;em&gt;matrices&lt;/em&gt;, &lt;em&gt;declaración de variables&lt;/em&gt;,  &lt;em&gt;debuggin&lt;/em&gt;, &lt;em&gt;funciones&lt;/em&gt;, &lt;em&gt;operadores lógicos&lt;/em&gt;, etc, de &lt;a href=&#34;http://es.wikipedia.org/wiki/Php&#34;&gt;PHP&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Perl&#34;&gt;Perl&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Python&#34;&gt;Python&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Ruby&#34;&gt;Ruby&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes consultarla al completo&lt;a href=&#34;http://hyperpolyglot.org/scripting&#34;&gt; aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una genial hoja de referencia (&lt;a href=&#34;http://www.cyberhades.com/?s=cheat+sheet&#34;&gt;Cheat Sheet&lt;/a&gt;) muy útil.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en&lt;a href=&#34;http://news.ycombinator.com/&#34;&gt; HackerNews&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Pasar de C a C&#43;&#43;, una guía de referencia rápida</title>
+				<link>https://www.cyberhades.com/2011/10/15/pasar-de-c-a-c-una-guia-de-referencia-rapida/</link>
+				<pubDate>Sat, 15 Oct 2011 20:12:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/15/pasar-de-c-a-c-una-guia-de-referencia-rapida/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Difference-Between-C-and-C++ by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/difference-between-c-and-c_6246699819_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/difference-between-c-and-c_6246699819_o_opt.jpg&#34; alt=&#34;Difference-Between-C-and-C++&#34; width=&#34;315&#34; height=&#34;314&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;&lt;a href=&#34;http://www.differencebetween.co.in/programming/difference-between-c-and-cplusplus/&#34;&gt;Diferencias entre C y C++&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Tarde o temprano te toca pasarte a la &lt;a href=&#34;http://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos&#34;&gt;programación orientada a objetos&lt;/a&gt;&lt;/strong&gt;. &lt;span style=&#34;text-decoration: underline;&#34;&gt;Si eres un programador en &lt;a href=&#34;http://es.wikipedia.org/wiki/Lenguaje_C&#34;&gt;lenguaje C&lt;/a&gt; y necesitas pasarte al &lt;a href=&#34;http://es.wikipedia.org/wiki/C%2B%2B&#34;&gt;C++&lt;/a&gt;&lt;/span&gt;, &lt;a href=&#34;http://triptico.com/docs/c2cpp.html&#34;&gt;esta pequeña guía&lt;/a&gt; te orientará a hacerlo lo más claro y sencillo posible.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://triptico.com/info/about.html&#34;&gt;Ángel Ortega&lt;/a&gt; es el  creador (es español pero está en inglés), también ha programado el &lt;strong&gt;genial editor de texto para programadores&lt;/strong&gt; llamado &lt;a href=&#34;http://triptico.com/software/mp.html&#34;&gt;Minimun Profit&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os perdáis el documento, &lt;strong&gt;con un lenguaje muy claro va comparando los nuevos términos de la programación orientada a objetos en C++ con C&lt;/strong&gt;, como las &lt;a href=&#34;http://es.wikipedia.org/wiki/Clase_(inform%C3%A1tica)&#34;&gt;clases&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Constructor_(inform%C3%A1tica)&#34;&gt;constructores&lt;/a&gt;, etc... No es un curso para aprender a programar en C++, simplemente sirve como una pequeña orientación para tener claros algunos conceptos importantes antes de lanzarte.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Referencia de las llamadas al sistema de Linux</title>
+				<link>https://www.cyberhades.com/2010/07/03/referencia-de-las-llamadas-al-sistema-de-linux/</link>
+				<pubDate>Sat, 03 Jul 2010 04:07:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/03/referencia-de-las-llamadas-al-sistema-de-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;linux kernel&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/300px-linux-kernel-1612be0_4756061237_o_opt.png&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;449&#34; /&gt;&lt;/p&gt;&#xA;En este &lt;a href=&#34;http://syscalls.kernelgrok.com/&#34;&gt;enlace&lt;/a&gt; podéis encontrar una completísima lista de todas las llamadas al sistema de Linux, concretamente de la versión 2.6.34.&#xA;&lt;p&gt;Recurso imprescindible si programas bajo Linux.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hoja de referencia Arduino</title>
+				<link>https://www.cyberhades.com/2010/04/29/hoja-de-referencia-arduino/</link>
+				<pubDate>Thu, 29 Apr 2010 03:38:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/29/hoja-de-referencia-arduino/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13519  aligncenter&#34; title=&#34;Arduino cheet sheet v02bsmall&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/Arduino-cheet-sheet-v02bsmall.png&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;280&#34; /&gt;&lt;/p&gt;&#xA;En cyberhades ya os hemos traído todo tipo de noticias relacionadas con &lt;a href=&#34;http://www.cyberhades.com/?s=arduino&#34;&gt;arduino&lt;/a&gt;, al igual que con las tarjetas de referencia, &lt;a href=&#34;http://www.cyberhades.com/?s=chuleta&#34;&gt;chuletas&lt;/a&gt;, llámalo como quieras, pero esta hoja de referencia (&lt;a href=&#34;http://sites.google.com/site/mechatronicsguy/arduinocheatsheet/Arduinocheatsheetv02b.pdf?attredirects=0&amp;amp;d=1&#34;&gt;PDF&lt;/a&gt;, &lt;a href=&#34;http://sites.google.com/site/mechatronicsguy/arduinocheatsheet/Arduinocheatsheetv02b.vsd?attredirects=0&amp;amp;d=1&#34;&gt;VSD&lt;/a&gt;) no la hemos publicado por aquí aún.</description>
+			</item>
+			<item>
+				<title>Póster del framework .NET</title>
+				<link>https://www.cyberhades.com/2010/03/25/poster-del-framework-net/</link>
+				<pubDate>Thu, 25 Mar 2010 16:53:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/25/poster-del-framework-net/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12959  aligncenter&#34; title=&#34;Microsoft-.NET-logo-white.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/Microsoft-.NET-logo-white.png.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;320&#34; /&gt;&lt;/p&gt;&#xA;Para aquellos que estéis inmersos en la programación bajo la plataforma .NET o tengáis intención de empezar con ella, aquí os dejo algunos enlaces a varios póster de referencia de distintas versiones de dicha plataforma:&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://abdulmoniem.files.wordpress.com/2010/03/dotnetfx20poster.jpg&#34;&gt;.NET 2.0&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://abdulmoniem.files.wordpress.com/2010/03/net35_namespaces_poster_lores.pdf&#34;&gt;.NET 3.5&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://abdulmoniem.files.wordpress.com/2010/03/pdc2008-netfx4.pdf&#34;&gt;.NET 3.5 SP1 + .NET 4.0&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://abdulmoniem.wordpress.com/2010/03/25/net-framework-posters/&#34;&gt;Enlace original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Más cheat sheets (chuletas)</title>
+				<link>https://www.cyberhades.com/2010/03/07/mas-cheat-sheets-chuletas/</link>
+				<pubDate>Sun, 07 Mar 2010 18:39:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/07/mas-cheat-sheets-chuletas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/perl-quick-reference-card.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12578 aligncenter&#34; title=&#34;perl-quick-reference-card&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/perl-quick-reference-card.jpg&#34; alt=&#34;&#34; width=&#34;373&#34; height=&#34;276&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Creo que &lt;strong&gt;esta es la página más completa que hemos encontrado hasta ahora&lt;/strong&gt; que tiene la colección más grande de cheat sheets (chuletas).&#xA;&lt;p&gt;De casi todo, Informática, Astronomía, Cálculo, etc &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.cheat-sheets.org/&#34;&gt;&#xA;&lt;a href=&#34;http://www.cheat-sheets.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cheat-sheets.org/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

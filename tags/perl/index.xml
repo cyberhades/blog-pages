@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Perl on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/perl/</link>
+		<description>Recent content in Perl on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 29 Feb 2012 11:02:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/perl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tabla de referencia comparando con todo detalle PHP, Perl, Python y Ruby</title>
+				<link>https://www.cyberhades.com/2012/02/29/tabla-de-referencia-comparando-con-todo-detalle-php-perl-python-y-ruby/</link>
+				<pubDate>Wed, 29 Feb 2012 11:02:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/29/tabla-de-referencia-comparando-con-todo-detalle-php-perl-python-y-ruby/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://hyperpolyglot.org/scripting&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/comparapppr_6794567030_o_opt.jpg&#34; alt=&#34;ComparaPPPR&#34; width=&#34;620&#34; height=&#34;248&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(click para ampliar)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Casi podrías aprender a programar en estos cuatro lenguajes de programación simplemente mirando esta hoja de referencia&lt;/strong&gt; (formato tabla) donde nos muestran con todo nivel de detalle desde los &lt;em&gt;operadores&lt;/em&gt;, &lt;em&gt;separadores&lt;/em&gt;, &lt;em&gt;matrices&lt;/em&gt;, &lt;em&gt;declaración de variables&lt;/em&gt;,  &lt;em&gt;debuggin&lt;/em&gt;, &lt;em&gt;funciones&lt;/em&gt;, &lt;em&gt;operadores lógicos&lt;/em&gt;, etc, de &lt;a href=&#34;http://es.wikipedia.org/wiki/Php&#34;&gt;PHP&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Perl&#34;&gt;Perl&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Python&#34;&gt;Python&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Ruby&#34;&gt;Ruby&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes consultarla al completo&lt;a href=&#34;http://hyperpolyglot.org/scripting&#34;&gt; aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una genial hoja de referencia (&lt;a href=&#34;http://www.cyberhades.com/?s=cheat+sheet&#34;&gt;Cheat Sheet&lt;/a&gt;) muy útil.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en&lt;a href=&#34;http://news.ycombinator.com/&#34;&gt; HackerNews&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Descarga una copia de The Pirate Bay con un script en Perl, son sólo 90MB </title>
+				<link>https://www.cyberhades.com/2012/02/09/descarga-una-copia-de-the-pirate-bay-con-un-script-en-perl-son-solo-90mb/</link>
+				<pubDate>Thu, 09 Feb 2012 20:28:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/09/descarga-una-copia-de-the-pirate-bay-con-un-script-en-perl-son-solo-90mb/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tpb-copy_6847776509_o_opt.png&#34; alt=&#34;tpb-copy&#34; width=&#34;585&#34; height=&#34;240&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Parte del contenido del fichero descargado)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;The Pirate Bay &lt;a href=&#34;http://torrentfreak.com/the-pirate-bay-will-stop-serving-torrents-120112/&#34;&gt;no alojará más ficheros&lt;/a&gt;.&lt;a href=&#34;http://es.wikipedia.org/wiki/.torrent&#34;&gt;torrent&lt;/a&gt; en sus servidores.  Usaran ahora los &lt;a href=&#34;http://es.wikipedia.org/wiki/Magnet&#34;&gt;magnet torrents&lt;/a&gt; (&lt;em&gt;enlaces magnéticos&lt;/em&gt;), ficheros &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/.torrent&#34;&gt;torrent&lt;/a&gt;&lt;/strong&gt; que contienen más información sobre la descarga y no necesitan servidores para comenzarla (&lt;a href=&#34;http://en.wikipedia.org/wiki/Magnet_URI_scheme&#34;&gt;aquí&lt;/a&gt; tienes más información sobre su estructura).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://pastebin.com/8RXXthXB&#34;&gt;Usando este script&lt;/a&gt; en &lt;a href=&#34;http://www.perl.org/&#34;&gt;Perl&lt;/a&gt;, un usario de &lt;a href=&#34;http://thepiratebay.se/&#34;&gt;The Pirate Bay&lt;/a&gt; llamado &#34;&lt;em&gt;allisfine&lt;/em&gt;&#34;, ha creado este fichero que &lt;a href=&#34;https://thepiratebay.se/torrent/7016365&#34;&gt;puedes descargar con todos los torrent &lt;/a&gt;que existen en dicha web. En total, &lt;strong&gt; 1.643.194&lt;/strong&gt;. El tamaño del fichero es de &lt;strong&gt;90MB&lt;/strong&gt; pero al descomprimirlo se queda en &lt;strong&gt;164MB&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿PC o Mac? ¿Windows o Linux? ¿Firefox...?</title>
+				<link>https://www.cyberhades.com/2010/12/21/%c2%bfpc-o-mac-%c2%bfwindows-o-linux-%c2%bffirefox/</link>
+				<pubDate>Tue, 21 Dec 2010 15:07:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/21/%c2%bfpc-o-mac-%c2%bfwindows-o-linux-%c2%bffirefox/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/12/caution-flame-wars-ars-thumb-640xauto-18480.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-17279  aligncenter&#34; title=&#34;caution-flame-wars-ars-thumb-640xauto-18480&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/12/caution-flame-wars-ars-thumb-640xauto-18480-300x168.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;168&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Historia de la guerra de los flames, o discusiones que normalmente no llegan a ningún lado, pero que siempre las tenemos ahí. Así es como han titulado &lt;a href=&#34;http://arstechnica.com/tech-policy/news/2010/12/history-of-computingin-handy-graph-form.ars&#34;&gt;esta entrada&lt;/a&gt; en &lt;a href=&#34;http://arstechnica.com&#34;&gt;Arstechnica&lt;/a&gt;.&#xA;&lt;p&gt;En la misma, podemos ver a modo de gráficas, las palabras que más aparecen en la barbaridad de libros que Google escaneó entre 1800 y 2008.&lt;/p&gt;&#xA;&lt;p&gt;Ya tenéis otro motivo más para empezar otro flame basado en estas gráficas :-)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>gitweb</title>
+				<link>https://www.cyberhades.com/2010/11/04/gitweb/</link>
+				<pubDate>Thu, 04 Nov 2010 22:12:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/04/gitweb/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;perl by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/perl_5146258949_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/perl_5146258949_o_opt.jpg&#34; alt=&#34;perl&#34; width=&#34;250&#34; height=&#34;270&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;https://github.com/git/git/blob/master/gitweb/gitweb.perl&#34;&gt;GitWeb&lt;/a&gt; es una interfaz web para repositorios git escrita en perl. Un sólo fichero perl, gitweb.perl, eso sí con más de 7000 líneas de código, que te permite navegar por tu repositorio a través del navegador.</description>
+			</item>
+			<item>
+				<title>Ubuntu &#43; fotos &#43; flickr = Nautilus Uploader</title>
+				<link>https://www.cyberhades.com/2010/03/10/ubuntu-fotos-flickr-nautilus-uploader/</link>
+				<pubDate>Wed, 10 Mar 2010 12:30:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/10/ubuntu-fotos-flickr-nautilus-uploader/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-12647 aligncenter&#34; title=&#34;nautilus-flickr-uploader&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/nautilus-flickr-uploader-300x208.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;208&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Flickr no tenía una herramienta específica, basada en linux, para subir las fotos hasta que ha llegado &lt;strong&gt;Nautilus Flickr Uploader&lt;/strong&gt;. Es un plugin para el explorador de archivos predeterminado del escritorio de GNOME.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Completamente desarrollado en Perl y las librerías de GNOME, ello le otorga una cohesión muy grande y un funcionamiento sin inconveniente alguno, a contramano de algunos plugins desarrolllados en C/C++. Es muy simple de instalar, un click y tu synaptic se encargará.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Sig Wik</title>
+				<link>https://www.cyberhades.com/2009/06/04/sig-wik/</link>
+				<pubDate>Thu, 04 Jun 2009 20:24:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/06/04/sig-wik/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6660 aligncenter&#34; title=&#34;sigwiki&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/06/sigwiki.gif&#34; alt=&#34;sigwiki&#34; width=&#34;79&#34; height=&#34;76&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Sig Wik es un wiki escrito en perl con la ayuda del shell. Y ustedes se preguntarán que tiene eso de especial. Pues esto:&lt;/p&gt;&#xA;&lt;pre&gt;#!/usr/bin/perl&#xA; use CGI&#39;:all&#39;;path_info=~/\w+/;$_=`grep -l $&amp;amp; *`.h1($&amp;amp;).escapeHTML$t=param(t)&#xA; ||`dd&amp;lt;$&amp;amp;`;open F,&#34;&amp;gt;$&amp;amp;&#34;;print F$t;s/htt\S+|([A-Z]\w+){2,}/a{href,$&amp;amp;},$&amp;amp;/eg;&#xA; print header,pre&#34;$_&amp;lt;form&amp;gt;&#34;,submit,textarea t,$t,9,70&lt;/pre&gt;&#xA;&lt;p&gt;¿Qué es esto? Pues el código fuente del wiki. 222 caracteres.&#xA;Si te pica la curiosidad y quieres probarlo, esto son los pasos a seguir:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Crea un subdirectorio /sig/ en tu cgi-bin.&lt;/li&gt;&#xA;&#x9;&lt;li&gt; Sube el script a tu subdirectorio (cgi-bin/sig/wik)&lt;/li&gt;&#xA;&#x9;&lt;li&gt; chmod 755 wik&lt;/li&gt;&#xA;&#x9;&lt;li&gt; chown nobody cgi-bin/sig para asegurarte de que el script tiene permiso de escritura en cgi-bin/sig&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Abre tu navegador /cgi-bin/sig/wik/HomePage&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Más información &lt;a href=&#34;http://c2.com/cgi/wiki?SigWik&#34;&gt;aquí&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

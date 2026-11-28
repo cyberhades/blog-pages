@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>EEVblog on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/eevblog/</link>
+		<description>Recent content in EEVblog on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 17 Aug 2009 17:32:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/eevblog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Videoblog sobre electrónica: EEVblog</title>
+				<link>https://www.cyberhades.com/2009/08/17/videoblog-sobre-electronica-eevblog/</link>
+				<pubDate>Mon, 17 Aug 2009 17:32:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/17/videoblog-sobre-electronica-eevblog/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/v1YrANSmOGY&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/v1YrANSmOGY&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;He visto en unas de nuestras web favoritas,&lt;a href=&#34;http://hackaday.com/2009/08/16/eevblog-the-electronics-engineering-video-blog/&#34;&gt; Hack A Day&lt;/a&gt;, este &lt;strong&gt;videoblog&lt;/strong&gt; &lt;span style=&#34;text-decoration: underline;&#34;&gt;sobre ingeniería electrónica&lt;/span&gt; y es realmente interesante. Creado por &lt;em&gt;Dave Jones&lt;/em&gt;, este videoblog nos muestra por ejemplo &lt;a href=&#34;http://www.alternatezone.com/eevblog/?p=95&#34;&gt;cómo es por dentro una fábrica de placas de cirtuitos impresos&lt;/a&gt;, cómo funciona un &lt;a href=&#34;http://www.alternatezone.com/eevblog/?p=101&#34;&gt;osciloscopio digital&lt;/a&gt;, la forma correcta de &lt;a href=&#34;http://www.alternatezone.com/eevblog/?p=112&#34;&gt;usar un multímetro&lt;/a&gt;, etc.&lt;/p&gt;&#xA;&lt;p&gt;Apto tanto para principiantes como para veteranos en la electrónica.&lt;/p&gt;&#xA;&lt;p&gt;Enlace del blog:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.alternatezone.com/eevblog/&#34;&gt;EEVblog&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

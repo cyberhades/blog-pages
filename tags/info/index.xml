@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Info on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/info/</link>
+		<description>Recent content in Info on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 24 Jan 2011 07:03:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/info/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ms-patch-tools</title>
+				<link>https://www.cyberhades.com/2011/01/24/ms-patch-tools/</link>
+				<pubDate>Mon, 24 Jan 2011 07:03:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/24/ms-patch-tools/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;microsoft-patch-release.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/microsoft-patch-releasejpg_5383078087_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/microsoft-patch-releasejpg_5383078087_o_opt.jpg&#34; alt=&#34;microsoft-patch-release.jpg&#34; width=&#34;250&#34; height=&#34;248&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://code.google.com/p/ms-patch-tools/&#34;&gt;ms-patch-tools&lt;/a&gt; es un proyecto que, hasta ahora, se compone de 2 herramientas (escrita en python), capaces de extraer los parches (el binario) de los archivos .msu usado en Windows Vista y 7.&#xA;&lt;p&gt;La primara de las utilidades se llama &lt;strong&gt;msux&lt;/strong&gt; y ésta es la que es capaz de extraer los parches binarios. Aquí un pequeño ejemplo:&lt;/p&gt;&#xA;&lt;p&gt;./msux.sh&#xA;Usage: msux.sh [.msu file]&#xA;./msux.sh Windows6.0-KB979559-x86.msu&#xA;Extracting file Windows6.0-KB979559-x86.msu&amp;hellip;&#xA;Patch cab is output.tmp/Windows6.0-KB979559-x86.cab&#xA;Creating patch-files/win32k.sys.6.0.6001.18468&#xA;Creating patch-files/win32k.sys.6.0.6001.22682&#xA;Creating patch-files/win32k.sys.6.0.6002.18253&#xA;Creating patch-files/win32k.sys.6.0.6002.22396&#xA;ll patch-files/&#xA;total 7976&#xA;-rwxr-xr-x 1 user None 2036224 Jan 11 23:01 win32k.sys.6.0.6001.18468&#xA;-rwxr-xr-x 1 user None 2036736 Jan 11 23:01 win32k.sys.6.0.6001.22682&#xA;-rwxr-xr-x 1 user None 2037248 Jan 11 23:01 win32k.sys.6.0.6002.18253&#xA;-rwxr-xr-x 1 user None 2045440 Jan 11 23:02 win32k.sys.6.0.6002.22396&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

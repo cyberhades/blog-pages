@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Docker on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/docker/</link>
+		<description>Recent content in Docker on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 10 May 2023 06:57:05 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/docker/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Docker Init</title>
+				<link>https://www.cyberhades.com/2023/05/10/docker-init/</link>
+				<pubDate>Wed, 10 May 2023 06:57:05 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2023/05/10/docker-init/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/docker-secdevops.jpg&#34; alt=&#34;Libro Docker&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Una de las nuevas funcionalidades de la versión recién lanzada de Docker Desktop, 4.19.0, es la adición de un nuevo plugin llamado &lt;code&gt;init&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Este plugin, aunque muy sencillo, es muy útil a la hora de arrancar un proyecto nuevo, ya que nos permite crear de forma muy rápida los tres ficheros básicos de Docker que son usado comúnmente en cualquier proyecto que, obviamente, use Docker. Estos ficheros son:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Generador de imágenes Docker para infosec</title>
+				<link>https://www.cyberhades.com/2020/04/12/generador-de-im%C3%A1genes-docker-para-infosec/</link>
+				<pubDate>Sun, 12 Apr 2020 08:18:46 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2020/04/12/generador-de-im%C3%A1genes-docker-para-infosec/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/docker_toolbox_opt.png&#34; alt=&#34;Docker Image Creator&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Este es un proyecto que llevaba tiempo dándole vueltas con &#xA;&lt;a href=&#34;https://www.mypublicinbox.com/franramirez&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Fran&#xA;&lt;/a&gt; y que por fin he encontrado algo de tiempo para dedicarle.&lt;/p&gt;&#xA;&lt;p&gt;La idea es muy sencilla, básicamente es el crear una imagen Docker con ciertas herramientas sin tener que tener conocimientos de cómo crear una imagen Docker o de cómo instalar dichas herramientas.&lt;/p&gt;&#xA;&lt;p&gt;Por ejemplo, supongamos que queremos lanzar &lt;em&gt;sqlmap&lt;/em&gt; contra una aplicación web, y en ese momento no tenemos a mano nuestra querida &lt;em&gt;Kali&lt;/em&gt;, y tampoco queremos buscar &lt;em&gt;sqlmap&lt;/em&gt; e instalarla en nuestro sistema. Una forma muy conveniente y limpia sería ejecutarla desde de un contenedor Docker, y cuando terminemos nos deshacemos del contendor y listo. Nuestro sistema se queda &amp;ldquo;intacto&amp;rdquo;. Para esto, uno tendría que crear un fichero &lt;em&gt;Dockerfile&lt;/em&gt;, añadir los comandos necesarios para instalar &lt;em&gt;sqlmap&lt;/em&gt;, y por último construir la imagen Docker, o buscar una imagen ya creada con &lt;em&gt;sqlmap&lt;/em&gt; y usar dicha imagen, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Webinar Sobre Docker, Kubernetes y SecDevOps</title>
+				<link>https://www.cyberhades.com/2019/04/11/webinar-sobre-docker-kubernetes-y-secdevops/</link>
+				<pubDate>Thu, 11 Apr 2019 08:46:23 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2019/04/11/webinar-sobre-docker-kubernetes-y-secdevops/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hcds-700_opt.jpg&#34; alt=&#34;HCDS – Docker &amp;amp; SecDevOps&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*HCDS – Docker &amp; SecDevOps*&lt;/center&gt;&#xA;&lt;p&gt;Basado en el libro de &#xA;&lt;a href=&#34;https://0xword.com/es/libros/103-docker-secdevops.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Docker: SecDevOps&#xA;&lt;/a&gt;, &#xA;&lt;a href=&#34;https://twitter.com/cybercaronte&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Fran Ramírez&#xA;&lt;/a&gt;, &#xA;&lt;a href=&#34;https://twitter.com/msxisalive&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Alberto Berdugo&#xA;&lt;/a&gt; y un &#xA;&lt;a href=&#34;https://twitter.com/tuxotron&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   servidor&#xA;&lt;/a&gt;, hemos tenido la oportunidad de grabar un &#xA;&lt;a href=&#34;https://thesecuritysentinel.es/curso/hcds-docker-secdevops/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   webinar en colaboración con The Security Sentinel&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En dicho webinar, prácticamente hemos cubierto todo el contenido del libro, pero en vez de la introducción a Docker Swarm, la hemos sustituido con una amplia introducción a Kubernetes y hemos ampliado la parte de SecDevOps. Además cada apartado teórico está repleto de ejemplos para que el alumno pueda poner en práctica lo aprendido.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Creando imágenes Docker para aplicaciones Java, sin Docker</title>
+				<link>https://www.cyberhades.com/2018/08/27/creando-imagenes-docker-para-aplicaciones-java-sin-docker/</link>
+				<pubDate>Mon, 27 Aug 2018 16:47:48 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2018/08/27/creando-imagenes-docker-para-aplicaciones-java-sin-docker/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/jib-build-docker-java-container-imagepng_44309207511_o_opt.png&#34; alt=&#34;Jib&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Jib*&lt;/center&gt;&#xA;&lt;p&gt;De la misma forma que un contenedor Docker no es más que un proceso Linux, una imagen Docker no es más que la suma de sus capas, dónde cada capa es un archivo &lt;em&gt;tar&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Dicho esto, por lo tanto crear una imagen Docker no es tan complejo como puede parecer, de hecho, no sólo no necesitas escribir tu fichero &lt;em&gt;Dockerfile&lt;/em&gt;, sino que ni si quiera necesitas tener Docker instalado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Imágenes Docker Sin Sistema</title>
+				<link>https://www.cyberhades.com/2018/08/20/im%C3%A1genes-docker-sin-sistema/</link>
+				<pubDate>Mon, 20 Aug 2018 19:32:47 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2018/08/20/im%C3%A1genes-docker-sin-sistema/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dockerpng_42356444750_o_opt.png&#34; alt=&#34;Docker&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Docker*&lt;/center&gt;&#xA;&lt;p&gt;Una de las buenas prácticas a la hora de crear imágenes en Docker es hacer que estas sean lo más pequeñsa, en tamaño, posible.&lt;/p&gt;&#xA;&lt;p&gt;Por popularidad, &#xA;&lt;a href=&#34;https://hub.docker.com/_/alpine/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Alpine&#xA;&lt;/a&gt; es la distribuciión Linux preferida a la hora de crear imágenes de tamaño reducido (poco menos de 5MB), a menos que, por requerimientos de certificacion o algún otro motivo, sea necesario usar alguna distribución &lt;em&gt;certificada&lt;/em&gt; en particular, algo común en el entorno empresarial y gubernamental.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Laboratorios de prácticas con Docker</title>
+				<link>https://www.cyberhades.com/2017/03/25/laboratorios-docker/</link>
+				<pubDate>Sat, 25 Mar 2017 19:12:22 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/25/laboratorios-docker/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/docker-birthdaypng_33649320565_o_opt.png&#34; alt=&#34;Cumpleaños Docker&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Cumpleaños Docker*&lt;/center&gt;&#xA;&lt;p&gt;Con el motivo del cuarto cumpleaños de Docker, como de costumbre, Docker prepara una serie de prácticas para aprender y familiarizarnos con dicha plataforma. Normalmente éstas se organizan a través de &lt;em&gt;meetups&lt;/em&gt; alrededor del mundo.&lt;/p&gt;&#xA;&lt;p&gt;Para participar en los laboratorios, básicamente uno va a una de dichas &lt;em&gt;meetups&lt;/em&gt;, con un ordenador personal con Docker instalado, y en el evento se dan las instrucciones para poder llevar a cabo dichas prácticas. En caso de que necesites ayuda, evidentemente puedes consultar con cualquier otro participante o con alguno de los mentores, personas que están allí precisamente para ayudar.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

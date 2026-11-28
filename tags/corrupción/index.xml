@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Corrupción on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/corrupci%C3%B3n/</link>
+		<description>Recent content in Corrupción on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 May 2015 21:17:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/corrupci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Explotando la corrupción de memoria en arquitectura ARM</title>
+				<link>https://www.cyberhades.com/2015/05/10/explotando-la-corrupcion-de-memoria-en-arquitectura-arm/</link>
+				<pubDate>Sun, 10 May 2015 21:17:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/10/explotando-la-corrupcion-de-memoria-en-arquitectura-arm/</guid>
+				<description>&lt;a title=&#34;arm.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/armjpg_17314010399_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/armjpg_17314010399_o_opt.jpg&#34; alt=&#34;arm.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Como ya he dicho muchas otras veces, la mejor forma de aprender es practicando (&amp;hellip;y enseñando).&lt;/p&gt;&#xA;&lt;p&gt;Explotación de vulnerabilidades en general en arquitecturas x86, son bien conocidas y hay documentación por doquier, de forma gratuita online y en libros, pero cuando nos enfrentamos a arquitecturas ARM, la documentación ya no es tan abundante.&lt;/p&gt;&#xA;&lt;p&gt;Con el boom de la tecnología móvil y el famoso &lt;em&gt;Internet of things (IoT)&lt;/em&gt;, la arquitectura ARM está en nuestro día a día y posiblemente interactuemos con ella mucho más de lo que nos imaginemos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

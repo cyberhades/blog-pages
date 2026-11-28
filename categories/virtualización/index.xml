@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Virtualización on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/virtualizaci%C3%B3n/</link>
+		<description>Recent content in Virtualización on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 29 Apr 2017 16:00:24 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/virtualizaci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>VM Escape, nuevo artículo publicado en Phrack</title>
+				<link>https://www.cyberhades.com/2017/04/29/vm-escape-nuevo-articulo-publicado-en-phrack/</link>
+				<pubDate>Sat, 29 Apr 2017 16:00:24 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/04/29/vm-escape-nuevo-articulo-publicado-en-phrack/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/vm-escapepng_33962175690_o_opt.png&#34; alt=&#34;VM Escape&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*VM Escape*&lt;/center&gt;&#xA;&lt;p&gt;En la E-Zine de &lt;em&gt;hacking&lt;/em&gt; por excelencia, &#xA;&lt;a href=&#34;http://www.phrack.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Phrack&#xA;&lt;/a&gt;, han publicado un nuevo artículo sobre cómo escapar de una máquina virtual, titulado &lt;em&gt;&#xA;&lt;a href=&#34;http://www.phrack.org/papers/vm-escape-qemu-case-study.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   VM escape&#xA;&lt;/a&gt;&lt;/em&gt;. En este caso explotando una vulnerabilidad en la emulación de una tarjeta de red en QEMU.&#xA;En el documento se estudian en detalle dos vulnerabilidades públicas: &#xA;&lt;a href=&#34;https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-5165&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   CVE-2015-5165&#xA;&lt;/a&gt; y &#xA;&lt;a href=&#34;https://access.redhat.com/security/cve/cve-2015-7504&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   CVE-2015-7504&#xA;&lt;/a&gt;, una vulnerabilidad de fuga de memoria y un desbordamiento de memoria dinámica (&lt;em&gt;heap&lt;/em&gt;) respectivamente.&#xA;En dicho artículo se demuestra cómo saltar afuera de la máquina virtual aprovechando ambas vulnerabilidades, con código incluido.&#xA;Para terminar el artículo también sugiere técnicas de explotación para futuras vulnerabilidades en QEMU.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

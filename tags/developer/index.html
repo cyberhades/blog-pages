@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Developer | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr_30%] gap-6"><section id="posts" class="space-y-2">
+  <h1 class="text-2xl mb-6">DEVELOPER</h1>
+  <ul class="space-y-2">
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Vídeos de la Øredev Developer Conference</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="103753647_640.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/103753647_640jpg_8212112459_o_opt.jpg">
+<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/103753647_640jpg_8212112459_o_opt.jpg" alt="103753647_640.jpg" width="500" height="281" /></a>
+<p>La <a href="http://oredev.org/2012/about-us">Øredev Developer Conference</a> es como su nombre indica una conferencia orientada al desarrollo de ningún lenguaje o plataforma en particular. Dicha conferencia se celebró en Suecia entre el 5 y el 9 de noviembre. La lista de <a href="http://oredev.org/2012/videos">vídeos</a> es la siguiente:</p>
+<ul>
+	<li><a href="http://player.vimeo.com/video/53162419?badge=0">Transform Your Agile Process with Kanban Thinking (Karl Scotland)</a></li>
+	<li><a href="http://player.vimeo.com/video/53265664?badge=0">The Rebellion Imperative (Reginald Braithwaite)</a></li>
+	<li><a href="http://player.vimeo.com/video/53265665?badge=0">Tailwind/Headwind in the pursuit of the Fibre to All (Jonas Birgersson)</a></li>
+	<li><a href="http://player.vimeo.com/video/53276454?badge=0">Nashorn: Optimizing JavaScript and dynamic language execution on the JVM (Marcus Lagergren)</a></li>
+	<li><a href="http://player.vimeo.com/video/53276455?badge=0">The Future of Work is about being more Human - Gamestorming (Maarten Volders)</a></li>
+	<li><a href="http://player.vimeo.com/video/53276457?badge=0">Android Burning Questions (Pavel Lahoda)</a></li>
+	<li><a href="http://player.vimeo.com/video/53276459?badge=0">Stupid questions and n00bs - top ten intriguing things you need to do (Iris Classon)</a></li>
+	<li><a href="http://player.vimeo.com/video/53276460?badge=0">Budgeting Reality: a New Approach to Mock Objects (Justin Searls)</a></li>
+	<li><a href="http://player.vimeo.com/video/53285986?badge=0">Managing Your Teams’ Agile Competency (Diana Larsen)</a></li>
+	<li><a href="http://player.vimeo.com/video/53285988?badge=0">Git Going with Distributed Source Control (Tim Berglund)</a></li>
+	<li><a href="http://player.vimeo.com/video/53285989?badge=0">Liftoff: Launching Agile Teams and Projects (Diana Larsen)</a></li>
+	<li><a href="http://player.vimeo.com/video/53261707?badge=0">Hypermedia and ASP.NET Web API, where do you want to go today? (Glenn Block)</a></li>
+	<li><a href="http://player.vimeo.com/video/53261710?badge=0">How RESTful Is Your REST? (Abdelmonaim Remani)</a></li>
+	<li><a href="http://player.vimeo.com/video/53261709?badge=0">My mom told me that Git doesn't scale (Vicent Marti)</a></li>
+	<li><a href="http://player.vimeo.com/video/53261711?badge=0">Lambdas in Java SE 8 or co-evolving libraries, the language and the VM (Joel Borggrén-Franck)</a></li>
+	<li><a href="http://player.vimeo.com/video/53261712?badge=0">jQuery Combinators (Reginald Braithwaite)</a></li>
+	<li><a href="http://player.vimeo.com/video/53225173?badge=0">A Design eye for the Developer Person (Scott Barnes)</a></li>
+	<li><a href="http://player.vimeo.com/video/53237950?badge=0">Unpicking the Microsoft Roadmap (Scott Barnes)</a></li>
+	<li><a href="http://player.vimeo.com/video/53223938?badge=0">Expressing yourself: polymorphism in Clojure (Tim Ewald)</a></li>
+	<li><a href="http://player.vimeo.com/video/53223939?badge=0">Dynamically animating user interfaces and custom Android views (Andreas Agvard)</a></li>
+	<li><a href="http://player.vimeo.com/video/53223941?badge=0">Namedropping, HTML5, optimization, CQRS (Janne Räsänen, Albert Bertilsson, Sebastian Ganslandt and Ted Steen)</a></li>
+	<li><a href="http://player.vimeo.com/video/53223942?badge=0">Designing Hypermedia APIs (Steve Klabnik)</a></li>
+	<li><a href="http://player.vimeo.com/video/53223943?badge=0">Prototypes, Prototypes and Prototypes - and the difference between them. (Shane Morris)</a></li>
+	<li><a href="http://player.vimeo.com/video/53144579?badge=0">Up up and Out: Scaling software with Akka 2 (Henrik Engström)</a></li>
+	<li><a href="http://player.vimeo.com/video/53162421?badge=0">The Core protocols - Warp-Speed Results for any Team And the Common Platform for the Culture Tech Revolution (Jim McCarthy)</a></li>
+	<li><a href="http://player.vimeo.com/video/53220217?badge=0">API Usability: Think of the humans! (Catherine Powell)</a></li>
+	<li><a href="http://player.vimeo.com/video/53220218?badge=0">Be brave, dive in and lead the testing for mobile apps (Julian Harty)</a></li>
+	<li><a href="http://player.vimeo.com/video/53220220?badge=0">Testing that made me proud (Martin Karlsson, Mattias Gustavsson, Linda Hoff)</a></li>
+	<li><a href="http://player.vimeo.com/video/53220223?badge=0">Cutting testing time with Parallel Automated Functional Tests (Alan Parkinson)</a></li>
+	<li><a href="http://player.vimeo.com/video/53221556?badge=0">Making offshore testing work (Pradeep Soundararajan)</a></li>
+	<li><a href="http://player.vimeo.com/video/53221557?badge=0">The Whole-Team Approach, Illustrated: Choosing a New GUI Test Tool (Lisa Crispin)</a></li>
+	<li><a href="http://player.vimeo.com/video/53221558?badge=0">Go: a simple programming environment (Andrew Gerrand)</a></li>
+	<li><a href="http://player.vimeo.com/video/53221560?badge=0">Go: code that grows with grace (Andrew Gerrand)</a></li>
+	<li><a href="http://player.vimeo.com/video/53221562?badge=0">Elixir - A modern approach to programming for the Erlang VM (José Valim)</a></li>
+	<li><a href="http://player.vimeo.com/video/53162423?badge=0">Tribes, Alliances, Schools - Oh My! Building your reputation through creative disobedience (Matthew Heusser)</a></li>
+	<li><a href="http://player.vimeo.com/video/53211410?badge=0">The power of node (Felix Geisendörfer)</a></li>
+	<li><a href="http://player.vimeo.com/video/53211411?badge=0">Retrofitting a software architecture to an existing code-base (Chris Chedgey)</a></li>
+	<li><a href="http://player.vimeo.com/video/53211412?badge=0">Big Time: Introducing Hadoop on Azure (Yaniv Rodenski)</a></li>
+	<li><a href="http://player.vimeo.com/video/53211413?badge=0">HTTP Caching 101 (Sebastien Lambla)</a></li>
+	<li><a href="http://player.vimeo.com/video/53213397?badge=0">Building Highly Successful Windows Phone Apps: a Recipe for Repeated Success (Gergely Orosz)</a></li>
+	<li><a href="http://player.vimeo.com/video/53213398?badge=0">Whats hot in Android 4.0 + 1 (Lars Vogel)</a></li>
+	<li><a href="http://player.vimeo.com/video/53213399?badge=0">Test Driven Android (Jeff "Cheezy" Morgan)</a></li>
+	<li><a href="http://player.vimeo.com/video/53213400?badge=0">Programmer Anarchy (Fred George)</a></li>
+	<li><a href="http://player.vimeo.com/video/53213402?badge=0">Performance and Capacity in a Cloud (Goranka Bjedov)</a></li>
+	<li><a href="http://player.vimeo.com/video/53214576?badge=0">A practical overview of Java EE 6 (Paul Bakker)</a></li>
+	<li><a href="http://player.vimeo.com/video/53214577?badge=0">REST assured - Hypermedia APIs with Spring MVC (Oliver Gierke)</a></li>
+	<li><a href="http://player.vimeo.com/video/53214578?badge=0">Building a grammar for statistical graphics in Clojure (Kevin Lynagh)</a></li>
+	<li><a href="http://player.vimeo.com/video/53214579?badge=0">Business Patterns for Software Developers (Allan Kelly)</a></li>
+	<li><a href="http://player.vimeo.com/video/53214580?badge=0">The Art of Disciplined Creativity (Denise Jacobs)</a></li>
+	<li><a href="http://player.vimeo.com/video/53218570?badge=0">How being customer-centric improves IT success: a case study (Elizabeth Harrin)</a></li>
+	<li><a href="http://player.vimeo.com/video/53218574?badge=0">Reinventing software quality (Gojko Adzic)</a></li>
+	<li><a href="http://player.vimeo.com/video/53218575?badge=0">Critical Updates: why software engineering is a fake discipline and what to do about it (Laurent Bossavit)</a></li>
+	<li><a href="http://player.vimeo.com/video/53218576?badge=0">Mixup testing, a cross team testing activity between scrum teams (Johan Åtting)</a></li>
+	<li><a href="http://player.vimeo.com/video/53218578?badge=0">How to Argue About Code (Andrew Dupont)</a></li>
+	<li><a href="http://player.vimeo.com/video/53144573?badge=0">Vim - precision editing at the speed of thought (Drew Neil)</a></li>
+	<li><a href="http://player.vimeo.com/video/53144575?badge=0">Radical NoSQL Scalability with Cassandra (Tim Berglund)</a></li>
+	<li><a href="http://player.vimeo.com/video/53144577?badge=0">To Java SE 8 and Beyond (Dalibor Topic)</a></li>
+	<li><a href="http://player.vimeo.com/video/53144580?badge=0">Java Web Security By Example (Frank Kim)</a></li>
+	<li><a href="http://player.vimeo.com/video/53147485?badge=0">The Art of Metaprogramming in Java (Abdelmonaim Remani)</a></li>
+	<li><a href="http://player.vimeo.com/video/53147486?badge=0">Advanced Continuous Integration Techniques with Jenkins (Kohsuke Kawaguchi)</a></li>
+	<li><a href="http://player.vimeo.com/video/53147487?badge=0">JDK 7 Updates: Director's Cut (Dalibor Topic)</a></li>
+	<li><a href="http://player.vimeo.com/video/53153270?badge=0">A deep look into the Event Store (Greg Young)</a></li>
+	<li><a href="http://player.vimeo.com/video/53153271?badge=0">Software in the Age of Sampling (Brian Foote)</a></li>
+	<li><a href="http://player.vimeo.com/video/53153273?badge=0">TypeScript: JavaScript development at Scale (Mads Torgersen)</a></li>
+	<li><a href="http://player.vimeo.com/video/53153275?badge=0">Developing polyglot applications on Cloud Foundry (Chris Richardson)</a></li>
+	<li><a href="http://player.vimeo.com/video/53154352?badge=0">Interaction and Navigation Patterns for Modern User Experience (Billy Hollis)</a></li>
+	<li><a href="http://player.vimeo.com/video/53154353?badge=0">The growbotron, an iPhone powered farm. Not farmville.... a real farm. (Chris Hughes)</a></li>
+	<li><a href="http://player.vimeo.com/video/53154356?badge=0">Therapeutic Refactoring (Katrina Owen)</a></li>
+	<li><a href="http://player.vimeo.com/video/53154357?badge=0">Less - The Path to Better Design (Sandi Metz)</a></li>
+	<li><a href="http://player.vimeo.com/video/53154358?badge=0">Designing For Rapid Release (Sam Newman)</a></li>
+	<li><a href="http://player.vimeo.com/video/53157684?badge=0">Hybrid Applications with MongoDB and RDBMS (Chris Harris)</a></li>
+	<li><a href="http://player.vimeo.com/video/53157685?badge=0">Maven vs Gradle, On your marks, get set, go! (Hardy Ferentschik)</a></li>
+	<li><a href="http://player.vimeo.com/video/53157686?badge=0">Touch it – don’t touch it (Ola Wassvik, Andreas Olsson, Dag König, Robert Gavelin)</a></li>
+	<li><a href="http://player.vimeo.com/video/53157688?badge=0">Polyglot Programming in the JVM (Andres Almiray)</a></li>
+	<li><a href="http://player.vimeo.com/video/53157689?badge=0">Eclipse 4 Internals (Lars Vogel)</a></li>
+	<li><a href="http://player.vimeo.com/video/53162418?badge=0">Exploring Datomic: a database deconstructed (Tim Ewald)</a></li>
+	<li><a href="http://player.vimeo.com/video/53162420?badge=0">Rebels in their own way (Hampus Jakobsson, Chris Hughes, Zed A. Shaw)</a></li>
+	<li><a href="http://player.vimeo.com/video/53061499?badge=0">Effective Scala (Henrik Engström)</a></li>
+	<li><a href="http://player.vimeo.com/video/53061500?badge=0">Security Inception (Frank Kim)</a></li>
+	<li><a href="http://player.vimeo.com/video/53061502?badge=0">Git on Android: Spreading Rebellion (Roberto Tyley)</a></li>
+	<li><a href="http://player.vimeo.com/video/53061504?badge=0">Asynchronous Collaboration: Communicating Through Our Source Code (Ryan McGeary)</a></li>
+	<li><a href="http://player.vimeo.com/video/53061506?badge=0">Kotlin: Making the Java Platform a Better Place (Hadi Hariri)</a></li>
+	<li><a href="http://player.vimeo.com/video/53062799?badge=0">Ugly Code (Alex Papadimoulis)</a></li>
+	<li><a href="http://player.vimeo.com/video/53062800?badge=0">It's Not You, It's Them: Why Programming Languages Are Hard To Teach (Zed A. Shaw)</a></li>
+	<li><a href="http://player.vimeo.com/video/53065670?badge=0">Testing Online Crazy Glue: Strategies for building testable PHP applications (Chris Hartjes)</a></li>
+	<li><a href="http://player.vimeo.com/video/53065671?badge=0">Play Framework 2 (Peter Hilton)</a></li>
+	<li><a href="http://player.vimeo.com/video/53068482?badge=0">MVVM Applied in Windows Phone and Windows 8 (Laurent Bugnion)</a></li>
+	<li><a href="http://player.vimeo.com/video/53068483?badge=0">ASP.NET 4.5: All you need to know (Damian Edwards)</a></li>
+	<li><a href="http://player.vimeo.com/video/53068486?badge=0">What?!? C# Could Do That??? (Shay Friedman)</a></li>
+	<li><a href="http://player.vimeo.com/video/53068487?badge=0">Advanced RavenDB (Oren Eini / Ayende Rahien)</a></li>
+	<li><a href="http://player.vimeo.com/video/53068488?badge=0">Unlock your Inner Node.js in the Cloud with Windows Azure (Glenn Block)</a></li>
+	<li><a href="http://player.vimeo.com/video/53073654?badge=0">Secrets of the Chrome Developer Tools (Patrick Dubroy)</a></li>
+	<li><a href="http://player.vimeo.com/video/53073655?badge=0">Travis CI - I Hear You Like Pull Requests (Konstantin Haase)</a></li>
+	<li><a href="http://player.vimeo.com/video/53073656?badge=0">The making of Crazyflie (Arnaud Taffanel, Tobias Antonsson, Marcus Eliasson)</a></li>
+	<li><a href="http://player.vimeo.com/video/53073657?badge=0">Optimizing Mobile Games (Dennis Gustafsson)</a></li>
+	<li><a href="http://player.vimeo.com/video/53073658?badge=0">Being A SME (Subject Matter Expert) (Marcus S. Zarra)</a></li>
+	<li><a href="http://player.vimeo.com/video/53013378?badge=0">Pure, Functional Javascript (Christian Johansen)</a></li>
+	<li><a href="http://player.vimeo.com/video/53013377?badge=0">Asynchronous User Interfaces - the future of Web UIs (Alex MacCaw)</a></li>
+	<li><a href="http://player.vimeo.com/video/53008389?badge=0">Highly Connected Data Models in NOSQL Stores (Alistair Jones)</a></li>
+	<li><a href="http://player.vimeo.com/video/53081836?badge=0">Culture hacking and the coming era of magnificence (Jim McCarthy)</a></li>
+	<li><a href="http://player.vimeo.com/video/52995245?badge=0">Software won - so what now? (David Rowan)</a></li>
+</ul></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Nov 24, 2012</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">videos</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Conferencia</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2012/11/24/videos-de-la-oredev-developer-conference/" class="absolute inset-0 z-0" aria-label="Read more aboutVídeos de la Øredev Developer Conference"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Máquinas Virtuales VirtualBox para desarrolladores</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="Virtualbox_logo.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/virtualbox_logojpg_6798249468_o_opt.jpg">
+<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/virtualbox_logojpg_6798249468_o_opt.jpg" alt="Virtualbox_logo.jpg" width="500" height="500" /></a>
+<p style="text-align: left;">Ya hemos hablado en otras ocasiones de sitios que compilan máquinas virtuales creadas (<a href="http://www.cyberhades.com/2011/08/08/maquinas-virtuales-para-virtualbox/">link</a>, <a href="http://www.cyberhades.com/2009/02/18/repositorio-de-imagenes-de-virtual-box/">link</a>) y listas para ser usadas con distintos sistemas operativos.</p>
+<p style="text-align: left;">Hoy os traemos <a href="http://www.oracle.com/technetwork/community/developer-vm/index.html">otro magnífico repositorio</a> de este tipo, pero esta vez las máquinas virtuales están pensadas para ser usadas como plataforma para el desarrollo de software y no sólo eso, sino que además son creadas por la propia <a href="http://www.oracle.com">Oracle</a>.</p>
+<p style="text-align: left;">En estos momentos diponemos de nueve sistemas:</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Mar 1, 2012</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">virtualizacion</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2012/03/01/maquinas-virtuales-virtualbox-para-desarrolladores/" class="absolute inset-0 z-0" aria-label="Read more aboutMáquinas Virtuales VirtualBox para desarrolladores"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Lo que todo desarrollador Web debe saber sobre seguridad</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="web-security.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/web-securityjpg_5578701486_o_opt.jpg">
+<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/web-securityjpg_5578701486_o_opt.jpg" alt="web-security.jpg" width="360" height="360" /></a>
+<p>En Google Code University podemos encontrar en otras muchas cosas un enlace titulado: <a href="http://code.google.com/edu/submissions/daswani/index.html">What Every Web Programmer Needs To Know About Security</a>.</p>
+<p>En el mismo podemos encontrar una seria de diapositivas que nos agrupadas en 3 secciones, que abarca desde una introducción hasta temas de criptografía, y que a continuación paso a enumerar:</p>
+<ol>
+<h3>Part 1</h3>
+	<li><a href="http://gcu.googlecode.com/files/1.ppt">Security Goals</a></li>
+	<li><a href="http://gcu.googlecode.com/files/2.ppt">Secure Systems Design</a></li>
+	<li><a href="http://gcu.googlecode.com/files/3.ppt">Secure Design Principles</a></li>
+	<li><a href="http://gcu.googlecode.com/files/4.ppt">Exercises for Part 1</a></li>
+<h3>Part 2</h3>
+	<li><a href="http://gcu.googlecode.com/files/5.ppt">Worms and Other Malware</a></li>
+	<li><a href="http://gcu.googlecode.com/files/6.ppt">Buffer Overflows</a></li>
+	<li><a href="http://gcu.googlecode.com/files/7.ppt">Client-State Manipulation</a></li>
+	<li><a href="http://gcu.googlecode.com/files/8.ppt">SQL Injection</a></li>
+	<li><a href="http://gcu.googlecode.com/files/9.ppt">Password Security</a></li>
+	<li><a href="http://gcu.googlecode.com/files/10.ppt">Cross-Domain Security in Web Applications</a></li>
+	<li><a href="http://gcu.googlecode.com/files/11.ppt">Exercises for Part 2</a></li>
+<h3>Part 3</h3>
+	<li><a href="http://gcu.googlecode.com/files/12.ppt">Symmetric Key Cryptography</a></li>
+	<li><a href="http://gcu.googlecode.com/files/13.ppt">Asymmetric Key Cryptography</a></li>
+	<li><a href="http://gcu.googlecode.com/files/14.ppt">Key Management &amp; Exchange</a></li>
+	<li><a href="http://gcu.googlecode.com/files/15.ppt">MACs and Signatures</a></li>
+	<li><a href="http://gcu.googlecode.com/files/16.ppt">Exercises for Part 3</a></li>
+</ol>
+Y si las quieres todas de golpe, haz click <a href="http://gcu.googlecode.com/files/slides.zip">aquí</a>.</div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Apr 1, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Seguridad</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/04/01/lo-que-todo-desarrollador-web-debe-saber-sobre-seguridad/" class="absolute inset-0 z-0" aria-label="Read more aboutLo que todo desarrollador Web debe saber sobre seguridad"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">La tabla periódica de Google</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="google_tabla_periodica.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/google_tabla_periodicapng_5392495299_o_opt.png">
+<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/google_tabla_periodicapng_5392495299_o_opt.png" alt="google_tabla_periodica.png" width="341" height="365" /></a></p>
+Google ha agrupado en forma de tabla periódica todas las APIs y productos para desarrolladores. Una idea genial. Sólo tienes que abrir este <a href="http://code.google.com/more/table/">enlace</a> y hacer click sobre el "elemento" de dicha tabla que te interese.
+<p>Very neat!</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Jan 27, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Google</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/01/27/la-tabla-periodica-de-google/" class="absolute inset-0 z-0" aria-label="Read more aboutLa tabla periódica de Google"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Horas de oficina virtual de Android</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><img class="size-full wp-image-6151  aligncenter" title="android" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/android.png" alt="android" width="232" height="172" /></p>
+<p>El equipo de desarrolladores de Android van a ofrecer una serie de horas de oficina virtual para responder a preguntas las técnicas que los desarrolladores independientes puedan tener. Esto se llevará a cabo a través del canal #android-dev en irc.freenode.net.</p>
+<p>Las horas que tienen programadas hasta la fecha son los Martes de 6pm a 7pm (9am a 10am PST) y los Jueves de 1am a 2am (5pm a 6pm PST), empezando mañana mismo 15 de Diciembre.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 14, 2009</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Android</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2009/12/14/horas-de-oficina-virtual-de-android/" class="absolute inset-0 z-0" aria-label="Read more aboutHoras de oficina virtual de Android"></a>
+</article>
+
+
+    
+  </ul>
+</section><aside id="sidebar-right" aria-label="Sidebar"
+        class="hidden lg:block sticky  rounded shadow   
+              "><div class="space-y-2">
+<div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-4 shadow mb-4">
+    <span class="flex items-center gap-2">
+        <i class="fas fa-globe"></i>
+        <p class="text-md mb-0">SOCIAL</p>
+    </span>
+    <hr class="border-t border-2 border-blue-500 dark:border-blue-400">
+    <div class="mt-1.5 flex space-x-4 justify-center border-b border-gray-300 dark:border-gray-700 pb-2"><a href="mailto:cyberhades@cyberhades.com" aria-label="Email"
+            class="text-gray-500 hover:text-blue-500 dark:hover:text-blue-400 transition">
+            <i data-lucide="mail" class="w-5 h-5"></i>
+        </a><a href="https://x.com/cyberhadesblog" target="_blank" aria-label="X"
+            class="text-gray-500 hover:text-blue-500 dark:hover:text-blue-400 transition">
+            <i data-lucide="twitter" class="w-5 h-5"></i>
+        </a></div>
+
+    <div class="mt-2 space-y-1"><a href="https://www.mypublicinbox.com/Cyberhades" target="_blank"
+            class="flex items-center w-full p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600  active:scale-[0.98] transform transition">
+            <div class="flex items-center justify-end"><img src="/images/mypublicinbox.ico" alt="" class="w-5 h-5 mr-2"><span class="text-gray-700 dark:text-gray-300">MyPublicInbox</span>
+            </div>
+        </a><a href="https://open.spotify.com/show/0nXNnycCkTNuTcJ0tVeaGC" target="_blank"
+            class="flex items-center w-full p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600  active:scale-[0.98] transform transition">
+            <div class="flex items-center justify-end"><img src="/images/spotify.png" alt="" class="w-5 h-5 mr-2"><span class="text-gray-700 dark:text-gray-300">Spotify</span>
+            </div>
+        </a><a href="https://www.youtube.com/@CyberHades-f7k" target="_blank"
+            class="flex items-center w-full p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600  active:scale-[0.98] transform transition">
+            <div class="flex items-center justify-end"><img src="/images/youtube.ico" alt="" class="w-5 h-5 mr-2"><span class="text-gray-700 dark:text-gray-300">YouTube</span>
+            </div>
+        </a></div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4 shadow mt-2">
+    <span class="flex items-center gap-2">
+      <i class="fas fa-file"></i>
+  <p class="text-md mb-0">ENTRADAS RECIENTES</p>
+  </span>
+  <hr class="border-t border-2 border-blue-500 dark:border-blue-400 mb-2">
+  <ul class="space-y-2 text-sm">
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/28/0x3c-cyberhades-podcast-rafa-no-te-lleves-el-cybertruck-que-se-descongela-el-pavo/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3C Cyberhades Podcast: ¡Rafa, no te lleves el Cybertruck, que se descongela el pavo!
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/21/0x3b-cyberhades-podcast-mucha-ia-s%C3%AD-pero-ya-pensamos-en-el-bot%C3%B3n-gordo-para-apagarla/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3B Cyberhades Podcast: Mucha IA sí, pero ya pensamos en el botón gordo para apagarla
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/14/0x3a-cyberhades-podcast-don-huang-y-la-ia-que-confund%C3%ADa-la-pelota-en-un-partido-de-f%C3%BAtbol/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3A Cyberhades Podcast: Don Huang y la IA que confundía la pelota en un partido de fútbol
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/07/0x39-cyberhades-podcast-qu%C3%A9-seco-est%C3%A1-el-pavo-de-acci%C3%B3n-de-gracias-y-compaq-significa-compare-.../"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x39 Cyberhades Podcast: Qué seco está el pavo de Acción de GRacias y Compaq significa Compare ...
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/31/0x38-cyberhades-podcast-el-apolo-11-se-reiniciaba-con-un-enema/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x38 Cyberhades Podcast: El Apolo 11 se reiniciaba con un ENEMA
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/24/0x37-cyberhades-podcast-te-acuerdas-del-p%C3%A1jaro-bebedor-que-automatizaba-el-trabajo-a-hommer/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x37 Cyberhades Podcast: ¿Te acuerdas del pájaro bebedor que &#34;automatizaba&#34; el trabajo a Hommer?
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/17/0x36-cyberhades-podcast-mira-mam%C3%A1-un-coche-volando-.../"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x36 Cyberhades Podcast: Mira mamá un coche volando ...
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/10/0x35-cyberhades-podcast-la-ia-resuelve-700-teoremas-y-deja-un-readme-que-dice-no-pregunt%C3%A9is-c%C3%B3mo/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x35 Cyberhades Podcast: La IA resuelve 700 teoremas y deja un README que dice: No preguntéis cómo
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/09/26/0x33-cyberhades-podcast-un-a%C3%B1o-de-podcast-y-ning%C3%BAn-patrocinador-de-disquetes-de-3-1-2-todav%C3%ADa/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x33 Cyberhades Podcast: Un año de podcast y ningún patrocinador de disquetes de 3 1/2 todavía
+      </a>
+    </li>
+    
+  </ul>
+</div><div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-4 shadow">
+
+  <a href="/categories/" class="text-md mb-0 block text-gray-900 dark:text-white">
+    <span class="flex items-center gap-2">
+      <i class="fas fa-folder"></i>
+      CATEGORÍAS
+    </span>
+  </a>
+
+  <hr class="border-t border-2 border-blue-500 dark:border-blue-400 mb-2">
+  <div class="flex flex-wrap gap-2">
+    
+    <a href="/categories/airtag" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Airtag  (1) 
+    </a>
+    
+    <a href="/categories/android" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Android  (202) 
+    </a>
+    
+    <a href="/categories/apple" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Apple  (277) 
+    </a>
+    
+    <a href="/categories/astronom%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Astronomía  (154) 
+    </a>
+    
+    <a href="/categories/ciencia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ciencia  (619) 
+    </a>
+    
+    <a href="/categories/cine" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cine  (235) 
+    </a>
+    
+    <a href="/categories/clases" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Clases  (38) 
+    </a>
+    
+    <a href="/categories/conciertos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Conciertos  (9) 
+    </a>
+    
+    <a href="/categories/conferencia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Conferencia  (178) 
+    </a>
+    
+    <a href="/categories/consolas" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Consolas  (88) 
+    </a>
+    
+    <a href="/categories/criptografia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Criptografia  (1) 
+    </a>
+    
+    <a href="/categories/curso" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Curso  (1) 
+    </a>
+    
+    <a href="/categories/cyberhades" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberhades  (56) 
+    </a>
+    
+    <a href="/categories/cyberhades-podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberhades-Podcast  (43) 
+    </a>
+    
+    <a href="/categories/cyberlab" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberlab  (39) 
+    </a>
+    
+    <a href="/categories/demoscene" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Demoscene  (8) 
+    </a>
+    
+    <a href="/categories/dise%C3%B1o" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Diseño  (231) 
+    </a>
+    
+    <a href="/categories/dise%C3%B1o-gr%C3%A1fico" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Diseño Gráfico  (1) 
+    </a>
+    
+    <a href="/categories/docker" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Docker  (6) 
+    </a>
+    
+    <a href="/categories/documental" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Documental  (253) 
+    </a>
+    
+    <a href="/categories/ebook" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ebook  (204) 
+    </a>
+    
+    <a href="/categories/ebooks" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ebooks  (1) 
+    </a>
+    
+    <a href="/categories/ecommerce" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ecommerce  (8) 
+    </a>
+    
+    <a href="/categories/electr%C3%B3nica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Electrónica  (57) 
+    </a>
+    
+    <a href="/categories/entrevista" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Entrevista  (13) 
+    </a>
+    
+    <a href="/categories/er-docu-der-finde" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Er Docu Der Finde  (195) 
+    </a>
+    
+    <a href="/categories/eso-no-se-toca" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Eso No Se Toca  (6) 
+    </a>
+    
+    <a href="/categories/esp32" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Esp32  (3) 
+    </a>
+    
+    <a href="/categories/eventos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Eventos  (165) 
+    </a>
+    
+    <a href="/categories/fotograf%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Fotografía  (162) 
+    </a>
+    
+    <a href="/categories/gadgets" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Gadgets  (290) 
+    </a>
+    
+    <a href="/categories/google" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Google  (190) 
+    </a>
+    
+    <a href="/categories/hacking" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hacking  (1042) 
+    </a>
+    
+    <a href="/categories/hardware" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hardware  (662) 
+    </a>
+    
+    <a href="/categories/historia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Historia  (437) 
+    </a>
+    
+    <a href="/categories/humor" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Humor  (426) 
+    </a>
+    
+    <a href="/categories/ia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ia  (56) 
+    </a>
+    
+    <a href="/categories/infograf%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Infografía  (155) 
+    </a>
+    
+    <a href="/categories/internet" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Internet  (1) 
+    </a>
+    
+    <a href="/categories/inventos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Inventos  (1) 
+    </a>
+    
+    <a href="/categories/iot" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Iot  (1) 
+    </a>
+    
+    <a href="/categories/juegos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Juegos  (574) 
+    </a>
+    
+    <a href="/categories/kubernetes" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Kubernetes  (5) 
+    </a>
+    
+    <a href="/categories/la-forma-m%C3%A1s-sencilla-de-..." class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      La Forma Más Sencilla De ...  (3) 
+    </a>
+    
+    <a href="/categories/la-pira-de-hades" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      La Pira De Hades  (6) 
+    </a>
+    
+    <a href="/categories/libros" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Libros  (160) 
+    </a>
+    
+    <a href="/categories/linux" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Linux  (378) 
+    </a>
+    
+    <a href="/categories/microhistoria" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microhistoria  (88) 
+    </a>
+    
+    <a href="/categories/microhistorias" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microhistorias  (2) 
+    </a>
+    
+    <a href="/categories/microsoft" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microsoft  (328) 
+    </a>
+    
+    <a href="/categories/m%C3%A1quinas-de-escribir" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Máquinas De Escribir  (2) 
+    </a>
+    
+    <a href="/categories/m%C3%BAsica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Música  (365) 
+    </a>
+    
+    <a href="/categories/ocio" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ocio  (401) 
+    </a>
+    
+    <a href="/categories/podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Podcast  (1) 
+    </a>
+    
+    <a href="/categories/podcasts" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Podcasts  (35) 
+    </a>
+    
+    <a href="/categories/privacidad" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Privacidad  (1) 
+    </a>
+    
+    <a href="/categories/programacion" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Programacion  (3) 
+    </a>
+    
+    <a href="/categories/programaci%C3%B3n" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Programación  (854) 
+    </a>
+    
+    <a href="/categories/raspberry-pi" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Raspberry-Pi  (1) 
+    </a>
+    
+    <a href="/categories/recursos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Recursos  (1) 
+    </a>
+    
+    <a href="/categories/recursos-inform%C3%A1tica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Recursos Informática  (977) 
+    </a>
+    
+    <a href="/categories/redes" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Redes  (198) 
+    </a>
+    
+    <a href="/categories/retrocomputer" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Retrocomputer  (218) 
+    </a>
+    
+    <a href="/categories/retroninformatica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Retroninformatica  (2) 
+    </a>
+    
+    <a href="/categories/revista" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Revista  (1) 
+    </a>
+    
+    <a href="/categories/rob%C3%B3tica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Robótica  (175) 
+    </a>
+    
+    <a href="/categories/sci-fi-y-fantas%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Sci-Fi Y Fantasía  (347) 
+    </a>
+    
+    <a href="/categories/seguridad" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Seguridad  (985) 
+    </a>
+    
+    <a href="/categories/series" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Series  (94) 
+    </a>
+    
+    <a href="/categories/sin-categor%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Sin Categoría  (38) 
+    </a>
+    
+    <a href="/categories/supercomputaci%C3%B3n" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Supercomputación  (37) 
+    </a>
+    
+    <a href="/categories/trucos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Trucos  (129) 
+    </a>
+    
+    <a href="/categories/tutorial" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Tutorial  (1) 
+    </a>
+    
+    <a href="/categories/unix" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Unix  (1) 
+    </a>
+    
+    <a href="/categories/varios" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Varios  (1203) 
+    </a>
+    
+    <a href="/categories/videojuegos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Videojuegos  (1) 
+    </a>
+    
+    <a href="/categories/videos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Videos  (934) 
+    </a>
+    
+    <a href="/categories/virtualizacion" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Virtualizacion  (36) 
+    </a>
+    
+    <a href="/categories/virtualizaci%C3%B3n" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Virtualización  (1) 
+    </a>
+    
+    <a href="/categories/virus" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Virus  (66) 
+    </a>
+    
+    <a href="/categories/v%C3%ADdeojuegos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Vídeojuegos  (1) 
+    </a>
+    
+    <a href="/categories/v%C3%ADdeos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Vídeos  (3) 
+    </a>
+    
+    <a href="/categories/wordpress" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Wordpress  (1) 
+    </a>
+    
+    <a href="/categories/y-t%C3%BA-de-qu%C3%A9-vas" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Y-Tú-De-Qué-Vas  (1) 
+    </a>
+    
+    <a href="/categories/y-t%C3%BA-de-qu%C3%A9-vas" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      ¿Y Tú De Qué Vas?  (9) 
+    </a>
+    
+  </div>
+</div></div>
+
+
+</aside></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

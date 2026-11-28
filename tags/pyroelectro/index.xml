@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pyroelectro on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pyroelectro/</link>
+		<description>Recent content in Pyroelectro on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 18 Sep 2010 17:11:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pyroelectro/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Proyectos de Robótica y Electrónica con Pyroelectro.com (&#43; guía gratuita en PDF)</title>
+				<link>https://www.cyberhades.com/2010/09/18/proyectos-de-robotica-y-electronica-con-pyroelectro-com-guia-gratuita-en-pdf/</link>
+				<pubDate>Sat, 18 Sep 2010 17:11:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/18/proyectos-de-robotica-y-electronica-con-pyroelectro-com-guia-gratuita-en-pdf/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/piroelectro_5001040473_o_opt.jpg&#34; alt=&#34;Piroelectro&#34; width=&#34;379&#34; height=&#34;127&#34; /&gt;&lt;/p&gt;&#xA;En la web de &lt;a href=&#34;http://www.pyroelectro.com/&#34;&gt;Pyroelectro.com&lt;/a&gt; puedes descargarte (sólo tienes que poner un nombre y un correo electrónico válido en un banner a la derecha de la web que dice &#34;Free Robotics Guide&#34;) una &lt;strong&gt;guía en PDF de introducción a la electrónica con robots&lt;/strong&gt;. Sólo tiene 47 páginas pero es muy detallado y además incluye enlaces a diferentes proyectos de los autores.&#xA;&lt;p&gt;Uno de los proyectos más interesantes (visto en &lt;a href=&#34;http://hackaday.com/2010/09/17/line-following-tank-without-a-microcontroller/&#34;&gt;HackADay&lt;/a&gt;) es este sobre un robot que sigue líneas pero sin usar microcontroladores:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

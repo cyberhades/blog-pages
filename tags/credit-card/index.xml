@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Credit Card on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/credit-card/</link>
+		<description>Recent content in Credit Card on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 15 Oct 2013 15:37:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/credit-card/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Quién sustituirá tu tarjeta de crédito? ¿QR o NFC?</title>
+				<link>https://www.cyberhades.com/2013/10/15/quien-sustituira-tu-tarjeta-de-credito-qr-o-nfc/</link>
+				<pubDate>Tue, 15 Oct 2013 15:37:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/15/quien-sustituira-tu-tarjeta-de-credito-qr-o-nfc/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Comparing QR Codes vs NFC in the Battle for Your Mobile Wallet&#34; href=&#34;http://merchantwarehouse.com/comparing-qr-codes-vs-nfc-in-battle-for-your-mobile-wallet&#34; rel=&#34;nofollow&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;QR Codes vs NFC - Infographic | Merchant Warehouse&#34; src=&#34;http://merchantwarehouse.com/sites/merchantwarehouse.com/files/qrvsnfc600.png&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Soundminer te escucha</title>
+				<link>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</link>
+				<pubDate>Thu, 20 Jan 2011 15:14:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</guid>
+				<description>&lt;p&gt;Soundminer es el resultado de un trabajo de investigación sobre seguridad en sistemas Android.&#xA;Esto es una prueba de concepto de como con unos permisos mínimos en el sistema, una aplicación podría robar datos confidenciales del usuario y trasmitirlos a algún servidor malicioso.&lt;/p&gt;&#xA;&lt;p&gt;En este caso Soundminer es capaz de robar números de tarjetas de crédito, tanto hablado (en una llamada de teléfono), como introducido desde el teclado (capturando los tonos). Esta aplicación usa el micrófono del terminal para grabar los sonidos (voz y tonos), analizarlos y luego transmitirlos. La transmisión la hace usando otro programa como puente.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

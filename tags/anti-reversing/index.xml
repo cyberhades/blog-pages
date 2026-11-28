@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Anti-Reversing on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/anti-reversing/</link>
+		<description>Recent content in Anti-Reversing on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 21 Dec 2016 13:05:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/anti-reversing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Técnicas de programación anti-reversing para Linux</title>
+				<link>https://www.cyberhades.com/2016/12/21/tecnicas-de-programacion-anti-reversing-para-linux/</link>
+				<pubDate>Wed, 21 Dec 2016 13:05:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/12/21/tecnicas-de-programacion-anti-reversing-para-linux/</guid>
+				<description>&lt;a title=&#34;antireverse.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/antireversepng_31782214385_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/antireversepng_31782214385_o_opt.png&#34; alt=&#34;antireverse.png&#34; width=&#34;387&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://leanpub.com/anti-reverse-engineering-linux&#34;&gt;Programming Linux Anti-Reversing Techniques&lt;/a&gt; es un libro que te puedes descargar de forma totalmente gratuita. En éste se analizan diferentes técnicas de protección contra la ingeniería inversa y también te muestra como implementar dichas técnicas para proteger tus aplicaciones.&lt;/p&gt;&#xA;&lt;p&gt;El libro también muestra las metodologías comunes usadas en el análisis de ficheros binarios usando programas conocidos: IDA, Radare2, GDB, readelf, etc.&lt;/p&gt;&#xA;&lt;p&gt;Además, Jacob Baines, autor de dicho libro, ha creado un proyecto disponible en Github llamado &lt;em&gt;&lt;a href=&#34;https://github.com/antire-book/dont_panic&#34;&gt;Don´t Panic&lt;/a&gt;&lt;/em&gt;. Éste es un fichero binario, que puedes compilar tu mismo o puedes descargarte ya compilado, en el que se aplican varias de las técnicas mostradas en el libro y con el que puedes entretenerte un rato.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

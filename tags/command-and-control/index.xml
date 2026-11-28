@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Command and Control on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/command-and-control/</link>
+		<description>Recent content in Command and Control on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 12 Nov 2009 10:55:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/command-and-control/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Command and Control in the Cloud</title>
+				<link>https://www.cyberhades.com/2009/11/12/command-and-control-in-the-cloud/</link>
+				<pubDate>Thu, 12 Nov 2009 10:55:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/12/command-and-control-in-the-cloud/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9703  aligncenter&#34; title=&#34;malware&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/malware.jpg&#34; alt=&#34;malware&#34; width=&#34;272&#34; height=&#34;223&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si hace algún tiempo ya hablamos en &lt;a href=&#34;http://www.cyberhades.com/2009/09/27/command-and-control/&#34;&gt;Cyberhades&lt;/a&gt; sobre como los bots usaban las redes sociales, ahora nos hacemos eco de como éstos hacen uso de los nuevos sistemas de &lt;a href=&#34;http://es.wikipedia.org/wiki/Computaci%C3%B3n_en_nube&#34;&gt;computación en la nube&lt;/a&gt;. El malware ha sido encontrado concretamente en un &lt;a href=&#34;http://appspot.com/&#34;&gt;Google AppEngine&lt;/a&gt;.&#xA;El malware es un ejecutable comprimido con UPX. Es un pequeño motor HTTP que atiende a peticiones (comandos) del tipo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;&#xA;&lt;a href=&#34;http://xiaoiboxip.appspot.com/XXXX?hostname=&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://xiaoiboxip.appspot.com/XXXX?hostname=&#xA;&lt;/a&gt;&#xA;&amp;amp;&amp;amp;systemcpoy=&#xA;&amp;amp;&amp;amp;userName=&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

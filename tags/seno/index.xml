@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Seno on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/seno/</link>
+		<description>Recent content in Seno on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 05 Oct 2011 12:23:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/seno/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Un vistazo rápido a las matemáticas de las animaciones en JavaScript</title>
+				<link>https://www.cyberhades.com/2011/10/05/un-vistazo-rapido-a-las-matematicas-de-las-animaciones-en-javascript/</link>
+				<pubDate>Wed, 05 Oct 2011 12:23:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/05/un-vistazo-rapido-a-las-matematicas-de-las-animaciones-en-javascript/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;MathJS by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mathjs_6212115241_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mathjs_6212115241_o_opt.jpg&#34; alt=&#34;MathJS&#34; width=&#34;340&#34; height=&#34;510&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Lecciones en JavaScript&lt;/strong&gt; para programar efectos visuales de animaciones. Desde una sencilla línea, mover objetos usando la función &lt;em&gt;seno&lt;/em&gt; y muchos más en este espectacular tutorial de &lt;a href=&#34;http://coding.smashingmagazine.com/2011/10/04/quick-look-math-animations-javascript/&#34;&gt;SmashingMagazine&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Todo está documentado con código y muchos ejemplos, mira algunos de ellos:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/11/&#34;&gt;Sine bouncing message&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/2/&#34;&gt;Double sine bouncing message&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/4/&#34;&gt;Offset issue with plotting&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/8/&#34;&gt;Distributing elements on a circle&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/9/&#34;&gt;Distributing elements on a circle with correct angles&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/7/&#34;&gt;Rotating a circle of boxes&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/10/&#34;&gt;Oscillating rotating message&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/5/&#34;&gt;Rotating message in a circle movement&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://jsfiddle.net/codepo8/tgEx6/&#34;&gt;Boxed rotated message scroller&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;No puedes perdértelo.</description>
+			</item>
+	</channel>
+</rss>

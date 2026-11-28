@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Web 3.0 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/web-3.0/</link>
+		<description>Recent content in Web 3.0 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 06 Feb 2008 08:14:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/web-3.0/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nueva WEB 3.0... mejora??</title>
+				<link>https://www.cyberhades.com/2008/02/06/nueva-web-30-mejora/</link>
+				<pubDate>Wed, 06 Feb 2008 08:14:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/02/06/nueva-web-30-mejora/</guid>
+				<description>&lt;p&gt;Como viene siendo habitual, la tecnología avanza&amp;hellip;. y todo lo que le rodea se va actualizando. Este es el caso de la propia Internet, el problema quizás sea definir si supone ventajas o si añade problemas, como el de la privacidad.&#xA;Hace ya mucho tiempo (tiempo tecnológico), Google presento un proyecto para usar lineas de fibra óptica y WIMAX para hacer posible que todos los ciudadanos (de algunas ciudades de EE.UU.) tuvieran Internet gratis, a cambio de una barra de publicidad que se personalizaría en función de tu situación, mediante triangulación con los repetidores WIMAX, y en función de tus preferencias de consumo, etc. aunque esto siempre supone una mejora tecnológica, los datos acumulados de tu conducta puede ser un arma de doble filo en manos privadas&amp;hellip; ¡como si estuviéramos ya bastante en sus manos!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

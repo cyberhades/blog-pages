@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mos/</link>
+		<description>Recent content in Mos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 09 Jul 2012 04:32:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Introducción al ensamblador del 6502</title>
+				<link>https://www.cyberhades.com/2012/07/09/introduccion-al-ensamblador-del-6502/</link>
+				<pubDate>Mon, 09 Jul 2012 04:32:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/09/introduccion-al-ensamblador-del-6502/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/microchess6502flipjpg_7532817584_o_opt.jpg&#34; alt=&#34;asm6502&#34; /&gt;&#xA;Los que sigáis el blog desde hace algún tiempo ya sabréis que nos gusta la programación retro, es decir, programación de tecnología antigua y obsoleta que ya no se usa, pero que en su día fueron joyas.&#xA;&lt;p&gt;El motivo de esta entrada es la de hablaros sobre &lt;a href=&#34;http://skilldrick.github.com/easy6502/index.html&#34;&gt;este tutorial&lt;/a&gt; de introducción al lenguaje ensamblador del microprocesador &lt;a href=&#34;http://es.wikipedia.org/wiki/MOS_6502&#34;&gt;MOS 6502&lt;/a&gt;, chip que incluía sistemas como el &lt;strong&gt;Atari 2600, Commodore 64 o la consola NES&lt;/strong&gt; entre otros.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

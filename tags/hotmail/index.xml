@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hotmail on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hotmail/</link>
+		<description>Recent content in Hotmail on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 27 Sep 2010 16:30:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hotmail/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Asegúr@IT: II Blog Camp con Informatica64 y Microsoft</title>
+				<link>https://www.cyberhades.com/2010/09/27/asegurit-ii-blog-camp-con-informatica64-y-microsoft/</link>
+				<pubDate>Mon, 27 Sep 2010 16:30:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/27/asegurit-ii-blog-camp-con-informatica64-y-microsoft/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;html5(01) by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/html501_5029435328_o_opt.jpg&#34; target=&#34;_blank&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/html501_5029435328_o_opt.jpg&#34; alt=&#34;html5(01)&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Charla de Alejandro Martín sobre HTML5&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Durante los días 24, 25 y 26 hemos estado invitados en Madrid a un evento bastante peculiar: campo, seguridad informática, cabañas y buenos bloggers... se puede pedir más?  Lejos de ser aburrido y de escuchar charlas eternas con la corbata apretando, la experiencia ha sido una de las mejores que hemos tenido en este tipo de actos. El secreto del éxito ha sido un cocktel de alta participación, juegos, cuatro XBOX de regalo y las presentaciones de &lt;a href=&#34;http://www.elladodelmal.com/&#34; target=&#34;_blank&#34;&gt;maligno (elladodelmal.com)&lt;/a&gt;. &lt;a href=&#34;http://www.elladodelmal.com/&#34; target=&#34;_blank&#34;&gt;&#xA;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Incidentes de seguridad</title>
+				<link>https://www.cyberhades.com/2009/10/05/incidentes-de-seguridad/</link>
+				<pubDate>Mon, 05 Oct 2009 21:05:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/05/incidentes-de-seguridad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/hack.jpg&#34; alt=&#34;hack&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Muchos son los sitios (&lt;a href=&#34;http://www.telegraph.co.uk/technology/microsoft/6262688/Hotmail-passwords-leaked-online.html&#34;&gt;telegraph&lt;/a&gt;, &lt;a href=&#34;http://news.bbc.co.uk/2/hi/technology/8291268.stm&#34;&gt;bbc&lt;/a&gt;, etc ) que se han hecho eco de la intrusión de hotmail, donde se publicaron miles de cuentas de usuarios con sus respectivas contraseñas. Pero Microsoft nos ha sido el único afectado, para ser que Amazon también sufrió este fin de semana otro tipo de ataque. En este caso una denegación de servicio distribuida (DDoS) en uno de sus servidores en la nube. Concretamente &lt;a href=&#34;http://bitbucket.org/&#34;&gt;BitBucket&lt;/a&gt;, que se mantuvo unas 19 horas fuera de servicio (&lt;a href=&#34;http://www.theregister.co.uk/2009/10/05/amazon_bitbucket_outage/&#34;&gt;theRegister&lt;/a&gt;). Pero aquí no queda la cosa, y el más sorprendente de todos es la intrusión producida en la NSA, la que fue comprometido por una inyección de SQL (&lt;a href=&#34;http://www.zone-h.org/mirror/id/9678402&#34;&gt;pantallazo la modificación&lt;/a&gt;). En fin, que está visto y comprobado que no importa como te llames ni que presupuesto tengas, todos estamos expuestos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Revela on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/revela/</link>
+		<description>Recent content in Revela on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 03 Apr 2009 05:00:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/revela/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google revela el diseño de sus servidores</title>
+				<link>https://www.cyberhades.com/2009/04/03/google-revela-el-diseno-de-sus-servidores/</link>
+				<pubDate>Fri, 03 Apr 2009 05:00:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/03/google-revela-el-diseno-de-sus-servidores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5566  aligncenter&#34; title=&#34;googleservermedium&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/04/googleservermedium-300x166.jpg&#34; alt=&#34;googleservermedium&#34; width=&#34;300&#34; height=&#34;166&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Google no compra servidores a Dell, HP, IBM o Sun. &lt;strong&gt;Ellos montan los suyos propios&lt;/strong&gt;. Por primera vez han revelado el hardware que llevan estos servidores, ha sido en una conferencia sobre la eficiencia de los datos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una de las grandes sorpresas ha sido que cada servidor lleva una &lt;a href=&#34;http://es.wikipedia.org/wiki/Bater%C3%ADa_(electricidad)&#34;&gt;batería&lt;/a&gt; propia de 12 voltios, por si hubiera un corte en el suministro general. Genial idea, más barato que un &lt;a href=&#34;http://es.wikipedia.org/wiki/SAI&#34;&gt;SAI&lt;/a&gt;. Una fuente de alimentación normal tiene 5v y 12v, pero Google sólo utiliza 12v, las conversiones las realizan en la misma placa base del servidor. Esto supone sólo un incremento de 1$o 2$ sobre el coste final, pero la fuente de alimentación es mucho más barata. Lo increible es que esto ha sido un gran secreto guardado por Google durante años. También usan esta batería en los elementos de red.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

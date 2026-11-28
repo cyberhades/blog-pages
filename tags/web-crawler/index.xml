@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Web Crawler on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/web-crawler/</link>
+		<description>Recent content in Web Crawler on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 15 Feb 2009 09:31:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/web-crawler/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Creando tu propio Web Crawler / Web Spider</title>
+				<link>https://www.cyberhades.com/2009/02/15/creando-tu-propio-web-crawler-web-spider/</link>
+				<pubDate>Sun, 15 Feb 2009 09:31:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/15/creando-tu-propio-web-crawler-web-spider/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/webcrawlers.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/webcrawlers.jpg&#34; alt=&#34;webcrawlers.jpg&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya hemos hablado antes en &lt;a href=&#34;http://www.cyberhades.com/2008/01/27/las-criaturas-que-tejen-la-word-wide-web-crawlers/&#34;&gt;CyberHades sobre los Web Spiders&lt;/a&gt;, ahora os proponemos crear uno propio. Básicamente, un &lt;a href=&#34;http://es.wikipedia.org/wiki/Web_crawler&#34;&gt;Web Spider &lt;/a&gt;es una aplicación que realiza una acción cuando encuentra una página web en concreto (o un link). Por ejemplo puedes crear uno que busque entre todos los links de tus páginas si alguna está caída (&lt;a href=&#34;http://es.wikipedia.org/wiki/Error_404&#34;&gt;error 404&lt;/a&gt;), y que luego cree un informe, te envíe un email, etc &amp;hellip;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

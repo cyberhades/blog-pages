@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Conocidas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/conocidas/</link>
+		<description>Recent content in Conocidas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 07 Jul 2010 03:50:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/conocidas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Las aplicaciones más conocidas olvidan las protecciones de seguridad en Windows</title>
+				<link>https://www.cyberhades.com/2010/07/07/las-aplicaciones-mas-conocidas-olvidan-las-protecciones-de-seguridad-en-windows/</link>
+				<pubDate>Wed, 07 Jul 2010 03:50:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/07/las-aplicaciones-mas-conocidas-olvidan-las-protecciones-de-seguridad-en-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/07/DEPASLR.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-14674 aligncenter&#34; title=&#34;DEPASLR&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/07/DEPASLR-236x300.jpg&#34; alt=&#34;&#34; width=&#34;236&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Y es una pena, &lt;strong&gt;la mayoría de las aplicaciones que más se utilizan en entornos Windows no sacan ventaja de las &#34;nuevas&#34; características de protección implementadas en Windows 7, Vista y XP (SP2).&lt;/strong&gt;&#xA;&lt;p&gt;&lt;strong&gt;Casi todos los ataques están basados en exploits que escriben datos o realizan operaciones en la memoria del sistema operativo.&lt;/strong&gt; Una de estas características que ya implementó en Vista es la llamada &lt;strong&gt;Address Space Layout Randomization&lt;/strong&gt; (&lt;a href=&#34;http://en.wikipedia.org/wiki/Address_space_layout_randomization&#34;&gt;ASLR&lt;/a&gt;), la cual mueve constantemente los punteros de memoria a diferentes posiciones. Otra es la llamada &lt;strong&gt;Data Execution Prevention&lt;/strong&gt; (&lt;a href=&#34;http://en.wikipedia.org/wiki/Data_Execution_Prevention&#34;&gt;DEP&lt;/a&gt;), que &lt;em&gt;ya se implementó en Windows XP Service Pack 2 en 2004&lt;/em&gt;, la cual permite que aunque un atacante pudiera acceder a una localización de memoria, el código almacenado en dicha posición no se podría ejecutar.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

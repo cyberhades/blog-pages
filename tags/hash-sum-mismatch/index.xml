@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hash Sum Mismatch on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hash-sum-mismatch/</link>
+		<description>Recent content in Hash Sum Mismatch on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 12 May 2015 01:11:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hash-sum-mismatch/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Error &#34;Hash sum mismatch&#34; actualizando un sistema Linux</title>
+				<link>https://www.cyberhades.com/2015/05/12/error-hash-sum-mismatch-actualizando-un-sistema-linux/</link>
+				<pubDate>Tue, 12 May 2015 01:11:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/12/error-hash-sum-mismatch-actualizando-un-sistema-linux/</guid>
+				<description>&lt;a title=&#34;aptget.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aptgetjpg_17535897001_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aptgetjpg_17535897001_o_opt.jpg&#34; alt=&#34;aptget.jpg&#34; width=&#34;240&#34; height=&#34;205&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esto es una pequeña nota mental de cómo arreglar el error &lt;em&gt;Hash sum mismatch&lt;/em&gt; cuando hacemos un &lt;em&gt;apt-get update&lt;/em&gt; en un sistema Linux.&lt;/p&gt;&#xA;&lt;p&gt;Esto me ocurrió hace unos días actualizando mi Ubuntu 14.04. El problema apareció cuando intentaba actualizar mi sistema:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;W: Failed to fetch gzip:/var/lib/apt/lists/partial/&lt;strong&gt;&lt;em&gt;algún_repositorio&lt;/em&gt;&lt;/strong&gt; Hash Sum mismatch&#xA;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;En el que, en mi caso, &lt;em&gt;&lt;strong&gt;algún_repositorio&lt;/strong&gt;&lt;/em&gt; era el de Spotify. El problema radica en la diferencia entre el hash del repositorio que tu sistema previamente a guardado en la &lt;em&gt;cache&lt;/em&gt; y el del repositorio en sí.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

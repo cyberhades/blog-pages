@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Atari STf on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/atari-stf/</link>
+		<description>Recent content in Atari STf on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 24 Mar 2010 13:23:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/atari-stf/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Disección de un Atari 1040STf</title>
+				<link>https://www.cyberhades.com/2010/03/24/diseccion-de-un-atari-1040stf/</link>
+				<pubDate>Wed, 24 Mar 2010 13:23:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/24/diseccion-de-un-atari-1040stf/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/Atari.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12923 aligncenter&#34; title=&#34;Atari&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/Atari.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;326&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si hubo alguna máquina que le pudo hacer algo de sombra al fantástico Amiga en los 80, esa fue el Atari ST, ya que tenían unas características similares. De todas formas, la batalla la ganó Commodore con su imbatible Amiga.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Atari_ST&#34;&gt;Atari 1040STf&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Tenía una&lt;strong&gt; CPU &lt;a href=&#34;http://en.wikipedia.org/wiki/Motorola_68000&#34;&gt;Motorola 68000&lt;/a&gt;&lt;/strong&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Motorola_68000&#34;&gt; &lt;/a&gt;y una memoria de 512KB. Usaba el S.O.&lt;a href=&#34;http://en.wikipedia.org/wiki/Atari_TOS&#34;&gt; Atari TOS &lt;/a&gt;y salió a la venta en 1985.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Toda la disección, de PCWorld,&lt;a href=&#34;http://www.pcworld.com/article/191766/inside_the_atari_1040stf.html&#34;&gt; aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

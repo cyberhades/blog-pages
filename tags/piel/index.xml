@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Piel on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/piel/</link>
+		<description>Recent content in Piel on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 10 Sep 2011 11:00:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/piel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Espectacular render de piel en WebGL</title>
+				<link>https://www.cyberhades.com/2011/09/10/espectacular-render-de-piel-en-webgl/</link>
+				<pubDate>Sat, 10 Sep 2011 11:00:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/10/espectacular-render-de-piel-en-webgl/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://alteredqualia.com/three/examples/webgl_materials_skin.html&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/render_6127809076_o_opt.jpg&#34; alt=&#34;render&#34; width=&#34;573&#34; height=&#34;640&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Haz click sobre la imágen&lt;/strong&gt; y mueve el ratón para cambiar el punto de vista.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/WebGL&#34;&gt;WebGL.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://news.ycombinator.com/x?fnid=O2gODNmSeP&#34;&gt;HackerNews&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

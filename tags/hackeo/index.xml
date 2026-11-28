@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hackeo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hackeo/</link>
+		<description>Recent content in Hackeo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 19 Mar 2010 16:00:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hackeo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mejora tus habilidades como Pen-Tester</title>
+				<link>https://www.cyberhades.com/2010/03/19/mejora-tus-habilidades-como-pen-tester/</link>
+				<pubDate>Fri, 19 Mar 2010 16:00:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/19/mejora-tus-habilidades-como-pen-tester/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12841  aligncenter&#34; title=&#34;pen testing&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/pen-testing.png&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;337&#34; /&gt;&lt;/p&gt;&#xA;Actualmente no sólo los profesionales que se dedican a hacer auditorías de seguridad de aplicaciones web o redes son los únicos que deberían de conocer al menos las técnicas básicas de penetración (en sistemas informáticos!! mal pensado!) como SQL Injection o Cross Site Scripting (XSS), sino que también los responsables de un proyecto web, deberían tener un conocimiento mínimo sobre estas técnicas. De forma que puedan aplicar ciertos mecanismos de seguridad a sus aplicaciones para evitar que estas sean vulneradas.&#xA;&lt;p&gt;Y que mejor forma de defenderse, que sabiendo como vamos a ser atacados. Formas de ser atacados hay millones y seguro que siempre se nos queda muchas en el tintero, pero como dije, un mínimo de conocimiento es necesario para por lo menos quitarnos del medio a los script kiddies.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Kapersky ¿hacked?</title>
+				<link>https://www.cyberhades.com/2009/02/08/kapersky-%c2%bfhacked/</link>
+				<pubDate>Sun, 08 Feb 2009 14:54:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/08/kapersky-%c2%bfhacked/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-1335 aligncenter&#34; title=&#34;hack&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/hack-300x198.jpg&#34; alt=&#34;hack&#34; width=&#34;300&#34; height=&#34;198&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Según aparece en &lt;a href=&#34;http://hackersblog.org/2009/02/07/usakasperskycom-hacked-full-database-acces-sql-injection/&#34; target=&#34;_self&#34;&gt;hackersblog.org&lt;/a&gt; alguien que se hace llamar Unu, dice haber accedido a la base de datos de unas de las compañías más grandes de antivirus con una simple inyección de código SQL.&#xA;Según dice el intruso, tuvo acceso a todo tipo de datos, tales como: usuarios, códigos de activación, lista de errores, administradores, tienda, etc.&#xA;Hasta ahora, Kapersky ni ha confirmado, ni a desmentido la intrusión. Personalmente pienso que una compañía como Kapersky, que se dedica a velar por la seguridad de los usuarios, pueda cometer este tipo de errores, aunque hoy en día no pondría la mano en el fuego nor nadie.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

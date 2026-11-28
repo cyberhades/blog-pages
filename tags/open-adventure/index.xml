@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Open Adventure on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/open-adventure/</link>
+		<description>Recent content in Open Adventure on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 04 Jun 2017 07:31:10 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/open-adventure/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Código fuente del primer vídeo juego de aventura conversacional</title>
+				<link>https://www.cyberhades.com/2017/06/04/codigo-fuente-del-primer-juego-de-aventura/</link>
+				<pubDate>Sun, 04 Jun 2017 07:31:10 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/06/04/codigo-fuente-del-primer-juego-de-aventura/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/you_are_standingjpg_34280840013_o_opt.jpg&#34; alt=&#34;Captura de pantalla de Colossal Cave Adventure&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;Captura de pantalla de Colossal Cave Adventure&lt;/center&gt;&#xA;&lt;p&gt;Inspirado en &#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Dnd_%28video_game%29&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   DND (Dungeons &amp;amp; Dragons)&#xA;&lt;/a&gt; (1974-75) y &#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Hunt_the_Wumpus&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Hunt the Wumpus&#xA;&lt;/a&gt; (1972), &#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Colossal_Cave_Adventure&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Colossal Cave Adventure&#xA;&lt;/a&gt; es considerado el primer vídeo juego conversacional de la historia. Fue el primero en su categoría en usar análisis de lenguaje natural para llevar a cabo conversaciones con el jugador.&lt;/p&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;https://es.wikipedia.org/wiki/Eric_S._Raymond&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Eric S. Raymond&#xA;&lt;/a&gt; ha rescatado y publicado con el permiso de su autor el &#xA;&lt;a href=&#34;https://gitlab.com/esr/open-adventure&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   código fuente&#xA;&lt;/a&gt; de Colossal Cave Adventure.&#xA;El código publicado corresponde a la versión 2.5 del juego que fue lanzado en 1995, pero éste fue originalmente desarrollado en 1976 por &#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/William_Crowther_%28programmer%29&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   William Crowther&#xA;&lt;/a&gt; y más tarde extendido por el mismo autor y &#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Don_Woods_%28programmer%29&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Don Woods&#xA;&lt;/a&gt;, escrito en FORTRAN sobre un PDP-10.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

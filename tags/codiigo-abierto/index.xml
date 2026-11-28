@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Codiigo Abierto on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/codiigo-abierto/</link>
+		<description>Recent content in Codiigo Abierto on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 21 Mar 2010 12:27:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/codiigo-abierto/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Curso de desarrollo de aplicaciones libre y código abierto</title>
+				<link>https://www.cyberhades.com/2010/03/21/curso-de-desarrollo-de-aplicaciones-libre-y-codigo-abierto/</link>
+				<pubDate>Sun, 21 Mar 2010 12:27:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/21/curso-de-desarrollo-de-aplicaciones-libre-y-codigo-abierto/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12878  aligncenter&#34; title=&#34;foss&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/foss.jpg&#34; alt=&#34;&#34; width=&#34;386&#34; height=&#34;291&#34; /&gt;&lt;/p&gt;&#xA;Desde la Universidad Nacional Australiana nos regalan un &lt;a href=&#34;http://cs.anu.edu.au/students/comp8440/lectures.php&#34;&gt;curso de desarrollo de aplicaciones FOSS&lt;/a&gt; (Free and Open Source Software) o aplicaciones libres y de código abierto totalmente gratuito.&#xA;&lt;p&gt;El curso está compuesto de 15 clases que, además del vídeo de la clase, también disponemos para descarga la documentación en la que se basa dicha charla.&lt;/p&gt;&#xA;&lt;p&gt;¡Muchas gracias!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

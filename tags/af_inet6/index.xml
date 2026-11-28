@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Af_inet6 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/af_inet6/</link>
+		<description>Recent content in Af_inet6 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 16 Feb 2010 17:07:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/af_inet6/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>mplayer, Couldn&#39;t resolve name for AF_INET6</title>
+				<link>https://www.cyberhades.com/2010/02/16/mplayer-couldnt-resolve-name-for-af_inet6/</link>
+				<pubDate>Tue, 16 Feb 2010 17:07:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/16/mplayer-couldnt-resolve-name-for-af_inet6/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/mplayer.png&#34;&gt;&lt;img class=&#34;size-full wp-image-7639  aligncenter&#34; title=&#34;mplayer&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/mplayer.png&#34; alt=&#34;&#34; width=&#34;234&#34; height=&#34;166&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Hoy intenté &lt;a href=&#34;http://www.cyberhades.com/2009/08/06/grabando-streaming-de-video/&#34;&gt;grabar un vídeo desde internet mientras hacía streaming&lt;/a&gt;, pero me encontré con que mplayer me devolvía el siguiente error:&#xA;&lt;p&gt;Resolving ondemand.byhearing.com for AF_INET6&amp;hellip;&#xA;Couldn&amp;rsquo;t resolve name for AF_INET6: &amp;hellip;.&lt;/p&gt;&#xA;&lt;p&gt;Pues para revolver este problema, sólo tienes que hacer lo siguiente:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;nano .mplayer/config (usa tu editor favorito)&lt;/pre&gt;&#xA;&lt;p&gt;Y añadir la siguiente línea:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:text&#34;&gt;prefer-ipv4 = yes&lt;/pre&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://mydebian.blogdns.org/?p=149&#34;&gt;Visto aquí&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

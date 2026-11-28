@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Writeup on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/writeup/</link>
+		<description>Recent content in Writeup on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 02 Oct 2013 16:00:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/writeup/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>No cON Name CTF Pre Quals: Access Level 3</title>
+				<link>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-3/</link>
+				<pubDate>Wed, 02 Oct 2013 16:00:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-3/</guid>
+				<description>&lt;a title=&#34;Selection_003.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003png_10051970623_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_003.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003png_10051970623_o_opt.png&#34; width=&#34;500&#34; height=&#34;63&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En este tercer y último reto nos enfrentamos a un fichero ELF. Este nivel fue el más fácil de los tres. Como veremos es súper sencillo.&lt;/p&gt;&#xA;&lt;p&gt;Una vez bajamos el &lt;a href=&#34;http://ctf.noconname.org/94999ecd63b3764ac334bcab4c4960d5/level.elf&#34;&gt;binario&lt;/a&gt;, lo primero es ejecutar &lt;em&gt;file&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;tuxotron@tuxotron-T530 ~/ctf/noconname2013quals $ file level.elf&#xA;level.elf: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked (uses shared libs), for GNU/Linux 2.6.24, BuildID[sha1]=0xb589d432799bf15343387fea63d4bdc00faa177c, not stripped&#xA;&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Está compilado con símbolos y demás. Esto nos facilitará mucho la vida. Lo siguiente fue pasarle el comando &lt;em&gt;strings&lt;/em&gt;, pero éste no arrojaba nada interesante.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>No cON Name CTF Pre Quals: Access Level 2</title>
+				<link>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-2/</link>
+				<pubDate>Wed, 02 Oct 2013 11:18:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-2/</guid>
+				<description>&lt;a title=&#34;Selection_004.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_10051621984_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_004.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_10051621984_o_opt.png&#34; width=&#34;500&#34; height=&#34;63&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En el segundo nivel nos enfrentamos a una aplicación Android. Lo primero que hacemos aquí es expandir el .&lt;a href=&#34;http://ctf.noconname.org/ad4d4084729af5c8faef2df8636c450e/level.apk&#34;&gt;apk&lt;/a&gt; con la herramienta &lt;em&gt;apktool&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Primero miramos el contenido del fichero AndroidManifest.xml, donde podemos ver la clase inicial de la aplicacion:&lt;/p&gt;&#xA;&lt;code&gt;&#xA;&lt;/code&gt;&#xA;&lt;p&gt;También nos encontramos en el directorio &lt;em&gt;res&lt;/em&gt; con un subdirectorio llamado &lt;em&gt;raw&lt;/em&gt;, el cual contiene 17 imágenes, 16 de las mismas parecen ser trozos de un QR-Code. Parece que nuestro objetivo es leer dicho código. El problema es que no sabemos el orden de los trozos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>No cON Name CTF Pre Quals: Access Level 1</title>
+				<link>https://www.cyberhades.com/2013/10/01/noconname-ctf-pre-quals-access-level-1/</link>
+				<pubDate>Tue, 01 Oct 2013 15:44:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/01/noconname-ctf-pre-quals-access-level-1/</guid>
+				<description>&lt;a title=&#34;level1.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/level1png_10038569515_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;level1.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/level1png_10038569515_o_opt.png&#34; width=&#34;500&#34; height=&#34;186&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En el primer nivel o el primer reto de la Pre Qual del &lt;a href=&#34;http://ctf.noconname.org/&#34;&gt;CTF de la NoConName&lt;/a&gt; , nos encontramos con una página en la que se nos pide un clave (Key). Cuando introducimos algún texto, inmediatamente nos muestra un mensaje: Invalid Password! (a menos que hayas introducido una clave válida en el primer intento, lo cual me sorprendería :)).&lt;/p&gt;&#xA;&lt;p&gt;Lo primero que podemos apreciar es que el mensaje viene de la típica ventana que muestra el navegador cuando se ejecuta un &lt;em&gt;alert&lt;/em&gt; en javascript. Esto nos dice que la comprobación de la contraseña se hace (al menos parte de la misma) en el lado del cliente, es decir en nuestro navegador.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Solución al reto zeropwn #wgsbd2</title>
+				<link>https://www.cyberhades.com/2011/07/20/solucion-al-reto-zeropwn-wgsbd2/</link>
+				<pubDate>Wed, 20 Jul 2011 05:06:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/20/solucion-al-reto-zeropwn-wgsbd2/</guid>
+				<description>&lt;a title=&#34;hashkey.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hashkeyjpg_5956170705_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hashkeyjpg_5956170705_o_opt.jpg&#34; alt=&#34;hashkey.jpg&#34; width=&#34;320&#34; height=&#34;158&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esta prueba, como parecía de las difíciles no la intenté hasta que vi que pusieron una pista :). Y vaya pista, el código fuente del programa que actuaba de servidor y un fichero de texto con muuuuuchas palabras. El típico fichero diccionario de claves.&lt;/p&gt;&#xA;&lt;p&gt;Lo que teníamos era un servicio escuchando por el puerto 8008 en wargame.securitybydefault.com. Cuando nos conectábamos a dicho puerto recibíamos algo como:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: xml&#34;&gt;&lt;!--?xml version=&#39;1.0&#39;?--&gt;&lt;stream:stream from=&#39;war.game.sbd&#39;&gt;&lt;stream:features&gt;&lt;mechanisms xmlns=&#39;urn:ietf:params:xml:ns:xmpp-sasl&#39;&gt;&lt;mechanism&gt;DIGEST-MD5&lt;/mechanism&gt;&lt;/mechanisms&gt;&lt;/stream:features&gt;&lt;challenge xmlns=&#39;urn:ietf:params:xml:ns:xmpp-sasl&#39;&gt;bm9uY2U9IjEzMTExMzA1NzAiLHFvcD0iYXV0aCIsY2hhcnNldD11dGYtOCxh&#xA;bGdvcml0aG09bWQ1LXNlc3M=&#xA;&lt;/challenge&gt;&lt;/pre&gt;&#xA;&lt;p&gt;El servidor nos está mandando algo codificado en Base64.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Solución al reto keyconsole #wgsbd2</title>
+				<link>https://www.cyberhades.com/2011/07/18/solucion-al-reto-keyconsole-wgsbd2/</link>
+				<pubDate>Mon, 18 Jul 2011 14:14:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/18/solucion-al-reto-keyconsole-wgsbd2/</guid>
+				<description>&lt;a title=&#34;random_number.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/random_numberpng_5950395772_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/random_numberpng_5950395772_o_opt.png&#34; alt=&#34;random_number.png&#34; width=&#34;400&#34; height=&#34;144&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Este fue el primero que resolví creo. En este caso nos encontramos con un binario que al ejecutarlo nos dice:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt;&#xA;./tmp_key &#xA;[-] Checking if your environment is compatible, please wait ...&#xA;[-] Your software isn&#39;t original, please buy an original copy.&lt;/pre&gt;&#xA;&lt;p&gt;A ver que nos dice strings:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt;strings tmp_key &#xA;...&#xA;/tmp/%i_privatekey_%i&#xA;[-] Checking if your environment is compatible, please wait ...&#xA;/dev/random&#xA;%i%i%i%i%i&#xA;...&lt;/pre&gt;&#xA;&lt;p&gt;Parece que busca un fichero en /tmp/X_private_X, donde las Xs son variables y un poco más abajo vemos el uso de /dev/random.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

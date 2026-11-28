@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Curso on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/curso/</link>
+		<description>Recent content in Curso on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 11 Apr 2019 08:46:23 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/curso/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Webinar Sobre Docker, Kubernetes y SecDevOps</title>
+				<link>https://www.cyberhades.com/2019/04/11/webinar-sobre-docker-kubernetes-y-secdevops/</link>
+				<pubDate>Thu, 11 Apr 2019 08:46:23 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2019/04/11/webinar-sobre-docker-kubernetes-y-secdevops/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hcds-700_opt.jpg&#34; alt=&#34;HCDS – Docker &amp;amp; SecDevOps&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*HCDS – Docker &amp; SecDevOps*&lt;/center&gt;&#xA;&lt;p&gt;Basado en el libro de &#xA;&lt;a href=&#34;https://0xword.com/es/libros/103-docker-secdevops.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Docker: SecDevOps&#xA;&lt;/a&gt;, &#xA;&lt;a href=&#34;https://twitter.com/cybercaronte&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Fran Ramírez&#xA;&lt;/a&gt;, &#xA;&lt;a href=&#34;https://twitter.com/msxisalive&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Alberto Berdugo&#xA;&lt;/a&gt; y un &#xA;&lt;a href=&#34;https://twitter.com/tuxotron&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   servidor&#xA;&lt;/a&gt;, hemos tenido la oportunidad de grabar un &#xA;&lt;a href=&#34;https://thesecuritysentinel.es/curso/hcds-docker-secdevops/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   webinar en colaboración con The Security Sentinel&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En dicho webinar, prácticamente hemos cubierto todo el contenido del libro, pero en vez de la introducción a Docker Swarm, la hemos sustituido con una amplia introducción a Kubernetes y hemos ampliado la parte de SecDevOps. Además cada apartado teórico está repleto de ejemplos para que el alumno pueda poner en práctica lo aprendido.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

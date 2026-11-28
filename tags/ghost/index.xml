@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ghost on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ghost/</link>
+		<description>Recent content in Ghost on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Jun 2012 04:48:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ghost/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Proyecto Ghost USB</title>
+				<link>https://www.cyberhades.com/2012/06/15/proyecto-ghost-usb/</link>
+				<pubDate>Fri, 15 Jun 2012 04:48:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/15/proyecto-ghost-usb/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/malware-attackjpg_7188406265_o_opt.jpg&#34; alt=&#34;ghost&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.honeynet.org&#34;&gt;El Proyecto Honeyet&lt;/a&gt; acaba de lanzar un nuevo &lt;a href=&#34;http://es.wikipedia.org/wiki/Honeypot&#34;&gt;honeypot&lt;/a&gt; llamado &lt;a href=&#34;http://www.honeynet.org/node/871&#34;&gt;Ghost USB&lt;/a&gt; cuya finalidad es la de emular un lápiz USB en un sistema Windows, de manera que si dicho sistema está infectado por algún malware que se expanda a través de dispositivos USB, eventualmente acabe copiándose a este dispositivo emulado.&lt;/p&gt;&#xA;&lt;p&gt;En la &lt;a href=&#34;http://code.google.com/p/ghost-usb-honeypot/&#34;&gt;web del proyecto&lt;/a&gt; puedes encontrar tanto el código fuente como los binarios, así como las instrucciones para instalarlo.&lt;/p&gt;&#xA;&lt;p&gt;Aquí tenéis un vídeo con la presentación de este proyecto (en inglés):&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

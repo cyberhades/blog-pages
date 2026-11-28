@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Openoffice on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/openoffice/</link>
+		<description>Recent content in Openoffice on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 14 Jan 2011 03:08:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/openoffice/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Reemplaza OpenOffice.org por LibreOffice</title>
+				<link>https://www.cyberhades.com/2011/01/14/reemplaza-openoffice-org-por-libreoffice/</link>
+				<pubDate>Fri, 14 Jan 2011 03:08:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/14/reemplaza-openoffice-org-por-libreoffice/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libreoffice2png_5352948205_o_opt.png      title=&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libreoffice2png_5352948205_o_opt.png&#34; alt=&#34;libreoffice2.png&#34; width=&#34;500&#34; height=&#34;330&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Después de la compra de Sun por parte de Oracle, muchos de los trabajadores de Sun se han ido yendo poco a poco, algunos incluso antes de que la compra finalizara.&#xA;&lt;p&gt;En algunos de los casos dichos trabajadores se han llevado, bueno no se han llevado, pero han creado forks de algunos de los proyectos en los que trabajaban gracias a sus licencias. Uno de estos proyectos es OpenOffice.org, la suite ofimática que viene instalada por defecto en la mayoría de las distribuciones de Linux o Hudson que cuyo proyecto &lt;a href=&#34;http://kohsuke.org/2010/11/23/hudson-java-net-migration-status-update/&#34;&gt;ha sido movido&lt;/a&gt; fuera de los servidores de Oracle (java.net) y cuyo nombre ahora será Jenkins.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Servidor on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/servidor/</link>
+		<description>Recent content in Servidor on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Oct 2013 17:52:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/servidor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Guía de fortificación y seguridad de servidores web Apache</title>
+				<link>https://www.cyberhades.com/2013/10/20/guia-de-fortificacion-y-seguridad-de-servidores-web-apache/</link>
+				<pubDate>Sun, 20 Oct 2013 17:52:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/20/guia-de-fortificacion-y-seguridad-de-servidores-web-apache/</guid>
+				<description>&lt;a title=&#34;securing_apache.gif, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/securing_apachegif_10384703325_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;securing_apache.gif&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/securing_apachegif_10384703325_o_opt.png&#34; width=&#34;400&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;De acuerdo con &lt;a href=&#34;http://news.netcraft.com/archives/2013/10/02/october-2013-web-server-survey.html&#34;&gt;Netcraft&lt;/a&gt;, a día de hoy Apache sigue siendo el rey en servidores web y por lo tanto el más usado a través de internet.&lt;/p&gt;&#xA;&lt;p&gt;Es por ello, que también sea seguramente el más atacado por la cuota de mercado que ocupa. Por lo que tener un servidor Apache bien configurado es una tarea obligatoria para cualquier administrador.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.chandank.com/webservers/apache/apache-web-server-hardening-security&#34;&gt;Esta guía&lt;/a&gt; recientemente publicada nos ayuda con esta tarea. Trata desde el filtrado de información, hasta la configuración de los ficheros logs, pasando por la autorización, seguridad en aplicaciones web, configuración de SSL y Mod Security.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Qué tipo de hosting necesito? (Infografía)</title>
+				<link>https://www.cyberhades.com/2012/06/09/que-tipo-de-hosting-necesito-infografia/</link>
+				<pubDate>Sat, 09 Jun 2012 02:19:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/09/que-tipo-de-hosting-necesito-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;hosting-type-guide-v2.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hosting-type-guide-v2jpg_7350052472_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hosting-type-guide-v2jpg_7350052472_o_opt.jpg&#34; alt=&#34;hosting-type-guide-v2.jpg&#34; width=&#34;578&#34; height=&#34;1024&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.rackspace.co.uk/rackspace-news/hosting-decisions-from-the-chalkboard-infographic/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo escribir un sencillo servidor TCP en Haskell</title>
+				<link>https://www.cyberhades.com/2011/09/03/como-escribir-un-sencillo-servidor-tcp-en-haskell/</link>
+				<pubDate>Sat, 03 Sep 2011 20:44:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/03/como-escribir-un-sencillo-servidor-tcp-en-haskell/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.catonmat.net/blog/simple-haskell-tcp-server/&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tcpserverhaskell_6109936360_o_opt.jpg&#34; alt=&#34;TCPServerHaskell&#34; width=&#34;613&#34; height=&#34;342&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Desde la fantástica página &lt;a href=&#34;http://www.catonmat.net&#34;&gt;catonmat &lt;/a&gt;nos explican &lt;a href=&#34;http://www.catonmat.net/blog/simple-haskell-tcp-server/&#34;&gt;cómo programar en Haskell un servidor TCP sencillo&lt;/a&gt; (&lt;a href=&#34;http://www.catonmat.net/download/server.hs&#34;&gt;aquí&lt;/a&gt; puedes descargar el código fuente). Este servidor TCP sólo escucha en el puerto que le pasamos como parámetro y puede ejecutar también algunos comandos simples.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una buena forma de adentrarte en la programación del lenguaje&lt;a href=&#34;http://www.haskell.org/haskellwiki/Haskell&#34;&gt; Haskell&lt;/a&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Haskell&#34;&gt;aquí&lt;/a&gt; info en Wikipedia).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Servidor Web (sencillo) en ASM x86</title>
+				<link>https://www.cyberhades.com/2011/06/06/servidor-web-sencillo-en-asm-x86/</link>
+				<pubDate>Mon, 06 Jun 2011 00:11:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/06/servidor-web-sencillo-en-asm-x86/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;webserver by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/webserver_5802001622_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/webserver_5802001622_o_opt.jpg&#34; alt=&#34;webserver&#34; width=&#34;343&#34; height=&#34;177&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;Muy útil para estudiar el código y comprender el funcionamiento básico de un &lt;a href=&#34;http://es.wikipedia.org/wiki/Servidor_web&#34;&gt;servidor web &lt;/a&gt;y repasar algo de &lt;a href=&#34;http://es.wikipedia.org/wiki/Ensamblador&#34;&gt;ensamblador&lt;/a&gt;. Sólo incluye las funciones básicas, responde a &lt;a href=&#34;http://es.wikipedia.org/wiki/Servidor_web#Esquema_de_una_petici.C3.B3n_GET&#34;&gt;peticiones GET &lt;/a&gt;y&lt;strong&gt; permite descarga de ficheros&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Puedes verlo y descargarlo&lt;a href=&#34;http://www.intel-assembler.it/portale/5/cinchy-x86-web-server/a-basic-asm-web-server.asp&#34;&gt; aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DreamPlug</title>
+				<link>https://www.cyberhades.com/2011/02/03/dreamplug/</link>
+				<pubDate>Thu, 03 Feb 2011 20:35:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/03/dreamplug/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;dp_6.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dp_6jpg_5413476057_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dp_6jpg_5413476057_o_opt.jpg&#34; alt=&#34;dp_6.jpg&#34; width=&#34;500&#34; height=&#34;321&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Este es otro de esos ordenadores con el tamaño de una fuente de alimentación. Ya hemos hablado un par de veces de este tipo de máquinas &lt;a href=&#34;http://www.cyberhades.com/2009/02/25/linux-wall-wart/&#34;&gt;aquí&lt;/a&gt; o &lt;a href=&#34;http://www.cyberhades.com/2010/02/10/guruplug-server/&#34;&gt;aquí&lt;/a&gt;.&#xA;&lt;p&gt;En esta caso, éste tiene las siguientes características:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Marvell Sheeva core 1.2GHz speed&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Linux 2.6.3x Kernel&lt;/li&gt;&#xA;&#x9;&lt;li&gt;512MB 16bit DDR2-800 MHz&lt;/li&gt;&#xA;&#x9;&lt;li&gt;1 GB on board micros-SD for kernel and root file system&lt;/li&gt;&#xA;&#x9;&lt;li&gt;2 x Gigabit Ethernet 10/100/1000 Mbps&lt;/li&gt;&#xA;&#x9;&lt;li&gt;2 x USB 2.0 ports (Host)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;1 x eSATA 2.0 port -3Gbps SATAII&lt;/li&gt;&#xA;&#x9;&lt;li&gt;1 x SD socket for user expansion/application&lt;/li&gt;&#xA;&#x9;&lt;li&gt;WiFi 802.11 b/g&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Bluetooth BT2.1 + EDR&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Audio Interfaces&lt;/li&gt;&#xA;&#x9;&lt;li&gt; Headphone (analogue) out x 1&lt;/li&gt;&#xA;&#x9;&lt;li&gt; Fiber Optics (SP/DIF) out x 1&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Jtag and Uart connections for external module&lt;/li&gt;&#xA;&#x9;&lt;li&gt;5V3A DC power supply&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Y todo ello en una caja de: 110mm x 69.5mm x 48.5 mm.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.newit.co.uk/shop/proddetail.php?prod=DreamPlug&#34;&gt;Esta&lt;/a&gt; es la web oficial. Más información &lt;a href=&#34;http://www.thinq.co.uk/2011/2/1/new-it-announces-dreamplug-arm-box/&#34;&gt;aquí&lt;/a&gt;. Visto en &lt;a href=&#34;http://hardware.slashdot.org/story/11/02/01/2017219/DreamPlug-ARM-Box-Brings-Power-To-Plug-Computing?from=rss&amp;amp;utm_source=feedburner&amp;amp;utm_medium=feed&amp;amp;utm_campaign=Feed%3A+Slashdot%2Fslashdot+%28Slashdot%29&#34;&gt;Slashdot&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>PS-HTTPD</title>
+				<link>https://www.cyberhades.com/2010/09/27/ps-httpd/</link>
+				<pubDate>Mon, 27 Sep 2010 18:39:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/27/ps-httpd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;web-server-1 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/web-server-1_5030570364_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/web-server-1_5030570364_o_opt.png&#34; alt=&#34;web-server-1&#34; width=&#34;128&#34; height=&#34;128&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.pugo.org/main/project_pshttpd/&#34;&gt;PS-HTTPD&lt;/a&gt; es un servidor web muy simple escrito en... sí: PS, &lt;a href=&#34;http://es.wikipedia.org/wiki/PostScript&#34;&gt;Postscript&lt;/a&gt;!&#xA;&lt;p&gt;Aquí copio el código fuente para los curiosos&amp;hellip;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Servidor web muy simple</title>
+				<link>https://www.cyberhades.com/2010/04/18/servidor-web-muy-simple/</link>
+				<pubDate>Sun, 18 Apr 2010 14:04:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/18/servidor-web-muy-simple/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/simplehttpserver.png&#34;&gt;&lt;img class=&#34;size-full wp-image-13389  aligncenter&#34; title=&#34;simplehttpserver&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/simplehttpserver.png&#34; alt=&#34;&#34; width=&#34;527&#34; height=&#34;186&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Muchas veces he necesitado mandar un fichero a alguien, que por su tamaño, no podía mandarlo por correo electrónico. Siempre puedes partir el fichero en trozos más pequeños, pero cuando el receptor del mensaje, todo lo que sabe es usar el navegador web y poco más, esa no es una opción.&#xA;&lt;p&gt;Otra opción es el uso de los servicios online de compartición de ficheros, pero normalmente tienes que crear una cuenta, o si no estás registrado tienes que hacer un par de clicks, esperar XX segundos, etc. Podría funcionar, pero tampoco es la mejor opción.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>GuruPlug Server</title>
+				<link>https://www.cyberhades.com/2010/02/10/guruplug-server/</link>
+				<pubDate>Wed, 10 Feb 2010 08:26:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/10/guruplug-server/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/guruplug_server_banner2.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11980  aligncenter&#34; title=&#34;guruplug_server_banner2&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/guruplug_server_banner2.jpg&#34; alt=&#34;&#34; width=&#34;324&#34; height=&#34;250&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;¿Se acuerdan del SheevaPlug del que ya &lt;a href=&#34;http://www.cyberhades.com/2009/02/25/linux-wall-wart/&#34;&gt;hablamos aquí&lt;/a&gt; en Cyberhades?&#xA;&lt;p&gt;Ahora llega el &lt;a href=&#34;http://www.globalscaletechnologies.com/c-4-guruplugs.aspx&#34;&gt;GuruPlug Server&lt;/a&gt;, un impresionante sistema del tamaño de una fuente de alimentación. Nos llega en dos versiones, &lt;a href=&#34;http://www.globalscaletechnologies.com/p-31-guruplug-server-standard.aspx&#34;&gt;Standard&lt;/a&gt; y &lt;a href=&#34;http://www.globalscaletechnologies.com/p-32-guruplug-server-plus.aspx&#34;&gt;Plus&lt;/a&gt;. Atención a las &lt;a href=&#34;http://www.globalscaletechnologies.com/t-guruplugdetails.aspx#features&#34;&gt;características&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Standard&lt;/strong&gt; - (99 dólares)&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Kernel de Linux 2.6.32&lt;/li&gt;&#xA;&lt;li&gt;Procesador Marvall Kirkwood 6281-1.2GHz&lt;/li&gt;&#xA;&lt;li&gt;512Mb RAM, de 16 bits a 800 MHz&lt;/li&gt;&#xA;&lt;li&gt;Flash NAND de 512MB&lt;/li&gt;&#xA;&lt;li&gt;Bluetooth 2.1 + EDR&lt;/li&gt;&#xA;&lt;li&gt;WiFi 802.11 b/g&lt;/li&gt;&#xA;&lt;li&gt;U-SNAP I/O&lt;/li&gt;&#xA;&lt;li&gt;Puerto de red a 1Gbit&lt;/li&gt;&#xA;&lt;li&gt;2 USBs 2.0&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Plus&lt;/strong&gt; (además de lo que tiene el Standard) - (129 dólares)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DNS Jumper, salta de servidor con un click</title>
+				<link>https://www.cyberhades.com/2009/12/15/dns-jumper-salta-de-servidor-con-un-click/</link>
+				<pubDate>Tue, 15 Dec 2009 13:19:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/15/dns-jumper-salta-de-servidor-con-un-click/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-10626&#34; title=&#34;dns-jumper&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/dns-jumper.jpg&#34; alt=&#34;dns-jumper&#34; width=&#34;450&#34; height=&#34;276&#34; /&gt;&#xA;&lt;p&gt;La verdad es que no necesita muchas explicaciones. Olvídate de llevar las direcciones escritas en posit o en txt. Grabas la IP en el botón y listo. Así de simple. Es una nueva aplicación freeware, &lt;strong&gt;portable&lt;/strong&gt; y compatible con &lt;strong&gt;Windows 7&lt;/strong&gt;, Vista o XP.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ghacks.net/2009/12/14/change-dns-servers-with-dns-jumper/&#34; target=&#34;_blank&#34;&gt;Descarga&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.ghacks.net/2009/12/14/change-dns-servers-with-dns-jumper/&#34; target=&#34;_blank&#34;&gt;gHacks&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;Servidor&#34; Sun</title>
+				<link>https://www.cyberhades.com/2009/10/05/servidor-sun/</link>
+				<pubDate>Mon, 05 Oct 2009 20:28:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/05/servidor-sun/</guid>
+				<description>&lt;p&gt;Más de uno se volvería loco por administrar este &amp;ldquo;servidor&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8767  aligncenter&#34; title=&#34;beerserver2&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/beerserver21.jpg&#34; alt=&#34;beerserver2&#34; width=&#34;480&#34; height=&#34;359&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a href=&#34;http://www.tburke.net/fun_stuff/pictures/computers/beerserver.htm&#34;&gt;Enlace original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

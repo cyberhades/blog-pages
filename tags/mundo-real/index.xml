@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mundo Real on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mundo-real/</link>
+		<description>Recent content in Mundo Real on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 09 Sep 2009 16:00:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mundo-real/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ArQuake, jugando a Quake en el mundo real</title>
+				<link>https://www.cyberhades.com/2009/09/09/arquake-jugando-a-quake-en-el-mundo-real/</link>
+				<pubDate>Wed, 09 Sep 2009 16:00:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/09/arquake-jugando-a-quake-en-el-mundo-real/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-8222&#34; title=&#34;quake4&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/quake4.jpg&#34; alt=&#34;quake4&#34; width=&#34;225&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://wearables.unisa.edu.au/arquake/index.html&#34;&gt;ARQuake&lt;/a&gt; es un experimento de &lt;a href=&#34;http://es.wikipedia.org/wiki/Realidad_aumentada&#34;&gt;Realidad Aumentada &lt;/a&gt;usando un sistema con GPS, un portátil y un casco con una pantalla incorporada para jugar el mítico &lt;a href=&#34;http://es.wikipedia.org/wiki/Quake&#34;&gt;Quake&lt;/a&gt;. De esta forma puedes pasear (literalmente) por el mundo real disparando a enemigos virtuales pero por lugares que existen físicamente (vamos que puedes darte contra una pared).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No es exactamente una cámara de video y los enemigos van apareciendo, realmente ellos han digitalizado completamente  la Universidad en la que trabajan  y luego mediante posicionamiento GPS y otras técnicas, te permiten andar realmente por el Campus a la vez que van apareciendo enemigos y otros objetos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

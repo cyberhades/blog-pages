@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Criptografia on Cyberhades</title>
+		<link>https://www.cyberhades.com/en/categories/criptografia/</link>
+		<description>Recent content in Criptografia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 May 2020 02:23:28 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/en/categories/criptografia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Creating expired X.509 certificates</title>
+				<link>https://www.cyberhades.com/en/2020/05/10/creating-expired-x.509-certificates/</link>
+				<pubDate>Sun, 10 May 2020 02:23:28 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/2020/05/10/creating-expired-x.509-certificates/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/expired-cert.png&#34; alt=&#34;Expired Certificate&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Last week as I was preparing a the material for a workshop about TLS for developers, for one of the exercises, I needed to create an expired certificate.&lt;/p&gt;&#xA;&lt;p&gt;To do that I thought that when creating my certificate (self signed) all I had to do was to pass a negative number when specifying the numbers of days for the certificate validity.&lt;/p&gt;&#xA;&lt;p&gt;So there I went and run the following command:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

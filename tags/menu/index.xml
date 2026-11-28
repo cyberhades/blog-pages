@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Menu on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/menu/</link>
+		<description>Recent content in Menu on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 18 Jan 2011 17:43:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/menu/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Instala las utilidades de la BackTrack en Ubuntu</title>
+				<link>https://www.cyberhades.com/2011/01/18/instala-las-utilidades-de-la-backtrack-en-ubuntu/</link>
+				<pubDate>Tue, 18 Jan 2011 17:43:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/18/instala-las-utilidades-de-la-backtrack-en-ubuntu/</guid>
+				<description>&lt;p&gt;Si usas linux en el día a día, concretamente Ubuntu y eres de los que le gusta trastear con el tema de seguridad o simplemente te dedicas a ello, &lt;a href=&#34;http://downloads.sourceforge.net/project/backtrackubuntu/menu%20.zip?r=http%3A%2F%2Fsourceforge.net%2Fprojects%2Fbacktrackubuntu%2F&amp;amp;ts=1295368842&amp;amp;use_mirror=cdnetworks-us-2&#34;&gt;este script&lt;/a&gt; te va a resultar muy útil. Ya que a través del mismo puedes instalar todas las utilidades de la Backtrack en tu sistema, incluido el menú. Así que ya no tienes que tener una Backtrack a mano si ya usas Ubuntu.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

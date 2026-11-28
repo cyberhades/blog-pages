@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Liberado on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/liberado/</link>
+		<description>Recent content in Liberado on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 25 Mar 2014 18:43:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/liberado/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Microsoft libera el código fuente de MS-DOS y Microsoft Word for Windows</title>
+				<link>https://www.cyberhades.com/2014/03/25/microsoft-libera-el-codigo-fuente-de-ms-dos-y-microsoft-word-for-windows/</link>
+				<pubDate>Tue, 25 Mar 2014 18:43:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/03/25/microsoft-libera-el-codigo-fuente-de-ms-dos-y-microsoft-word-for-windows/</guid>
+				<description>&lt;a title=&#34;MS-DOSProducts_1523_thumb_2CA4543B.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ms-dosproducts_1523_thumb_2ca4543bpng_13408330703_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;MS-DOSProducts_1523_thumb_2CA4543B.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ms-dosproducts_1523_thumb_2ca4543bpng_13408330703_o_opt.png&#34; width=&#34;500&#34; height=&#34;334&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Microsoft ha donado al &lt;a href=&#34;http://www.computerhistory.org/&#34;&gt;Museo de la historia del ordenador&lt;/a&gt;, el código fuente de dos los programas más usados en los 80s: MS DOS y Microsoft Word for Windows.&lt;/p&gt;&#xA;&lt;p&gt;Las versiones donadas son &lt;a href=&#34;http://www.computerhistory.org/atchm/microsoft-ms-dos-early-source-code&#34;&gt;MS DOS 1.1 y 2.0&lt;/a&gt; y &lt;a href=&#34;http://www.computerhistory.org/atchm/microsoft-word-for-windows-1-1a-source-code&#34;&gt;MS Word for Windows 1.1a&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El archivo zip de MS DOS contiene:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;v11source: 7 ficheros escritos en ensamblador y un email explanatorio de Tim Paterson.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;v11object: 27 ficheros binarios y algunos ejemplos.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;v20source: 118 ficheros de texto, la mayoría código ensamblador y algo de documentación.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;v20object: 38 ficheros binarios y algo de documentación.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Microsoft Word ocupa 7MB en un archivo zip. Contiene 1021 ficheros, 33 directorios y está mayormente escrito en C y algo de ensamblador.&#xA;&lt;p&gt;Esto es sin duda alguna un reliquia histórica. ¿Sabías que Microsoft fue la empresa que poseía más sistemas operativos en los 80s? ¿O cómo Microsoft influyó en el desarrollo de Unix en los ordenadores personales?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Código fuente de Doom 3 liberado</title>
+				<link>https://www.cyberhades.com/2011/11/26/codigo-fuente-de-doom-3-liberado/</link>
+				<pubDate>Sat, 26 Nov 2011 17:42:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/26/codigo-fuente-de-doom-3-liberado/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;doom3 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom3_6405913315_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom3_6405913315_o_opt.png&#34; alt=&#34;doom3&#34; width=&#34;607&#34; height=&#34;455&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya nos lo contó tuxotron en &lt;a href=&#34;http://www.cyberhades.com/2011/11/04/el-codigo-fuente-de-doom-3-a-punto-de-ver-la-luz/&#34;&gt;este post&lt;/a&gt;, ahora ya es oficial, &lt;strong&gt;el motor de Doom 3 ya está liberado y publicado&lt;/strong&gt;. Se llama&lt;a href=&#34;http://es.wikipedia.org/wiki/Id_Tech_4&#34;&gt; Tech 4&lt;/a&gt; y juegos clásico como &lt;a href=&#34;http://es.wikipedia.org/wiki/Doom_3&#34;&gt;Doom 3&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Wolfenstein_(videojuego)&#34;&gt;Wolfestein&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Quake_4&#34;&gt;Quake4&lt;/a&gt; han sido creados usándolo (y no está obsoleto, el año que viene saldrá &lt;a href=&#34;http://www.joystiq.com/2011/04/18/prey-2-producer-on-taking-new-direction-with-capable-id-tech/&#34;&gt;Prey 2&lt;/a&gt; hecho con este motor). El c&lt;span style=&#34;text-decoration: underline;&#34;&gt;ódigo fuente no tiene ningún dato del juego Doom 3&lt;/span&gt;, ya que aún está afectado por la EULA (&lt;em&gt;End User Licence Agreement&lt;/em&gt;, licencia del usuario final).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Publicado el código fuente de Symbian</title>
+				<link>https://www.cyberhades.com/2011/04/04/publicado-el-codigo-fuente-de-symbian/</link>
+				<pubDate>Mon, 04 Apr 2011 19:53:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/04/publicado-el-codigo-fuente-de-symbian/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;aplicaciones-symbian by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aplicaciones-symbian_5589290481_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aplicaciones-symbian_5589290481_o_opt.jpg&#34; alt=&#34;aplicaciones-symbian&#34; width=&#34;454&#34; height=&#34;267&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya vi esta noticia en el &lt;a href=&#34;http://twitter.com/#!/tuxotron&#34;&gt;twitter de mi compañero y gran amigo tuxotron &lt;/a&gt;pero creo interesante postearlo. No todos los días tienes acceso al código fuente de un sistema operativo móvil completo. Posiblemente algo mucho más grande e interesante salga de esta iniciativa.&lt;/p&gt;&#xA;&lt;p&gt;Puedes acceder a todo el código fuente registrándote &lt;a href=&#34;http://symbian.nokia.com/registration/register&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;No hay mucha documentación pero  poco a poco se está añadiendo a varios sitios webs:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Troyano Skype</title>
+				<link>https://www.cyberhades.com/2009/08/26/troyano-skype/</link>
+				<pubDate>Wed, 26 Aug 2009 15:04:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/26/troyano-skype/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7963  aligncenter&#34; title=&#34;ist2_2719227_trojan_helmet&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/ist2_2719227_trojan_helmet.jpg&#34; alt=&#34;ist2_2719227_trojan_helmet&#34; width=&#34;380&#34; height=&#34;380&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si te interesa saber que se esconde detrás de un troyano, para tu información, el código fuente del troyano Skype ha sido liberado. Aunque por lo visto el código no está completo. La sección que de plugins de la puerta trasera, así como el código usado para saltarse el firewall, han sido removidos. Según el autor, publicará estas partes por separado.&lt;/p&gt;&#xA;&lt;p&gt;Post original &lt;a href=&#34;http://www.megapanzer.com/2009/08/25/skype-trojan-sourcecode-available-for-download/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;div id=&#34;_mcePaste&#34; style=&#34;overflow: hidden; position: absolute; left: -10000px; top: 0px; width: 1px; height: 1px;&#34;&gt;http://www.megapanzer.com/2009/08/25/skype-trojan-sourcecode-available-for-download/&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

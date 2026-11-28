@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Doom 3 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/doom-3/</link>
+		<description>Recent content in Doom 3 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 09 Aug 2012 04:21:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/doom-3/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Doom 3 portado a Android</title>
+				<link>https://www.cyberhades.com/2012/08/09/doom-3-portado-a-android/</link>
+				<pubDate>Thu, 09 Aug 2012 04:21:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/09/doom-3-portado-a-android/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot_2012-08-05-17-32-52png_7744118186_o_opt.png&#34; alt=&#34;doom3&#34; /&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;https://github.com/kkszysiu/dante/tree/android/android&#34;&gt;este repositorio&lt;/a&gt; de Github hay una version de Doom 3 portada por &lt;a href=&#34;https://github.com/kkszysiu&#34;&gt;kkszysiu&lt;/a&gt; basado en el trabajo anterior realizado por &lt;a href=&#34;https://github.com/omcfadde/dante&#34;&gt;dante&lt;/a&gt;. Como su autor indica es un simple experimento y no está terminado. Para compilarlo necesitas las SDK 10 de Android (Android platform-10 SDK) y las Android SDK Platform-tools. En la página del repositorio tienes los pasos a seguir.&lt;/p&gt;&#xA;&lt;p&gt;¡Suerte!&lt;/p&gt;&#xA;&lt;!-- #VIMPRESS_TAG# https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2012/08/vimpress_50232cac_mkd.txt vimpress_50232cac_mkd.txt --&gt;</description>
+			</item>
+			<item>
+				<title>El código fuente de Doom 3, analizado a fondo</title>
+				<link>https://www.cyberhades.com/2012/06/09/el-codigo-fuente-de-doom-3-analizado-a-fondo/</link>
+				<pubDate>Sat, 09 Jun 2012 11:30:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/09/el-codigo-fuente-de-doom-3-analizado-a-fondo/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/julDSrdOBQI?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya sabemos que &lt;strong&gt;&lt;a href=&#34;http://www.idsoftware.com/gate.php&#34;&gt;id Software&lt;/a&gt;&lt;/strong&gt; &lt;a href=&#34;http://www.cyberhades.com/2011/11/26/codigo-fuente-de-doom-3-liberado/&#34;&gt;publicó el año pasado el código fuente de Doom 3&lt;/a&gt;. Esta claro que todos no hemos tenido tiempo de verlo pero para eso está &lt;a href=&#34;http://fabiensanglard.net/doom3/index.php&#34;&gt;Fabien Sanglard &lt;/a&gt;que se ha currado un &lt;strong&gt;completo análisis del todo el código fuente y su funcionamiento&lt;/strong&gt;. A medida que está compilando el código, él mismo introduce sus comentarios, capturas de pantalla, etc, todo con el máximo detalle.&lt;/p&gt;&#xA;&lt;a title=&#34;doom3_diagram2 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom3_diagram2_7353796638_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom3_diagram2_7353796638_o_opt.png&#34; alt=&#34;doom3_diagram2&#34; width=&#34;600&#34; height=&#34;560&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>John Carmack está fabricando su propio casco de realidad virtual</title>
+				<link>https://www.cyberhades.com/2012/06/06/john-carmack-esta-fabricando-su-propio-casco-de-realidad-virtual/</link>
+				<pubDate>Wed, 06 Jun 2012 22:44:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/06/john-carmack-esta-fabricando-su-propio-casco-de-realidad-virtual/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.pcgamer.com/2012/06/06/john-carmack-is-making-a-virtual-reality-headset-500-kits-available-soon-video-interview-inside/&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/carmackgoogles_7346365016_o_opt.jpg&#34; alt=&#34;CarmackGoogles&#34; width=&#34;608&#34; height=&#34;338&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(click en la imagen para ver artículo de &lt;a href=&#34;http://www.pcgamer.com/2012/06/06/john-carmack-is-making-a-virtual-reality-headset-500-kits-available-soon-video-interview-inside/&#34;&gt;PCGAMER&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En sus ratos libres, &lt;a href=&#34;http://es.wikipedia.org/wiki/John_Carmack&#34;&gt;John Carmack&lt;/a&gt; se ha fabricado un &lt;a href=&#34;http://es.wikipedia.org/wiki/Realidad_virtual&#34;&gt;casco de realidad virtual&lt;/a&gt; que está enseñando (sólo a algunas personas, no a la prensa) dentro del stand de &lt;em&gt;Bethesda&lt;/em&gt; (en el &lt;a href=&#34;http://www.e3expo.com/&#34;&gt;E3&lt;/a&gt;) y que &lt;strong&gt;todos describen como el mejor sistema de realidad virtual que han visto nunca&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Se puede ver incluso la cinta adhesiva pegando algunas partes del prototipo pero parece realmente funciona bien.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Código fuente de Doom 3 liberado</title>
+				<link>https://www.cyberhades.com/2011/11/26/codigo-fuente-de-doom-3-liberado/</link>
+				<pubDate>Sat, 26 Nov 2011 17:42:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/26/codigo-fuente-de-doom-3-liberado/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;doom3 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom3_6405913315_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom3_6405913315_o_opt.png&#34; alt=&#34;doom3&#34; width=&#34;607&#34; height=&#34;455&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya nos lo contó tuxotron en &lt;a href=&#34;http://www.cyberhades.com/2011/11/04/el-codigo-fuente-de-doom-3-a-punto-de-ver-la-luz/&#34;&gt;este post&lt;/a&gt;, ahora ya es oficial, &lt;strong&gt;el motor de Doom 3 ya está liberado y publicado&lt;/strong&gt;. Se llama&lt;a href=&#34;http://es.wikipedia.org/wiki/Id_Tech_4&#34;&gt; Tech 4&lt;/a&gt; y juegos clásico como &lt;a href=&#34;http://es.wikipedia.org/wiki/Doom_3&#34;&gt;Doom 3&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Wolfenstein_(videojuego)&#34;&gt;Wolfestein&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Quake_4&#34;&gt;Quake4&lt;/a&gt; han sido creados usándolo (y no está obsoleto, el año que viene saldrá &lt;a href=&#34;http://www.joystiq.com/2011/04/18/prey-2-producer-on-taking-new-direction-with-capable-id-tech/&#34;&gt;Prey 2&lt;/a&gt; hecho con este motor). El c&lt;span style=&#34;text-decoration: underline;&#34;&gt;ódigo fuente no tiene ningún dato del juego Doom 3&lt;/span&gt;, ya que aún está afectado por la EULA (&lt;em&gt;End User Licence Agreement&lt;/em&gt;, licencia del usuario final).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El código fuente de Doom 3 a punto de ver la luz</title>
+				<link>https://www.cyberhades.com/2011/11/04/el-codigo-fuente-de-doom-3-a-punto-de-ver-la-luz/</link>
+				<pubDate>Fri, 04 Nov 2011 16:00:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/04/el-codigo-fuente-de-doom-3-a-punto-de-ver-la-luz/</guid>
+				<description>&lt;a title=&#34;Doom 3 Linux.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-linuxjpg_6311736705_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-linuxjpg_6311736705_o_opt.jpg&#34; alt=&#34;Doom 3 Linux.jpg&#34; width=&#34;280&#34; height=&#34;400&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;De acuerdo con un tweet de &lt;a href=&#34;http://es.wikipedia.org/wiki/John_Carmack&#34;&gt;John Carmack&lt;/a&gt;, el código fuente de Doom 3 está probado, empaquetado y listo para su liberación, sólo a falta del visto de bueno de los abogados.&lt;/p&gt;&#xA;&lt;a title=&#34;Doom 3 Source Code Linux.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-source-code-linuxpng_6311736953_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-source-code-linuxpng_6311736953_o_opt.png&#34; alt=&#34;Doom 3 Source Code Linux.png&#34; width=&#34;500&#34; height=&#34;212&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esta es sin duda una gran noticia, ya que todos conocemos la calidad del trabajo de Carmack y su equipo.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ubuntuvibes.com/2011/11/doom-3-source-code-packaged-and-tested.html&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

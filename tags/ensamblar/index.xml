@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ensamblar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ensamblar/</link>
+		<description>Recent content in Ensamblar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 28 Jul 2010 01:24:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ensamblar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Desensambla, modifica y ensambla APKs</title>
+				<link>https://www.cyberhades.com/2010/07/28/desensambla-modifica-y-ensambla-apks/</link>
+				<pubDate>Wed, 28 Jul 2010 01:24:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/28/desensambla-modifica-y-ensambla-apks/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/android-market_4835639283_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;247&#34; height=&#34;243&#34; /&gt;&lt;/p&gt;&#xA;Bueno, first things first. La extensión .&lt;a href=&#34;http://es.wikipedia.org/wiki/APK_%28formato%29&#34;&gt;apk&lt;/a&gt; es usada por las aplicaciones Android. Es decir, si te vas al Market de Android e instalas una aplicación, básicamente lo que haces es bajarte un fichero.apk e instalarlo en el terminal.&#xA;&lt;p&gt;Como muchos ya sabéis, normalmente las aplicaciones para &lt;a href=&#34;http://www.android.com/&#34;&gt;Android&lt;/a&gt; están escritas en Java. Bueno, realmente un Java un poco modificado, ya que este sistema no dispone de una JVM de Oracle o OpenJDK, o algo así, sino que lo que tiene es una máquina virtual llamada &lt;a href=&#34;http://es.wikipedia.org/wiki/Dalvik&#34;&gt;Dalvik&lt;/a&gt;, que no es más que una máquina virtual de Java optimizada para correr en dispositivos de poca potencia o embebidos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

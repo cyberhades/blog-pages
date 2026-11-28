@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>RockBand on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rockband/</link>
+		<description>Recent content in RockBand on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 01 Nov 2009 04:00:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rockband/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Rompiendo records en RockBand para iPhone</title>
+				<link>https://www.cyberhades.com/2009/11/01/rompiendo-records-en-rockband-para-iphone/</link>
+				<pubDate>Sun, 01 Nov 2009 04:00:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/01/rompiendo-records-en-rockband-para-iphone/</guid>
+				<description>&lt;p&gt; &lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;481&#34; height=&#34;346&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/0u4fE-HqzWo&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;481&#34; height=&#34;346&#34; src=&#34;http://www.youtube.com/v/0u4fE-HqzWo&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Rockband para iPhone acaba de salir al mercado y ya &lt;span style=&#34;text-decoration: underline;&#34;&gt;ha sido humillado&lt;/span&gt;. Y no por humano, ya que es imposible conseguir ciertas puntuaciones, sino por un robot. En concreto, por un &lt;strong&gt;&lt;a href=&#34;http://www.cyberhades.com/?s=Arduino&#34;&gt;Arduino&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Funciona de la siguiente manera. Tiene varios &lt;strong&gt;sensores de luz para detectar el paso de uno de los colores&lt;/strong&gt; por cada una de las bandas. Cuando se detecta un color, entonces se activa un pequeño motor que activa un pequeño palo de plástico con un trozo de &lt;strong&gt;espuma de embalar en la punta&lt;/strong&gt; (esas que se usan para embalar materiales electrónicos sensibles). Como el iPhone usa &lt;a href=&#34;http://es.wikipedia.org/wiki/Pantalla_t%C3%A1ctil#Capacitivas&#34;&gt;sensores capacitivos&lt;/a&gt; para su pantalla táctil, no puedes usar nada que no sea conductor. Por eso el autor del robot puso unos &lt;strong&gt;hilos de cobre dentro de los trozos de espuma que luego conectó también a los servos&lt;/strong&gt;... increible y muy efectivo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

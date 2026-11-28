@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Constructor on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/constructor/</link>
+		<description>Recent content in Constructor on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 15 Oct 2011 20:12:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/constructor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pasar de C a C&#43;&#43;, una guía de referencia rápida</title>
+				<link>https://www.cyberhades.com/2011/10/15/pasar-de-c-a-c-una-guia-de-referencia-rapida/</link>
+				<pubDate>Sat, 15 Oct 2011 20:12:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/15/pasar-de-c-a-c-una-guia-de-referencia-rapida/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Difference-Between-C-and-C++ by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/difference-between-c-and-c_6246699819_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/difference-between-c-and-c_6246699819_o_opt.jpg&#34; alt=&#34;Difference-Between-C-and-C++&#34; width=&#34;315&#34; height=&#34;314&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;&lt;a href=&#34;http://www.differencebetween.co.in/programming/difference-between-c-and-cplusplus/&#34;&gt;Diferencias entre C y C++&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Tarde o temprano te toca pasarte a la &lt;a href=&#34;http://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos&#34;&gt;programación orientada a objetos&lt;/a&gt;&lt;/strong&gt;. &lt;span style=&#34;text-decoration: underline;&#34;&gt;Si eres un programador en &lt;a href=&#34;http://es.wikipedia.org/wiki/Lenguaje_C&#34;&gt;lenguaje C&lt;/a&gt; y necesitas pasarte al &lt;a href=&#34;http://es.wikipedia.org/wiki/C%2B%2B&#34;&gt;C++&lt;/a&gt;&lt;/span&gt;, &lt;a href=&#34;http://triptico.com/docs/c2cpp.html&#34;&gt;esta pequeña guía&lt;/a&gt; te orientará a hacerlo lo más claro y sencillo posible.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://triptico.com/info/about.html&#34;&gt;Ángel Ortega&lt;/a&gt; es el  creador (es español pero está en inglés), también ha programado el &lt;strong&gt;genial editor de texto para programadores&lt;/strong&gt; llamado &lt;a href=&#34;http://triptico.com/software/mp.html&#34;&gt;Minimun Profit&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os perdáis el documento, &lt;strong&gt;con un lenguaje muy claro va comparando los nuevos términos de la programación orientada a objetos en C++ con C&lt;/strong&gt;, como las &lt;a href=&#34;http://es.wikipedia.org/wiki/Clase_(inform%C3%A1tica)&#34;&gt;clases&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Constructor_(inform%C3%A1tica)&#34;&gt;constructores&lt;/a&gt;, etc... No es un curso para aprender a programar en C++, simplemente sirve como una pequeña orientación para tener claros algunos conceptos importantes antes de lanzarte.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

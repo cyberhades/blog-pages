@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Collections on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/collections/</link>
+		<description>Recent content in Collections on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 07 Jun 2012 09:06:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/collections/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Diagramas UML de la API de colecciones de Java</title>
+				<link>https://www.cyberhades.com/2012/06/07/diagramas-uml-de-la-api-de-colecciones-de-java/</link>
+				<pubDate>Thu, 07 Jun 2012 09:06:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/07/diagramas-uml-de-la-api-de-colecciones-de-java/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/collections_partpng_7347090742_o_opt.png&#34; alt=&#34;collections&#34; /&gt;&#xA;&lt;p&gt;Una de las librarías más potentes de Java, es la Java Collections API o librería de colecciones. Ello conlleva que esta librería sea bastante amplia y en muchas ocasiones los desarrolladores desconozcan muchas de sus funcionalidades.&lt;/p&gt;&#xA;&lt;p&gt;Aparte de tener Google, también es muy bueno tener a mano una buena documentación y si es en forma gráfica, en muchas ocasiones, mejor que mejor. Si programas en Java estos diagramas deberías no sólo de tenerlos a mano, sino también entender lo que nos ofrece la Java Collections:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cheat sheet sobre el uso de Collections en Java</title>
+				<link>https://www.cyberhades.com/2011/04/09/cheat-sheet-sobre-el-uso-de-collections-en-java/</link>
+				<pubDate>Sat, 09 Apr 2011 12:56:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/09/cheat-sheet-sobre-el-uso-de-collections-en-java/</guid>
+				<description>&lt;a title=&#34;collections.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/collectionspng_5602421559_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/collectionspng_5602421559_o_opt.png&#34; alt=&#34;collections.png&#34; width=&#34;438&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Como anillo al dedo me viene esta plantilla. Una de las tareas que he estado haciendo esta última semana es la revisión de código de una de las aplicaciones que estamos desarrollando y madre mía&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;En cierto momento la aplicación reventaba porque un índice de una array se iba de madre. Después de revisar dicha función, llego a la conclusión que lo que dicha función se supone debe hacer es que a partir de 2 listas de datos, poder mover elementos de una lista a la otra.&#xA;Pues bien, al que escribió esa función no se le ocurrió mejor cosa que usar un total de 5 arrays, incluidas las 2 originales, para llevar a cabo dichas operaciones. Imagínate la cantidad de variables índices usadas por todos lados, claro y al final pasó lo que tenía que pasar, uno de esos índices tomaba un valor mayor del que debería.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Java Collections</title>
+				<link>https://www.cyberhades.com/2009/12/04/java-collections/</link>
+				<pubDate>Fri, 04 Dec 2009 03:29:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/04/java-collections/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10343  aligncenter&#34; title=&#34;java&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/java.jpg&#34; alt=&#34;java&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Cualquier programador Java que se tercie, tiene que lidiar con las Collections en el día a día. Así que un dominio de dichas clases es fundamental. El otro día me encontré con un tutorial sobre las &lt;a href=&#34;http://tutorials.jenkov.com/java-collections/index.html&#34;&gt;Collections&lt;/a&gt;, que merece la pena echarle un vistazo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

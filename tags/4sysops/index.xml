@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>4SysOps on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/4sysops/</link>
+		<description>Recent content in 4SysOps on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Jun 2010 11:23:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/4sysops/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Autoruns, programa para controlar los programas de inicio en Windows</title>
+				<link>https://www.cyberhades.com/2010/06/21/autoruns-programa-para-controlar-los-programas-de-inicio-en-windows/</link>
+				<pubDate>Mon, 21 Jun 2010 11:23:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/21/autoruns-programa-para-controlar-los-programas-de-inicio-en-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/Autoruns2.png&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-14402&#34; title=&#34;Autoruns&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/Autoruns2-300x205.png&#34; alt=&#34;&#34; width=&#34;295&#34; height=&#34;198&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(pulsa en la imágen para verla más grande)&lt;/p&gt;&#xA;Esta aplicación portable gratuita de &lt;a href=&#34;http://technet.microsoft.com/es-es/sysinternals/default.aspx&#34;&gt;Microsoft Sysinternals &lt;/a&gt;llamada &lt;strong&gt;Autoruns &lt;/strong&gt;(ahora en su versión 10), te permite controlar todos los programas de inicio de una forma muy completa. Perfecta para comprobar el equipo en caso de sospechar que tenemos spyware o malware en nuestra máquina y también deshabilitar aquellas que creamos afectan al rendimiento del sistema. Además también te permite comprobar todos los complementos se hayan instalado (codecs, dll&#39;s, etc ...).&#xA;&lt;p&gt;Puedes descargarla desde &lt;a href=&#34;http://technet.microsoft.com/de-de/sysinternals/bb963902(en-us).aspx&#34;&gt;aquí.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

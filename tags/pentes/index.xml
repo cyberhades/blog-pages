@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pentes on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pentes/</link>
+		<description>Recent content in Pentes on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 12 Jul 2010 11:39:56 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pentes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Las dos presentaciones de Alejandro Ramos (Security by Default) en Valencia</title>
+				<link>https://www.cyberhades.com/2010/07/12/las-dos-presentaciones-de-alejandro-ramos-security-by-default-en-valencia/</link>
+				<pubDate>Mon, 12 Jul 2010 11:39:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/12/las-dos-presentaciones-de-alejandro-ramos-security-by-default-en-valencia/</guid>
+				<description>&lt;p&gt; La primera fue la de &lt;strong&gt;Pentest&lt;/strong&gt;, en el &lt;a title=&#34;Permanent Link to III Curso de Verano de Seguridad Informática con la UEM en Valencia&#34; rel=&#34;bookmark&#34; href=&#34;http://www.cyberhades.com/2010/05/31/iii-curso-de-verano-de-seguridad-informatica-con-la-uem/&#34;&gt;III Curso de Verano de Seguridad Informática con la UEM en Valencia&lt;/a&gt;. A este pudimos asistir en directo y realmente mereció la pena. En una hora de charla aprendimos a &lt;span style=&#34;text-decoration: underline;&#34;&gt;analizar una página web y encuentrar posibles vulnerabilidades&lt;/span&gt;, desde ver las máquinas asociadas al domino, escaneo de puertos y hasta posibles ataques de &lt;a href=&#34;http://es.wikipedia.org/wiki/Inyecci%C3%B3n_SQL&#34;&gt;inyección SQL&lt;/a&gt;. Ahora Alejandro ha publicado en su blog &lt;a href=&#34;http://www.securitybydefault.com/2010/07/curso-de-verano-valencia-2010.html&#34;&gt;Security By Default &lt;/a&gt;esta presentación:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Animaciones on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/animaciones/</link>
+		<description>Recent content in Animaciones on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Feb 2010 11:00:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/animaciones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Herramientas para programar animaciones y algunos ejemplos</title>
+				<link>https://www.cyberhades.com/2010/02/07/herramientas-para-programar-animaciones-y-algunos-ejemplos/</link>
+				<pubDate>Sun, 07 Feb 2010 11:00:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/07/herramientas-para-programar-animaciones-y-algunos-ejemplos/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;473&#34; height=&#34;271&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=1593564&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;473&#34; height=&#34;271&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=1593564&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/1593564&#34;&gt;Music Is Math&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/user656427&#34;&gt;Glenn Marshall&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; Si hacer una animación usando una aplicación ya es complicado &lt;strong&gt;imagina crearlas usando código de programación al estilo de la &lt;a href=&#34;http://es.wikipedia.org/wiki/Demoscene&#34;&gt;demoscene&lt;/a&gt;&lt;/strong&gt;. El mérito es doble, hay que tener creatividad pero a la vez un dominio absoluto de las matemáticas y del lenguaje de programación que se utilice.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En este extenso y espectacular artículo de &lt;a href=&#34;http://www.smashingmagazine.com/2010/02/06/beautiful-motion-graphics-created-with-programming-showcase-tools-and-tutorials/#more-16802&#34;&gt;SmashingMagazine&lt;/a&gt; puedes encontrar &lt;strong&gt;ejemplos de animaciones creadas usando código,  y también algunas aplicaciones gratuitas para crearlas&lt;/strong&gt; como &lt;a href=&#34;http://www.processing.org&#34;&gt;Processing&lt;/a&gt; ó &lt;a href=&#34;http://www.nodebox.net/&#34;&gt;NodeBox&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

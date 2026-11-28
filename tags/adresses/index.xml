@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Adresses on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/adresses/</link>
+		<description>Recent content in Adresses on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 18 Aug 2012 12:41:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/adresses/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fundamentos del direccionamiento de memoria en C</title>
+				<link>https://www.cyberhades.com/2012/08/18/fundamentos-del-direccionamiento-de-memoria-en-c/</link>
+				<pubDate>Sat, 18 Aug 2012 12:41:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/18/fundamentos-del-direccionamiento-de-memoria-en-c/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cmemoria_7807457660_o_opt.jpg&#34; alt=&#34;CMemoria&#34; width=&#34;378&#34; height=&#34;89&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://denniskubes.com/2012/08/17/basics-of-memory-addresses-in-c/&#34;&gt;Excelente artículo&lt;/a&gt; (no es extenso y es muy claro) donde&lt;a href=&#34;http://denniskubes.com/would-you-like-to-know-more/&#34;&gt; Dennis Ku*bes&lt;/a&gt; nos explica los fundamentos de &lt;strong&gt;como funciona la memoria cuando programamos en &lt;a href=&#34;http://es.wikipedia.org/wiki/C_(lenguaje_de_programaci%C3%B3n)&#34;&gt;lenguaje C&lt;/a&gt;&lt;/strong&gt;. Conceptos básicos que nos aclaran el funcionamiento en la memoria de matrices (&lt;a href=&#34;http://en.wikipedia.org/wiki/Array_data_structure&#34;&gt;array&lt;/a&gt;) y &lt;a href=&#34;http://en.wikipedia.org/wiki/Struct_(C_programming_language)&#34;&gt;&lt;em&gt;structs&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En los comentarios he visto esta otra web:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.c-faq.com/&#34;&gt;&#xA;&lt;a href=&#34;http://www.c-faq.com/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.c-faq.com/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;muy útil para ampliar estos conceptos y otros muchos sobre el lenguaje C.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://news.ycombinator.com/&#34;&gt;HackerNews&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://denniskubes.com/2012/08/17/basics-of-memory-addresses-in-c/&#34;&gt;Artículo original&lt;/a&gt; (en inglés).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

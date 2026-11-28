@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Live Usb on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/live-usb/</link>
+		<description>Recent content in Live Usb on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 24 May 2008 12:34:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/live-usb/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fedora 9, tu escritorio Linux en un disco usb</title>
+				<link>https://www.cyberhades.com/2008/05/24/fedora-9-tu-escritorio-linux-en-un-disco-usb/</link>
+				<pubDate>Sat, 24 May 2008 12:34:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/05/24/fedora-9-tu-escritorio-linux-en-un-disco-usb/</guid>
+				<description>&lt;img class=&#34;center&#34; style=&#34;display: block; float: none;&#34; src=&#34;http://lifehacker.com/assets/resources/2008/05/liveusb1.jpg&#34; alt=&#34;&#34; width=&#34;419&#34; height=&#34;194&#34; /&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/391067/fedora-9-puts-your-desktop-on-a-usb-drive&#34;&gt;&#xA;&lt;a href=&#34;http://lifehacker.com/391067/fedora-9-puts-your-desktop-on-a-usb-drive&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://lifehacker.com/391067/fedora-9-puts-your-desktop-on-a-usb-drive&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya sabemos que existen muchas aplicaciones que permiten crear discos usb que arranca con una edición &amp;ldquo;live&amp;rdquo; tanto de Linux como de XP.&lt;/p&gt;&#xA;&lt;p&gt;La razón de comentar esta versión de Fedora es básicamente porque es una de las que más nos gustan (junto con Ubuntu) y porque esta opción viene ya incluida como una opción más a la hora de instalarlo. De todas formas en este enlace puedes encontrar directamente la aplicación que lo realiza &amp;ldquo;Fedora&amp;rsquo;s live usb-creator&amp;rdquo; (desde Windows)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

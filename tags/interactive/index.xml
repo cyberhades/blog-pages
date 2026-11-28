@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Interactive on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/interactive/</link>
+		<description>Recent content in Interactive on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 13 Mar 2009 14:48:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/interactive/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mapa interactivo del kernel de Linux</title>
+				<link>https://www.cyberhades.com/2009/03/13/mapa-interactivo-del-kernel-de-linux/</link>
+				<pubDate>Fri, 13 Mar 2009 14:48:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/13/mapa-interactivo-del-kernel-de-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5103 aligncenter&#34; title=&#34;lkm&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/lkm.png&#34; alt=&#34;lkm&#34; width=&#34;400&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pues eso, en este &lt;a href=&#34;http://www.makelinux.net/kernel_map_intro&#34; target=&#34;_self&#34;&gt;link&lt;/a&gt; podéis encontrar un mapa interactivo del kernel de Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

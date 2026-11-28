@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Leds on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/leds/</link>
+		<description>Recent content in Leds on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Feb 2010 04:32:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/leds/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Firefly</title>
+				<link>https://www.cyberhades.com/2010/02/22/firefly/</link>
+				<pubDate>Mon, 22 Feb 2010 04:32:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/22/firefly/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://senseable.mit.edu/flyfire/&#34;&gt;Firefly&lt;/a&gt; es un proyecto nacido en la prestigiosa MIT, iniciado por SENSEable City Laboratory en colaboración con ARES, cuyo objetivo es transformar cualquier espacio ordinario en un entorno de visión interactivo.&lt;/p&gt;&#xA;&lt;p&gt;En esta primera implementación han usado un gran número de micro-helicópteros. Cada micro-helicóptero contienen pequeños leds, lo que les permite actuar como un píxel de esta pantalla imaginaria, que a través de una sincronización de movimientos perfecta, han obtenidos resultados como los de este vídeo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reloj de bolsillo hecho con LEDs</title>
+				<link>https://www.cyberhades.com/2009/10/15/reloj-de-bolsillo-de-leds/</link>
+				<pubDate>Thu, 15 Oct 2009 13:04:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/15/reloj-de-bolsillo-de-leds/</guid>
+				<description>&lt;p&gt;Impresionante obra de ingeniería hecha sobre un antiguo reloj de bolsillo para convertirlo en todo un gadget moderno. El dueño y autor de la modificación del reloj que heredó de su abuelo tras fallecer, le sacó las tripas al antiguo reloj y lo renovó por completo pasando por el diseño de la placa, soldando manualmente 113 LEDs, instalando un oscilador de reloj, su batería y vibrador de teléfono móvil para simular los &amp;ldquo;tics&amp;rdquo; de cada segundo. Todo ello controlado con un PIC16F946.&#xA;Pero no sólo eso, esta es la primera versión del mismo y el autor ya está trabajando en la segunda versión, donde pretende añadirle sincronización &lt;a href=&#34;http://es.wikipedia.org/wiki/Network_Time_Protocol&#34;&gt;NTP&lt;/a&gt;, un puerto USB de carga y reprogramación, menos consumo de batería, etc. Como dije, una auténtica obra de ingeniería.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Iluminar tu teclado con dos leds por menos de 3 €</title>
+				<link>https://www.cyberhades.com/2008/10/19/iluminar-tu-teclado-con-dos-leds-por-menos-de-3-e/</link>
+				<pubDate>Sun, 19 Oct 2008 14:26:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/19/iluminar-tu-teclado-con-dos-leds-por-menos-de-3-e/</guid>
+				<description>&lt;p&gt;Fantástico hack para el teclado, este video te lo explica todo con detalle, visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.kipkay.com&#34;&gt;&#xA;&lt;a href=&#34;http://www.kipkay.com&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.kipkay.com&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;400&#34; height=&#34;345&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.metacafe.com/fplayer/1351961/illuminated_keyboard_hack.swf&#34; /&gt;&lt;param name=&#34;wmode&#34; value=&#34;transparent&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;400&#34; height=&#34;345&#34; src=&#34;http://www.metacafe.com/fplayer/1351961/illuminated_keyboard_hack.swf&#34; wmode=&#34;transparent&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;span style=&#34;font-size: xx-small;&#34;&gt;&lt;a href=&#34;http://www.metacafe.com/watch/1351961/illuminated_keyboard_hack/&#34;&gt;Illuminated Keyboard Hack!&lt;/a&gt; - &lt;a href=&#34;http://www.metacafe.com/&#34;&gt;Click here for the most popular videos&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

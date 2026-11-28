@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Turing on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/turing/</link>
+		<description>Recent content in Turing on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 10 Jul 2012 03:49:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/turing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Máquina de Turing hecha con LEGO Mindstorms NXT</title>
+				<link>https://www.cyberhades.com/2012/07/10/maquina-de-turing-hecha-con-lego-mindstorms-nxt/</link>
+				<pubDate>Tue, 10 Jul 2012 03:49:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/10/maquina-de-turing-hecha-con-lego-mindstorms-nxt/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/globaljpg_7540249558_o_opt.jpg&#34; alt=&#34;turinglego&#34; /&gt;&#xA;&lt;p&gt;Con motivo del centenario de &lt;a href=&#34;http://es.wikipedia.org/wiki/Alan_Turing&#34;&gt;Alan Turing&lt;/a&gt;, el cual no necesita presentación, son muchos los eventos y homenajes que se han dedicado a la figura del gran genio. Uno de los detalles que más me ha gustado de los que he visto es esta &lt;a href=&#34;http://www.legoturingmachine.org/&#34;&gt;réplica&lt;/a&gt; de la &lt;a href=&#34;http://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing&#34;&gt;Máquina de Turing&lt;/a&gt; hecha con Legos Mindstorms NXT.&lt;/p&gt;&#xA;&lt;p&gt;Podéis ver los detalles la misma en la enlace de arriba y además también está disponible el software de la misma en &lt;a href=&#34;https://github.com/DavyLandman/TuringLEGO&#34;&gt;github&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El Test de Turing sigue invicto</title>
+				<link>https://www.cyberhades.com/2008/10/14/el-test-de-turing-sigue-invicto/</link>
+				<pubDate>Tue, 14 Oct 2008 07:31:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/14/el-test-de-turing-sigue-invicto/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/4dc0x250y200-small.jpg&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-1967&#34; title=&#34;4dc0x250y200-small&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/4dc0x250y200-small-296x300.jpg&#34; alt=&#34;&#34; width=&#34;208&#34; height=&#34;211&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;La prueba de Turing se basa, a grandes rasgos, en que un juez humano entable conversación con un ser humano y una máquina (a la vez) e intente establecer cuál es la máquina. Esta prueba data de 1950. fue ideada por Alan Turing y publicada en la revista Mind.&lt;/p&gt;&#xA;&lt;p&gt;Pues bien este año, en la Universidad de Reading durante la competencia de inteligencia artificial, seis IA intentaron engañar a voluntarios humanos conversando con ellos a través de un chat. Según parece este año ha habido dos máquinas muy cerca de pasar el test. El programa Elbot fue elegido como el mejor equipo y se alzó con los 3000 dólares del &lt;strong&gt;Premio Loebner de Bronce&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

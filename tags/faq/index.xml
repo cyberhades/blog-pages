@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Faq on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/faq/</link>
+		<description>Recent content in Faq on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 21 Mar 2010 17:35:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/faq/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>stackoverflow sobre hacking y seguridad</title>
+				<link>https://www.cyberhades.com/2010/03/21/stackoverflow-sobre-hacking-y-seguridad/</link>
+				<pubDate>Sun, 21 Mar 2010 17:35:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/21/stackoverflow-sobre-hacking-y-seguridad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/hack.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&lt;/p&gt;&#xA;En la web de &lt;a href=&#34;http://www.securitytube.net/&#34;&gt;SecurityTube.net&lt;/a&gt;, un sitio que alberga una gran cantidad de vídeos sobre seguridad y hacking, han creado un subproyecto llamado &lt;a href=&#34;http://questions.securitytube.net/&#34;&gt;Questions&lt;/a&gt;, que para aquellos que conozcan la magnífica &lt;a href=&#34;http://stackoverflow.com/&#34;&gt;stackoverflow&lt;/a&gt;, les resultará muy familiar.&#xA;&lt;p&gt;&lt;a href=&#34;http://questions.securitytube.net/&#34;&gt;Questions&lt;/a&gt; es prácticamente una copia de &lt;a href=&#34;http://stackoverflow.com/&#34;&gt;stackoverflow&lt;/a&gt;, pero orientado sólo a la seguridad y hacking. Otro gran recurso para tener en nuestros marcadores y visitar a menudo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

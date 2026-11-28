@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Web Page on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/web-page/</link>
+		<description>Recent content in Web Page on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2009 18:50:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/web-page/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Browser Size</title>
+				<link>https://www.cyberhades.com/2009/12/17/browser-size/</link>
+				<pubDate>Thu, 17 Dec 2009 18:50:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/17/browser-size/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-7734&#34; title=&#34;newgoogle&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/newgoogle.jpg&#34; alt=&#34;newgoogle&#34; width=&#34;430&#34; height=&#34;166&#34; /&gt;&#xA;&lt;p&gt;Google suma y sigue, para bien o para mal, Google sigue regalando herramientas que les hace la vida más fácil tanto a usuarios finales como profesionales.&lt;/p&gt;&#xA;&lt;p&gt;Esta vez nos traen Browser Size, una herramienta que nos ayuda a ver cómo otros usuarios ven una página web en forma de porcentaje.&#xA;El servicio es muy sencillo de usar, sólo tienes que ir a la web. introducir la URL que quieras y verás dicha web con una capa por encima con que divide la página por zonas y el porcentaje de usuarios por cada zona. Como una imagen vale más que mil palabras, aquí os dejo una captura de pantalla.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

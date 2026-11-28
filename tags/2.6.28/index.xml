@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>2.6.28 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/2.6.28/</link>
+		<description>Recent content in 2.6.28 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 26 Dec 2008 05:00:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/2.6.28/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Liberado el kernel de Linux 2.6.28</title>
+				<link>https://www.cyberhades.com/2008/12/26/liberado-el-kernel-de-linux-2628/</link>
+				<pubDate>Fri, 26 Dec 2008 05:00:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/26/liberado-el-kernel-de-linux-2628/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/linux_tux.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/linux_tux.jpg&#34; alt=&#34;linux_tux.jpg&#34; width=&#34;158&#34; height=&#34;188&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El día de Navidad, se ha liberado el &lt;a href=&#34;http://es.wikipedia.org/wiki/Kernel&#34;&gt;Kernel &lt;/a&gt;2.6.68. Lo más destacado es la primera versión definitiva (no beta) del sistema de ficheros Ext4, sistema de gráficos &lt;a href=&#34;http://es.wikipedia.org/wiki/Unidad_de_procesamiento_gr%C3%A1fico&#34;&gt;GPU&lt;/a&gt; &lt;a href=&#34;http://es.wikipedia.org/wiki/GEM&#34;&gt;GEM&lt;/a&gt; que será una revolución gráfica para Linux, soporte para &lt;a href=&#34;http://es.wikipedia.org/wiki/UWB&#34;&gt;UWB&lt;/a&gt;, mejoras en la gestión de la memoria, mejoras en la gestión de redes, nuevas herramientas para &lt;a href=&#34;http://es.wikipedia.org/wiki/Depurador&#34;&gt;tracear&lt;/a&gt; el funcionamiento del sistema y el arranque, mejoras para portátiles, etc ...&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En general, cualquier nueva versión del Kernel siempre implica mejoras generales en el funcionamiento y el rendimiento del equipo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

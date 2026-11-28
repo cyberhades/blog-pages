@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Página Web on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/p%C3%A1gina-web/</link>
+		<description>Recent content in Página Web on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 05 Mar 2012 10:06:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/p%C3%A1gina-web/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Analizando las técnicas SEO a nivel de programador</title>
+				<link>https://www.cyberhades.com/2012/03/05/analizando-las-tecnicas-seo-a-nivel-de-programador/</link>
+				<pubDate>Mon, 05 Mar 2012 10:06:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/05/analizando-las-tecnicas-seo-a-nivel-de-programador/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/search-engine-arch1_6955235745_o_opt.jpg&#34; alt=&#34;Search-Engine-Arch1&#34; width=&#34;620&#34; height=&#34;333&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este buen artículo llamado &#34;&lt;em&gt;&lt;a href=&#34;http://katemats.com/2012/03/04/what-every-programmer-should-know-about-seo/&#34;&gt;What every Programmer Should Know About SEO&lt;/a&gt;&lt;/em&gt;&#34; no debes perdértelo si quieres&lt;strong&gt; profundizar en el funcionamiento de las técnicas &lt;a href=&#34;http://es.wikipedia.org/wiki/Posicionamiento_en_buscadores&#34;&gt;SEO&lt;/a&gt; pero explicado para programadores&lt;/strong&gt; y así comprender mejor y poder optimizar dichas técnicas en nuestro sitio web (mejorar su posicionamiento para los buscadores).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Explica el funcionamiento básico de los motores de búsqueda para luego dar algunos consejos, como por ejemplo &lt;strong&gt;estar seguro que tu sitio es &#34;&lt;em&gt;crawable&lt;/em&gt;&#34;&lt;/strong&gt; (que un robot pueda perfectamente analizar la página web), &lt;strong&gt;usar las palabras correctas en los lugares correctos del código&lt;/strong&gt;,&lt;strong&gt; evitar contenido duplicado&lt;/strong&gt;, &lt;strong&gt;usar descripciones &#34;&lt;em&gt;&lt;a href=&#34;http://html.conclase.net/articulos/metadatos&#34;&gt;meta&lt;/a&gt;&lt;/em&gt;&#34; de forma inteligente&lt;/strong&gt;, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>6 Pruebas fáciles para evaular la seguridad de tu web</title>
+				<link>https://www.cyberhades.com/2011/07/27/6-pruebas-faciles-para-evaular-la-seguridad-de-tu-web/</link>
+				<pubDate>Wed, 27 Jul 2011 18:20:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/27/6-pruebas-faciles-para-evaular-la-seguridad-de-tu-web/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Uno by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/uno_5981862240_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/uno_5981862240_o_opt.jpg&#34; alt=&#34;Uno&#34; width=&#34;600&#34; height=&#34;104&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Seis sencillas pruebas&lt;/strong&gt; (que puedes realizar desde &lt;em&gt;Google&lt;/em&gt; y tu navegador de Internet favorito) para evaluar si tu web está infectada por la viagra ó contiene metadatos con información así como alguna vulnerabilidad SQL:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;El test de la Viagra (o el software barato)&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Ficheros con usuarios en los metadatos&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;La prueba de robots.txt&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Listado de directorios abiertos&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;SQL Injection de libro en aplicaciones ASP o CFM con la comilla&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Blind SQL Injection de Libro en ficheros PHP&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Trucos publicados por nuestro amigo,&lt;a href=&#34;http://www.elladodelmal.com/&#34;&gt; el maligno&lt;/a&gt; ;) de &lt;a href=&#34;http://www.informatica64.com/&#34;&gt;Informatica64.&lt;/a&gt;&#xA;&lt;p&gt;Post original con toda la información &lt;a href=&#34;http://www.elladodelmal.com/2011/07/6-easy-tests-para-evaluar-la-seguridad.html&#34;&gt;aquí.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

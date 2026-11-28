@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Barrelfish on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/barrelfish/</link>
+		<description>Recent content in Barrelfish on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 27 Sep 2009 09:11:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/barrelfish/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Barrelfish ¿Sistema Operativo gratuito y libre de Microsoft?</title>
+				<link>https://www.cyberhades.com/2009/09/27/barrelfish-%c2%bfsistema-operativo-gratuito-y-libre-de-microsoft/</link>
+				<pubDate>Sun, 27 Sep 2009 09:11:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/27/barrelfish-%c2%bfsistema-operativo-gratuito-y-libre-de-microsoft/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-none   aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/microsoft.jpg&#34; alt=&#34;microsoft.jpg&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;He leido en &lt;a href=&#34;http://www.muycomputer.com/Actualidad/Noticias/Barrelfishnuevo-SO-de-Microsoft/_wE9ERk2XxDCK5jAFoIf8l3an_tu0b5EpkMd0W3pmJPljJ8s8khwOiODRf4af1rhV&#34;&gt;MuyComputer&lt;/a&gt; sobre &lt;a href=&#34;http://www.barrelfish.org/&#34;&gt;Barrelfish&lt;/a&gt;, un proyecto de un sistema operativo &lt;strong&gt;multicore, open source&lt;a href=&#34;http://es.wikipedia.org/wiki/Berkeley_Software_Distribution&#34;&gt; (lleva librerías BSD)&lt;/a&gt; y gratuito&lt;/strong&gt;, creado por &lt;em&gt;Microsoft&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes incluso bajarte ya la primera versión del código fuente, &lt;a href=&#34;http://www.barrelfish.org/release_20090914.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Será un híbrido entre &lt;strong&gt;Linux/Windows&lt;/strong&gt;?&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estaremos atentos.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://tech.slashdot.org/story/09/09/24/238251/Microsoft-Releases-Prototype-of-Research-OS-Barrelfish&#34;&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Beginner on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/beginner/</link>
+		<description>Recent content in Beginner on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Mar 2013 03:37:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/beginner/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutorial de UNIX para principiantes</title>
+				<link>https://www.cyberhades.com/2013/03/15/tutorial-de-unix-para-principiantes/</link>
+				<pubDate>Fri, 15 Mar 2013 03:37:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/15/tutorial-de-unix-para-principiantes/</guid>
+				<description>&lt;a title=&#34;images.jpeg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/imagesjpeg_8557892927_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;images.jpeg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/imagesjpeg_8557892927_o_opt.jpg&#34; width=&#34;391&#34; height=&#34;129&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La importancia que tuvo y tiene UNIX en el lado del servidor es indudable, pero a menos que trabajes como administrador de sistemas en alguna empresa, posiblemente no tendrás la oportunidad de tocar uno de estos sistemas. Por suerte y gracias a sistemas como BSD y GNU/Linux podemos tener una versión para PCs de este gigante.&lt;/p&gt;&#xA;&lt;p&gt;De cualquier manera, para el que tenga que lidiar con UNIX o el curioso, aquí os dejo un buen tutorial de iniciación a éste.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Curso de programación iOS para principiantes</title>
+				<link>https://www.cyberhades.com/2012/12/24/curso-de-programacion-ios-para-principiantes/</link>
+				<pubDate>Mon, 24 Dec 2012 19:26:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/12/24/curso-de-programacion-ios-para-principiantes/</guid>
+				<description>&lt;a title=&#34;ios5-programming-book.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ios5-programming-bookpng_8303662077_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;ios5-programming-book.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ios5-programming-bookpng_8303662077_o_opt.png&#34; width=&#34;300&#34; height=&#34;370&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Como la mayoría ya sabéis, iOS es el sistema operativo que usa Apple en sus dispositivos móviles como iPhone o iPad. Aunque yo soy usuario de Android y no de iOS, si que puedo decir es que si quieres ganar dinero con tus aplicaciones el mercado de Apple es más goloso. Como dicen los de manzanas traigo del fantástico &lt;a href=&#34;https://itunes.apple.com/us/podcast/daboblog-podcast/id346759062&#34;&gt;podcast de Dabo&lt;/a&gt;, Android es para pobres ;) (Yo soy de los de Kernel Panic).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ubun-student </title>
+				<link>https://www.cyberhades.com/2009/12/10/ubun-student/</link>
+				<pubDate>Thu, 10 Dec 2009 12:51:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/10/ubun-student/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10515  aligncenter&#34; title=&#34;ubunstudentlogo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/ubunstudentlogo.png&#34; alt=&#34;ubunstudentlogo&#34; width=&#34;150&#34; height=&#34;100&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://launchpad.net/ubun-student&#34;&gt;Ubun-student&lt;/a&gt; es una pequeña herramienta que te facilita mucho las cosas a la hora de trabajar con un sistema operativo Ubuntu Linux. Sin duda alguna, los más novatos lo van a agradecer.&lt;/p&gt;&#xA;&lt;p&gt;Esta herramienta te hará la vida más fácil a la hora de instalar aplicaciones, configurar el sistema, trabajar con los repositorios de aplicaciones, etc. Y si ya eres un experto con Ubuntu, esta es la herramienta perfecta para recomendarle a aquellos que quieren iniciarse en Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

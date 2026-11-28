@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fastest on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fastest/</link>
+		<description>Recent content in Fastest on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Mar 2010 08:08:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fastest/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El escáner más rápido del mundo</title>
+				<link>https://www.cyberhades.com/2010/03/22/el-escaner-mas-rapido-del-mundo/</link>
+				<pubDate>Mon, 22 Mar 2010 08:08:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/22/el-escaner-mas-rapido-del-mundo/</guid>
+				<description>&lt;p&gt;Nos llega desde la Universidad de Tokyo y es capaz de escanear 200 páginas por minuto. Dispone de una cámara de alta velocidad, operan a 500 fps. La cámara toma dos imágenes por página, una con la luz natural y la siguiente después de que un dispositivo láser proyecto unas líneas sobre la página. Esto es debido porque la foto que toma la cámara es una página curva y deformada. Gracias al patrón láser proyectado previamente, el software que procesa dicha imagen es capaz de hacer una representación en 3D de la página y hacer la reconstrucción plana de dicha toma.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>FASTRA II</title>
+				<link>https://www.cyberhades.com/2009/12/17/fastra-ii/</link>
+				<pubDate>Thu, 17 Dec 2009 16:51:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/17/fastra-ii/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://fastra2.ua.ac.be/&#34;&gt;FASTRA II&lt;/a&gt;, según sus creadores, es el ordenador de escritorio más rápido del mundo. Compuesto por 7 tarjetas de vídeo y un total de 13 GPUs, unidades de procesamiento gráfico. En el vídeo que os dejo a continuación podéis ver el maquinón y algunas de las travas que han encontrado a la hora de montar todo el hardware, como la instalación de las tarjetas gráficas, los problemas de la BIOS a la hora de reconocer todas esas tarjetas, la ayuda de ASUS con una BIOS personalizada para el reconocimiento del hardware de vídeo y los pequeños hacks que la han tenido que hacer al kernel de Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

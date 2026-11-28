@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Scripting on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/scripting/</link>
+		<description>Recent content in Scripting on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 13 Oct 2013 13:42:23 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/scripting/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>16 retos de Cross-site Scripting (XSS)</title>
+				<link>https://www.cyberhades.com/2013/10/13/16-retos-de-cross-site-scripting-xss/</link>
+				<pubDate>Sun, 13 Oct 2013 13:42:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/13/16-retos-de-cross-site-scripting-xss/</guid>
+				<description>&lt;a title=&#34;Selection_006.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_006png_10244925874_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_006.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_006png_10244925874_o_opt.png&#34; width=&#34;500&#34; height=&#34;253&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Encontrar vulnerabilidades &lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;XSS o Cross-site Scripting&lt;/a&gt; es una tarea esencial para un auditor de seguridad de aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;Con &lt;a href=&#34;http://escape.alf.nu/&#34;&gt;escape.alf.nu&lt;/a&gt; nunca ha sido más fácil aprender a saltarnos filtros de escape en aplicaciones web. Y digo nunca ha sido más fácil, porque la interfaz de este sitio nos muestra el código javascript que tenemos que atacar, un campo de texto donde escribimos nuestra inyección y en tiempo real, a medida que vamos escribiendo, nos va mostrando en otro campo de texto lo que el servidor recibe y la interpretación o ejecución del mismo. Esto nos ayuda muchísimo a la hora de conseguir una inyección exitosa, porque nos permite corregir rápidamente nuestra entrada y por lo tanto creo que es una idea genial para aprender y/o mejorar nuestros ataques XSS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía para principiantes de Shell Script, segundo artículo</title>
+				<link>https://www.cyberhades.com/2011/07/20/guia-para-principiantes-de-shell-script-segundo-articulo/</link>
+				<pubDate>Wed, 20 Jul 2011 17:00:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/20/guia-para-principiantes-de-shell-script-segundo-articulo/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;banner-016 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/banner-016_5957521078_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/banner-016_5957521078_o_opt.png&#34; alt=&#34;banner-016&#34; width=&#34;570&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Otra entrega de &lt;a href=&#34;http://www.howtogeek.com/68184/the-beginners-guide-to-shell-scripting-2-for-loops/&#34;&gt;HowToGeek&lt;/a&gt; con un &lt;a href=&#34;http://www.howtogeek.com/68184/the-beginners-guide-to-shell-scripting-2-for-loops/&#34;&gt;nuevo tutorial sobre Shell Scripting&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;No te pierdas la &lt;a href=&#34;http://www.cyberhades.com/2011/07/05/guia-para-principiantes-de-shell-script/&#34;&gt;primera entrega&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Android Scripting Environment</title>
+				<link>https://www.cyberhades.com/2009/08/11/android-scripting-environment/</link>
+				<pubDate>Tue, 11 Aug 2009 02:55:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/11/android-scripting-environment/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151  aligncenter&#34; title=&#34;android&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Android Scripting Environment (AES) trae lenguajes de script a tu Android. Con la posibilidad de editar y ejecutar ficheros scripts directamente en tu dispositivo. Aparte de eso, también pone a disposición de tu lenguaje interactivo muchas de las librearías del sistema tales como: enviar mensajes de texto, hacer llamadas, localizador, lector de códigos de barra, etc.&#xA;Los scripts se pueden ejecutar desde un terminal, como servicios o desde &lt;a href=&#34;http://www.androidlocale.com/&#34;&gt;Locale&lt;/a&gt;. Actualmente los lenguajes soportados son: &lt;a href=&#34;http://www.python.org/&#34;&gt;Python&lt;/a&gt;, &lt;a href=&#34;http://www.lua.org/&#34;&gt;Lua&lt;/a&gt; y &lt;a href=&#34;http://www.beanshell.org/&#34;&gt;BeanShell&lt;/a&gt;. Y en un futuro parece ser que también soportará Ruby y JavaScript.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

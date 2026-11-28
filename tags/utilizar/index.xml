@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Utilizar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/utilizar/</link>
+		<description>Recent content in Utilizar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 20 Mar 2009 01:01:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/utilizar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Usando el nunchaku y el mando classic de la Wii en la PS3</title>
+				<link>https://www.cyberhades.com/2009/03/20/usando-el-nunchaku-y-el-mando-classic-de-la-wii-en-la-ps3/</link>
+				<pubDate>Fri, 20 Mar 2009 01:01:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/20/usando-el-nunchaku-y-el-mando-classic-de-la-wii-en-la-ps3/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;425&#34; height=&#34;344&#34; data=&#34;http://www.youtube.com/v/WLWAWtpcelM&amp;amp;hl=es&amp;amp;fs=1&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/WLWAWtpcelM&amp;amp;hl=es&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p&gt;Pedazo de proyecto para poder usar el mando clásico de la Wii y el nunchaku en la PS3. Además utiliza el Arduino que nuestro amigo &lt;strong&gt;discovery&lt;/strong&gt; nos está enseñando a utilizar.&lt;/p&gt;&#xA;&lt;p&gt;Aún está en desarrollo pero es un buen comienzo.&lt;/p&gt;&#xA;&lt;p&gt;Podéis ver los esquemas y el código fuente en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://slotcover.wordpress.com/2009/03/12/wii-extension-controller-to-usb-project/&#34;&gt; SlotCover&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://hackaday.com/2009/03/18/wii-nunchuck-and-classic-usb-mod/&#34;&gt;HackADay&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

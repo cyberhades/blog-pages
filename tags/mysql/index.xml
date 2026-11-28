@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MySQL on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mysql/</link>
+		<description>Recent content in MySQL on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 30 Jan 2014 01:05:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mysql/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>XSS y MySQL FILE</title>
+				<link>https://www.cyberhades.com/2014/01/30/xss-y-mysql-file/</link>
+				<pubDate>Thu, 30 Jan 2014 01:05:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/30/xss-y-mysql-file/</guid>
+				<description>&lt;a title=&#34;xss_and_mysql_file.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xss_and_mysql_filepng_12212951945_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;xss_and_mysql_file.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xss_and_mysql_filepng_12212951945_o_opt.png&#34; width=&#34;311&#34; height=&#34;218&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pentesterlab.com/exercises/xss_and_mysql_file/&#34;&gt;XSS and MySQL FILE&lt;/a&gt; es el título de un nuevo laboratorio que &lt;a href=&#34;https://pentesterlab.com/&#34;&gt;PentesterLab&lt;/a&gt; ha creado. En esta ocasión el objetivo es aprender como robar las cookies de otro usuario (Administrador) usando técnicas de Cross Site Scripting (XSS).&lt;/p&gt;&#xA;&lt;p&gt;Es un laboratorio para principiantes y todo lo que necesitas son conocimientos básicos sobre HTTP y PHP, además de un software de virtualización para poder correr la máquina virtual que te puedes descargar desde &lt;a href=&#34;http://files.pentesterlab.com/xss_and_mysql_file/xss_and_mysql_file.iso&#34;&gt;aquí en su versión de 64bits&lt;/a&gt; o desde &lt;a href=&#34;http://files.pentesterlab.com/xss_and_mysql_file/xss_and_mysql_file_i386.iso&#34;&gt;aquí si prefieres la versión de 32bits&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los desastres de MySQL</title>
+				<link>https://www.cyberhades.com/2013/03/22/los-desastres-de-mysql/</link>
+				<pubDate>Fri, 22 Mar 2013 15:33:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/22/los-desastres-de-mysql/</guid>
+				<description>&lt;div style=&#34;clear:both&#34;&gt;&#xA;&lt;a href=&#34;http://xeround.com/blog/wp-content/uploads/2013/03/mysql-disasters.pdf&#34;&gt;&#xA;&lt;img align=&#34;center&#34; src=&#34;http://bit.ly/XkR3Ob&#34; width=&#34;600&#34; border=&#34;0&#34; /&gt;&#xA;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;br/&gt;&lt;br/&gt;&lt;div&gt;Courtesy of:&#xA;&lt;a href=&#34;http://xeround.com&#34;&gt;Xeround&#39;s Cloud Database&lt;/a&gt;&lt;/div&gt;&lt;p&gt;</description>
+			</item>
+			<item>
+				<title>Hollywood cada vez más cerca de la realidad</title>
+				<link>https://www.cyberhades.com/2012/06/13/hollywood-cada-vez-mas-cerca-de-la-realidad/</link>
+				<pubDate>Wed, 13 Jun 2012 06:48:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/13/hollywood-cada-vez-mas-cerca-de-la-realidad/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/millennium-seriespng_7182204267_o_opt.png&#34; alt=&#34;millennium&#34; /&gt;&#xA;&lt;p&gt;Fue hace unos 3 años, en uno de mis viajes de vuelta a España cuando hubo un revuelo en el banco al que acudí porque alguien del Círculo de Lectores había traído el tercer libro de una famosa novela de la que no tenía ni idea. En 10 minutos la chica de la mesa que me atendía me explico la historia de dicha trilogía conocida como &lt;a href=&#34;http://es.wikipedia.org/wiki/Trilog%C3%ADa_Millennium&#34;&gt;Millennium&lt;/a&gt;. Cuando esta muchacha nombró novela y hacker captó mi atención. Por supuesto me compré los 3 libros y me los leí.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>WampServer para crear tu servidor web</title>
+				<link>https://www.cyberhades.com/2009/12/22/wampserver-para-crear-tu-servidor-web/</link>
+				<pubDate>Tue, 22 Dec 2009 12:27:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/22/wampserver-para-crear-tu-servidor-web/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/WampServer.gif&#34;&gt;&lt;img class=&#34;size-full wp-image-10765 alignnone&#34; title=&#34;WampServer&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/WampServer.gif&#34; alt=&#34;&#34; width=&#34;281&#34; height=&#34;289&#34; /&gt;&lt;/a&gt;&lt;/p&gt; &lt;p style=&#34;text-align: justify;&#34;&gt;Esta es simplemente una opción de software frente a otros como Appserv pero ésta instalación es considerada mejor y más sencilla bajo windows. Tendrás Apache, PHP, MySQL y phpMyAdmin (gestor de base de datos) funcionando en tu equipo.&lt;/p&gt; &lt;p style=&#34;text-align: justify;&#34;&gt;En el proceso de instalación se crea una carpeta en tu disco duro, por defecto &lt;strong&gt;wamp \ www&lt;/strong&gt;, en la que se albergarán todos los archivos de tu sitio. Si quieres cambiar la ubicación de esta carpeta, puedes hacerlo desde la opción &lt;strong&gt;www directory&lt;/strong&gt; en los menús de configuración de &lt;strong&gt;WampServer&lt;/strong&gt;. Para acceder a tu sitio web sólo tienes que escribir en la barra de direcciones de tu navegador &lt;strong&gt;http://localhost&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Drizzle </title>
+				<link>https://www.cyberhades.com/2009/02/26/drizzle/</link>
+				<pubDate>Thu, 26 Feb 2009 10:00:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/26/drizzle/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4731 aligncenter&#34; title=&#34;drizzle192&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/drizzle192.png&#34; alt=&#34;drizzle192&#34; width=&#34;192&#34; height=&#34;192&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://launchpad.net/drizzle&#34; target=&#34;_self&#34;&gt;Drizzle&lt;/a&gt; es una base de datos ligera pensada para la Web y para la Nube. Esta siendo diseñada para aprovechar al máximo la concurrencia que ofrece la arquitectura multi-nucleo. El código base es una copia (fork) de MySQL.&#xA;La meta es conseguir una base de datos:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Fiable.&lt;/li&gt;&#xA;&lt;li&gt;Escalable.&lt;/li&gt;&#xA;&lt;li&gt;Diseño de fácil instalación y administración.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Mas información en su &lt;a href=&#34;http://drizzle.org/wiki/Main_Page&#34; target=&#34;_self&#34;&gt;wiki&lt;/a&gt; y en los &lt;a href=&#34;https://launchpad.net/~drizzle-discuss/&#34; target=&#34;_self&#34;&gt;grupos de discusión&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Resolviendo Sudokus</title>
+				<link>https://www.cyberhades.com/2009/02/13/resolviendo-sudokus/</link>
+				<pubDate>Fri, 13 Feb 2009 21:00:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/13/resolviendo-sudokus/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4509 aligncenter&#34; title=&#34;sudoku&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/sudoku.png&#34; alt=&#34;sudoku&#34; width=&#34;314&#34; height=&#34;314&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hace un par de años tuve que hacer una práctica, donde, dado un soduko, tenías que escribir un algoritmo que diera la solución. El lenguaje que tenía que usar era Java y por supuesto para resolver el sudoku tenía que decidir qué algoritmo usar, de acuerdo con la teoría, estudio del costa, etc. Cuando lo terminé anda que no estaba yo orgulloso, de esas veces que programas algo basándote extrictamene en la teoría de algoritmia, etc. Pues bien en este &lt;a href=&#34;http://dev.juokaz.com/mysql/solving-soduku-with-only-mysql&#34; target=&#34;_self&#34;&gt;post&lt;/a&gt; puedes encontrar una solución bastante peculiar. ¿El lenuaje usado? SQL!!! Sobre una base de datos de MySQL. En la teoría, dicha solución se puede exportar a cualquier base de datos.&#xA;Una solución más que curiosa.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El creador de MySQL abandona Sun</title>
+				<link>https://www.cyberhades.com/2009/02/07/el-creador-de-mysql-abandona-sun/</link>
+				<pubDate>Sat, 07 Feb 2009 22:25:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/07/el-creador-de-mysql-abandona-sun/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4394  aligncenter&#34; title=&#34;250px-mysql9&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/250px-mysql9.jpg&#34; alt=&#34;250px-mysql9&#34; width=&#34;250&#34; height=&#34;188&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Michael_Widenius&#34;&gt;Michael Widenius&lt;/a&gt; es el genio creador de nuestro venerado &lt;a href=&#34;http://es.wikipedia.org/wiki/MySQL&#34;&gt;MySQL&lt;/a&gt;. Al parecer no está satisfecho con el desarrollo de MySQL y piensa que podría hacer más contribuciones al software fuera de la compañía Sun. MySQL AB es el nombre de la actual empresa que fue comprada por Sun el pasado año.&lt;/p&gt;&#xA;&lt;p&gt;Michael tiene planes para fundar su propía compañía de software.&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://arstechnica.com/open-source/news/2009/02/unsatisfied-with-direction-mysql-creator-leaves-sun.ars&#34;&gt;ArsTechnica&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

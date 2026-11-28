@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>The Art of Assembly Languaje on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/the-art-of-assembly-languaje/</link>
+		<description>Recent content in The Art of Assembly Languaje on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 28 Oct 2010 08:30:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/the-art-of-assembly-languaje/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Art Of Assembly Languaje, un libro esencial y gratuito</title>
+				<link>https://www.cyberhades.com/2010/10/28/the-art-of-assembly-languaje-un-libro-esencial-y-gratuito/</link>
+				<pubDate>Thu, 28 Oct 2010 08:30:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/28/the-art-of-assembly-languaje-un-libro-esencial-y-gratuito/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;aoa by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aoa_5121754300_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aoa_5121754300_o_opt.gif&#34; alt=&#34;aoa&#34; width=&#34;269&#34; height=&#34;356&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Por motivos varios, he tenido que volver a programar en &lt;a href=&#34;http://es.wikipedia.org/wiki/Ensamblador&#34;&gt;ensamblador&lt;/a&gt; (y desensamblar también) algún que otro código (en Linux y Windows) y este libro la verdad es que ha sido realmente una auténtica revelación:&#xA;&lt;p&gt;&lt;a href=&#34;http://homepage.mac.com/randyhyde/webster.cs.ucr.edu/www.artofasm.com/index.html&#34;&gt;The Art of Assembly Languaje&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es un texto creado por &lt;a href=&#34;http://en.wikipedia.org/wiki/Randall_Hyde&#34;&gt;&lt;strong&gt;Randy Hyde&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;,&lt;/strong&gt; y&lt;strong&gt; &lt;/strong&gt;está considerado como uno de los mejores libros sobre ensamblador que existen.&lt;/p&gt;&#xA;&lt;p&gt;Aparte de ser bastante fácil de leer y estar escrito de forma bastante sencilla para lo complejo del tema, además tiene &lt;strong&gt;una versión para cada plataforma que necesites programar&lt;/strong&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

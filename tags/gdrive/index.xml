@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gdrive on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gdrive/</link>
+		<description>Recent content in Gdrive on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 22 Jan 2009 01:17:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gdrive/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Gdrive</title>
+				<link>https://www.cyberhades.com/2009/01/22/gdrive/</link>
+				<pubDate>Thu, 22 Jan 2009 01:17:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/22/gdrive/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-2980 aligncenter&#34; title=&#34;google-logoswz-small&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/google-logoswz-small-300x180.jpg&#34; alt=&#34;google-logoswz-small&#34; width=&#34;300&#34; height=&#34;180&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Parece ser que son más que rumores los que empiazan a circular sobre otro nuevo servicio que Google pretende poner a disposición del público. Google Drive o Gdrive como algunos ya lo han bautizado, es un servicio de almacenamiento virtual.&#xA;Como comentan en el siguiente &lt;a href=&#34;http://www.tgdaily.com/html_tmp/content-view-41094-140.html&#34; target=&#34;_self&#34;&gt;post&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p&gt;Gdrive es básicamente un almacenamiento basado en la nube que tendría 2 caras: un cliente de escritorio que mantiene una copia sincronizada de ficheros y carpetas locales en dicho disco virtual. Además, este servicio se integraría con otros servicios de Google, como Google Docs, GMail, Picasa, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

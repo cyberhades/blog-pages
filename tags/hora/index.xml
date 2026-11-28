@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hora on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hora/</link>
+		<description>Recent content in Hora on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 22 Jan 2009 08:00:31 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hora/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Unix Time</title>
+				<link>https://www.cyberhades.com/2009/01/22/unix-time/</link>
+				<pubDate>Thu, 22 Jan 2009 08:00:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/22/unix-time/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4063 aligncenter&#34; title=&#34;unix-logo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/01/unix-logo.gif&#34; alt=&#34;unix-logo&#34; width=&#34;128&#34; height=&#34;96&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Leo en la siguiente &lt;a href=&#34;http://www.sig-beer.net/unixtime/&#34; target=&#34;_self&#34;&gt;página&lt;/a&gt; que se acerca otro momento de celebracion geek. De acuerdo con la hora Unix, el proximo 13 de Febrero a las 6:31:30 pm, la hora Unix será 1234567890. Según comentan en dicha página una alineación numérica ocurre cada 34/35 años, mientras que un bilenio cada 33 años.&#xA;Eres lo suficiente geek como para celebrar dicho evento?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

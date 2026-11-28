@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Servers on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/servers/</link>
+		<description>Recent content in Servers on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Mar 2010 14:03:23 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/servers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Buscador de servidores</title>
+				<link>https://www.cyberhades.com/2010/03/07/buscador-de-servidores/</link>
+				<pubDate>Sun, 07 Mar 2010 14:03:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/07/buscador-de-servidores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12584  aligncenter&#34; title=&#34;shodan&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/shodan.png&#34; alt=&#34;&#34; width=&#34;528&#34; height=&#34;378&#34; /&gt;&lt;/p&gt;&#xA;Cuando digo servidores, me refiero a los servicios que sirven datos, como un servidor web, ssh, ftp, etc.&#xA;&lt;p&gt;En ciertas ocasiones nos puede interesar encontrar quien esta corriendo cierta versión de apache por ejemplo, o un IIS en el país X. Para ello tenemos este buscador llamado &lt;a href=&#34;http://www.shodanhq.com/&#34;&gt;Shodan&lt;/a&gt;, un buscador de nodos que corren ciertos servicios y digo nodo, porque el resultado puede ser un ordenador, como un router o cualquier otro dispositivo que esté conectado a internet.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

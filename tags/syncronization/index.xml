@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Syncronization on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/syncronization/</link>
+		<description>Recent content in Syncronization on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Feb 2010 04:32:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/syncronization/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Firefly</title>
+				<link>https://www.cyberhades.com/2010/02/22/firefly/</link>
+				<pubDate>Mon, 22 Feb 2010 04:32:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/22/firefly/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://senseable.mit.edu/flyfire/&#34;&gt;Firefly&lt;/a&gt; es un proyecto nacido en la prestigiosa MIT, iniciado por SENSEable City Laboratory en colaboración con ARES, cuyo objetivo es transformar cualquier espacio ordinario en un entorno de visión interactivo.&lt;/p&gt;&#xA;&lt;p&gt;En esta primera implementación han usado un gran número de micro-helicópteros. Cada micro-helicóptero contienen pequeños leds, lo que les permite actuar como un píxel de esta pantalla imaginaria, que a través de una sincronización de movimientos perfecta, han obtenidos resultados como los de este vídeo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

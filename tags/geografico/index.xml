@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Geografico on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/geografico/</link>
+		<description>Recent content in Geografico on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 28 Mar 2010 03:41:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/geografico/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bases de datos del mundo mundial</title>
+				<link>https://www.cyberhades.com/2010/03/28/bases-de-datos-del-mundo-mundial/</link>
+				<pubDate>Sun, 28 Mar 2010 03:41:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/28/bases-de-datos-del-mundo-mundial/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12999  aligncenter&#34; title=&#34;earth&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/earth.jpg&#34; alt=&#34;&#34; width=&#34;324&#34; height=&#34;324&#34; /&gt;&lt;/p&gt;&#xA;¿Cuántas veces has necesitado incluir en tu aplicación las ciudades de tu país, los códigos postales, las capitales, etc?&#xA;&lt;p&gt;&lt;a href=&#34;http://www.geonames.org/&#34;&gt;Geonames&lt;/a&gt; es lo que has necesitado. Este impresionante proyecto nos pone en bandeja todo tipo de información geográfica. Con información geográfica (población, altitud, etc) sobre más de 7 millones de lugares alrededor del planeta . Todo propiamente categorizado para facilitarnos su búsqueda.&lt;/p&gt;&#xA;&lt;p&gt;Además de poder acceder a la información a través de su web, también nos podemos &lt;a href=&#34;http://download.geonames.org/export/dump/&#34;&gt;bajar&lt;/a&gt; la&lt;a href=&#34;http://download.geonames.org/export/dump/readme.txt&#34;&gt; base de datos&lt;/a&gt;, que se genera de forma diaria para reflejar los cambios que se produzcan a diario. Si el bajarnos la base de datos no es una opción, entonces puedes usar los &lt;a href=&#34;http://www.geonames.org/export/#ws&#34;&gt;servicios web&lt;/a&gt; (Web Services), a través de los cuales puedes acceder a la misma información, pero sin tener que bajarte nada.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

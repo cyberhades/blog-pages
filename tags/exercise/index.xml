@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Exercise on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/exercise/</link>
+		<description>Recent content in Exercise on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Sep 2012 04:32:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/exercise/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ejercicio práctico: desde la inyección de SQL hasta el terminal</title>
+				<link>https://www.cyberhades.com/2012/09/10/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal/</link>
+				<pubDate>Mon, 10 Sep 2012 04:32:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/09/10/ejercicio-practico-desde-la-inyeccion-de-sql-hasta-el-terminal/</guid>
+				<description>&lt;a title=&#34;from_sqli_to_shell.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shellpng_7968107872_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/from_sqli_to_shellpng_7968107872_o_opt.png&#34; alt=&#34;from_sqli_to_shell.png&#34; width=&#34;379&#34; height=&#34;280&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Nada como un ejercicio práctico para aprender por uno mismo. En cuestiones de explotación de aplicaciones web nada como jugar a algún wargame, montarte tu propio sistema vulnerable y &lt;a href=&#34;http://www.informatica64.com/libros.aspx?id=hwsql&#34;&gt;buen libro&lt;/a&gt;, asistir a alguna clase con algún laboratorio de prácticas, etc o buscarte algún tutorial por la web.&lt;/p&gt;&#xA;&lt;p&gt;Este último, es el caso de este ejercicio práctico titulado:&lt;a href=&#34;https://www.pentesterlab.com/from_sqli_to_shell.html&#34;&gt; From SQL Injection to shell&lt;/a&gt;, cuya traducción sería más o menos: Desde la inyección de SQL hasta el terminal.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

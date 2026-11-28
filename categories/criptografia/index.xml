@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Criptografia on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/criptografia/</link>
+		<description>Recent content in Criptografia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 09 May 2020 11:23:28 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/criptografia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Creando certificados X.509 caducados</title>
+				<link>https://www.cyberhades.com/2020/05/09/creando-certificados-x.509-caducados/</link>
+				<pubDate>Sat, 09 May 2020 11:23:28 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2020/05/09/creando-certificados-x.509-caducados/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/expired-cert.png&#34; alt=&#34;Expired Certificate&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ayer hice una presentación sobre TLS para desarrolladores, bueno más bien un taller, y uno de los ejercicios consistía en ejecutar un servicio con un certificado caducado para hacer algunas pruebas.&lt;/p&gt;&#xA;&lt;p&gt;Para ello tenía que crearme un certificado caducado, y yo que soy muy listo, me dije nada, cuando cree al certificado lo pongo el número de días de caducidad en negativo y listo. Así, si queremos crear un certificado que caducó hace 5 días:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

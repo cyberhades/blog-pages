@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Curvas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/curvas/</link>
+		<description>Recent content in Curvas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 13 May 2013 14:51:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/curvas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Curvas de Bézier y Picasso</title>
+				<link>https://www.cyberhades.com/2013/05/13/curvas-de-bezier-y-picasso/</link>
+				<pubDate>Mon, 13 May 2013 14:51:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/13/curvas-de-bezier-y-picasso/</guid>
+				<description>&lt;img alt=&#34;s-pablo-picasso-large640&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/s-pablo-picasso-large640_8735517106_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;366&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Pablo Picasso. Foto: Herbert List&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Espectacular &lt;em&gt;post&lt;/em&gt; de la fantástica web &lt;a class=&#34;vt-p&#34; title=&#34;Math ∩ Programming&#34; href=&#34;http://jeremykun.com/2013/05/11/bezier-curves-and-picasso/&#34; rel=&#34;home&#34;&gt;Math ∩ Programming&lt;/a&gt; donde nos explican la &lt;strong&gt;teoría y luego la parametrización de las &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Curva_de_B%C3%A9zier&#34;&gt;Curvas de Bézier&lt;/a&gt;&lt;/strong&gt;, usando como modelos &lt;strong&gt;algunos grabados de &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Pablo_Picasso&#34;&gt;&lt;em&gt;Picasso&lt;/em&gt;&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;a class=&#34;vt-p&#34; title=&#34;beziercurve by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/beziercurve_8735516918_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;beziercurve&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/beziercurve_8735516918_o_opt.gif&#34; width=&#34;473&#34; height=&#34;378&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Curva Bézier (Wikipedia)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Finalmente, nos &lt;strong&gt;enseña a escribir código en &lt;em&gt;Javascript&lt;/em&gt; para dibujar estas curvas&lt;/strong&gt; y obtener algunos dibujos como el famoso grabado llamado &#34;&lt;em&gt;Perro&lt;/em&gt;&#34;:&lt;/p&gt;&#xA;&lt;a class=&#34;vt-p&#34; title=&#34;Perro by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/perro_8735514170_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;Perro&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/perro_8735514170_o_opt.jpg&#34; width=&#34;432&#34; height=&#34;216&#34; /&gt;&lt;/a&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;bezier-dog-for-web&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/bezier-dog-for-web_8734395445_o_opt.png&#34; width=&#34;500&#34; height=&#34;223&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;&#34;Perro&#34; y parámetros para dibujarlo&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

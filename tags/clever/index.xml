@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Clever on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/clever/</link>
+		<description>Recent content in Clever on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 28 Jan 2011 18:31:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/clever/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Clever Algorithms</title>
+				<link>https://www.cyberhades.com/2011/01/28/clever-algorithms/</link>
+				<pubDate>Fri, 28 Jan 2011 18:31:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/28/clever-algorithms/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;clever_algorithms.jpeg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/clever_algorithmsjpeg_5395549613_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/clever_algorithmsjpeg_5395549613_o_opt.jpg&#34; alt=&#34;clever_algorithms.jpeg&#34; width=&#34;212&#34; height=&#34;320&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.cleveralgorithms.com/&#34;&gt;Clever Algorithms&lt;/a&gt; es otro libro gratuito que te puedes descargar desde &lt;a href=&#34;http://www.lulu.com/product/file-download/clever-algorithms-nature-inspired-programming-recipes/14696557&#34;&gt;aquí&lt;/a&gt;, &lt;a href=&#34;http://www.cleveralgorithms.com/nature-inspired/index.html&#34;&gt;leer desde el navegador&lt;/a&gt; o también, como de costumbre, puedes &lt;a href=&#34;http://www.lulu.com/product/paperback/clever-algorithms-nature-inspired-programming-recipes/14696556&#34;&gt;comprar&lt;/a&gt; su versión impresa.&#xA;&lt;p&gt;El libro trata sobre el desarrollo de algoritmos sobre Inteligencia Artificial. Concretamente reúne un total de 45. Todos ellos escritos en Ruby.&lt;/p&gt;&#xA;&lt;p&gt;Aquí tenéis la tabla de contenido:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Background&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Introduction: What is AI, Problem Domains, Unconventional  Optimization, Book Organization, How to Read this Book, Further Reading&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Algorithms&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Stochastic Algorithms&lt;/strong&gt;: Random Search, Adaptive  Random Search, Stochastic Hill Climbing, Iterated Local Search, Guided  Local Search, Variable Neighborhood Search, Greedy Randomized Adaptive  Search, Scatter Search, Tabu Search, Reactive Tabu Search.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Evolutionary Algorithms&lt;/strong&gt;: Genetic Algorithm,  Genetic Programming, Evolution Strategies, Differential Evolution,  Evolutionary Programming, Grammatical Evolution, Gene Expression  Programming, Learning Classifier System, Non-dominated Sorting Genetic  Algorithm, Strength Pareto Evolutionary Algorithm.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Physical Algorithms&lt;/strong&gt;: Simulated Annealing, Extremal Optimization, Harmony Search, Cultural Algorithm, Memetic Algorithm.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Probabilistic Algorithms&lt;/strong&gt;: Population-Based  Incremental Learning, Univariate Marginal Distribution Algorithm,  Compact Genetic Algorithm, Bayesian Optimization Algorithm,  Cross-Entropy Method.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Swarm Algorithms&lt;/strong&gt;: Particle Swarm Optimization, Ant System, Ant Colony System, Bees Algorithm, Bacterial Foraging Optimization Algorithm.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Immune Algorithms&lt;/strong&gt;: Clonal Selection Algorithm,  Negative Selection Algorithm, Artificial Immune Recognition System,  Immune Network Algorithm, Dendritic Cell Algorithm.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Neural Algorithms&lt;/strong&gt;: Perceptron, Back-Propagation, Hopfield Network, Learning Vector Quantization, Self-Organizing Map.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Extensions&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Advanced Topics: Programming Paradigms, Devising New Algorithms,  Testing Algorithms, Visualizing Algorithms, Problem Solving Strategies,  Benchmarking Algorithms&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Appendix&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Ruby: Quick-Start Guide&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Y para el que le interese. También podéis acceder al proyecto del libro en &lt;a href=&#34;https://github.com/jbrownlee/CleverAlgorithms&#34;&gt;GitHub&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

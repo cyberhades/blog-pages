@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>NXC on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nxc/</link>
+		<description>Recent content in NXC on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Feb 2012 20:33:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nxc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Construyendo un robot con LEGO Mindstorms NXT 2.0 que resuelve el cubo de Rubik</title>
+				<link>https://www.cyberhades.com/2012/02/06/construyendo-un-robot-lego-mindstorm-que-resuelve-el-cubo-de-rubik/</link>
+				<pubDate>Mon, 06 Feb 2012 20:33:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/06/construyendo-un-robot-lego-mindstorm-que-resuelve-el-cubo-de-rubik/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;httpv://youtu.be/w3f-WyDqOUw&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este proyecto es de 2010 pero ahora que &lt;a href=&#34;http://www.cyberhades.com/2012/01/06/mi-regalo-de-reyes-lego-mindstorm-nxt-2-0/&#34;&gt;ya tengo mi kit&lt;/a&gt; }:-) es cuando le he prestado atención. Es un robot capaz de resolver el &lt;a href=&#34;http://es.wikipedia.org/wiki/Cubo_de_Rubik&#34;&gt;cubo de Rubik&lt;/a&gt; y &lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;strong&gt;sólo necesitas un kit de LEGO Mindstorm 2.0&lt;/strong&gt;&lt;/span&gt;. No es necesario cambiar o colorear las pegatinas del cubo (algunas otras soluciones lo requerían), &lt;strong&gt;esta versión reconoce perfectamente los colores del &lt;span style=&#34;text-decoration: underline;&#34;&gt;cubo original&lt;/span&gt;&lt;/strong&gt;. El resultado final es realmente espectacular, ya que &lt;strong&gt;no requiere ni webcam y ni siquiera conexión al ordenador&lt;/strong&gt; (aunque también dispone una forma más rápida para resolverlo con conexión al ordenador usando &lt;a href=&#34;http://www.tiltedtwister.com/download/tt2/tt2java.zip&#34;&gt;este programa en Java&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

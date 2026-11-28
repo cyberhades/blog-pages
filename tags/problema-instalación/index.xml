@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Problema Instalación on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/problema-instalaci%C3%B3n/</link>
+		<description>Recent content in Problema Instalación on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 13 Nov 2008 23:16:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/problema-instalaci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>WOTLK, tiene un problema en algunos DVD que no te deja instalarlos (hay una solución)</title>
+				<link>https://www.cyberhades.com/2008/11/13/wotlk-tiene-un-problema-en-algunos-dvd-que-no-te-deja-instalarlos-hay-una-solucion/</link>
+				<pubDate>Thu, 13 Nov 2008 23:16:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/13/wotlk-tiene-un-problema-en-algunos-dvd-que-no-te-deja-instalarlos-hay-una-solucion/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/lich.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2547  aligncenter&#34; title=&#34;lich&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/lich-300x223.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;La expansión &lt;a href=&#34;http://www.worldofwarcraft.com/wrath/&#34;&gt;Wrath of the Lich King (WOTLK)&lt;/a&gt; ya está en la calle.&lt;/p&gt;&#xA;&lt;p&gt;Pues después de tanta espera encima te puede aparecer el siguiente error:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;&amp;ldquo;No se puede instalar directx&amp;rdquo;&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;se para la instalación.&lt;/p&gt;&#xA;&lt;p&gt;El motivo es una carpeta corrupta, en concreto la &lt;strong&gt;\directx&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;¿Cómo lo hemos solucionado? muy simple, busca por internet la instalación de Directx (yo he encontrado &lt;a href=&#34;http://download.microsoft.com/download/8/1/e/81ed90eb-dd87-4a23-aedc-298a9603b4e4/directx_9c_redist.exe&#34;&gt;esta&lt;/a&gt; exacta a la del DVD del juego) creas una carpeta por ejemplo WOTLK y vuelca en dicha carpeta el contenido del DVD menos la carpeta del directx. Luego creas una que se llame igual (directx) dentro de la carpeta WOTLK y descomprime allí la instalación que has descargado de directx. Luego ejecuta el juego desde dicha carpeta nueva que has creado y listo, ya se instala.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

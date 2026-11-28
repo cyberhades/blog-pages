@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>M2ts on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/m2ts/</link>
+		<description>Recent content in M2ts on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 17 Mar 2009 16:30:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/m2ts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Convertir MKV para la Playstation 3, alta definición en la PS3</title>
+				<link>https://www.cyberhades.com/2009/03/17/convertir-mkv-para-la-playstation-3-alta-definicion-en-la-ps3/</link>
+				<pubDate>Tue, 17 Mar 2009 16:30:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/17/convertir-mkv-para-la-playstation-3-alta-definicion-en-la-ps3/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5180  aligncenter&#34; title=&#34;mkv2vob_configuration1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/mkv2vob_configuration1-300x272.png&#34; alt=&#34;mkv2vob_configuration1&#34; width=&#34;300&#34; height=&#34;272&#34; /&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Usando la fantástica herramienta de conversión &lt;a href=&#34;http://www.bitburners.com/software/mkv2vob/4026/&#34;&gt;mkv2vob&lt;/a&gt; podrás automatizar el proceso de conversión de los ficheros &lt;a href=&#34;http://es.wikipedia.org/wiki/Matroska&#34;&gt;.mkv &lt;/a&gt; (también llamado &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Matroska&#34;&gt;Matroska&lt;/a&gt;&lt;/strong&gt;) a otros formatos compatibles con la PS3, como por ejemplo &lt;strong&gt;.m2ts&lt;/strong&gt;, &lt;strong&gt;.vob&lt;/strong&gt; o &lt;strong&gt;.mpg&lt;/strong&gt;. &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Configurando &lt;em&gt;mkv2vob&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;Selecciona el lenguaje de audio para usar, si sólo hay uno esté se usará por defecto&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;Selecciona &#34;&lt;strong&gt;Video Transcoding&lt;/strong&gt;&#34; a &#34;Automatic&#34;&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt; Selecciona el subtítulo que quieras en la opción &#34;&lt;strong&gt;Preferred Subtittle Language&lt;/strong&gt;&#34;.&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&#34;&lt;strong&gt;File Splitting&lt;/strong&gt;&#34; es para definir el tamaño del fichero de salida&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&#34;&lt;strong&gt;Output File Extension&lt;/strong&gt;&#34;, selecciona el tipo de fichero de salida&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&#xA;&lt;div style=&#34;text-align: justify;&#34;&gt;&#34;&lt;strong&gt;Transcoding Codec&lt;/strong&gt;&#34; es para definir la calidad y la velocidad de decodificación. Por ejemplo MPEG-2 es rápido pero con menos calidad. La mejor pero más lenta, es X264.&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya sólo queda abrir el fichero .mkv y seleccionar la ubicación del fichero de salida.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

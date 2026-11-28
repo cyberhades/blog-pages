@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Payloads on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/payloads/</link>
+		<description>Recent content in Payloads on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 12 Jun 2017 22:38:38 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/payloads/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Payloads para todos los gustos contra aplicaciones web</title>
+				<link>https://www.cyberhades.com/2017/06/12/payloads-para-todos-los-gustos-contra-aplicaciones-web/</link>
+				<pubDate>Mon, 12 Jun 2017 22:38:38 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/06/12/payloads-para-todos-los-gustos-contra-aplicaciones-web/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/payloadjpg_35108991702_o_opt.jpg&#34; alt=&#34;Payloads&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*DVWA Payload con Burp Suite*&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;https://null-byte.wonderhowto.com/how-to/hack-like-pro-hack-web-apps-part-4-hacking-form-authentication-with-burp-suite-0163642/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   https://null-byte.wonderhowto.com/how-to/hack-like-pro-hack-web-apps-part-4-hacking-form-authentication-with-burp-suite-0163642/&#xA;&lt;/a&gt;&lt;/center&gt;&lt;/p&gt;&#xA;&lt;p&gt;Dependende de la tecnología, sistema, bases de datos, etc a la que nos enfrentemos, los vectores de ataques pueden variar. Por ejemplo, si estamos atacando una aplicación web que está conectada a una base de datos de MySQL, la inyección de código o &lt;em&gt;payload&lt;/em&gt; variará si nos enfrentamos a una base de datos de Oracle, PostgreSQL, etc.&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&#xA;&lt;a href=&#34;https://github.com/swisskyrepo/PayloadsAllTheThings&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Payloads All The Things&#xA;&lt;/a&gt;&lt;/em&gt; es un repositorio alojado en Github que almacena una buena cantidad de &lt;em&gt;payloads&lt;/em&gt; para aplicaciones web. Desde inecciones genéricas de SQL a ataques más específicos contra tecnologías concretas como Amazon S3, PHP, Apache Struts, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

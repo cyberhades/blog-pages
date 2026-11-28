@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Entries on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/entries/</link>
+		<description>Recent content in Entries on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 05 Mar 2010 01:46:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/entries/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Disfruta la lectura de tus noticias favoritas</title>
+				<link>https://www.cyberhades.com/2010/03/05/disfruta-la-lectura-de-tus-noticias-favoritas/</link>
+				<pubDate>Fri, 05 Mar 2010 01:46:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/05/disfruta-la-lectura-de-tus-noticias-favoritas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12538  aligncenter&#34; title=&#34;easy-to-read&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/easy-to-read.jpg&#34; alt=&#34;&#34; width=&#34;354&#34; height=&#34;330&#34; /&gt;&lt;/p&gt;&#xA;Eso es lo que nos permite este servicio llamado &lt;a href=&#34;http://lab.arc90.com/experiments/readability/&#34;&gt;Readability&lt;/a&gt;. Este servicio es super sencillo de usar y cambia la experiencia de la lectura en la web de forma astronómica, especialmente esas páginas cuya distribución y organización dejan mucho que desear y cuya lectura se hace casi imposible.&#xA;&lt;p&gt;La forma de usar este servicio es muy sencilla. Sólo tenéis que visitar su &lt;a href=&#34;http://lab.arc90.com/experiments/readability/&#34;&gt;página&lt;/a&gt;, seleccionar el estilo de lectura (ebook, periódico, novela, etc), el tamaño de la letra y el tipo de margen. Luego arrastras el botón que dice &amp;ldquo;Readability&amp;rdquo; a tu barra de marcadores (bookmarks). Una vez hecho sólo tienes que visitar tu &lt;a href=&#34;http://www.cyberhades.com/&#34;&gt;blog favorito&lt;/a&gt;, seleccionar la entrada que quieras leer y hacer click sobre el marcador (bookmarklet) que acabamos de crear.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Illuminato X Machina on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/illuminato-x-machina/</link>
+		<description>Recent content in Illuminato X Machina on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 20 Aug 2009 19:21:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/illuminato-x-machina/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Illuminato X Machina, un array de miniordenadores</title>
+				<link>https://www.cyberhades.com/2009/08/20/illuminato-x-machina-un-array-de-miniordenadores/</link>
+				<pubDate>Thu, 20 Aug 2009 19:21:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/20/illuminato-x-machina-un-array-de-miniordenadores/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;496&#34; height=&#34;304&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/ZBFoFYhC9B4&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;496&#34; height=&#34;304&#34; src=&#34;http://www.youtube.com/v/ZBFoFYhC9B4&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Fantástico proyecto &lt;em&gt;Open Source&lt;/em&gt; de Hardware con el cual podemos crear un sistema al estilo &#34;celular&#34; de miniordenadores  (o&lt;em&gt; célula de placa base&lt;/em&gt;) conectados entre sí y de esta forma poder incremetar la potencia de proceso y cálculo de forma sencilla. Cada módulo es un ordenador completo con su propio &lt;strong&gt;procesador&lt;/strong&gt;,&lt;strong&gt; almacenamiento&lt;/strong&gt; y &lt;strong&gt;comunicaciones&lt;/strong&gt;. En concreto es un procesador de 72 MHz ARM con 56 I/O (digitales) pines.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

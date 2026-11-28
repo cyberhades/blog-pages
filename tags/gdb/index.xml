@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gdb on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gdb/</link>
+		<description>Recent content in Gdb on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Oct 2013 03:08:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gdb/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Depurando binarios Linux desde el navegador</title>
+				<link>https://www.cyberhades.com/2013/10/17/depurando-binarios-linux-desde-el-navegador/</link>
+				<pubDate>Thu, 17 Oct 2013 03:08:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/17/depurando-binarios-linux-desde-el-navegador/</guid>
+				<description>&lt;a title=&#34;schemdbg.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/schemdbgpng_10320669485_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;schemdbg.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/schemdbgpng_10320669485_o_opt.png&#34; width=&#34;500&#34; height=&#34;246&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya os hablamos de &lt;a href=&#34;http://www.cyberhades.com/2013/07/12/voltron-tmux-gdb-sexy/&#34;&gt;Voltron&lt;/a&gt;, un servicio que usando la flexibilidad de &lt;a href=&#34;http://www.gnu.org/software/gdb/&#34;&gt;GDB&lt;/a&gt; nos permitía crear a través de varios terminales una interfaz un poco más amena que la nos ofrece el propio GDB.&lt;/p&gt;&#xA;&lt;p&gt;Usando la misma idea y necesidad (depuración de binarios bajo Linux), &lt;a href=&#34;https://github.com/hexgolems/schem&#34;&gt;SchemDBG&lt;/a&gt; es una interfaz gráfica escrita en &lt;a href=&#34;http://coffeescript.org/&#34;&gt;CoffeeScript&lt;/a&gt; y enfocada con un único navegador en mente: &lt;a href=&#34;http://www.chromium.org/&#34;&gt;Chromium&lt;/a&gt;, la versión &lt;em&gt;open source&lt;/em&gt; de Google Chrome. Aunque dicho interfaz podría funcionar en otros navegadores, los creadores de la misma, en principio, no piensan dar soporte al resto y el desarrollo seguirá enfocado a Chromium.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Voltron &#43; tmux == GDB Sexy</title>
+				<link>https://www.cyberhades.com/2013/07/12/voltron-tmux-gdb-sexy/</link>
+				<pubDate>Fri, 12 Jul 2013 03:52:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/12/voltron-tmux-gdb-sexy/</guid>
+				<description>&lt;a title=&#34;paneles3.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/paneles3png_9264414333_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;paneles3.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/paneles3png_9264414333_o_opt.png&#34; width=&#34;500&#34; height=&#34;314&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando hablamos de desensamblar un binario en sistemas Linux, BSD o Macs, el depurador de facto es &lt;a href=&#34;http://www.gnu.org/software/gdb/&#34;&gt;GDB&lt;/a&gt; o GNU Debugger. Sí, tenemos otras opciones como &lt;a href=&#34;https://www.hex-rays.com/products/ida/index.shtml&#34;&gt;IDA Pro&lt;/a&gt; o &lt;a href=&#34;http://www.hopperapp.com/&#34;&gt;Hopper&lt;/a&gt;, pero ambas son comerciales, la primera te cuesta un riñón y a menos que te ganes la vida con ello no la veo muy rentable y la segunda, aunque apunta alto y es barata, todavía está un poco inmadura.&lt;/p&gt;&#xA;&lt;p&gt;Si usas GDB de vez en cuando, ya conocerás el famoso fichero de configuración (.gdbinit) de &lt;a href=&#34;http://reverse.put.as/2011/06/20/gdb-init-v7-4/&#34;&gt;reverse.put.as&lt;/a&gt;, que hace la interfaz del depurador mucha más amena, pero se echa de menos una interfaz un poco más completa, algo así como &lt;a href=&#34;http://www.ollydbg.de/&#34;&gt;Ollygdb&lt;/a&gt; o &lt;a href=&#34;http://debugger.immunityinc.com/&#34;&gt;ImmunityDebugger&lt;/a&gt;, algo que nos permita ver el código que estamos ejecutando, la pila, los registros, memoria, etc. Todo en a la vez en la misma pantalla.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Introducción rápida a GDB</title>
+				<link>https://www.cyberhades.com/2009/12/19/introduccion-rapida-a-gdb/</link>
+				<pubDate>Sat, 19 Dec 2009 08:51:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/19/introduccion-rapida-a-gdb/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9012  aligncenter&#34; title=&#34;gdb&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/gdb.jpg&#34; alt=&#34;gdb&#34; width=&#34;200&#34; height=&#34;125&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Cómo muchos ya sabéis, &lt;a href=&#34;http://www.gnu.org/software/gdb/&#34;&gt;GDB&lt;/a&gt; es el depurador por excelencia de sistemas &lt;a href=&#34;http://www.gnu.org/&#34;&gt;GNU&lt;/a&gt; y del que ya hablamos en su día &lt;a href=&#34;http://www.cyberhades.com/2009/10/17/depurando-sobre-irc/&#34;&gt;aquí&lt;/a&gt; sobre el potencial del mismo con la salida de la versión 7.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://betterexplained.com/articles/debugging-with-gdb/&#34;&gt;este enlace&lt;/a&gt; podéis encontrar una introducción muy escueta y breve, pero que te ayudará sin duda alguna a adentrarte y conocer el uso de este magnífico depurador.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurando sobre IRC</title>
+				<link>https://www.cyberhades.com/2009/10/17/depurando-sobre-irc/</link>
+				<pubDate>Sat, 17 Oct 2009 10:39:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/17/depurando-sobre-irc/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9012  aligncenter&#34; title=&#34;gdb&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/gdb.jpg&#34; alt=&#34;gdb&#34; width=&#34;200&#34; height=&#34;125&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Con la recién salida versión 7 de &lt;a href=&#34;http://www.gnu.org/software/gdb/&#34;&gt;gdb&lt;/a&gt;, el depurador por excelencia de &lt;a href=&#34;http://www.gnu.org/&#34;&gt;GNU&lt;/a&gt; y el soporte de &lt;a href=&#34;http://www.python.org/&#34;&gt;Python&lt;/a&gt; dentro del mismo, las posibilidades de depuración se han ampliado enormemente. En este &lt;a href=&#34;http://blogs.gnome.org/alexl/2009/10/09/gdb-over-irc/&#34;&gt;post&lt;/a&gt; podemos ver un ejemplo de como depurar una aplicación a través de &lt;a href=&#34;http://www.xchat.org/&#34;&gt;xchat&lt;/a&gt; usando un pequeño &lt;a href=&#34;http://www.gnome.org/~alexl/git/xchat-gdb.git/&#34;&gt;script en Python&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

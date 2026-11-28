@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Media Lab on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/media-lab/</link>
+		<description>Recent content in Media Lab on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 15 Dec 2009 09:50:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/media-lab/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nueva pantalla para TV, smartphones,...</title>
+				<link>https://www.cyberhades.com/2009/12/15/nueva-pantalla-para-tv-smartphones/</link>
+				<pubDate>Tue, 15 Dec 2009 09:50:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/15/nueva-pantalla-para-tv-smartphones/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;En el laboratorio Media Lab del MIT han desarrollado una tecnología que pudiera ser la base para nuevas pantallas de televisores y demás dispositivos de imagen.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Dicha tecnología convierte pantallas LCD en cámaras que proporcionan control gestual de los objetos en pantalla. Con lo que ya no haría falta ni tocar la pantalla para desplazarse por los menús de las aplicaciones.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;http://web.mit.edu/newsoffice/2009/gestural-computing.html&#34; target=&#34;_blank&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-10620&#34; title=&#34;20091210144808-1 (Small)&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/20091210144808-1-Small-300x225.jpg&#34; alt=&#34;20091210144808-1 (Small)&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;He enlazado el &lt;em&gt;link&lt;/em&gt; de la página web del MIT con la imagen. Allí mismo encontraréis un vídeo explicativo (en inglés) de cómo se consigue esto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

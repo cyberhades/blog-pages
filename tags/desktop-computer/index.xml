@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Desktop Computer on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/desktop-computer/</link>
+		<description>Recent content in Desktop Computer on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2009 16:51:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/desktop-computer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>FASTRA II</title>
+				<link>https://www.cyberhades.com/2009/12/17/fastra-ii/</link>
+				<pubDate>Thu, 17 Dec 2009 16:51:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/17/fastra-ii/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://fastra2.ua.ac.be/&#34;&gt;FASTRA II&lt;/a&gt;, según sus creadores, es el ordenador de escritorio más rápido del mundo. Compuesto por 7 tarjetas de vídeo y un total de 13 GPUs, unidades de procesamiento gráfico. En el vídeo que os dejo a continuación podéis ver el maquinón y algunas de las travas que han encontrado a la hora de montar todo el hardware, como la instalación de las tarjetas gráficas, los problemas de la BIOS a la hora de reconocer todas esas tarjetas, la ayuda de ASUS con una BIOS personalizada para el reconocimiento del hardware de vídeo y los pequeños hacks que la han tenido que hacer al kernel de Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

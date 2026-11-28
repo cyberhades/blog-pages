@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Monitor on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/monitor/</link>
+		<description>Recent content in Monitor on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 01 Apr 2017 21:46:26 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/monitor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Monitor de sistema para macOS</title>
+				<link>https://www.cyberhades.com/2017/04/01/monitor-app/</link>
+				<pubDate>Sat, 01 Apr 2017 21:46:26 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/04/01/monitor-app/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/monitor-apppng_33743155106_o_opt.png&#34; alt=&#34;Monitor.app&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Monitor.app*&lt;/center&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;https://www.fireeye.com/blog/threat-research/2017/03/introducing_monitor.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   FireEye ha creado una herramienta&#xA;&lt;/a&gt; para macOS llaamada &#xA;&lt;a href=&#34;https://www.fireeye.com/services/freeware/monitor.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Monitor.app&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Esta es una herramienta de escritorio que te permite monitorizar ciertos eventos del sistema, tales como:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ejecución de procesos con argumentos en línea de comandos&lt;/li&gt;&#xA;&lt;li&gt;Creación de ficheros (si se escriben datos)&lt;/li&gt;&#xA;&lt;li&gt;Renombramiento de ficheros&lt;/li&gt;&#xA;&lt;li&gt;Actividad de red&lt;/li&gt;&#xA;&lt;li&gt;Peticiones y respuestas DNS&lt;/li&gt;&#xA;&lt;li&gt;Carga dinámica de librerías&lt;/li&gt;&#xA;&lt;li&gt;Eventos de consola (TTY)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Viene a ser algo así como la famosa herramienta Procmon de &#xA;&lt;a href=&#34;https://technet.microsoft.com/en-us/sysinternals/bb842062.aspx&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Sysinternal&#xA;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Analizando la actividad de tu sistema Linux</title>
+				<link>https://www.cyberhades.com/2014/05/09/analizando-la-actividad-de-tu-sistema-linux/</link>
+				<pubDate>Fri, 09 May 2014 18:15:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/05/09/analizando-la-actividad-de-tu-sistema-linux/</guid>
+				<description>&lt;a title=&#34;Sysdig.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sysdigjpg_13959349128_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sysdigjpg_13959349128_o_opt.jpg&#34; alt=&#34;Sysdig.jpg&#34; width=&#34;450&#34; height=&#34;450&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Puedes tener muchas razones por las que quieras monitorizar el comportamiento o actividad de un sistema, ya sean por razones de seguridad, rendimiento, etc.&lt;/p&gt;&#xA;&lt;p&gt;Actualmente, en los sistemas basados en el núcleo de Linux tienes un buen puñado de utilidades que te permiten llevar a cabo esta tarea, pero en esta entrada quiero hablar sobre una que yo particularmente no conocía llamada: &lt;a href=&#34;http://www.sysdig.org/&#34;&gt;sysdig&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Sysdig es una herramienta open source que nos permite guardar el estado y actividad del sistema y más tarde filtrar y analizar. Según la propia web de Sysdig, es una mezcla de strace + tcpdump + lsof + funcionalidad extra con la ayuda de un poco de &lt;a href=&#34;http://www.lua.org/&#34;&gt;Lua&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Monitor de temperatura y humedad con Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2013/04/09/monitor-de-temperatura-y-humedad-con-raspberry-pi/</link>
+				<pubDate>Tue, 09 Apr 2013 03:57:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/09/monitor-de-temperatura-y-humedad-con-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;2013-04-08_21-26-18_738.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;2013-04-08_21-26-18_738.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Otro de los proyectitos con los que estuve jugando hace algún tiempo, pero que nunca tuve la oportunidad de compartir en el blog, fue un monitor de temperatura y humedad con Raspberry Pi.&lt;/p&gt;&#xA;&lt;p&gt;La idea es muy sencilla. Es el poder saber la temperatura y humedad que hace en una habitación (o donde se encuentre nuestro Raspberry Pi) en todo momento.&lt;/p&gt;&#xA;&lt;p&gt;Para este proyecto, además de un Raspberry Pi con su conector de corriente y tu tarjeta con Raspbian, usé &lt;a href=&#34;http://www.adafruit.com/products/385&#34;&gt;este sensor&lt;/a&gt;. Este sensor tiene una precisión bastante buena:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>YAPM: ¿mejor que Process Explorer de SysInternals?</title>
+				<link>https://www.cyberhades.com/2010/03/06/yapm-%c2%bfmejor-que-process-explorer-de-sysinternals/</link>
+				<pubDate>Sat, 06 Mar 2010 11:25:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/06/yapm-%c2%bfmejor-que-process-explorer-de-sysinternals/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12558 aligncenter&#34; title=&#34;YetAnotherProcessMonitor&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/YetAnotherProcessMonitor.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;298&#34; /&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&#xA;&lt;p&gt;Todos conocemos el &lt;a href=&#34;http://www.cyberhades.com/2008/03/29/process-explorer-no-podras-vivir-sin-el-nunca-mas/&#34;&gt;Process Explorer de SysInternals &lt;/a&gt;(herramienta fundamental e imprescindible para analizar tu sistema), pues en &lt;a href=&#34;http://4sysops.com/archives/free-yapm-yet-another-remote-process-monitor/&#34;&gt;4SysOps&lt;/a&gt; nos comentan que &lt;a href=&#34;http://yaprocmon.sourceforge.net/&#34;&gt;YAPM &lt;/a&gt;(gratuito) incluso es mejor &amp;hellip; pero eso tienen que demostrarlo.&lt;/p&gt;&#xA;&lt;p&gt;Vamos a ver alguna de sus características:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Mejor diseño de los botones e interface&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Control de procesos en equipos remotos (vía &lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_Management_Instrumentation&#34;&gt;WMI &lt;/a&gt;ó servidor YAPM propio)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;No sólo podrás monitorizar procesos, también tareas, trabajos y servicios (task, jobs &amp;amp; services).&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Varios métodos de matar (kill) un proceso y sus hilos.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Ver dependencias, podrás ver las &lt;a href=&#34;http://es.wikipedia.org/wiki/Dll&#34;&gt;DLL&lt;/a&gt; de las que depende un proceso. Sólo funciona en Vista y XP, pero no en Windows 7.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Método avanzado de búsqueda.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Monitor de red integrado, ideal para saber qué procesos tiene alguna conexión establecida.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Yo de momento tengo los dos, pero me está gustando este &lt;strong&gt;YAPM&lt;/strong&gt;.&#xA;&lt;p&gt;Descárgalo de su web oficial &lt;a href=&#34;http://yaprocmon.sourceforge.net/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ajuste de la iluminación del monitor: F.lux</title>
+				<link>https://www.cyberhades.com/2009/10/13/ajuste-de-la-iluminacion-del-monitor-f-lux/</link>
+				<pubDate>Tue, 13 Oct 2009 10:33:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/13/ajuste-de-la-iluminacion-del-monitor-f-lux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-8938 aligncenter&#34; title=&#34;flux-icon (Small)&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/flux-icon-Small-300x300.png&#34; alt=&#34;flux-icon (Small)&#34; width=&#34;210&#34; height=&#34;210&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Programa que modifica la iluminación y la &lt;a href=&#34;http://es.wikipedia.org/wiki/Temperatura_de_color&#34; target=&#34;_blank&#34;&gt;temperatura de color&lt;/a&gt; de tu monitor en función de las coordenadas en las que te encuentres. Para los que trabajamos bajo la luz del fluorescente, presenta también una variable.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a href=&#34;http://stereopsis.com/flux/&#34; target=&#34;_blank&#34;&gt;http://stereopsis.com/flux/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Yo ya los estoy probando a ver que tal funciona. Disponible para Mac, Linux y Windows.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Visto en &lt;a href=&#34;http://meneame.net/&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;Meneame&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Key Status Monitor</title>
+				<link>https://www.cyberhades.com/2009/07/11/key-status-monitor/</link>
+				<pubDate>Sat, 11 Jul 2009 10:02:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/11/key-status-monitor/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-7217  aligncenter&#34; title=&#34;keystatus&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/07/keystatus-300x63.jpg&#34; alt=&#34;keystatus&#34; width=&#34;300&#34; height=&#34;63&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.programmer-art.org/projects/key-status-monitor&#34;&gt;Key Status Monitor&lt;/a&gt; no es más que una pequeña aplicación en GTK+ escrita en Python, que básicamente, lo que hace es mostrar las pulsaciones de tecla y los clicks del ratón en pantalla.&#xA;Y alguna se preguntará que vaya tontería, para que quiero yo eso. Pues te puede ser muy útil si eres de los que haces screencasts o vídeo tutoriales. Digamos que por ejemplo estás demostrando a alguien como copiar los ficheros de una carpeta a otra usando el teclado, Ctrl+a, Ctrl+c y Ctrl+v. ¿Cómo muestras eso por pantalla? ¿Escribes un texto en plan bocadillo de cómic diciendo: &amp;ldquo;ahora pulsa Ctrl+a para seleccionar todos los ficheros&amp;rdquo;? Desde mi punto de vista, este pequeño software, Key Status Monitor, le daría un toque profesional a tus vídeos en esos casos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

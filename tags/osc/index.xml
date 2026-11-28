@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>OSC on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/osc/</link>
+		<description>Recent content in OSC on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 24 Mar 2009 08:30:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/osc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arduino: Controlado desde el iPhone/iPod</title>
+				<link>https://www.cyberhades.com/2009/03/24/arduino-controlado-desde-el-iphoneipod/</link>
+				<pubDate>Tue, 24 Mar 2009 08:30:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/24/arduino-controlado-desde-el-iphoneipod/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/arduino-osc.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-5345&#34; title=&#34;arduino-osc&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/arduino-osc-300x225.jpg&#34; alt=&#34;arduino-osc&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Utilizando en el iPhone/iPod Touch el programa &lt;a href=&#34;http://recotana.com/iphone/iosc/en/index.html&#34;&gt;iOSC&lt;/a&gt; (mediante el protocolo Open Sound Control) y mediante el uso de la libreria &lt;a href=&#34;http://recotana.com/recotanablog/?page_id=222&#34;&gt;OSC&lt;/a&gt;, podremos controlar mediante WiFi nuestros proyectos con Arduino.&lt;/p&gt;&#xA;&lt;p&gt;El software para el iPhone/iPod Touch está disponible en la AppStore por 2,39€.&lt;/p&gt;&#xA;&lt;p&gt;Visto en: &lt;a href=&#34;http://blog.makezine.com/archive/2009/03/osc_library_for_arduino.html?CMP=OTC-0D6B48984890&#34;&gt;MAKE&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

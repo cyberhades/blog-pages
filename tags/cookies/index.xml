@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cookies on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cookies/</link>
+		<description>Recent content in Cookies on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 30 Jan 2014 01:05:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cookies/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>XSS y MySQL FILE</title>
+				<link>https://www.cyberhades.com/2014/01/30/xss-y-mysql-file/</link>
+				<pubDate>Thu, 30 Jan 2014 01:05:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/30/xss-y-mysql-file/</guid>
+				<description>&lt;a title=&#34;xss_and_mysql_file.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xss_and_mysql_filepng_12212951945_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;xss_and_mysql_file.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xss_and_mysql_filepng_12212951945_o_opt.png&#34; width=&#34;311&#34; height=&#34;218&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pentesterlab.com/exercises/xss_and_mysql_file/&#34;&gt;XSS and MySQL FILE&lt;/a&gt; es el título de un nuevo laboratorio que &lt;a href=&#34;https://pentesterlab.com/&#34;&gt;PentesterLab&lt;/a&gt; ha creado. En esta ocasión el objetivo es aprender como robar las cookies de otro usuario (Administrador) usando técnicas de Cross Site Scripting (XSS).&lt;/p&gt;&#xA;&lt;p&gt;Es un laboratorio para principiantes y todo lo que necesitas son conocimientos básicos sobre HTTP y PHP, además de un software de virtualización para poder correr la máquina virtual que te puedes descargar desde &lt;a href=&#34;http://files.pentesterlab.com/xss_and_mysql_file/xss_and_mysql_file.iso&#34;&gt;aquí en su versión de 64bits&lt;/a&gt; o desde &lt;a href=&#34;http://files.pentesterlab.com/xss_and_mysql_file/xss_and_mysql_file_i386.iso&#34;&gt;aquí si prefieres la versión de 32bits&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Suplantación de identidad a través del robo de cookies débilmente cifradas</title>
+				<link>https://www.cyberhades.com/2013/11/19/suplantacion-de-identidad-a-traves-del-robo-de-cookies-debilmente-cifradas/</link>
+				<pubDate>Tue, 19 Nov 2013 05:00:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/19/suplantacion-de-identidad-a-traves-del-robo-de-cookies-debilmente-cifradas/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ecb.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ecbpng_10937540693_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;ecb.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ecbpng_10937540693_o_opt.png&#34; width=&#34;376&#34; height=&#34;250&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;https://pentesterlab.com/exercises/ecb/&#34;&gt;ECB (Electronic codebook)&lt;/a&gt; es otro de los magníficos ejercicios de &lt;a href=&#34;https://pentesterlab.com&#34;&gt;PentesterLab&lt;/a&gt; en el que podemos aprender a robar cookies que usan &lt;a href=&#34;http://es.wikipedia.org/wiki/Modos_de_operaci%C3%B3n_de_una_unidad_de_cifrado_por_bloques&#34;&gt;cifrado ECB&lt;/a&gt; o por bloques, de forma débil, del cual nos podríamos a provechar para suplantar la identidad de otro usuario.El ejercicio es de iniciación y todo lo que se requieren son conocimientos básicos de PHP y HTTP, además de un software de virtualización (VirtaulBox o VMPlayer por ejemplo).Como de costumbre te puedes descargar la máquina virtual para &lt;a href=&#34;http://files.pentesterlab.com/ecb/ecb_i386.iso&#34;&gt;32&lt;/a&gt; ó &lt;a href=&#34;http://files.pentesterlab.com/ecb/ecb.iso&#34;&gt;64&lt;/a&gt; bits además del &lt;a href=&#34;http://files.pentesterlab.com/ecb/ecb.pdf&#34;&gt;PDF&lt;/a&gt; que nos guía a través del ejercicio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Y el buen pastor tiene que matar a la oveja</title>
+				<link>https://www.cyberhades.com/2010/10/29/y-el-buen-pastor-tiene-que-matar-a-la-oveja/</link>
+				<pubDate>Fri, 29 Oct 2010 12:49:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/29/y-el-buen-pastor-tiene-que-matar-a-la-oveja/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;clip_image003 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/clip_image003_5125255113_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/clip_image003_5125255113_o_opt.jpg&#34; alt=&#34;clip_image003&#34; width=&#34;350&#34; height=&#34;326&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Ya hemos hablado de &lt;a href=&#34;http://www.cyberhades.com/2010/10/25/robo-de-sesiones-web-a-golpe-de-raton/&#34;&gt;Firesheep&lt;/a&gt; y de una &lt;a href=&#34;http://www.cyberhades.com/2010/10/27/i-browsed-twitter-insecurely-on-a-public-network-and-all-i-got-was-this-lousy-tweet-httpjonty-co-ukidiocy-what/&#34;&gt;replica&lt;/a&gt; de dicha aplicación, pero después del revuelo que se ha montado, claro el pastor del rebaño tenía que hacer algo.&#xA;&lt;p&gt;&lt;a href=&#34;http://notendur.hi.is/~gas15/FireShepherd/&#34;&gt;FireShepherd&lt;/a&gt; es una aplicación &lt;a href=&#34;http://notendur.hi.is/~gas15/FireShepherd/FireShepherd.cpp&#34;&gt;escrita&lt;/a&gt; en C++ que lo que hace es inundar la red en la que estás, con cookies falsas. Según el autor del mismo, éste mata a Firesheep. Viendo las cookies que genera, seguramente produzca algún error en Firesheep que hace que éste se cuelgue. Este es un ejemplo de la cookie que genera:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

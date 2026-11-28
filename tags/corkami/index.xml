@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Corkami on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/corkami/</link>
+		<description>Recent content in Corkami on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 24 Dec 2013 02:42:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/corkami/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Posters sobre la estructura interna de varios ficheros binarios</title>
+				<link>https://www.cyberhades.com/2013/12/24/posters-sobre-la-estructura-interna-de-varios-ficheros-binarios/</link>
+				<pubDate>Tue, 24 Dec 2013 02:42:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/24/posters-sobre-la-estructura-interna-de-varios-ficheros-binarios/</guid>
+				<description>&lt;a title=&#34;sTlWJW6.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/stlwjw6png_11523620184_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;sTlWJW6.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/stlwjw6png_11523620184_o_opt.png&#34; width=&#34;333&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya hemos publicado con anterioridad &lt;a href=&#34;http://www.cyberhades.com/?s=corkami&#34;&gt;alguna entrada&lt;/a&gt; sobre los magníoficos pósters de &lt;a href=&#34;http://code.google.com/p/corkami/&#34;&gt;Corkami&lt;/a&gt;. Esta vez y a modo de regalo de navidad, Ange Albertini (nombre de pila del autor de los mismos) nos regala un pack con 7 pósters:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;PE (Portable Executable, binarios ejecutables de Windows)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;COM (binarios ejecutables de Microsoft creado en 1981&lt;/li&gt;&#xA;&#x9;&lt;li&gt;ELF (binarios ejecutables en sistemas *NIX)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mach-O (binarios de OS X)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Clase Java (ficheros compilados Java)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;PDF&lt;/li&gt;&#xA;&#x9;&lt;li&gt;ZIP&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;El archivo con los 7 póster lo podéis descargar desde &lt;a href=&#34;http://corkami.googlecode.com/files/ChristmasGIFts.zip&#34;&gt;aquí&lt;/a&gt;. Además de los posters, en dicho archivo también podrás encontrar algunos ejemplos de como crear dichos ficheros en ensamblador.&#xA;&lt;p&gt;El archivo está protegido con la contraseña: 123456&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

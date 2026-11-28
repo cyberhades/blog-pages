@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>DLL on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dll/</link>
+		<description>Recent content in DLL on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 31 May 2008 11:49:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dll/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Herramienta para registrar librerías (DLL, OCX, etc ...)</title>
+				<link>https://www.cyberhades.com/2008/05/31/herramienta-para-registrar-librerias-dll-ocx-etc-2/</link>
+				<pubDate>Sat, 31 May 2008 11:49:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/05/31/herramienta-para-registrar-librerias-dll-ocx-etc-2/</guid>
+				<description>&lt;div style=&#34;float: right; margin-left: 10px; margin-bottom: 10px;&#34;&gt;&lt;a title=&#34;photo sharing&#34; href=&#34;http://www.flickr.com/photos/25379671@N02/2538426822/&#34;&gt;&lt;img style=&#34;border: solid 2px #000000;&#34; src=&#34;http://farm3.static.flickr.com/2379/2538426822_fcf2703989_m.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;Actualmente siempre lo había hecho de la siguiente manera:&lt;/div&gt;&#xA;&lt;strong&gt;Regsvr32 [/u] [/s] fichero&lt;/strong&gt;&#xA;&lt;p&gt;(/u para &amp;ldquo;desregistrarla&amp;rdquo; /s para hacerlo sin mensajes, modo silencioso)&lt;/p&gt;&#xA;&lt;p&gt;Pero he visto en 4sysops:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://4sysops.com/archives/emsa-register-dll-tool-register-programs-with-a-gui/&#34;&gt;&#xA;&lt;a href=&#34;http://4sysops.com/archives/emsa-register-dll-tool-register-programs-with-a-gui/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://4sysops.com/archives/emsa-register-dll-tool-register-programs-with-a-gui/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Una aplicación llamada EMSA Register DLL Tool&lt;/p&gt;&#xA;&lt;p&gt;Algunas ventajas, interfaz gráfico, algunas herramientas extras como por ejemplo comparar ActiveX, free, y funciona bajo Windows XP y Windows Vista.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sqli on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sqli/</link>
+		<description>Recent content in Sqli on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 16 Dec 2015 21:50:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sqli/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Contenedor Docker con prácticas de SQLi</title>
+				<link>https://www.cyberhades.com/2015/12/16/contenedor-docker-con-practicas-de-sqli/</link>
+				<pubDate>Wed, 16 Dec 2015 21:50:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/16/contenedor-docker-con-practicas-de-sqli/</guid>
+				<description>&lt;a title=&#34;audi_sqli.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/audi_sqlipng_23167581124_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/audi_sqlipng_23167581124_o_opt.png&#34; alt=&#34;audi_sqli.png&#34; width=&#34;500&#34; height=&#34;279&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En mi afán por aprender y familiarizarme con el entorno de contenedores y más específicamente con &lt;a href=&#34;http://www.docker.com/&#34;&gt;Docker&lt;/a&gt;, he creado un contenedor con una aplicación web vulnerable diseñada para la práctica de ataques de &lt;a href=&#34;https://es.wikipedia.org/wiki/Inyecci%C3%B3n_SQL&#34;&gt;inyección de SQL&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El código de dicha web no lo he creado yo y está disponible en &lt;a href=&#34;https://github.com/Audi-1/sqli-labs&#34;&gt;Github&lt;/a&gt;. De hecho, tampoco es algo nuevo, pero cumple con el propósito de &amp;ldquo;mi práctica&amp;rdquo;. Las lecciones son perfectamente válidas, porque la inyección de SQL es todavía un factor muy presente en las aplicaciones web.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Afina tu SQLi-Fu</title>
+				<link>https://www.cyberhades.com/2012/07/08/afina-tu-sqli-fu/</link>
+				<pubDate>Sun, 08 Jul 2012 21:24:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/08/afina-tu-sqli-fu/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sql_injectiongif_7530052028_o_opt.gif&#34; alt=&#34;sqli&#34; /&gt;&#xA;&lt;p&gt;Nada mejor y más seguro de probar y aprender nuestras tácticas y habilidades de intrusión en sistemas diseñados para ello y así no meternos en problemas.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://50.57.51.240/challenges/&#34;&gt;este enlace&lt;/a&gt; podemos encontrar 3 retos de inyección de SQL. Dichos retos tienen dos variantes: A y B, siendo esta última algo más complicada que la primera.&lt;/p&gt;&#xA;&lt;p&gt;Pues nada, si no tienes nada que hacer, ya te puedes distraer un rato :)&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.websec.ca/blog/view/sql-injection-challenges&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

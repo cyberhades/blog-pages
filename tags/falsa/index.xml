@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Falsa on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/falsa/</link>
+		<description>Recent content in Falsa on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 04 Jan 2011 15:16:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/falsa/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Actualización falsa para Windows</title>
+				<link>https://www.cyberhades.com/2011/01/04/actualizacion-falsa-para-windows/</link>
+				<pubDate>Tue, 04 Jan 2011 15:16:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/04/actualizacion-falsa-para-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;fake-ms-update by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fake-ms-update_5323920708_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fake-ms-update_5323920708_o_opt.jpg&#34; alt=&#34;fake-ms-update&#34; width=&#34;498&#34; height=&#34;475&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Parece ser que se está extendiendo un email suplantando a Microsoft en el cual dice que tienes que actualizar tu Windows. En dicho email también se adjunta un fichero .zip con el supuesto parche, el cual obviamente no es ningún parche, sino un gusano.&#xA;&lt;p&gt;Ni que decir tiene que Microsoft nunca manda ningún tipo de actualización por correo electrónico. Así que ojito!&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://nakedsecurity.sophos.com/2011/01/04/fake-microsoft-update-spreads-worm/?utm_source=feedburner&amp;amp;utm_medium=feed&amp;amp;utm_campaign=Feed%3A+nakedsecurity+%28Naked+Security+-+Sophos%29&#34;&gt;Fuente&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

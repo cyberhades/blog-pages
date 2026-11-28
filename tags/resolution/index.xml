@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Resolution on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/resolution/</link>
+		<description>Recent content in Resolution on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 26 Jan 2010 04:59:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/resolution/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cambiar la resolución en la pantalla de login en Ubuntu 9.10 - Karmic Koala</title>
+				<link>https://www.cyberhades.com/2010/01/26/cambiar-la-resolucion-en-la-pantalla-de-login-en-ubuntu-9-10-karmic-koala/</link>
+				<pubDate>Tue, 26 Jan 2010 04:59:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/26/cambiar-la-resolucion-en-la-pantalla-de-login-en-ubuntu-9-10-karmic-koala/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-11675&#34; title=&#34;gnome_control&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/gnome_control.png&#34; alt=&#34;&#34; width=&#34;455&#34; height=&#34;443&#34; /&gt;&lt;/p&gt;&#xA;Jugueteando con dos monitores conectados a mi portátil y con los 2 tarjetas de vídeo, una Intel integrada y una ATI, la pantall de login de mi Ubuntu 9.10, Karmic Koala, perdió la configuración y adoptó una resolución de 640x480, demasiado para los tiempos que corren y acostumbrado a 1440x900.&#xA;&lt;p&gt;Ingenuo de mi, pensé, bueno sólo es cuestión de cambiar la configuración de GDM. Jeje! Intentando hacer eso, me tropecé con la primera piedra. Luego me encontré con esta &lt;a href=&#34;https://wiki.ubuntu.com/X/Config/Resolution&#34;&gt;página&lt;/a&gt; en el wiki oficial de Ubuntu, perfecto pensé, tiene truco, pero está documentado. Ouch! Esa fue la segunda piedra. Sigo buscando, bueno vamos a probar con xorg.conf, what? mi xorg.conf está medio vacío, wait! Así es como debe de aparecer. Vaya por Dios!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

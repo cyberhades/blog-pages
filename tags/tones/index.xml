@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tones on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tones/</link>
+		<description>Recent content in Tones on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 20 Jan 2011 15:14:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Soundminer te escucha</title>
+				<link>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</link>
+				<pubDate>Thu, 20 Jan 2011 15:14:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</guid>
+				<description>&lt;p&gt;Soundminer es el resultado de un trabajo de investigación sobre seguridad en sistemas Android.&#xA;Esto es una prueba de concepto de como con unos permisos mínimos en el sistema, una aplicación podría robar datos confidenciales del usuario y trasmitirlos a algún servidor malicioso.&lt;/p&gt;&#xA;&lt;p&gt;En este caso Soundminer es capaz de robar números de tarjetas de crédito, tanto hablado (en una llamada de teléfono), como introducido desde el teclado (capturando los tonos). Esta aplicación usa el micrófono del terminal para grabar los sonidos (voz y tonos), analizarlos y luego transmitirlos. La transmisión la hace usando otro programa como puente.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

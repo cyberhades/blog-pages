@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Instant Message on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/instant-message/</link>
+		<description>Recent content in Instant Message on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 13 Nov 2010 10:24:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/instant-message/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hacks para IM-Me de Girl Tech</title>
+				<link>https://www.cyberhades.com/2010/11/13/hacks-para-im-me-de-girl-tech/</link>
+				<pubDate>Sat, 13 Nov 2010 10:24:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/13/hacks-para-im-me-de-girl-tech/</guid>
+				<description>&lt;p&gt;¿Qué no sabes lo que es el &lt;a href=&#34;http://www.girltech.com/electronics-imMe.aspx&#34;&gt;IM-Me&lt;/a&gt;?, no estás al loro colega ;) , mira este video:&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;480&#34; height=&#34;385&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/iKNA1l3ArK4?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;480&#34; height=&#34;385&#34; src=&#34;http://www.youtube.com/v/iKNA1l3ArK4?fs=1&amp;amp;hl=es_ES&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pues sí, esto es el IM-Me, &lt;strong&gt;un dispositivo con el que puedes chatear&lt;/strong&gt; (IM = Instant Message) &lt;strong&gt;en cualquier parte de la casa&lt;/strong&gt; (WiFi) que soporta hasa 6 sesiones de chat.&lt;/p&gt;&#xA;&lt;p&gt;Pues como le ocurre a cualquier dispositivo electrónico,&lt;strong&gt; ya hay hackers dando una nueva vida a estos aparatitos.&lt;/strong&gt; Hay muchos hacks como&lt;a href=&#34;http://hackaday.com/2010/11/02/hacking-a-hack-disassembly-and-sniffing-of-im-me-binary/&#34;&gt; aquí &lt;/a&gt;donde se&lt;strong&gt; desensambla y se analiza&lt;/strong&gt; el código del IM-Me, &lt;a href=&#34;http://imme.sourceforge.net/&#34;&gt;este otro &lt;/a&gt;es un proyecto para crear un potente&lt;strong&gt; control remoto&lt;/strong&gt;, y el mejor de todo, &lt;a href=&#34;http://blog.hodgepig.org/2010/11/11/im-me-roguelike/&#34;&gt;este juego &lt;/a&gt;tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Roguelike&#34;&gt;Roguelike&lt;/a&gt; que también funciona en Linux con su &lt;a href=&#34;http://blog.hodgepig.org/wp-uploads/game.tar.gz&#34;&gt;código fuente &lt;/a&gt;disponible y todo:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

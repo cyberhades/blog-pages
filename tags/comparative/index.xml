@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Comparative on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/comparative/</link>
+		<description>Recent content in Comparative on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 12 Mar 2010 17:53:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/comparative/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A ver quién apunta mejor</title>
+				<link>https://www.cyberhades.com/2010/03/12/comparativa-navegadores/</link>
+				<pubDate>Fri, 12 Mar 2010 17:53:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/12/comparativa-navegadores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12702  aligncenter&#34; title=&#34;sputnik&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/sputnik.png&#34; alt=&#34;&#34; width=&#34;412&#34; height=&#34;412&#34; /&gt;&lt;/p&gt;&#xA;Opera 10.50: 78 fallos&#xA;Safari 4: 159 fallos&#xA;Chrome 4: 218 fallos&#xA;Firefox 3.6: 259 fallos&#xA;Internet Explorer 8: 463 fallos&#xA;&lt;p&gt;Estos son los números que han publicado en el &lt;a href=&#34;http://blog.chromium.org/2010/03/does-your-browser-behave.html&#34;&gt;blog de Chromium&lt;/a&gt; después de haber ejecutado una &lt;a href=&#34;http://code.google.com/p/sputniktests/&#34;&gt;batería de más de 5.000 tests&lt;/a&gt; de conformidad o cumplimiento de los estándares.&lt;/p&gt;&#xA;&lt;p&gt;Para la ejecución de estos tests, han usado &lt;a href=&#34;http://sputnik.googlelabs.com/&#34;&gt;Sputnik&lt;/a&gt;. Un proyecto de código abierto que trata de tocar todos los aspectos definidos en &lt;a href=&#34;http://www.ecma-international.org/publications/standards/Ecma-262.htm&#34;&gt;ECMA-262&lt;/a&gt;. Este proyecto se puede ver como un complemento a los tests de compatibilidad &lt;a href=&#34;http://acid3.acidtests.org/&#34;&gt;Acid3&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>NXT on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nxt/</link>
+		<description>Recent content in NXT on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 17 Apr 2010 12:51:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nxt/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tetris Bot</title>
+				<link>https://www.cyberhades.com/2010/04/17/tetris-bot/</link>
+				<pubDate>Sat, 17 Apr 2010 12:51:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/17/tetris-bot/</guid>
+				<description>&lt;p&gt; &lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;489&#34; height=&#34;394&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/wY83EaE7svA&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;489&#34; height=&#34;394&#34; src=&#34;http://www.youtube.com/v/wY83EaE7svA&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Usando los famosos &lt;a href=&#34;http://www.cyberhades.com/?s=lego+nxt&#34;&gt;Lego NXT&lt;/a&gt;. Un robot que juega al Tetris &lt;strong&gt;usando una webcam para transmitir la información&lt;/strong&gt; al robot que a su vez usa un &lt;strong&gt;teclado normal&lt;/strong&gt; para hacer los movimientos. Pero ojo, tiene truco, fijaros en la placa &lt;a href=&#34;http://www.ti-estore.com/Merchant2/merchant.mvc?Screen=PROD&amp;amp;Product_Code=TMDSVDP6437&#34;&gt;Texas Instruments DM6437 video development&lt;/a&gt;, que procesa toda la información y se la pasa al &lt;em&gt;Mindstorm&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Increible.&lt;/p&gt;&#xA;Visto en &lt;a href=&#34;http://hackaday.com/2010/04/15/mindstorm-plays-tetris-for-you/#more-23265&#34;&gt;HackADay&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

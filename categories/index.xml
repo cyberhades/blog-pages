@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/</link>
+		<description>Recent content in Categories on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 28 Nov 2026 01:00:42 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cyberhades-Podcast</title>
+				<link>https://www.cyberhades.com/categories/cyberhades-podcast/</link>
+				<pubDate>Sat, 28 Nov 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/categories/cyberhades-podcast/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Microhistorias</title>
+				<link>https://www.cyberhades.com/categories/microhistorias/</link>
+				<pubDate>Tue, 24 Mar 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/categories/microhistorias/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Microhistoria</title>
+				<link>https://www.cyberhades.com/categories/microhistoria/</link>
+				<pubDate>Mon, 16 Feb 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/categories/microhistoria/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>IA</title>
+				<link>https://www.cyberhades.com/categories/ia/</link>
+				<pubDate>Fri, 06 Feb 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/categories/ia/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Inventos</title>
+				<link>https://www.cyberhades.com/categories/inventos/</link>
+				<pubDate>Wed, 04 Feb 2026 07:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/categories/inventos/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>AirTag</title>
+				<link>https://www.cyberhades.com/categories/airtag/</link>
+				<pubDate>Mon, 03 Jul 2023 10:12:21 -0400</pubDate>
+				<guid>https://www.cyberhades.com/categories/airtag/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Conferencia</title>
+				<link>https://www.cyberhades.com/categories/conferencia/</link>
+				<pubDate>Sat, 13 May 2023 17:00:52 -0400</pubDate>
+				<guid>https://www.cyberhades.com/categories/conferencia/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Docker</title>
+				<link>https://www.cyberhades.com/categories/docker/</link>
+				<pubDate>Wed, 10 May 2023 06:57:05 -0400</pubDate>
+				<guid>https://www.cyberhades.com/categories/docker/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kubernetes</title>
+				<link>https://www.cyberhades.com/categories/kubernetes/</link>
+				<pubDate>Fri, 14 Oct 2022 06:21:02 -0400</pubDate>
+				<guid>https://www.cyberhades.com/categories/kubernetes/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Libros</title>
+				<link>https://www.cyberhades.com/categories/libros/</link>
+				<pubDate>Fri, 14 Oct 2022 06:21:02 -0400</pubDate>
+				<guid>https://www.cyberhades.com/categories/libros/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

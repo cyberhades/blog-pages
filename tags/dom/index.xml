@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dom on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dom/</link>
+		<description>Recent content in Dom on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 31 Oct 2011 11:35:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dom/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Analizando y visualizando una página web en 3D con FireFox (Tilt)</title>
+				<link>https://www.cyberhades.com/2011/10/31/analizando-y-visualizando-una-pagina-web-en-3d-con-firefox-tilt/</link>
+				<pubDate>Mon, 31 Oct 2011 11:35:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/31/analizando-y-visualizando-una-pagina-web-en-3d-con-firefox-tilt/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/_7eG_PONHRw?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Espectacular plugin llamado &lt;a href=&#34;http://blog.mozilla.com/tilt/&#34;&gt;Tilt&lt;/a&gt; que visualiza una página web en 3D mostrando en relieve toda su estructura (&lt;a href=&#34;http://en.wikipedia.org/wiki/Document_Object_Model&#34;&gt;DOM&lt;/a&gt;).&lt;/strong&gt; Es muy útil para encontrar problemas en el código HTML al ofrecerte un nuevo punto de vista en 3D basado en capas del DOM (usa un código de colores para cada componente y capa de la web).&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Domingo, hoy Tokio Police Club &#34;Wait Up&#34;, dos versiones</title>
+				<link>https://www.cyberhades.com/2010/08/15/domingo-hoy-tokio-police-club-wait-up-dos-versiones/</link>
+				<pubDate>Sun, 15 Aug 2010 08:00:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/15/domingo-hoy-tokio-police-club-wait-up-dos-versiones/</guid>
+				<description>&lt;p&gt;La primera, la versión que más me gusta, relájate, sube el volúmen y &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://tokyopoliceclub.com/&#34;&gt;Tokyo Police Club &lt;/a&gt;&amp;quot;&lt;em&gt;Wait Up&lt;/em&gt;&amp;quot; DOM Remix:&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;438&#34; height=&#34;338&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/M0xau7Yyoww&amp;amp;hl=es_ES&amp;amp;fs=1?color1=0x5d1719&amp;amp;color2=0xcd311b&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;438&#34; height=&#34;338&#34; src=&#34;http://www.youtube.com/v/M0xau7Yyoww&amp;amp;hl=es_ES&amp;amp;fs=1?color1=0x5d1719&amp;amp;color2=0xcd311b&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Versión original, &lt;em&gt;Wait Up&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;441&#34; height=&#34;307&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/1thmUtxnLd8&amp;amp;hl=es_ES&amp;amp;fs=1?color1=0x5d1719&amp;amp;color2=0xcd311b&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;441&#34; height=&#34;307&#34; src=&#34;http://www.youtube.com/v/1thmUtxnLd8&amp;amp;hl=es_ES&amp;amp;fs=1?color1=0x5d1719&amp;amp;color2=0xcd311b&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JSINQ</title>
+				<link>https://www.cyberhades.com/2009/02/03/jsinq/</link>
+				<pubDate>Tue, 03 Feb 2009 14:00:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/03/jsinq/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4190 aligncenter&#34; title=&#34;javascript&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/01/javascript.jpg&#34; alt=&#34;javascript&#34; width=&#34;277&#34; height=&#34;80&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.codeplex.com/jsinq&#34; target=&#34;_self&#34;&gt;JSINQ&lt;/a&gt; es una librería de Javascript que nos permite escribir consultas al estilo SQL, contra arrays y listas de nodos DOM.&#xA;También te permite crear elementos HTML desde objetos Javascript (JSON), recibidos asíncronamente (AJAX), por ejemplo. Manipular documentos XML, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

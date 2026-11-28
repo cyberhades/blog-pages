@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bret Victor on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bret-victor/</link>
+		<description>Recent content in Bret Victor on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 31 Mar 2012 14:00:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bret-victor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Visualizando el código o cómo tendrían que se los entornos de programación</title>
+				<link>https://www.cyberhades.com/2012/03/31/visualizando-el-codigo-o-como-tendrian-que-se-los-entornos-de-programacion/</link>
+				<pubDate>Sat, 31 Mar 2012 14:00:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/31/visualizando-el-codigo-o-como-tendrian-que-se-los-entornos-de-programacion/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;[vimeo]http://vimeo.com/36579366[/vimeo]&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En este vídeo de 54 minutos, &lt;em&gt;&lt;a href=&#34;http://worrydream.com/&#34;&gt;Bret Victor&lt;/a&gt;&lt;/em&gt; (ha trabajado entre otros para Apple)&lt;strong&gt; nos muestra cómo tendrían que ser los entornos de programación &lt;/strong&gt;(aunque no me cabe duda que esto será posible muy pronto). &lt;span style=&#34;text-decoration: underline;&#34;&gt;Es sólo un concepto&lt;/span&gt; pero llama bastante la atención y sobre todo, si has programado alguna vez, seguro que has pensado ¿dónde consigo ese &lt;a href=&#34;http://en.wikipedia.org/wiki/Integrated_development_environment&#34;&gt;IDE&lt;/a&gt;?&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No te pierdas el vídeo, merece la pena echarle un vistazo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

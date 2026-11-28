@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>30 Semanas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/30-semanas/</link>
+		<description>Recent content in 30 Semanas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 Mar 2013 17:46:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/30-semanas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>30 semanas de desarrollo de un juego en un vídeo</title>
+				<link>https://www.cyberhades.com/2013/03/10/30-semanas-de-desarrollo-de-un-juego-en-un-video/</link>
+				<pubDate>Sun, 10 Mar 2013 17:46:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/10/30-semanas-de-desarrollo-de-un-juego-en-un-video/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/XHNTwIhr5ns?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Más info &lt;a href=&#34;http://www.uberent.com/outlandgames/2013/03/08/30-weeks-of-development/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

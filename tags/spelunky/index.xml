@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Spelunky on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/spelunky/</link>
+		<description>Recent content in Spelunky on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 14 Feb 2014 12:00:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/spelunky/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo se construyen los niveles del juego Spelunky (generación procedural)</title>
+				<link>https://www.cyberhades.com/2014/02/14/como-se-construyen-los-niveles-del-juego-spelunky-generacion-procedural/</link>
+				<pubDate>Fri, 14 Feb 2014 12:00:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/02/14/como-se-construyen-los-niveles-del-juego-spelunky-generacion-procedural/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;spel&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/spel_12509214874_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;462&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Antes de nada, si nunca has visto o has jugado a &lt;strong&gt;&lt;em&gt;Spelunky &lt;/em&gt;&lt;/strong&gt;(un juego del tipo &#34;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Roguelike&#34;&gt;&lt;em&gt;roguelike&lt;/em&gt;&lt;/a&gt;&#34;), descarga la versión gratuita &lt;a class=&#34;vt-p&#34; href=&#34;http://spelunkyworld.com/original.html&#34;&gt;desde este enlace&lt;/a&gt; ó echa un vistazo al vídeo que acompaña el post. Este genial y divertido juego de plataformas tiene una característica muy especial, &lt;strong&gt;los niveles son generados de forma automática usando una técnica llamada &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Procedural_generation&#34;&gt;generación procedural&lt;/a&gt;. &lt;/strong&gt;Por lo tanto nunca jugaras la misma partida, ya que los niveles se generan de forma aleatoria en vez de ser creados con algún editor de mapas).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

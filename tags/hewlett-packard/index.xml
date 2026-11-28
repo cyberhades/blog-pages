@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hewlett-Packard on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hewlett-packard/</link>
+		<description>Recent content in Hewlett-Packard on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Dec 2009 12:39:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hewlett-packard/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Record en supercomputación</title>
+				<link>https://www.cyberhades.com/2009/12/29/record-en-supercomputacion/</link>
+				<pubDate>Tue, 29 Dec 2009 12:39:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/29/record-en-supercomputacion/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/9C31x580y1000.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-10934 aligncenter&#34; title=&#34;9C31x580y1000&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/12/9C31x580y1000.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;El grupo español Hemcuve&lt;/strong&gt; ha confeccionado un super ordenador llamado &lt;strong&gt;Lusitania&lt;/strong&gt; con el que han batido, por tercera vez, el record de computación. la prueba consiste en una simulación electromagnética del funcionamiento de un coche, para lo que&lt;strong&gt; &lt;strong&gt;fue necesario resolver 620 millones de incógnitas&lt;/strong&gt;, esta actividad que le tomó cerca de 20 horas.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este super ordenador ha nacido gracias a un acuerdo entre Hewlett-Packard y la Junta de Extremadura con una inversión cercana a los 8 milllones de euros. 256 núcleos de procesamiento, 1.6 terabytes de memoria RAM y 79 Ghz de frecuencia...&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

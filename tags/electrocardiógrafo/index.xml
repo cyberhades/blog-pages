@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Electrocardiógrafo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/electrocardi%C3%B3grafo/</link>
+		<description>Recent content in Electrocardiógrafo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 25 Aug 2009 16:37:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/electrocardi%C3%B3grafo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Como hacer un electrocardiógrafo con una tarjeta de sonido</title>
+				<link>https://www.cyberhades.com/2009/08/25/como-hacer-un-electrocardiografo-con-una-tarjeta-de-sonido/</link>
+				<pubDate>Tue, 25 Aug 2009 16:37:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/25/como-hacer-un-electrocardiografo-con-una-tarjeta-de-sonido/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;483&#34; height=&#34;370&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/6-zNMup_pgk&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;483&#34; height=&#34;370&#34; src=&#34;http://www.youtube.com/v/6-zNMup_pgk&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Bastante sencillo, con un mínimo de componentes electrónicos y una tarjeta de sonido se puede hacer un &lt;a href=&#34;http://es.wikipedia.org/wiki/Electrocardi%C3%B3grafo&#34;&gt;electrocardiógrafo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un dólar de gasto (para hacer los electrodos) en estos componentes:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;li style=&amp;quot;text-align: justify;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;1x amplificador operacional de bajo voltaje&amp;lt;/strong&amp;gt; &amp;lt;a onclick=&amp;quot;javascript:urchinTracker (&#39;/outbound/article/search.digikey.com&#39;);&amp;quot; href=&amp;quot;http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&amp;amp;amp;name=LM358NFS-ND&amp;quot;&amp;gt;LM358N&amp;lt;/a&amp;gt; $0.40&amp;lt;/li&amp;gt;&#xA;&amp;lt;li style=&amp;quot;text-align: justify;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;1x 100kOhm resistencia&amp;lt;/strong&amp;gt; (marron, negro, amarillo)&amp;lt;/li&amp;gt;&#xA;&amp;lt;li style=&amp;quot;text-align: justify;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;1x 1kOhm resistencia &amp;lt;/strong&amp;gt;(marron, negro, rojo)&amp;lt;/li&amp;gt;&#xA;&amp;lt;li style=&amp;quot;text-align: justify;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;1x 0.1uF condensador&amp;lt;/strong&amp;gt; (104Z)&amp;lt;/li&amp;gt;&#xA;&amp;lt;li style=&amp;quot;text-align: justify;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Cable de micrófono&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;&#xA;&amp;lt;li style=&amp;quot;text-align: justify;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Electrodes&amp;lt;/strong&amp;gt; (el usó 3 peniques, con céntimos funcionaría también, ya que es por el cobre)&amp;lt;/li&amp;gt;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;El programa usado para analizar la señal es el &lt;a href=&#34;http://www.goldwave.com/&#34;&gt;GoldWave&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

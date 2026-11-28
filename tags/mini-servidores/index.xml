@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mini Servidores on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mini-servidores/</link>
+		<description>Recent content in Mini Servidores on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 12 Jul 2009 11:36:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mini-servidores/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>8 proyectos para realizar con mini servidores</title>
+				<link>https://www.cyberhades.com/2009/07/12/8-proyectos-para-realizar-con-mini-servidores/</link>
+				<pubDate>Sun, 12 Jul 2009 11:36:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/12/8-proyectos-para-realizar-con-mini-servidores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7231 aligncenter&#34; title=&#34;hackers-weigh-in-mini-server_1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/07/hackers-weigh-in-mini-server_1.jpg&#34; alt=&#34;hackers-weigh-in-mini-server_1&#34; width=&#34;237&#34; height=&#34;223&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Nuestro gran amigo  &lt;a href=&#34;http://www.cyberhades.com/author/tuxotron/&#34;&gt;tuxotron&lt;/a&gt; nos habló hace un tiempo sobre el miniservidor &lt;a href=&#34;http://www.marvell.com/products/embedded_processors/developer/kirkwood/sheevaplug.jsp&#34;&gt;SheevaPlug&lt;/a&gt; &lt;a href=&#34;http://www.cyberhades.com/2009/02/25/linux-wall-wart/&#34;&gt;aquí&lt;/a&gt;. Hemos visto en &lt;a href=&#34;http://www.scientificamerican.com/article.cfm?id=hackers-weigh-in-mini-server&#34;&gt;Scientific American &lt;/a&gt;ocho proyectos que podemos realizar con este modelo o cualquiera de los otros que se venden por Internet. Tener un ordenador en el tamaño de un transformador de corriente nos abre las puertas a proyectos de bajo coste pero con un gran rendimiento.&lt;/p&gt;&#xA;&lt;p&gt;Todas estas ideas han sido recomendadas por nada más y nada menos que algunos geeks del MIT, Carnegie Mellon University e Intel, así que creo que debemos de echarle por lo menos un vistazo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

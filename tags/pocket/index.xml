@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pocket on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pocket/</link>
+		<description>Recent content in Pocket on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 15 Oct 2009 13:04:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pocket/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Reloj de bolsillo hecho con LEDs</title>
+				<link>https://www.cyberhades.com/2009/10/15/reloj-de-bolsillo-de-leds/</link>
+				<pubDate>Thu, 15 Oct 2009 13:04:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/15/reloj-de-bolsillo-de-leds/</guid>
+				<description>&lt;p&gt;Impresionante obra de ingeniería hecha sobre un antiguo reloj de bolsillo para convertirlo en todo un gadget moderno. El dueño y autor de la modificación del reloj que heredó de su abuelo tras fallecer, le sacó las tripas al antiguo reloj y lo renovó por completo pasando por el diseño de la placa, soldando manualmente 113 LEDs, instalando un oscilador de reloj, su batería y vibrador de teléfono móvil para simular los &amp;ldquo;tics&amp;rdquo; de cada segundo. Todo ello controlado con un PIC16F946.&#xA;Pero no sólo eso, esta es la primera versión del mismo y el autor ya está trabajando en la segunda versión, donde pretende añadirle sincronización &lt;a href=&#34;http://es.wikipedia.org/wiki/Network_Time_Protocol&#34;&gt;NTP&lt;/a&gt;, un puerto USB de carga y reprogramación, menos consumo de batería, etc. Como dije, una auténtica obra de ingeniería.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

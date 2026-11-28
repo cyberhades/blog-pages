@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>3 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/3/</link>
+		<description>Recent content in 3 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 11 Dec 2010 19:08:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/3/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Honeycomb corriendo sobre un tablet de Motorola</title>
+				<link>https://www.cyberhades.com/2010/12/11/honeycomb-corriendo-sobre-un-tablet-de-motorola/</link>
+				<pubDate>Sat, 11 Dec 2010 19:08:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/11/honeycomb-corriendo-sobre-un-tablet-de-motorola/</guid>
+				<description>&lt;p&gt;Alguno se preguntará que es Honeycomb. Honeycomb es el nombre en clave de la versión 3.0 de Android. De esta versión a día de hoy se sabe muy poco, pero según el jefe de proyecto de Android, Andy Rubin, unas de las mejoras de esta versión es que viene optimizada tanto para smartphones como para tablets. Por lo tanto habrá sólo una versión de Android que correrá en ambos tipos de dispositivos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Teach on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/teach/</link>
+		<description>Recent content in Teach on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 01 Apr 2013 02:48:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/teach/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Enseñando a programar a niños</title>
+				<link>https://www.cyberhades.com/2013/04/01/ensenando-a-programar-a-ninos/</link>
+				<pubDate>Mon, 01 Apr 2013 02:48:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/01/ensenando-a-programar-a-ninos/</guid>
+				<description>&lt;a title=&#34;drtechniko-header-dark.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/drtechniko-header-darkpng_8608617726_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;drtechniko-header-dark.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/drtechniko-header-darkpng_8608617726_o_opt.png&#34; width=&#34;500&#34; height=&#34;103&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;No, esta entrada no trata de otro software o lenguaje de programación tipo Logo, Scratch ni nada por el estilo. De hecho, ni siquiera requiere un ordenador.&lt;/p&gt;&#xA;&lt;p&gt;La &lt;a href=&#34;http://drtechniko.com/2012/04/09/how-to-train-your-robot/&#34;&gt;idea&lt;/a&gt; es de Nikos Michalakis, un ingeniero salido del mismo MIT.&lt;/p&gt;&#xA;&lt;p&gt;El método es motivar al niñ@ a pensar como dar instrucciones a un robot. En este caso el niñ@ es el maestro del robot y el robot en sí, es un adulto. Idealmente alguien con quien el niñ@ tenga una relación de confianza: padre, madre, tutor, etc. Además de esto se requiere un espacio abierto o cerrado, pero lo suficientemente amplio que permita movilidad al robot para ejecutar las instrucciones de su maestro o amo, lo llamaremos el plano del juego.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

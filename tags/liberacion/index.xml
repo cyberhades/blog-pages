@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Liberacion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/liberacion/</link>
+		<description>Recent content in Liberacion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 28 Mar 2017 10:30:45 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/liberacion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Liberación de Research Unix 8, 9 y 10</title>
+				<link>https://www.cyberhades.com/2017/03/28/liberacion-de-unix-8-9-10/</link>
+				<pubDate>Tue, 28 Mar 2017 10:30:45 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/28/liberacion-de-unix-8-9-10/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/unixjpg_33563471001_o_opt.gif&#34; alt=&#34;UNIX&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*UNIX*&lt;/center&gt;&#xA;&lt;p&gt;Alcatel Lucent ha hecho pública una &#xA;&lt;a href=&#34;https://media-bell-labs-com.s3.amazonaws.com/pages/20170327_1602/statement%20regarding%20Unix%203-7-17.pdf&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   nota (PDF)&#xA;&lt;/a&gt; en la que comunica, de acuerdo con ella misma y Nokia Bell Labs, la liberación de las versiones 8, 9 y 10 de Research Unix. Estas versiones se pueden user con fines no comerciales. También dejan claro que esta liberación no conlleva la transferencia de propiedad intelectual, cesión de patentes usadas en los mismos, ni cesión de derechos de uso. Y finalmente añaden que no proporcionan ningún tipo de garantías ni soporte.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El código fuente de Doom 3 a punto de ver la luz</title>
+				<link>https://www.cyberhades.com/2011/11/04/el-codigo-fuente-de-doom-3-a-punto-de-ver-la-luz/</link>
+				<pubDate>Fri, 04 Nov 2011 16:00:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/04/el-codigo-fuente-de-doom-3-a-punto-de-ver-la-luz/</guid>
+				<description>&lt;a title=&#34;Doom 3 Linux.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-linuxjpg_6311736705_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-linuxjpg_6311736705_o_opt.jpg&#34; alt=&#34;Doom 3 Linux.jpg&#34; width=&#34;280&#34; height=&#34;400&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;De acuerdo con un tweet de &lt;a href=&#34;http://es.wikipedia.org/wiki/John_Carmack&#34;&gt;John Carmack&lt;/a&gt;, el código fuente de Doom 3 está probado, empaquetado y listo para su liberación, sólo a falta del visto de bueno de los abogados.&lt;/p&gt;&#xA;&lt;a title=&#34;Doom 3 Source Code Linux.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-source-code-linuxpng_6311736953_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/doom-3-source-code-linuxpng_6311736953_o_opt.png&#34; alt=&#34;Doom 3 Source Code Linux.png&#34; width=&#34;500&#34; height=&#34;212&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esta es sin duda una gran noticia, ya que todos conocemos la calidad del trabajo de Carmack y su equipo.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ubuntuvibes.com/2011/11/doom-3-source-code-packaged-and-tested.html&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

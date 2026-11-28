@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kaminsky on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/kaminsky/</link>
+		<description>Recent content in Kaminsky on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Nov 2008 16:24:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/kaminsky/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Análisis de la vulnerabilidad Kaminsky en DNS</title>
+				<link>https://www.cyberhades.com/2008/11/10/analisis-de-la-vulnerabilidad-kaminsky-en-dns/</link>
+				<pubDate>Mon, 10 Nov 2008 16:24:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/10/analisis-de-la-vulnerabilidad-kaminsky-en-dns/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/servidores.jpg&#34;&gt;&lt;/a&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/servidores.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/servidores.jpg&#34; alt=&#34;servidores.jpg&#34; width=&#34;241&#34; height=&#34;196&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;Excelente artículo en PDF (en castellano) visto en &lt;a href=&#34;http://www.kriptopolis.org/analisis-kaminsky-dns&#34;&gt;Kriptópolis&lt;/a&gt; y creado por Gabriel Verdejo donde se hace un anális en profundidad de esta vulnerabilidad:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://gabriel.verdejo.alvarez.googlepages.com/ARTICULOS-LavulnerabilidadKaminskyde.pdf&#34;&gt;Documento en PDF de Gabriel Verdejo&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.cyberhades.com/2008/07/25/la-vulnerabilidad-del-protocolo-dns-y-kaminsky/&#34;&gt;Kaminsky en CyberHades&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

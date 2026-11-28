@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Binary Code on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/binary-code/</link>
+		<description>Recent content in Binary Code on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 20 Apr 2009 12:05:49 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/binary-code/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Análisis y defensa de vulneabilidades en código binario</title>
+				<link>https://www.cyberhades.com/2009/04/20/analisis-y-defensa-de-vulneabilidades-en-codigo-binario/</link>
+				<pubDate>Mon, 20 Apr 2009 12:05:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/20/analisis-y-defensa-de-vulneabilidades-en-codigo-binario/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.cylab.cmu.edu/research/chronicles/FC-Brumley-4-22-08.wmv&#34; target=&#34;_self&#34;&gt;Aquí &lt;/a&gt;os dejo un vídeo donde hablan del problema de la distribución de parches, especialmente en distintas zonas horarias, de como aprovecharse de esta diferencia de tiempo y de como protegerse.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

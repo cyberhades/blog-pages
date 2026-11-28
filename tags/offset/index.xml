@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Offset on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/offset/</link>
+		<description>Recent content in Offset on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 02 Aug 2012 09:18:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/offset/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Un fichero capaz de simular varios formatos de ficheros válidos a la vez</title>
+				<link>https://www.cyberhades.com/2012/08/02/un-fichero-capaz-de-simular-varios-formatos-de-ficheros-validos-a-la-vez/</link>
+				<pubDate>Thu, 02 Aug 2012 09:18:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/02/un-fichero-capaz-de-simular-varios-formatos-de-ficheros-validos-a-la-vez/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Captura de pantalla 2012-08-02 a la(s) 10.05.36 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/captura-de-pantalla-2012-08-02-a-las-100536_7696638552_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/captura-de-pantalla-2012-08-02-a-las-100536_7696638552_o_opt.png&#34; alt=&#34;Captura de pantalla 2012-08-02 a la(s) 10.05.36&#34; width=&#34;593&#34; height=&#34;271&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Cabecera real del fichero CorkaMIX.exe&lt;/em&gt;&lt;/p&gt;&#xA;Este ejemplo creado íntegramente en &lt;em&gt;asm&lt;/em&gt;, sólo sirve para probar que &lt;strong&gt;un fichero puede ser dado por válido por el sistema simulando ser varios tipos de ficheros distintos&lt;/strong&gt;.&#xA;&lt;p&gt;Este fichero &lt;a href=&#34;http://corkami.googlecode.com/files/CorkaMIX.zip&#34;&gt;CorkaMIX.zip&lt;/a&gt; puede ser a la vez:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Programa portable ejecutable (PE)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Documento PDF&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Oracle Java JAR (o una clase dentro dentro de un ZIP) ó Script Python&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Página HTML&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;div&gt;Interesante para analizar y jugar un rato con los formatos de ficheros.&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;&#xA;&lt;div&gt;Puedes descargarlo desde aquí, &lt;a href=&#34;http://corkami.googlecode.com/files/CorkaMIX.zip&#34;&gt;CorkaMIX.zip&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;Para compilarlo:&lt;/div&gt;&#xA;[sourcecode language=&#34;bash&#34;]&#xA;yasm -o corkamix.exe corkamix.asm&#xA;[/sourcecode]&#xA;&lt;div&gt;Resumiendo, si la &lt;strong&gt;información del formato del fichero no empieza en el &lt;em&gt;offset 0&lt;/em&gt;&lt;/strong&gt;, puede llevar a confusión al sistema y a creer que el fichero es válido para varios formatos.&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;&#xA;&lt;div&gt;Más información en la web del autor &lt;a href=&#34;http://code.google.com/p/corkami/downloads/detail?name=CorkaMIX.zip&#34;&gt;aquí&lt;/a&gt;.&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;&#xA;&lt;div&gt;Visto en &lt;a href=&#34;http://www.reddit.com&#34;&gt;Reddit&lt;/a&gt;.&lt;/div&gt;&#xA;&lt;div&gt;Información sobre cabeceras de ficheros: &lt;a href=&#34;http://www.garykessler.net/library/file_sigs.html&#34;&gt;FileSignaturesFormat&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

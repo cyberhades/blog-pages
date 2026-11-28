@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AutoHotKey on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/autohotkey/</link>
+		<description>Recent content in AutoHotKey on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 23 Jun 2009 01:00:28 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/autohotkey/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AutoHotkey, herramienta para macros y automatización del ratón y teclado</title>
+				<link>https://www.cyberhades.com/2009/06/23/autohotkey-herramienta-para-macros-y-automatizacion-del-raton-y-teclado/</link>
+				<pubDate>Tue, 23 Jun 2009 01:00:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/06/23/autohotkey-herramienta-para-macros-y-automatizacion-del-raton-y-teclado/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6951 aligncenter&#34; title=&#34;autohotkey_logo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/06/autohotkey_logo.gif&#34; alt=&#34;autohotkey_logo&#34; width=&#34;228&#34; height=&#34;133&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Interesante programa gratuito para &lt;span style=&#34;text-decoration: underline;&#34;&gt;crear todo tipo de macros y automatización del ratón y teclado&lt;/span&gt;, que al parecer es bastante conocido. Para poder sacar partido tienes que estudiar un poco el lenguaje script de AutoHotKey, pero cuando llegas a controlarlo es bastante poderoso y adictivo de programar.&lt;/p&gt;&#xA;&lt;p&gt;Muy útil para realizar automatizaciones de tareas adminitrativas o repetitivas, pero ojo, es muy completo pero también algo complejo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

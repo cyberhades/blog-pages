@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Memory on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/memory/</link>
+		<description>Recent content in Memory on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 May 2012 04:16:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/memory/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Seguridad de sistemas y análisis de código malicioso</title>
+				<link>https://www.cyberhades.com/2012/05/17/seguridad-de-sistemas-y-analisis-de-codigo-malicioso/</link>
+				<pubDate>Thu, 17 May 2012 04:16:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/17/seguridad-de-sistemas-y-analisis-de-codigo-malicioso/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/malwarejpg_7213267574_o_opt.jpg&#34; alt=&#34;malware course&#34; /&gt;&#xA;&lt;p&gt;La &lt;a href=&#34;http://cs.utdallas.edu/&#34;&gt;Universidad de Dallas, Texas&lt;/a&gt;, uno de los muchos cursos que ofrece es llamado: &lt;em&gt;&lt;a href=&#34;http://www.utdallas.edu/~zhiqiang.lin/spring2012.html&#34;&gt;System Security and Malicious Code Analysis&lt;/a&gt;&lt;/em&gt; (Seguridad de sistemas y análisis de código malicioso). Éste no es uno de esos cursos que se han puesto de moda últimamente que puedes tomar online. Aunque no hay disponibles ni vídeo ni audio, sí que están disponibles las diapositivas usadas en el mismo. Después de un echar un vistazo rápido, me han parecido muy completas en interesantes. Además en la web de dicho curso también podemos encontrar una muy buena lista de enlaces a información externa, muchos de ellos son literatura propia sobre el tema.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La lanzadera espacial de la NASA funciona con un megabyte de RAM</title>
+				<link>https://www.cyberhades.com/2010/03/30/la-lanzadera-espacial-de-la-nasa-funciona-con-un-megabyte-de-ram/</link>
+				<pubDate>Tue, 30 Mar 2010 03:40:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/30/la-lanzadera-espacial-de-la-nasa-funciona-con-un-megabyte-de-ram/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13033  aligncenter&#34; title=&#34;space_shuttle_launch&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/space_shuttle_launch.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;316&#34; /&gt;&lt;/p&gt;&#xA;Sí, has leído bien, el ordenador que controla la lanzadera funciona con un sólo megabyte de RAM, de acuerdo con &lt;a href=&#34;http://astroblog.cosmobc.com/2010/03/27/did-you-know-the-space-shuttle-runs-on-only-one-megabyte-of-ram/&#34;&gt;este artículo&lt;/a&gt;.&#xA;&lt;p&gt;Por lo visto este ordenador funciona con un hardware bastante antiguo, unos 30 años, aunque el que use 1 MB de RAM es consecuencia de una actualización que dicho sistema sufrió en 1991. Obviamente este sistema no tiene que tratar con gráficos ni nada por el estilo, sino con el procesamiento de datos puro y duro, aunque todavía tenga que hacer todo tipo de operaciones complicadas con dichos datos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Las 10 aplicaciones portables más descargadas</title>
+				<link>https://www.cyberhades.com/2010/03/21/las-10-aplicaciones-portables-mas-descargadas/</link>
+				<pubDate>Sun, 21 Mar 2010 03:27:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/21/las-10-aplicaciones-portables-mas-descargadas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12874  aligncenter&#34; title=&#34;usb_drive&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/usb_drive.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;Según &lt;a href=&#34;http://www.makeuseof.com/tag/top-10-downloaded-portable-applications-movers-shakers/&#34;&gt;esta&lt;/a&gt; entrada que publican en &lt;a href=&#34;http://www.makeuseof.com&#34;&gt;makeuseof&lt;/a&gt;, esta es la lista de las aplicaciones portables más descargadas:&#xA;&lt;p&gt;1.- &lt;a href=&#34;http://download.cnet.com/winPenPack-Flash-1GB/3000-18514_4-10751132.html&#34;&gt;winPenPack Flash 1GB&#xA;&lt;/a&gt;Esta, más que una aplicación es un conjunto de aplicaciones portables esenciales para cualquier técnico informático. Con un total de más de 100 aplicaciones y como su nombre indica, este conjunto esta preparado para una memoria flash de al menos un 1GB.&lt;/p&gt;&#xA;&lt;p&gt;2.- &lt;a href=&#34;http://download.cnet.com/Little-Registry-Cleaner-Portable-Edition/3000-18514_4-10920993.html&#34;&gt;Little Registry Cleaner Portable Edition&lt;/a&gt;&#xA;Esta pequeña aplicación nos ayudará a limpiar el registro de Windows.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ajedrez para ZX-81 en ¡1K de memoria!</title>
+				<link>https://www.cyberhades.com/2010/01/09/ajedrez-para-zx-81-en-%c2%a11k-de-memoria/</link>
+				<pubDate>Sat, 09 Jan 2010 14:50:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/09/ajedrez-para-zx-81-en-%c2%a11k-de-memoria/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/chesspic.gif&#34;&gt;&lt;img class=&#34;size-full wp-image-11210  aligncenter&#34; title=&#34;chesspic&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/chesspic.gif&#34; alt=&#34;&#34; width=&#34;261&#34; height=&#34;185&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;El autor de esta &lt;a href=&#34;http://users.ox.ac.uk/~uzdm0006/scans/1kchess/&#34;&gt;entrada&lt;/a&gt;, como él mismo cuenta ha escaneado, de la revista &#34;Your computer&#34; que data de Febrero de 1983 un artículo, en el que David Horne publica el código y su explicación de un completo juego de ajedrez para una máquina &lt;strong&gt;ZX-81 con 1 único K de memoria RAM&lt;/strong&gt;, el cual estoy seguro que no tenías disponible el K completo para tus programas. WOW!! Esto sí es programar y entender la arquitectura de una máquina.&#xA;&lt;p&gt;Tal y como explica en el artículo, el programa fue escrito en una máquina con 3K de memoria RAM, pero lo hizo funcionar en una máquina con 1K.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>F***yourmemory.c</title>
+				<link>https://www.cyberhades.com/2009/10/15/fyourmemory-c/</link>
+				<pubDate>Thu, 15 Oct 2009 17:25:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/15/fyourmemory-c/</guid>
+				<description>&lt;p&gt;Graffiti fotografiado en Palo Alto, California (Silicon Valley).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-8949&#34; title=&#34;grafiti_memory_code&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/grafiti_memory_code.jpg&#34; alt=&#34;grafiti_memory_code&#34; width=&#34;480&#34; height=&#34;640&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a href=&#34;http://www.boingboing.net/2009/10/09/c-graffiti.html&#34;&gt;BoingBoing&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

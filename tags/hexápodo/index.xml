@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hexápodo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hex%C3%A1podo/</link>
+		<description>Recent content in Hexápodo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 04 Mar 2011 15:00:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hex%C3%A1podo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Construyendo un robot hexápodo autónomo y controlado por Bluetooth</title>
+				<link>https://www.cyberhades.com/2011/03/04/construyendo-un-robot-hexapodo-autonomo-y-controlado-por-bluetooth/</link>
+				<pubDate>Fri, 04 Mar 2011 15:00:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/04/construyendo-un-robot-hexapodo-autonomo-y-controlado-por-bluetooth/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=cqI-sDJTyuo[/youtube]&lt;/p&gt;&#xA;&lt;p&gt;Este proyecto que hemos visto en&lt;a href=&#34;http://hackaday.com/2011/03/03/jittering-hexapod-dances-to-the-strokes-of-your-bluetooth-keyboard/&#34;&gt; HackADay &lt;/a&gt;consta de dos partes, &lt;strong&gt;la primera &lt;/strong&gt;es la construcción de un robot simple hexápodo &lt;strong&gt;por menos de 50€&lt;/strong&gt; con sensores de proximidad que además utiliza un &lt;a href=&#34;http://www.pololu.com/catalog/product/1351&#34;&gt;Pololu Micro Maestro &lt;/a&gt;(&lt;a href=&#34;http://www.pololu.com/docs/0J40&#34;&gt;aquí&lt;/a&gt; manual completo) como cerebro que &lt;strong&gt;puede controlar hasta 6 servos y se puede programar con scripts&lt;/strong&gt;. Nos parece un proyecto interesante de bajo coste para adentrarte en la robótica.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.pololu.com/ordering&#34;&gt;Aquí&lt;/a&gt; tienes acceso a la tienda Pololu (hacen envíos internacionales)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El robot hexápodo más terrorífico y chulo nunca visto</title>
+				<link>https://www.cyberhades.com/2009/04/07/el-robot-hexapodo-mas-terrorifico-y-chulo-nunca-visto/</link>
+				<pubDate>Tue, 07 Apr 2009 22:18:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/07/el-robot-hexapodo-mas-terrorifico-y-chulo-nunca-visto/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;425&#34; height=&#34;344&#34; data=&#34;http://www.youtube.com/v/0jyBiECoS3Q&amp;amp;hl=es&amp;amp;fs=1&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/0jyBiECoS3Q&amp;amp;hl=es&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Se llama A-Pod, 6 patas, abdomen, mandíbulas y cabeza.&lt;/p&gt;&#xA;&lt;p&gt;Alucinante.&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.geeksaresexy.net/2009/04/07/a-pod-the-coolest-scariest-hexapod-robot-ever/&#34;&gt;GeeksAreSexy&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

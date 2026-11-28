@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Jpg on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/jpg/</link>
+		<description>Recent content in Jpg on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 07 Oct 2009 03:01:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/jpg/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>JPEG y ZIP en un sólo fichero</title>
+				<link>https://www.cyberhades.com/2009/10/07/jpeg-y-zip-en-un-solo-fichero/</link>
+				<pubDate>Wed, 07 Oct 2009 03:01:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/07/jpeg-y-zip-en-un-solo-fichero/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8786  aligncenter&#34; title=&#34;esteganografia&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/esteganografia.jpg&#34; alt=&#34;esteganografia&#34; width=&#34;200&#34; height=&#34;174&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esto es un viejo truco que vi el otro día. Supongamos que tenemos un archivo misficheros.zip y un fichero coche.jpg y queremos ocultar el zip en el jpg o el jpg en el zip, sin hacerlo parte del archivo en sí. Ojo, esto no tiene nada que ver con la &lt;a href=&#34;http://es.wikipedia.org/wiki/Esteganograf%C3%ADa&#34;&gt;esteganografía&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Podemos hacer los siguiente:&lt;/p&gt;&#xA;&lt;p&gt;cat misficheros.zip &amp;gt;&amp;gt; coche.jpg&lt;/p&gt;&#xA;&lt;p&gt;Con lo que nos queda un fichero coche.jpg cuyo tamaño ahora es la suma de ambos ficheros. Si ahora haces doble click sobre dicho fichero, verás la foto que corresponda. Y si ahora renombras coche.jpg a coche.zip y haces doble click sobre el mismo, verás la lista de ficheros pertenecientes a misficheros.zip completamente funcional.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

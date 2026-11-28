@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>EDNI on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/edni/</link>
+		<description>Recent content in EDNI on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 05 Aug 2010 16:20:56 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/edni/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>eDNI en Ubuntu 10.04 (Lucid Lynx)</title>
+				<link>https://www.cyberhades.com/2010/08/05/edni-en-ubuntu-10-04-lucid-lynx/</link>
+				<pubDate>Thu, 05 Aug 2010 16:20:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/05/edni-en-ubuntu-10-04-lucid-lynx/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/edni1_4862848819_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/edni1_4862848819_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Bueno los pasos para instalar el DNI electrónico  en tu Ubuntu 10.04 son sencillos, pero tiene un par de cositas que tenemos que tener en cuenta.&#xA;&lt;p&gt;Lo primero que tenemos que hacer es descargarnos los paquetes necesarios desde este &lt;a href=&#34;http://www.dnielectronico.es/descargas/PKCS11_para_Sistemas_Unix/opensc_1.4.7_arq.html&#34;&gt;enlace&lt;/a&gt;. Asegúrate  de escoger la arquitectura correcta.&lt;/p&gt;&#xA;&lt;p&gt;Como podréis ver, el fichero más reciente que existe es para Jaunty. Yo me bajé ese. Bueno una vez bajado dicho archivo, lo descomprimimos y dentro tenemos 3 paquetes .deb.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

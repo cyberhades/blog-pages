@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Samaritan on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/samaritan/</link>
+		<description>Recent content in Samaritan on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Mar 2011 19:04:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/samaritan/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Unreal Engine 3: Samaritan Demo (espectacular) y algunos recursos de programación</title>
+				<link>https://www.cyberhades.com/2011/03/11/unreal-engine-3-samaritan-demo-espectacular-y-algunos-recursos-de-programacion/</link>
+				<pubDate>Fri, 11 Mar 2011 19:04:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/11/unreal-engine-3-samaritan-demo-espectacular-y-algunos-recursos-de-programacion/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=JuDNTFpshZg[/youtube]&lt;/p&gt;&#xA;&lt;p&gt;El motor gráfico &lt;a href=&#34;http://www.unrealengine.com/&#34;&gt;Unreal Engine 3&lt;/a&gt; se aunció hace unos días en el &lt;a href=&#34;http://www.gdconf.com/&#34;&gt;GDC 2011 &lt;/a&gt;por &lt;strong&gt;Epic Games&lt;/strong&gt;. &lt;/p&gt;&#xA;&lt;p&gt;Esta tecnología ya se usó en juegos como &lt;em&gt;Gears of War &lt;/em&gt;ó&lt;em&gt; Bioshock &lt;/em&gt;y viendo estos gráficos, la mejora es bastante espectacular.&lt;/p&gt;&#xA;&lt;p&gt;Puedes descargar el &lt;a href=&#34;http://es.wikipedia.org/wiki/Kit_de_desarrollo_de_software&#34;&gt;SDK&lt;/a&gt; Beta de Marzo desde &lt;a href=&#34;http://www.udk.com/news-beta-mar2011&#34;&gt;este enlace&lt;/a&gt; por si quieres hacer algunos pinitos en esto de los juegos en 3D. Si eres nuevo en usar esta tecnología, puedes empezar &lt;a href=&#34;http://udn.epicgames.com/Three/DevelopmentKitHome.html&#34;&gt;aquí &lt;/a&gt;y luego echar un vistazo a toda la documentación oficial &lt;a href=&#34;http://www.udk.com/documentation&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

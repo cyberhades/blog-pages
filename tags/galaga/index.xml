@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Galaga on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/galaga/</link>
+		<description>Recent content in Galaga on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 22 Aug 2013 02:57:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/galaga/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arreglando Galaga</title>
+				<link>https://www.cyberhades.com/2013/08/22/arreglando-galaga/</link>
+				<pubDate>Thu, 22 Aug 2013 02:57:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/22/arreglando-galaga/</guid>
+				<description>&lt;a title=&#34;Galaga_flyer.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_flyerjpg_9567848396_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Galaga_flyer.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_flyerjpg_9567848396_o_opt.jpg&#34; width=&#34;256&#34; height=&#34;332&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los más viejos del lugar y los aficionados a la informática retro seguro que conocen &lt;a href=&#34;http://es.wikipedia.org/wiki/Galaga&#34;&gt;Galaga&lt;/a&gt;, un videojuego que aunque tuvo mucho éxito, no lo tuvo tanto como su predecesor &lt;a href=&#34;http://es.wikipedia.org/wiki/Galaxian&#34;&gt;Galaxian&lt;/a&gt;. Fue creado por la empresa &lt;a href=&#34;http://es.wikipedia.org/wiki/Namco&#34;&gt;Namco&lt;/a&gt; en 1981.&lt;/p&gt;&#xA;&lt;p&gt;Como suele pasar, con prácticamente cualquier tipo de software, Galaga también tuvo sus fallos de programación, que los jugadores más audaces eran capaz de descubrir y aprovecharse de ellos para conseguir llegar hasta el final del juego, aunque en esto caso al igual que en el caso &lt;a href=&#34;http://www.cyberhades.com/2010/08/13/llegando-al-extremo-freak-con-la-pantalla-partida-del-pac-man/&#34;&gt;pantalla partida del PacMan&lt;/a&gt; el final sea un poco impredecible y depende del nivel de dificultad con el que estemos jugando.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: la pantalla de la muerte (kill screen) de otro juego clásico, Galaga, y como superarla</title>
+				<link>https://www.cyberhades.com/2013/05/28/la-pantalla-de-la-muerte-kill-screen-de-otro-juego-clasico-galaga-y-como-superarla/</link>
+				<pubDate>Tue, 28 May 2013 14:25:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/28/la-pantalla-de-la-muerte-kill-screen-de-otro-juego-clasico-galaga-y-como-superarla/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;Galaga&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_8866862782_o_opt.png&#34; width=&#34;350&#34; height=&#34;422&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Galaga, foto Wikipedia&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;La mayoría de juegos clásicos arcade tienen su propia &lt;a href=&#34;http://en.wikipedia.org/wiki/Kill_screen&#34;&gt;&lt;em&gt;kill screen&lt;/em&gt;&lt;/a&gt;&lt;/strong&gt;. Normalmente aparece cuando hemos llegado a un nivel 255 y pasamos al 256, dando en casi todos los casos errores del tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Desbordamiento_de_b%C3%BAfer&#34;&gt;&lt;em&gt;overflow&lt;/em&gt;&lt;/a&gt; con resultados inesperados y muy curiosos. En &lt;strong&gt;CyberHades&lt;/strong&gt; ya hemos hablado de algunas como la del mítico &lt;a href=&#34;http://www.cyberhades.com/2010/08/13/llegando-al-extremo-freak-con-la-pantalla-partida-del-pac-man/&#34;&gt;Pac-Man&lt;/a&gt; y &lt;a href=&#34;http://www.cyberhades.com/?s=donkey+kong+kill&#34;&gt;Donkey Kong&lt;/a&gt;. Pero lo mejor es que hay gente muy geek que no se ha conformado con llegar a estas pantallas y ver qué ocurre, también han encontrado soluciones a nivel de código (la mayoría modificando el emulador MAME) para poder superarlas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Código fuente de algunos clásicos de Atari</title>
+				<link>https://www.cyberhades.com/2009/07/03/codigo-fuente-de-algunos-clasicos-de-atari/</link>
+				<pubDate>Fri, 03 Jul 2009 16:19:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/03/codigo-fuente-de-algunos-clasicos-de-atari/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7120 aligncenter&#34; title=&#34;galaga&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/07/galaga.gif&#34; alt=&#34;galaga&#34; width=&#34;228&#34; height=&#34;292&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La &lt;a href=&#34;http://www.atarimuseum.com/&#34;&gt;Atari Historical Society &lt;/a&gt;ha sacado de forma &lt;strong&gt;NO OFICIAL&lt;/strong&gt; el &lt;span style=&#34;text-decoration: underline;&#34;&gt;código fuente&lt;/span&gt; de algunos de los juegos clásicos para la &lt;a href=&#34;http://es.wikipedia.org/wiki/Atari_7800&#34;&gt;Atari 7800&lt;/a&gt;. Algunos de estos juegos son el &lt;strong&gt;Centipede, Xevious, Robotron, Galaga&lt;/strong&gt;, etc ...&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Según &lt;strong&gt;Atari Museum&lt;/strong&gt;, estos juegos fueros rescatados de disquetes en formato &lt;a href=&#34;http://es.wikipedia.org/wiki/Atari_ST&#34;&gt;Atari ST &lt;/a&gt;que fueron tirados cuando dejaron sus oficinas en 1996.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La intención de publicar este código es  fomentar el &#34;&lt;em&gt;homebrew&lt;/em&gt;&#34; (programación casera) para que la gente siga programando bajo esta clásica plataforma.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

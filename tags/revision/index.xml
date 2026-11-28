@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Revision on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/revision/</link>
+		<description>Recent content in Revision on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 01 Mar 2013 19:11:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/revision/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Revisión del código de Duke Nukem 3D</title>
+				<link>https://www.cyberhades.com/2013/03/01/revision-del-codigo-de-duke-nukem-3d/</link>
+				<pubDate>Fri, 01 Mar 2013 19:11:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/01/revision-del-codigo-de-duke-nukem-3d/</guid>
+				<description>&lt;a title=&#34;duke3d.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/duke3dpng_8519397886_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;duke3d.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/duke3dpng_8519397886_o_opt.png&#34; width=&#34;380&#34; height=&#34;237&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://fabiensanglard.net/&#34;&gt;Fabien Sanglard&lt;/a&gt; lo ha vuelto a hacer. Después de sus magníficos y muy recomendados análisis de &lt;a href=&#34;http://www.cyberhades.com/2012/06/09/el-codigo-fuente-de-doom-3-analizado-a-fondo/&#34;&gt;Doom 3&lt;/a&gt; y &lt;a href=&#34;http://www.cyberhades.com/2012/07/01/revision-del-codigo-fuente-de-quake-3/&#34;&gt;Quake 3&lt;/a&gt;, ahora le ha tocado el turno a &lt;a href=&#34;http://fabiensanglard.net/duke3d/index.php&#34;&gt;Duke Nukem 3D&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El análisis lo hace en las siguientes cuatro partes:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://fabiensanglard.net/duke3d/&#34;&gt;Part 1: Overview.&lt;/a&gt;&#xA;&lt;a href=&#34;http://fabiensanglard.net/duke3d/build_engine_internals.php&#34;&gt;Part 2: Engine Internals.&lt;/a&gt;&#xA;&lt;a href=&#34;http://fabiensanglard.net/duke3d/code_legacy.php&#34;&gt;Part 3: Engine legacy.&lt;/a&gt;&#xA;&lt;a href=&#34;http://fabiensanglard.net/duke3d/chocolate_duke_nukem_3D.php&#34;&gt;Part 4: Chocolate Duke Nukem 3D.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Sin duda alguna un gran pasatiempo para después de ver &lt;a href=&#34;http://www.cyberhades.com/2013/03/01/er-docu-der-finde-la-revolucion-virtual-libertad-en-la-red/&#34;&gt;Er docu der finde&lt;/a&gt; :)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Código fuente de Quake 2 a revisión</title>
+				<link>https://www.cyberhades.com/2011/09/21/codigo-fuente-de-quake-2-a-revision/</link>
+				<pubDate>Wed, 21 Sep 2011 06:24:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/21/codigo-fuente-de-quake-2-a-revision/</guid>
+				<description>&lt;a title=&#34;architecture.jpeg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/architecturejpeg_6167982801_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/architecturejpeg_6167982801_o_opt.jpg&#34; alt=&#34;architecture.jpeg&#34; width=&#34;500&#34; height=&#34;401&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si eres apasionado de los  videojuegos y aún más, eres apasionado de la programación, no te puedes perder &lt;a href=&#34;http://fabiensanglard.net/quake2/index.php&#34;&gt;esta serie&lt;/a&gt; de 4 artículos que repasa y analiza el código fuente de uno de los motores 3D que revolucionó el mercado del videojuego.&lt;/p&gt;&#xA;&lt;p&gt;La serie está compuesta por 4 artículos:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake2/index.php&#34;&gt;Quake 2 Source Code Review 1/4 (Intro) &lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake2/quake2Polymorphism.php&#34;&gt;Quake 2 Source Code Review 2/4 (Polymorphism) &lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake2/quake2_software_renderer.php&#34;&gt;Quake 2 Source Code Review 3/4 (Software Renderer)&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake2/quake2_opengl_renderer.php&#34;&gt;Quake 2 Source Code Review 4/4 (OpenGL Renderer)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div&gt;Si alguna vez se te pasó por la cabeza programar videojuegos, ya tienes por donde empezar.&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

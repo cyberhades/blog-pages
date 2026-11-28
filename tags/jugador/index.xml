@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Jugador on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/jugador/</link>
+		<description>Recent content in Jugador on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 02 Nov 2011 14:03:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/jugador/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SC2 AI, el bot que podría ganar a un humano al StarCraft 2</title>
+				<link>https://www.cyberhades.com/2011/11/02/sc2-ai-el-bot-que-podria-ganar-a-un-humano-al-starcraft-2/</link>
+				<pubDate>Wed, 02 Nov 2011 14:03:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/02/sc2-ai-el-bot-que-podria-ganar-a-un-humano-al-starcraft-2/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/FBZT2ukipkc?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues sí amigos, &lt;strong&gt;puede que la supremacía humana se ha terminado en otro juego más&lt;/strong&gt;, ahora el último ha sido &lt;a href=&#34;http://us.battle.net/sc2/es/&#34;&gt;StarCraft 2&lt;/a&gt;. &lt;em&gt;SC2 AI&lt;/em&gt; es un nuevo jugador (&lt;a href=&#34;http://es.wikipedia.org/wiki/Bot&#34;&gt;bot&lt;/a&gt;)&lt;span style=&#34;text-decoration: underline;&#34;&gt; no humano&lt;/span&gt; que está diseñado para pelear codo a codo en el juego de &lt;strong&gt;Blizzard&lt;/strong&gt;. Además funciona a la vieja escuela, igual que un humano, podemos decir que &lt;strong&gt;también ve perfectamente la pantalla y decide en función  a la información que recibe&lt;/strong&gt;. Utiliza las &lt;a href=&#34;http://es.wikipedia.org/wiki/Interfaz_de_programaci%C3%B3n_de_aplicaciones&#34;&gt;APIs&lt;/a&gt; (luego verás como) del juego y &lt;strong&gt;toma capturas de pantalla&lt;/strong&gt; (a gran velocidad)  y reacciona en función a lo que está viendo. Tiene información sobre los recursos que le queda y sabe si tiene suficiente para construir una unidad o un edificio.&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

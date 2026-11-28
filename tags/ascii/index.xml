@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ascii on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ascii/</link>
+		<description>Recent content in Ascii on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 22 Jun 2014 17:56:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ascii/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>9&#43;1 juegos adictivos ... en ASCII</title>
+				<link>https://www.cyberhades.com/2014/06/22/91-juegos-adictivos-en-ascii/</link>
+				<pubDate>Sun, 22 Jun 2014 17:56:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/06/22/91-juegos-adictivos-en-ascii/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-goblinhack_14295203598_o_opt.png&#34; alt=&#34;Screenshot-GoblinHack&#34; width=&#34;500&#34; height=&#34;313&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://goblinhack.sourceforge.net/&#34;&gt;Goblin Hack&lt;/a&gt;, uno de los juegos de la lista&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Existen muchos buenos juegos en &lt;b&gt;&lt;i&gt;Linux, Windows ó Mac &lt;/i&gt;&lt;/b&gt;en modo texto que te sorprenderán. De esta lista todos están en &lt;em&gt;Linux&lt;/em&gt; y casi todos en &lt;em&gt;Windows&lt;/em&gt;. A mi desde luego me encantan, no sólo porque sean adictivos, sino por ese aroma &#34;&lt;em&gt;retro&lt;/em&gt;&#34; que me invade cada vez que ejecuto uno de ellos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Desde luego sólo lo difrutarás si ya tienes una edad y te has criado desde pequeño rodeado de monitores en fósforo verde o televisiones conectadas a ordenadores con teclas de goma. Prueba a enseñarle a tus hijos o a tus sobrinos estos juegos, verás que cara ponen ;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Street View en modo texto</title>
+				<link>https://www.cyberhades.com/2012/07/31/street-view-en-modo-texto/</link>
+				<pubDate>Tue, 31 Jul 2012 02:11:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/31/street-view-en-modo-texto/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/originalpng_7680830280_o_opt.png&#34; alt=&#34;asciistreetview&#34; /&gt;&#xA;Para los curiosos, &lt;a href=&#34;http://tllabs.io/asciistreetview/&#34;&gt;aquí&lt;/a&gt; podéis navegar por &lt;a href=&#34;http://maps.google.com/help/maps/streetview/&#34;&gt;Google Street View&lt;/a&gt;, pero en modo texto. Tiene toda su gracia.&#xA;Necesitas un navegador moderno que soporte de &lt;a href=&#34;http://blog.chromium.org/2011/07/using-cross-domain-images-in-webgl-and.html&#34;&gt;texturas CORS&lt;/a&gt; (Chrome o Firefox 8 o superior lo soportan). La applicación está escrita en WebGL usando &lt;a href=&#34;http://www.clicktorelease.com/code/street/&#34;&gt;@thespite&#39;s Google Street View Panorama&lt;/a&gt; y &lt;a href=&#34;https://github.com/mrdoob/three.js&#34;&gt;three.js&lt;/a&gt;.&#xA;&lt;p&gt;&lt;a href=&#34;http://gizmodo.com/5930298/ascii+ized-google-street-view-is-a-beautiful-way-to-get-lost&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;&#xA;&lt;!-- #VIMPRESS_TAG# https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2012/07/vimpress_501730cd_mkd.txt vimpress_501730cd_mkd.txt --&gt;</description>
+			</item>
+			<item>
+				<title>El primer corto hecho en ASCII</title>
+				<link>https://www.cyberhades.com/2010/02/27/el-primer-corto-hecho-en-ascii/</link>
+				<pubDate>Sat, 27 Feb 2010 17:22:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/27/el-primer-corto-hecho-en-ascii/</guid>
+				<description>&lt;p&gt;A man blowing a bubble (Un hombre haciendo una pompa - de chicle se entiende -)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12407  aligncenter&#34; title=&#34;500x_blowing-bubble&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/500x_blowing-bubble.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;769&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Visto &lt;a href=&#34;http://www.today-reviews.com/object/man-blowing-a-bubble-an-ascii-short-film-retromodo.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fichero on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fichero/</link>
+		<description>Recent content in Fichero on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 30 Jul 2013 11:00:56 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fichero/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Estructura interna del Portable Executable</title>
+				<link>https://www.cyberhades.com/2013/07/30/estructura-interna-del-portable-executable/</link>
+				<pubDate>Tue, 30 Jul 2013 11:00:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/30/estructura-interna-del-portable-executable/</guid>
+				<description>&lt;a title=&#34;index.jpeg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/indexjpeg_9398485458_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;index.jpeg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/indexjpeg_9398485458_o_opt.jpg&#34; width=&#34;274&#34; height=&#34;184&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hace algún tiempo publicamos una &lt;a href=&#34;http://www.cyberhades.com/2012/05/04/estructura-interna-del-pe-portable-executable/&#34;&gt;entrada&lt;/a&gt; con un magnífico diagrama de la estructura interna de los ficheros ejecutables de Windows conocidos como PE o Portable Executable.&lt;/p&gt;&#xA;&lt;p&gt;Pues este diagrama a sufrido varios cambios a lo largo del tiempo y hay una nueva versión disponible (PE102):&lt;/p&gt;&#xA;&lt;iframe src=&#34;http://imgur.com/a/xTUyC/embed&#34; height=&#34;550&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;&#xA;&lt;p&gt;Su autor &lt;a href=&#34;http://code.google.com/p/corkami/&#34;&gt;Ange Albertini (corkami)&lt;/a&gt;, sitio con muy buena información por cierto, ya está trabajando en una versión de ficheros ELF (Executable and Linkable Format) normalmente el formato ejecutable por defecto en distribuciones *nix:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Archivo de formatos de fichero</title>
+				<link>https://www.cyberhades.com/2013/05/29/archivos-de-formatos-de-fichero/</link>
+				<pubDate>Wed, 29 May 2013 02:44:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/29/archivos-de-formatos-de-fichero/</guid>
+				<description>&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/standardspng_8873806364_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/standardspng_8873806364_o_opt.png&#34; /&gt;&#xA;&lt;/a&gt;&#xA;&lt;p&gt;El mantener un sitio web con todos los distintos formatos de ficheros es una tarea casi imposible. Hay muchos sitios que empezaron a recopilar dicha información, pero que al final se han ido quedando algo obsoletos porque dejaron de mantenerse.&lt;/p&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://fileformats.archiveteam.org/wiki/Main_Page&#34;&gt;wiki File Formats&lt;/a&gt; es un nuevo intento de no sólo recopilar los formatos de ficheros actuales, sino los que ya están obsoletos o en desuso, con el fin de crear un archivo que quede para la posteridad con dicha información.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Un fichero capaz de simular varios formatos de ficheros válidos a la vez</title>
+				<link>https://www.cyberhades.com/2012/08/02/un-fichero-capaz-de-simular-varios-formatos-de-ficheros-validos-a-la-vez/</link>
+				<pubDate>Thu, 02 Aug 2012 09:18:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/02/un-fichero-capaz-de-simular-varios-formatos-de-ficheros-validos-a-la-vez/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Captura de pantalla 2012-08-02 a la(s) 10.05.36 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/captura-de-pantalla-2012-08-02-a-las-100536_7696638552_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/captura-de-pantalla-2012-08-02-a-las-100536_7696638552_o_opt.png&#34; alt=&#34;Captura de pantalla 2012-08-02 a la(s) 10.05.36&#34; width=&#34;593&#34; height=&#34;271&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Cabecera real del fichero CorkaMIX.exe&lt;/em&gt;&lt;/p&gt;&#xA;Este ejemplo creado íntegramente en &lt;em&gt;asm&lt;/em&gt;, sólo sirve para probar que &lt;strong&gt;un fichero puede ser dado por válido por el sistema simulando ser varios tipos de ficheros distintos&lt;/strong&gt;.&#xA;&lt;p&gt;Este fichero &lt;a href=&#34;http://corkami.googlecode.com/files/CorkaMIX.zip&#34;&gt;CorkaMIX.zip&lt;/a&gt; puede ser a la vez:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Programa portable ejecutable (PE)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Documento PDF&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Oracle Java JAR (o una clase dentro dentro de un ZIP) ó Script Python&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Página HTML&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;div&gt;Interesante para analizar y jugar un rato con los formatos de ficheros.&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;&#xA;&lt;div&gt;Puedes descargarlo desde aquí, &lt;a href=&#34;http://corkami.googlecode.com/files/CorkaMIX.zip&#34;&gt;CorkaMIX.zip&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;Para compilarlo:&lt;/div&gt;&#xA;[sourcecode language=&#34;bash&#34;]&#xA;yasm -o corkamix.exe corkamix.asm&#xA;[/sourcecode]&#xA;&lt;div&gt;Resumiendo, si la &lt;strong&gt;información del formato del fichero no empieza en el &lt;em&gt;offset 0&lt;/em&gt;&lt;/strong&gt;, puede llevar a confusión al sistema y a creer que el fichero es válido para varios formatos.&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;&#xA;&lt;div&gt;Más información en la web del autor &lt;a href=&#34;http://code.google.com/p/corkami/downloads/detail?name=CorkaMIX.zip&#34;&gt;aquí&lt;/a&gt;.&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;&#xA;&lt;div&gt;Visto en &lt;a href=&#34;http://www.reddit.com&#34;&gt;Reddit&lt;/a&gt;.&lt;/div&gt;&#xA;&lt;div&gt;Información sobre cabeceras de ficheros: &lt;a href=&#34;http://www.garykessler.net/library/file_sigs.html&#34;&gt;FileSignaturesFormat&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>El seguro de vida de Wikileaks</title>
+				<link>https://www.cyberhades.com/2010/12/05/el-seguro-de-vida-de-wikileaks/</link>
+				<pubDate>Sun, 05 Dec 2010 12:10:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/05/el-seguro-de-vida-de-wikileaks/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;wikileaks by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wikileaks_5233632389_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wikileaks_5233632389_o_opt.jpg&#34; alt=&#34;wikileaks&#34; width=&#34;420&#34; height=&#34;270&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;No es más que un fichero. Eso sí, &lt;strong&gt;encriptado con cifrado&lt;a href=&#34;http://es.wikipedia.org/wiki/Advanced_Encryption_Standard&#34;&gt; AES256 &lt;/a&gt;que&lt;/strong&gt; &lt;strong&gt;sólo puede ser descifrado usando una contraseña&lt;/strong&gt;. Este es el seguro de vida de &lt;a href=&#34;http://es.wikipedia.org/wiki/Wikileaks&#34;&gt;Wikileaks&lt;/a&gt; y de su fundador &lt;a href=&#34;http://es.wikipedia.org/wiki/Julian_Assange&#34;&gt;Julian Assange&lt;/a&gt;. Si algo le ocurre a él (ó a alguno de sus colaboradores) dice que &lt;strong&gt;hará pública la contraseña para descifrar este fichero&lt;/strong&gt; y donde &lt;strong&gt;se encuentran todos los reveladores documentos&lt;/strong&gt; que afectarían a gobiernos, organizaciones, bancos, etc.&#xA;&lt;p&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Puedes descargarlo vía Torrent&lt;/span&gt; desde &lt;a href=&#34;http://thepiratebay.org/torrent/5741985/INSURANCE.AES256_WIKILEAKS.SECRET.DOCUMENT.2010.08.06&#34;&gt;este enlace de The Pirate Bay&lt;/a&gt; (1,45GB)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>5 herremientas para acceder a tu partición Linux desde Windows</title>
+				<link>https://www.cyberhades.com/2009/10/16/5-herremientas-para-acceder-a-tu-particion-linux-desde-windows/</link>
+				<pubDate>Fri, 16 Oct 2009 10:58:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/16/5-herremientas-para-acceder-a-tu-particion-linux-desde-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-8978  aligncenter&#34; title=&#34;diskintern&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/diskintern-300x270.png&#34; alt=&#34;diskintern&#34; width=&#34;300&#34; height=&#34;270&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Mucho de vosotros pueden que tengan el disco particionado con Window y Linux y arranque dual. Acceder a las particiones de Windows desde Linux, hoy en día es algo trivial y el propio sistema por defecto, posiblemente te monte automáticamente las particiones de Windows que encuentre. El caso inverso no es tan trivial, es decir, acceder a las particiones de Linux desde Windows, ya que Windows por defecto no incluye ningún driver que reconozca los sistemas de ficheros típicos de Linux (extXX).&#xA;Así para aquellos interesados, aquí os dejo un pequeño listado con 5 herramientas que nos permitirán precisamente eso, acceder a nuestras particiones de Linux desde Windows.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Wlan0 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wlan0/</link>
+		<description>Recent content in Wlan0 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 20 Apr 2015 14:42:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wlan0/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Asignando IP estática al adaptador inalámbrico de tu Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2015/04/20/asignando-ip-estatica-al-adaptador-inalambrico-de-tu-raspberry-pi/</link>
+				<pubDate>Mon, 20 Apr 2015 14:42:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/04/20/asignando-ip-estatica-al-adaptador-inalambrico-de-tu-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;rpi_static_ip.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpi_static_ippng_17025851149_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpi_static_ippng_17025851149_o_opt.png&#34; alt=&#34;rpi_static_ip.png&#34; width=&#34;500&#34; height=&#34;191&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cada vez que juego con un Raspberry Pi, el resultado final suele ser conectar algún sensor y exponer los datos del mismo a través de algún servicio REST.&#xA;Esto implica que el RPi es instalado en mi red en modo servidor, al cual le mando peticiones y recibo respuestas.&lt;/p&gt;&#xA;&lt;p&gt;Por defecto, cuando instalas el sistema operativo (Raspbian en mi caso), la configuración del adaptador inalámbrico es trivial, pero se configura en modo DHCP, es decir, el &lt;em&gt;router&lt;/em&gt; asigna la IP de forma dinámica. Normalmente, te asigna la misma IP siempre, pero no se garantiza.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

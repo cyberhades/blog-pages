@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>July on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/july/</link>
+		<description>Recent content in July on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 20 Jul 2012 16:16:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/july/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ClubHack Magazine #30</title>
+				<link>https://www.cyberhades.com/2012/07/20/clubhack-magazine-30/</link>
+				<pubDate>Fri, 20 Jul 2012 16:16:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/20/clubhack-magazine-30/</guid>
+				<description>&lt;a title=&#34;coverpage_5.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coverpage_5jpg_7609823252_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coverpage_5jpg_7609823252_o_opt.jpg&#34; alt=&#34;coverpage_5.jpg&#34; width=&#34;280&#34; height=&#34;396&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Número de julio de &lt;a href=&#34;http://chmag.in/&#34;&gt;ClubHack&lt;/a&gt; ya está disponible:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;0x00 Tech Gyan - PHP Shells&lt;/li&gt;&#xA;&#x9;&lt;li&gt;0x01 Tool Gyan - OWASP DirBuster - Bruteforcing the web&lt;/li&gt;&#xA;&#x9;&lt;li&gt;0x02 Mom&#39;s Guide - Private Browsing&lt;/li&gt;&#xA;&#x9;&lt;li&gt;0x03 Legal Gyan - Section 66E - Punishment for Violation of Privacy&lt;/li&gt;&#xA;&#x9;&lt;li&gt;0x04 Matriux Vibhag - Webserver Scanning with Nikto&lt;/li&gt;&#xA;&#x9;&lt;li&gt;0x05 Code Gyan - Basics of Android Secure Coding&lt;/li&gt;&#xA;&#x9;&lt;li&gt;0x06 Poster - &#34;Update your system before its too late&#34;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Puedes descargar el PDF desde &lt;a href=&#34;http://chmag.in/issue/jul2012.pdf&#34;&gt;aquí&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

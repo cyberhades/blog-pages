@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pcap on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pcap/</link>
+		<description>Recent content in Pcap on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 28 Jan 2012 04:24:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pcap/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF #nullcon 2012: Análisis de logs 2</title>
+				<link>https://www.cyberhades.com/2012/01/28/ctf-nullcon-2012-analisis-de-logs-2/</link>
+				<pubDate>Sat, 28 Jan 2012 04:24:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/28/ctf-nullcon-2012-analisis-de-logs-2/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;nullcon1.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En este caso lo que nos dan es un fichero pcap y nos preguntan por la contraseña del usuario &lt;strong&gt;suppadmin&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Pues nada, nos bajamos el fichero (&#xA;&lt;a href=&#34;http://www.nullcon.net//challenge/data/log3.pcap&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.nullcon.net//challenge/data/log3.pcap&#xA;&lt;/a&gt;) en cuestión abrimos nuestro Wireshark y vemos que el tráfico corresponde a MySQL y al final del fichero vemos algo como:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: text&#34;&gt;....&#xA;...&#34;......select * from tb1_admin.....6....def&#xA;myaccounts.tb1_admin.tb1_admin.id.id.?.......B...B....def&#xA;myaccounts.tb1_admin.tb1_admin.username.username...d.........&amp;gt;....def&#xA;myaccounts.tb1_admin.tb1_admin.passwd.passwd...d.........&amp;gt;....def&#xA;myaccounts.tb1_admin.tb1_admin.access.access...&#xA;.......................1.suppadmin...Supp@..adm1n.Yes..............&lt;/pre&gt;&#xA;&lt;p&gt;Se lanza una consulta select que devuelve un registro con las columnas id, username, passwd y access. Y los valores correspondientes los vemos en la última línea&amp;hellip; mmmm&amp;hellip; probemos con &lt;em&gt;Supp@&lt;/em&gt;, error. A ver &lt;em&gt;Supp@..adm1n&lt;/em&gt;, error también&amp;hellip; después intentos fallidos y de recapacitar un poco, vemos que cada campo está separado por el signo de puntuación &amp;lsquo;.&amp;rsquo;, así probemos con &lt;em&gt;..Supp@..adm1n&lt;/em&gt;, Bingo!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

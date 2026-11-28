@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lumsing on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lumsing/</link>
+		<description>Recent content in Lumsing on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 27 Dec 2015 21:56:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lumsing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cargador USB de sobremesa para mis proyectos</title>
+				<link>https://www.cyberhades.com/2015/12/27/cargador-usb-de-sobremesa-para-mis-proyectos/</link>
+				<pubDate>Sun, 27 Dec 2015 21:56:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/27/cargador-usb-de-sobremesa-para-mis-proyectos/</guid>
+				<description>&lt;a title=&#34;lmsing5port.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lmsing5portjpg_23714242580_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lmsing5portjpg_23714242580_o_opt.jpg&#34; alt=&#34;lmsing5port.jpg&#34; width=&#34;500&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy en día cualquier tipo de dispositivo móvil con batería, requiere para su carga un cable micro/mini/USB. Sí además entre tus &amp;ldquo;juguetes&amp;rdquo; tienes algún tipo de mini-ordenador, Raspberry Pi por ejemplo, como es mi caso, necesitas alimentarlo por dicho puerto.&lt;/p&gt;&#xA;&lt;p&gt;Mi problema, como buen geek, es que son ya muchos los dispositivos que necesito cargar y/o conectar por USB y el número de enchufes se me queda corto. Es verdad que siempre puedo comprar un regleta o un &lt;a href=&#34;https://es.wikipedia.org/wiki/Sistema_de_alimentaci%C3%B3n_ininterrumpida&#34;&gt;SAI&lt;/a&gt;, pero ocupan demasiado espacio, además de ser costoso en ciertas ocasiones.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Batería portable Lumsing, compañera perfecta para tu Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2015/12/11/bateria-portable-lumsing-companera-perfecta-para-tu-raspberry-pi/</link>
+				<pubDate>Fri, 11 Dec 2015 03:51:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/11/bateria-portable-lumsing-companera-perfecta-para-tu-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;20151204_133518.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151204_133518jpg_23665327195_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151204_133518jpg_23665327195_o_opt.jpg&#34; alt=&#34;20151204_133518.jpg&#34; width=&#34;424&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los que seguís el blog, ya habréis leído sobre varios &lt;a href=&#34;http://www.cyberhades.com/category/cyberlab/&#34;&gt;proyectos&lt;/a&gt; que hemos hecho usando Raspberry Pi. Concretamente, con el último proyecto que publicamos, ese del &lt;a href=&#34;http://www.cyberhades.com/2015/04/21/termometro-para-barbacoa-ahumador-horno-con-raspberry-pi/&#34;&gt;termómetro usando un par térmico&lt;/a&gt;, cuando me lo llevé a casa de un amigo para usarlo, nos encontramos con un problema: la alimentación. Este amigo mío tenía la barbacoa en el patio de la casa en el cual no había un enchufe cerca, con lo que tuvimos que hacer malabares, además de encontrar un alargador de corriente para finalmente poder usarlo. En ese momento empecé a masticar la idea de conectarle una batería externa al Raspberry Pi. La pregunta del millón: ¿Cuánta autonomía tendría?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Grid on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/grid/</link>
+		<description>Recent content in Grid on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 06 Feb 2008 08:27:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/grid/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BOINC... 747</title>
+				<link>https://www.cyberhades.com/2008/02/06/boinc-747/</link>
+				<pubDate>Wed, 06 Feb 2008 08:27:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/02/06/boinc-747/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://bp1.blogger.com/_7j0WFFzhQn0/R6lVsv2EX8I/AAAAAAAAAAM/wc8XLfoGC6U/s1600-h/simple_gui.jpg&#34; onblur=&#34;try {parent.deselectBloggerImageGracefully();} catch(e) {}&#34;&gt;&lt;img id=&#34;BLOGGER_PHOTO_ID_5163752675002834882&#34; style=&#34;display:block; margin:0px auto 10px; text-align:center;cursor:pointer; cursor:hand;&#34; src=&#34;http://bp1.blogger.com/_7j0WFFzhQn0/R6lVsv2EX8I/AAAAAAAAAAM/wc8XLfoGC6U/s320/simple_gui.jpg&#34; border=&#34;0&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;No es que lo conozca desde hace poco, ya llevo usándolo muchos años para diferentes proyectos, pero ya que se han publicado en varios medios de comunicación, considero necesario ponerlo en conocimiento.&lt;/p&gt;&#xA;&lt;p&gt;En este caso, creo que el que mas útil podría resultar seria el de BOINC unido a worldcommunitygrid.org, ya que lo que hace es usar los recursos sobrantes de los ordenadores para realizar cálculos, en su mayor parte de aplicaciones químicas, como interacciones proteínicas y cosas que de momento no entiendo para buscar posibles medicamentos y/o curas para enfermedades como el cáncer, Sida, Dengue, Distrofia muscular&amp;hellip; etc&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

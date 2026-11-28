@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ordenacion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ordenacion/</link>
+		<description>Recent content in Ordenacion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 13 Dec 2011 09:00:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ordenacion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Así suenan los algoritmos de ordenamiento</title>
+				<link>https://www.cyberhades.com/2011/12/13/asi-suenan-los-algoritmos-de-ordenamiento/</link>
+				<pubDate>Tue, 13 Dec 2011 09:00:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/13/asi-suenan-los-algoritmos-de-ordenamiento/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/t8g-iYGHpEA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Nunca te imaginarías que sonaran tan bien los &lt;a href=&#34;http://es.wikipedia.org/wiki/Algoritmo_de_ordenamiento&#34;&gt;algoritmos de ordenamiento &lt;/a&gt;que tanto dolores de cabeza nos han dado a más de uno en &lt;a href=&#34;http://es.wikipedia.org/wiki/Estructura_de_datos&#34;&gt;Estructuras de Datos&lt;/a&gt; ;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Animaciones de los algortimos de ordenación</title>
+				<link>https://www.cyberhades.com/2009/10/09/animaciones-de-los-algortimos-de-ordenacion/</link>
+				<pubDate>Fri, 09 Oct 2009 17:24:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/09/animaciones-de-los-algortimos-de-ordenacion/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8837 aligncenter&#34; title=&#34;Nueva imagen (3)&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/Nueva-imagen-3.jpg&#34; alt=&#34;Nueva imagen (3)&#34; width=&#34;448&#34; height=&#34;242&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;A raiz del anterior artículo sobre la &lt;a href=&#34;http://www.cyberhades.com/2009/10/09/auralizacion-del-software-%c2%bfhas-escuchado-tu-programa-hoy/&#34;&gt;auralización de los algoritmos&lt;/a&gt;, he encontrado este enlace donde podremos ver animaciones de los &lt;a href=&#34;http://es.wikipedia.org/wiki/Algoritmo_de_ordenamiento&#34;&gt;algoritmos de burbuja, quicksort&lt;/a&gt;, etc &amp;hellip; e &lt;span style=&#34;text-decoration: underline;&#34;&gt;incluso compararlos&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Esta visualización ayuda mucho a la hora de comprender el funcionamiento de estos algoritmos básicos en el mundo de la informática.&lt;/p&gt;&#xA;&lt;p&gt;Puedes verlos en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.sorting-algorithms.com/&#34;&gt;&#xA;&lt;a href=&#34;http://www.sorting-algorithms.com/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.sorting-algorithms.com/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Cómo suena el algoritmo de la burbuja?</title>
+				<link>https://www.cyberhades.com/2009/08/12/%c2%bfcomo-suena-el-algoritmo-de-la-burbuja/</link>
+				<pubDate>Wed, 12 Aug 2009 20:28:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/12/%c2%bfcomo-suena-el-algoritmo-de-la-burbuja/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1931  aligncenter&#34; title=&#34;programming&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/programming.jpg&#34; alt=&#34;programming&#34; width=&#34;240&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En este &lt;a href=&#34;http://www.pillowsopher.com/blog/?p=116&#34;&gt;post&lt;/a&gt;, el autor a escrito el típico algoritmo de ordenación de la burbuja (bubble sort), pero además le ha añadido música. Lo que hace es que cada vez que compara dos valores, convierte dichos valores desde una nota Midi a una frecuencia y luego las hace sonar.&#xA;No es la primera vez que veo este tipo de ideas, pero no dejar de ser curioso.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

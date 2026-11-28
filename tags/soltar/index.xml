@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Soltar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/soltar/</link>
+		<description>Recent content in Soltar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2009 02:51:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/soltar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arrastrar y soltar en Firefox 3.6</title>
+				<link>https://www.cyberhades.com/2009/12/19/arrastrar-y-soltar-en-firefox-3-6/</link>
+				<pubDate>Sat, 19 Dec 2009 02:51:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/19/arrastrar-y-soltar-en-firefox-3-6/</guid>
+				<description>&lt;p&gt;Magnífica característica la que nos trae la nueva versión de Firefox. Esta versión todavía está en estado Beta, pero en el blog oficial de Mozilla, podéis ver una pequeña demostración de como usar el arrastrar y soltar (drag and drop) con el nuevo navegador. También proveen ejemplos del código fuente de como conseguir esto. Aquí os dejo el vídeo.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/4Us6S0fDV7U&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/4Us6S0fDV7U&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;La web se convierte más interactiva que nunca.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Carpetas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/carpetas/</link>
+		<description>Recent content in Carpetas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 20 Mar 2012 17:31:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/carpetas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Microhistorias: ¿Por qué se utilizó &#34;\&#34; para indicar una ruta en DOS? y otros secretos de los caracteres &#34;\&#34; y &#34;/&#34;</title>
+				<link>https://www.cyberhades.com/2012/03/20/microhistorias-por-que-se-utilizo-para-indicar-una-ruta-en-dos-y-otros-secretos-de-los-caracteres-y/</link>
+				<pubDate>Tue, 20 Mar 2012 17:31:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/20/microhistorias-por-que-se-utilizo-para-indicar-una-ruta-en-dos-y-otros-secretos-de-los-caracteres-y/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cdos-cdosrun-rundosrun_7000356439_o_opt.jpg&#34; alt=&#34;CDos-CDosRun-RunDosRun&#34; width=&#34;500&#34; height=&#34;364&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Foto (C) &lt;a href=&#34;http://foxtv.es/&#34;&gt;FOX&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Bueno no solo en &lt;a href=&#34;http://es.wikipedia.org/wiki/DOS&#34;&gt;DOS&lt;/a&gt;, también hoy en todos los sistemas &lt;em&gt;Windows&lt;/em&gt;, cuando abres una línea de comandos, este es el caracter &#34;\&#34; (barra invertida) usado para delimitar la ruta hacia un archivo o carpeta del sistema.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues &lt;strong&gt;todo empieza con la relación tan íntima que tuvieron al principio &lt;em&gt;Microsoft&lt;/em&gt; e &lt;em&gt;IBM&lt;/em&gt;&lt;/strong&gt;. Muchas de las utilidades DOS fueron escritas por IBM y ellos usaban el caracter &#34;/&#34; como delimitador (&lt;em&gt;switch&lt;/em&gt;) para introducir los parámetros de dichos comandos. En *NIX dicho caracter es el guión &#34;-&#34; pero en los sistemas &lt;a href=&#34;http://es.wikipedia.org/wiki/Digital_Equipment_Corporation&#34;&gt;DEC&lt;/a&gt; (incluyendo&lt;em&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/OpenVMS&#34;&gt; VMS&lt;/a&gt;&lt;/em&gt;, &lt;em&gt;DECSystem-20&lt;/em&gt; y &lt;em&gt;DECSystem10&lt;/em&gt;), se usaba &#34;/&#34;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

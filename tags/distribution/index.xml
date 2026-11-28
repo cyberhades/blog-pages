@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Distribution on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/distribution/</link>
+		<description>Recent content in Distribution on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 22 Sep 2010 20:19:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/distribution/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Crea tu propia distribución de Linux desde cero</title>
+				<link>https://www.cyberhades.com/2010/09/22/crea-tu-propia-distribucion-de-linux-desde-cero/</link>
+				<pubDate>Wed, 22 Sep 2010 20:19:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/22/crea-tu-propia-distribucion-de-linux-desde-cero/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;lfs-logo by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lfs-logo_5015657150_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/lfs-logo_5015657150_o_opt.png&#34; alt=&#34;lfs-logo&#34; width=&#34;192&#34; height=&#34;75&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.linuxfromscratch.org/lfs/&#34;&gt;Linux From Scratch&lt;/a&gt; (LFS) es un proyecto (un libro) que nos ayudará a dar los pasos necesarios para crear nuestra propia distribución de Linux.&#xA;&lt;p&gt;Yo aparte de la parte educativa, no le veo mucha gracia la verdad, a menos que seas una empresa con unos requisitos muy peculiares y necesites algo muy personalizado.&lt;/p&gt;&#xA;&lt;p&gt;En fin aquí queda la noticia para el que le interese.&lt;/p&gt;&#xA;&lt;p&gt;Te puedes descargar el libro desde &lt;a href=&#34;http://www.linuxfromscratch.org/lfs/downloads/6.7/&#34;&gt;aquí&lt;/a&gt;.&#xA;Visto en &lt;a href=&#34;http://unixmen.com/news-today/1201-linux-from-scratch-67-is-released-a-free-book-that-teaches-how-to-build-a-base-linux-operating-system-from-scratch-either-from-an-existing-linux-installation-or-from-a-live-cd&#34;&gt;unixmen.com&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

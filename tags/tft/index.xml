@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>TFT on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tft/</link>
+		<description>Recent content in TFT on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 23 Nov 2010 12:00:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tft/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Smartlcd, añadiendo una pantalla a nuestros proyectos con Arduino</title>
+				<link>https://www.cyberhades.com/2010/11/23/smartlcd-anadiendo-una-pantalla-a-nuestros-proyectos-con-arduino/</link>
+				<pubDate>Tue, 23 Nov 2010 12:00:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/23/smartlcd-anadiendo-una-pantalla-a-nuestros-proyectos-con-arduino/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;482&#34; height=&#34;327&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/sQVbI7Ss4ns?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;482&#34; height=&#34;327&#34; src=&#34;http://www.youtube.com/v/sQVbI7Ss4ns?fs=1&amp;amp;hl=es_ES&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p&gt;Existen &lt;a href=&#34;http://rossum.posterous.com/screen-play-lots-of-other-screens-for-microco&#34;&gt;muchos dispositivos &lt;/a&gt;(cámaras, MP3, etc) que tienen una pantalla (display) muy interesantes y reutilizables para otros proyectos. &lt;a href=&#34;http://rossum.posterous.com/a-smarter-display&#34;&gt;En este artículo &lt;/a&gt;el autor habla en particular sobre dos de sus favoritos: el &lt;strong&gt;display del&lt;a href=&#34;http://www.google.es/images?hl=es&amp;amp;q=ipod+nano+2g&amp;amp;um=1&amp;amp;ie=UTF-8&amp;amp;source=univ&amp;amp;ei=PVfrTPiVNsaAhAeFqbjWBA&amp;amp;sa=X&amp;amp;oi=image_result_group&amp;amp;ct=title&amp;amp;resnum=1&amp;amp;ved=0CCoQsAQwAA&amp;amp;biw=923&amp;amp;bih=862&#34;&gt; iPod Nano 2G&lt;/a&gt;&lt;/strong&gt;&lt;a href=&#34;http://www.google.es/images?hl=es&amp;amp;q=ipod+nano+2g&amp;amp;um=1&amp;amp;ie=UTF-8&amp;amp;source=univ&amp;amp;ei=PVfrTPiVNsaAhAeFqbjWBA&amp;amp;sa=X&amp;amp;oi=image_result_group&amp;amp;ct=title&amp;amp;resnum=1&amp;amp;ved=0CCoQsAQwAA&amp;amp;biw=923&amp;amp;bih=862&#34;&gt; &lt;/a&gt;y otro llamado &amp;ldquo;&lt;strong&gt;el display TFT más barato del mundo&lt;/strong&gt;&amp;rdquo; (él lo llama&lt;em&gt; smartlcd&lt;/em&gt;). Es muy interesante ya que te explica qué tipo de interface (patillaje incluido) utiliza para su conexión con nuestro circuito y la forma de comunicarnos con él. &lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

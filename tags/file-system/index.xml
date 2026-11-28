@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>File System on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/file-system/</link>
+		<description>Recent content in File System on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Jan 2010 02:28:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/file-system/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Convertir una partición Ext3 a Ext4 en Ubuntu 9.10</title>
+				<link>https://www.cyberhades.com/2010/01/15/convertir-una-particion-ext3-a-ext4-en-ubuntu-9-10/</link>
+				<pubDate>Fri, 15 Jan 2010 02:28:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/15/convertir-una-particion-ext3-a-ext4-en-ubuntu-9-10/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/ext4.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11319  aligncenter&#34; title=&#34;ext4&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/01/ext4.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Si tienes alguna partición en algunos de tus discos duros que sea del tipo ext3 y la quieras convertir a ext4 y así usar las mejoras y novedades que este sistema ofrece, sigue estos pasos:&#xA;&lt;em&gt;&lt;strong&gt;Nota: como ejemplo vamos a tomar /dev/sda2, aquí debes usar la unidad que corresponda en tu caso.&lt;/strong&gt;&lt;/em&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Asegúrate que la partición está desmontada. umount es tu amigo.&lt;/li&gt;&#xA;&lt;li&gt;Ahora vamos a asegurarnos también de que la partición no está corrupta.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;code&gt;fsck.ext3 -pf /dev/sda2&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tutorial de &#34;incron&#34;</title>
+				<link>https://www.cyberhades.com/2009/01/30/tutorial-de-incron/</link>
+				<pubDate>Fri, 30 Jan 2009 23:00:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/30/tutorial-de-incron/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-502 aligncenter&#34; title=&#34;linux_tux&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/linux_tux-254x300.jpg&#34; alt=&#34;linux_tux&#34; width=&#34;254&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://inotify.aiken.cz/?section=incron&amp;amp;page=about&amp;amp;lang=en&#34; target=&#34;_self&#34;&gt;Incron&lt;/a&gt; es un demonio (de los buenos :-)) que monitoriza los eventos que ocurren en el sistema de fichero. Incron esta basado en &lt;a href=&#34;http://inotify.aiken.cz/?section=inotify&amp;amp;page=about&amp;amp;lang=en&#34; target=&#34;_self&#34;&gt;Inotify&lt;/a&gt;.&#xA;Con Incron, entre otras muchas cosas, puedes crear un sistemas de backups, control de versiones, estadísticas del uso de ciertos ficheros, notificar a otro demonio sobre el cambio en su fichero de configuración, etc.&lt;/p&gt;&#xA;&lt;p&gt;Instalación:&#xA;La instalación es muy sencilla, en mi caso, uso Ubuntu 8.10.&#xA;Desde la línea de comandos: sudo aptitude install icron&#xA;Una vez que se ha instalado, automáticamente arranca el demonio.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

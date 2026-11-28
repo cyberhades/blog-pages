@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Practicas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/practicas/</link>
+		<description>Recent content in Practicas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 25 Mar 2017 19:12:22 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/practicas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Laboratorios de prácticas con Docker</title>
+				<link>https://www.cyberhades.com/2017/03/25/laboratorios-docker/</link>
+				<pubDate>Sat, 25 Mar 2017 19:12:22 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/25/laboratorios-docker/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/docker-birthdaypng_33649320565_o_opt.png&#34; alt=&#34;Cumpleaños Docker&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Cumpleaños Docker*&lt;/center&gt;&#xA;&lt;p&gt;Con el motivo del cuarto cumpleaños de Docker, como de costumbre, Docker prepara una serie de prácticas para aprender y familiarizarnos con dicha plataforma. Normalmente éstas se organizan a través de &lt;em&gt;meetups&lt;/em&gt; alrededor del mundo.&lt;/p&gt;&#xA;&lt;p&gt;Para participar en los laboratorios, básicamente uno va a una de dichas &lt;em&gt;meetups&lt;/em&gt;, con un ordenador personal con Docker instalado, y en el evento se dan las instrucciones para poder llevar a cabo dichas prácticas. En caso de que necesites ayuda, evidentemente puedes consultar con cualquier otro participante o con alguno de los mentores, personas que están allí precisamente para ayudar.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nueva sección CyberHades: Cyberlab</title>
+				<link>https://www.cyberhades.com/2013/02/24/nueva-seccion-cyberhades-cyberlab/</link>
+				<pubDate>Sun, 24 Feb 2013 19:42:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/24/nueva-seccion-cyberhades-cyberlab/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.cyberhades.com/category/cyberlab/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;cyberlab&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cyberlab_8503501127_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-align: justify;&#34;&gt;Hemos creado una &lt;strong&gt;nueva sección&lt;/strong&gt; llamada &lt;em&gt;Cyberlab&lt;/em&gt; donde iremos agrupando nuestras experiencias con varios de los aparatitos/hardware/hacking que tenemos entre &lt;em&gt;tuxotron&lt;/em&gt; y yo (&lt;a href=&#34;http://en.wikipedia.org/wiki/Raspberry_Pi&#34;&gt;Raspberry Pi&lt;/a&gt;, &lt;a href=&#34;http://mindstorms.lego.com/en-us/Default.aspx&#34;&gt;LEGO Mindstorm&lt;/a&gt; y el lenguaje &lt;a href=&#34;http://lejos.sourceforge.net/&#34;&gt;leJOS&lt;/a&gt;, &lt;em&gt;retos hacking&lt;/em&gt;, etc), &lt;strong&gt;en formato de prácticas de laboratorio&lt;/strong&gt;. De momento ya tenemos &lt;a href=&#34;http://www.cyberhades.com/2013/01/18/raspberry-pi-interactuando-con-gpio-desde-la-linea-de-comandos/&#34;&gt;las primeras prueba de tuxotron con el Raspberry Pi&lt;/a&gt;.&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os prometemos una regularidad en la publicación pero os aseguramos que todo lo que hagamos con nuestro hardware actual y futuro así como otros proyectos prácticos  los iremos catalogando en esta sección.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Buenas prácticas sobre el desarrollo de aplicaciones seguras para móviles</title>
+				<link>https://www.cyberhades.com/2012/05/31/buenas-practicas-sobre-el-desarrollo-de-aplicaciones-seguras-para-moviles/</link>
+				<pubDate>Thu, 31 May 2012 03:21:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/31/buenas-practicas-sobre-el-desarrollo-de-aplicaciones-seguras-para-moviles/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mobileattack-web-2012png_7305658488_o_opt.png&#34; alt=&#34;bestpractices&#34; /&gt;&#xA;&lt;a href=&#34;https://viaforensics.com/&#34;&gt;Via Forensics&lt;/a&gt; ha liberado un extenso artículo con un conjunto de buenas prácticas que deberíamos seguir cuando desarrollamos una aplicación móvil. Aunque el documento está enfocado en Android y iOS, muchas de las prácticas que se describen son comunes a cualquier plataforma.&#xA;&lt;p&gt;El documento se titula en su versión original: &lt;a href=&#34;https://viaforensics.com/files/viaforensics-42-best-practices-secure-dev.pdf&#34;&gt;42+ Best Practices Secure mobile development for iOS and Android&lt;/a&gt; (PDF). En total contiene 49 prácticas a tener en cuenta. Por cada una de ellas nos explica brevemente el por qué de tenerla en cuenta.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

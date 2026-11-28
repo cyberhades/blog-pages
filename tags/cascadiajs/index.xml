@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cascadiajs on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cascadiajs/</link>
+		<description>Recent content in Cascadiajs on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 21 Nov 2012 13:56:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cascadiajs/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vídeos de CascadiaJS</title>
+				<link>https://www.cyberhades.com/2012/11/21/videos-de-cascadiajs/</link>
+				<pubDate>Wed, 21 Nov 2012 13:56:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/11/21/videos-de-cascadiajs/</guid>
+				<description>&lt;a title=&#34;cascadiajs.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cascadiajsjpg_8205980932_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cascadiajsjpg_8205980932_o_opt.jpg&#34; alt=&#34;cascadiajs.jpg&#34; width=&#34;500&#34; height=&#34;310&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://cascadiajs.com/&#34;&gt;CascadiaJS&lt;/a&gt; es una conferencia orientada a Javascript que se celebró en Seattle los pasados 8 y 9 de noviembre. Javascript es un lenguaje que cada vez está tomando más relevancia y no sólo en el mundo web sino también en los nuevos sistemas operativos de Microsoft, así que ya no es sólo un lenguaje para desarrolladores web.&lt;/p&gt;&#xA;&lt;p&gt;Pues nada, aquí tenéis los vídeos de las charlas de &lt;a href=&#34;http://cascadiajs.com/&#34;&gt;CascadiaJS&lt;/a&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

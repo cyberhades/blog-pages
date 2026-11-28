@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Útiles on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/%C3%BAtiles/</link>
+		<description>Recent content in Útiles on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 31 Jul 2012 12:15:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/%C3%BAtiles/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Algunas instrucciones útiles de la línea de comandos en Windows que no se suelen utilizar</title>
+				<link>https://www.cyberhades.com/2012/07/31/algunas-instrucciones-utiles-de-la-linea-de-comandos-en-windows-que-no-se-suelen-utilizar/</link>
+				<pubDate>Tue, 31 Jul 2012 12:15:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/31/algunas-instrucciones-utiles-de-la-linea-de-comandos-en-windows-que-no-se-suelen-utilizar/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/10cmdtools4_7683368792_o_opt.gif&#34; alt=&#34;10cmdtools4&#34; width=&#34;638&#34; height=&#34;217&#34; /&gt;&#xA;&lt;p&gt;Entre &lt;a href=&#34;http://www.howtogeek.com/119386/5-windows-command-prompt-tricks-you-probably-dont-know/&#34;&gt;HowToGeek&lt;/a&gt; y algunos comandos de &lt;a href=&#34;http://www.watchingthenet.com/top-10-windows-command-prompt.html&#34;&gt;WatchingTheNet&lt;/a&gt; hemos recopilado estas &lt;strong&gt;instrucciones (y formas de utilizar) de la línea de comandos bastantes útiles&lt;/strong&gt; (y que realmente no utilizamos frecuentemente):&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;Enviar la salida de un comando al portapapeles:&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;[sourcecode languaje=&amp;ldquo;bash&amp;rdquo;]&#xA;ipconfig | clip&#xA;[/sourcecode]&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Abrir la línea de comandos desde una carpeta:&lt;/span&gt;&lt;/strong&gt;&#xA;Botón derecho sobre la carpeta y desde allí abrir línea de comandos:&#xA;&lt;a title=&#34;image243 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/image243_7683368702_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/image243_7683368702_o_opt.png&#34; alt=&#34;image243&#34; width=&#34;500&#34; height=&#34;227&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;Historial de comandos ejecutados:&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>11 comandos de la consola Linux para trabajar con la red</title>
+				<link>https://www.cyberhades.com/2012/03/19/11-comandos-de-la-consola-linux-para-trabajar-con-la-red/</link>
+				<pubDate>Mon, 19 Mar 2012 23:16:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/19/11-comandos-de-la-consola-linux-para-trabajar-con-la-red/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/curl_6851922748_o_opt.png&#34; alt=&#34;curl&#34; width=&#34;500&#34; height=&#34;264&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya sea para descargar un fichero, reparar problemas de la red, ver datos de las tarjetas, etc, siempre hay un comando bajo la terminal de Linux que servirá para realizar alguna de estas acciones y alguna más.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Vamos a repasarlos de la mano de este genial artículo de &lt;a href=&#34;http://www.howtogeek.com/108511/how-to-work-with-the-network-from-the-linux-terminal-11-commands-you-need-to-know/&#34;&gt;HowToGeek&lt;/a&gt; que vamos a resumir y traducir:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;curl &amp;amp; get&lt;/strong&gt;&lt;/span&gt;: Estos dos comandos te permiten descargar un fichero sin abandonar el terminal:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía de supervivencia para la línea de comandos en Linux</title>
+				<link>https://www.cyberhades.com/2012/03/07/guia-de-supervivencia-para-la-linea-de-comandos-en-linux/</link>
+				<pubDate>Wed, 07 Mar 2012 15:58:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/07/guia-de-supervivencia-para-la-linea-de-comandos-en-linux/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/terminal_6961784363_o_opt.jpg&#34; alt=&#34;terminal&#34; width=&#34;600&#34; height=&#34;480&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Linux&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;¿Eres capaz de estar un día usando sólo la línea de comandos? &lt;/strong&gt;(sin salir del terminal, como en los buenos tiempos). En &lt;a href=&#34;http://blog.chavezgu.com/2012/03/07/the-command-line-challenge/&#34;&gt;esta web&lt;/a&gt; nos desafían justamente a eso. Por ejemplo según el tiempo que seas capaz de aguantar tienes estas valoraciones:&lt;/p&gt;&#xA;&lt;ul style=&#34;text-align: justify;&#34;&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;color: #888888;&#34;&gt;Fácil: 1 día.&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;color: #888888;&#34;&gt;Medio: 1 semana.&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;color: #888888;&#34;&gt;Campeón (Duro): 1 mes.&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;color: #888888;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Ultimate Geek (o también &lt;em&gt;Ultimate Machote&lt;/em&gt;)&lt;/span&gt;: 6 meses.&lt;/span&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Más allá del desafío, &lt;strong&gt;este artículo es interesante para recordarnos que hay vida debajo de la capa gráfica de Linux&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>10 comandos útiles para manejar los procesos desde la consola Linux</title>
+				<link>https://www.cyberhades.com/2012/03/05/10-comandos-utiles-para-manejar-los-procesos-desde-la-consola-linux/</link>
+				<pubDate>Mon, 05 Mar 2012 17:00:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/05/10-comandos-utiles-para-manejar-los-procesos-desde-la-consola-linux/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;htop by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/htop_6809247908_o_opt.png&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/htop_6809247908_o_opt.png&#34; alt=&#34;htop&#34; width=&#34;620&#34; height=&#34;352&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Comando &lt;strong&gt;htop&lt;/strong&gt;, imagen de &lt;a href=&#34;http://www.howtogeek.com/107217/how-to-manage-processes-from-the-linux-terminal-10-commands-you-need-to-know/&#34;&gt;HowToGeek&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Artículo de&lt;a href=&#34;http://www.howtogeek.com/107217/how-to-manage-processes-from-the-linux-terminal-10-commands-you-need-to-know/&#34;&gt; HTG&lt;/a&gt; &lt;strong&gt;donde nos muestran algunos de los comandos (seguro que los conocéis casi todos pero nunca viene mal recordarlos) para manejar los procesos desde la consola Linux&lt;/strong&gt;. Desde &#34;&lt;em&gt;matarlos&lt;/em&gt;&#34;, mostrarlos en pantalla o cambiar su nivel de prioridad son sólo algunas de las operaciones que puedes realizar con estos comandos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Voy a intentar  resumir y traducir el artículo:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

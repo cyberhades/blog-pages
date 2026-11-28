@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Weapon on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/weapon/</link>
+		<description>Recent content in Weapon on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Oct 2009 13:36:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/weapon/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bedazzler</title>
+				<link>https://www.cyberhades.com/2009/10/01/bedazzler/</link>
+				<pubDate>Thu, 01 Oct 2009 13:36:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/01/bedazzler/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8676  aligncenter&#34; title=&#34;opensourceDHS&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/opensourceDHS.gif&#34; alt=&#34;opensourceDHS&#34; width=&#34;171&#34; height=&#34;190&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En 2007, el DHS (Department of Homeland Security) Estadounidense, presentó un arma no letal llamada &amp;ldquo;The Dazzler&amp;rdquo;. Dicha arma, sin embargo, es capaz de causar nauseas, dolor de cabeza, vómitos, etc. El desarrollo de la misma ascendió a 1 millón de dolares. Pues bien, en la web de &lt;a href=&#34;http://ladyada.net/make/bedazzler/index.html&#34;&gt;ladyada.net&lt;/a&gt; han hecho público tanto los &lt;a href=&#34;http://ladyada.net/make/bedazzler/make.html&#34;&gt;esquemas&lt;/a&gt; como el &lt;a href=&#34;http://ladyada.net/make/bedazzler/download.html&#34;&gt;código fuente&lt;/a&gt; de &amp;ldquo;The Bedazzler&amp;rdquo;, que no es más que una copia del original desarrollado por el gobierno norteamericano, cuyo coste no supera los 250 dólares.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

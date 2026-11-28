@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Public Release on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/public-release/</link>
+		<description>Recent content in Public Release on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 05 Aug 2010 20:21:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/public-release/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BackTrack 4 R1 – Public Release</title>
+				<link>https://www.cyberhades.com/2010/08/05/backtrack-4-r1-%e2%80%93-public-release/</link>
+				<pubDate>Thu, 05 Aug 2010 20:21:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/05/backtrack-4-r1-%e2%80%93-public-release/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/r1-release-v5-btl-blog_4864080372_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/r1-release-v5-btl-blog_4864080372_o_opt.png&#34; alt=&#34;&#34; width=&#34;440&#34; height=&#34;248&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Ya está disponible para su descarga la &lt;a href=&#34;http://www.backtrack-linux.org/backtrack/backtrack-4-r1-public-release/&#34;&gt;última versión&lt;/a&gt; de la que posiblemente es la distribución más completa orientada a la seguridad.&#xA;&lt;p&gt;Puedes &lt;a href=&#34;http://www.backtrack-linux.org/downloads/&#34;&gt;bajarte&lt;/a&gt; la ISO o una imagen para VMWare.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

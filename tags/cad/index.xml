@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cad on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cad/</link>
+		<description>Recent content in Cad on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 14 Jun 2010 00:16:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cad/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BrisCAD: un Autocad serio para Linux</title>
+				<link>https://www.cyberhades.com/2010/06/14/briscad-un-autocad-serio-para-linux/</link>
+				<pubDate>Mon, 14 Jun 2010 00:16:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/14/briscad-un-autocad-serio-para-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/briscad1.png&#34; target=&#34;_blank&#34;&gt;&lt;img class=&#34;size-full wp-image-14290 aligncenter&#34; title=&#34;briscad&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/briscad1.png&#34; alt=&#34;&#34; width=&#34;512&#34; height=&#34;387&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Sufro en mis propias carnes los problemas de CAD que puede llegar a tener un estudio de arquitectura en un proyecto de gran envergadura. Cuando se traspasan archivos entre estudios con diferentes versiones de autocad puede organizarse todo un caos en el universo de las importaciones y/o plumillas. Se necesitan programas muy robustos y con niveles de compatibilidad del 100% pero, seamos serios, no existen buenas alternativas para usuarios de CAD dentro del mundo de linux. Alrededor del 90% de los estudios de arquitectura que hay en España utilizan Autocad y por ende Windows. &lt;a href=&#34;http://www.bricsys.com/en_INTL/&#34; target=&#34;_blank&#34;&gt;Bricsys&lt;/a&gt; quiere quitarnos la razón a todos los que así pensamos, y esperemos que así sea. BrisCAD lleva algún tiempo funcionando y se está declarando un firme competidor para Autodesk. Es un programa de dibujo lineal orientado al sector profesional y sus características impresionan:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Impresion 3D (barato) con Shapeways</title>
+				<link>https://www.cyberhades.com/2008/08/12/impresion-3d-barato-con-shapeways/</link>
+				<pubDate>Tue, 12 Aug 2008 13:25:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/08/12/impresion-3d-barato-con-shapeways/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/TQoTro9WfbQ&amp;amp;hl=en&amp;amp;fs=1&amp;amp;rel=0&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/TQoTro9WfbQ&amp;amp;hl=en&amp;amp;fs=1&amp;amp;rel=0&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Mi punto debil para cualquier proyecto siempre ha sido la mecanica y he chapuceado con la silicona, tornillos, cinta adhesiva, etc&amp;hellip; pero el chapucear se va a acabar :)&lt;/p&gt;&#xA;&lt;p&gt;Si necesitas unas piezas para construir tu proyecto, o repararar algo totalmente obsoleto o simplemente quieres construir algo decorativo, echa un vistazo en &lt;a href=&#34;http://www.shapeways.com&#34; target=&#34;_blank&#34;&gt;&#xA;&lt;a href=&#34;https://www.shapeways.com&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   www.shapeways.com&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;He estado comparando con algo de la competencia, como thinglab y el precio es realmente competitivo, tal como subes el modelo, te tarifican al momento, incluyendo los gastos de envio, y segun el material (por el momento disponen de 4 diferentes), varia entre $1.85 y $2.7 por cm cubico de resina, variando tambien la resolucion y caracteristicas mecanicas, echad un ojo a las tarifas y materiales.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

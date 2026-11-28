@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Awesome on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/awesome/</link>
+		<description>Recent content in Awesome on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 23 Apr 2016 22:19:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/awesome/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Buena colección de recursos para Python</title>
+				<link>https://www.cyberhades.com/2016/04/23/buena-coleccion-de-recursos-para-python/</link>
+				<pubDate>Sat, 23 Apr 2016 22:19:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/04/23/buena-coleccion-de-recursos-para-python/</guid>
+				<description>&lt;a title=&#34;awesome_python.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/awesome_pythonpng_26575587136_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/awesome_pythonpng_26575587136_o_opt.png&#34; alt=&#34;awesome_python.png&#34; width=&#34;500&#34; height=&#34;75&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Para aquellos que programan en python o tengan en mente hacerlo, en &lt;a href=&#34;https://python.libhunt.com&#34;&gt;Awesome Python&lt;/a&gt; tienen una buena lista de recursos relacionada con este lenguaje de programación.&lt;/p&gt;&#xA;Los recursos están divididos (en el momento de escribir estas líneas) en 124 &lt;a href=&#34;https://python.libhunt.com/categories&#34;&gt;categorías&lt;/a&gt;. Entre las más populares tenemos:&#xA;&lt;ul&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/254-web-frameworks&#34;&gt;&lt;span class=&#34;name&#34;&gt;Web Frameworks&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/180-command-line-tools&#34;&gt;&lt;span class=&#34;name&#34;&gt;Command-line Tools&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/316-devops-tools&#34;&gt;&lt;span class=&#34;name&#34;&gt;DevOps Tools&lt;/span&gt;&#xA;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category has-long-name&#34; href=&#34;https://python.libhunt.com/categories/309-science-and-data-analysis&#34;&gt;&lt;span class=&#34;name&#34;&gt;Science and Data Analysis&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/312-machine-learning&#34;&gt;&lt;span class=&#34;name&#34;&gt;Machine Learning&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/275-web-crawling&#34;&gt;&lt;span class=&#34;name&#34;&gt;Web Crawling&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/293-testing&#34;&gt;&lt;span class=&#34;name&#34;&gt;Testing&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/313-mapreduce&#34;&gt;&lt;span class=&#34;name&#34;&gt;MapReduce&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/268-search&#34;&gt;&lt;span class=&#34;name&#34;&gt;Search&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&#xA; &#x9;&lt;li class=&#34;column&#34;&gt;&lt;a class=&#34;category &#34; href=&#34;https://python.libhunt.com/categories/201-downloader&#34;&gt;&lt;span class=&#34;name&#34;&gt;Downloader&lt;/span&gt;&#xA;&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&amp;nbsp;</description>
+			</item>
+			<item>
+				<title>Recursos para el desarrollo de aplicaciones seguras</title>
+				<link>https://www.cyberhades.com/2015/07/06/recursos-para-el-desarrollo-de-aplicaciones-seguras/</link>
+				<pubDate>Mon, 06 Jul 2015 03:03:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/07/06/recursos-para-el-desarrollo-de-aplicaciones-seguras/</guid>
+				<description>&lt;a title=&#34;appsec.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/appsecjpg_19426952446_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/appsecjpg_19426952446_o_opt.jpg&#34; alt=&#34;appsec.jpg&#34; width=&#34;500&#34; height=&#34;285&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;No importa que tipo de aplicación escribas o que lenguaje uses, la cruda realidad es que tus aplicaciones tendrán vulnerabilidades. Cuantas más líneas de código escribas, más errores cometerás.&lt;/p&gt;&#xA;&lt;p&gt;La importancia de tomarse muy en serio la seguridad de una aplicación es crucial en los tiempos que corren. Ya lo dicen muchos expertos: hay dos tipos de empresas, las han sido comprometidas y las que todavía no lo saben.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

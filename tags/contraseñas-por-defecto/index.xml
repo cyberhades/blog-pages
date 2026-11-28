@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Contraseñas Por Defecto on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/contrase%C3%B1as-por-defecto/</link>
+		<description>Recent content in Contraseñas Por Defecto on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 17 Oct 2008 03:14:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/contrase%C3%B1as-por-defecto/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Escáner de red para localizar contraseñas por defecto</title>
+				<link>https://www.cyberhades.com/2008/10/17/escaner-de-red-para-localizar-contrasenas-por-defecto/</link>
+				<pubDate>Fri, 17 Oct 2008 03:14:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/17/escaner-de-red-para-localizar-contrasenas-por-defecto/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/nmap0trinity.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/nmap0trinity.jpg&#34; alt=&#34;nmap0trinity.jpg&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Trinity usando NMap en Matrix)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Linux&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://hackaday.com/2008/10/13/default-password-network-scanning/&#34;&gt;&#xA;&lt;a href=&#34;http://hackaday.com/2008/10/13/default-password-network-scanning/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://hackaday.com/2008/10/13/default-password-network-scanning/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://midnightresearch.com/&#34;&gt;Midnight Research Labs&lt;/a&gt;, ha desarrollado un producto llamado &lt;a href=&#34;http://midnightresearch.com/local/packages/depant/depant-0.1a.tgz&#34;&gt;depant&lt;/a&gt;, que buscará por la red si algún servicio está usando contraseñas por defecto. Primero realiza un &lt;a href=&#34;http://es.wikipedia.org/wiki/Nmap&#34;&gt;nmap&lt;/a&gt; y luego usará &lt;a href=&#34;http://freeworld.thc.org/thc-hydra/&#34;&gt;hydra&lt;/a&gt; para chequear por &lt;a href=&#34;http://es.wikipedia.org/wiki/Fuerza_bruta&#34;&gt;fuerza bruta &lt;/a&gt;esos servicios usando una &lt;a href=&#34;http://www.phenoelit-us.org/dpl/dpl.html&#34;&gt;lista de contraseñas por defecto &lt;/a&gt;(puedes añadir tu lista también).&lt;/p&gt;&#xA;&lt;p&gt;Perfecto para auditar nuestra red para ver qué contraseñas por defecto se están usando y evitar este agujero de seguridad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

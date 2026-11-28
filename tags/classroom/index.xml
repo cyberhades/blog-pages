@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Classroom on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/classroom/</link>
+		<description>Recent content in Classroom on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 11 Sep 2010 02:09:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/classroom/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ultrarrealismo virtual con 3D Max y V-Ray</title>
+				<link>https://www.cyberhades.com/2010/09/11/ultrarrealismo-virtual-con-3d-max-y-v-ray/</link>
+				<pubDate>Sat, 11 Sep 2010 02:09:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/11/ultrarrealismo-virtual-con-3d-max-y-v-ray/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;520&#34; height=&#34;400&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=14715111&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=1&amp;amp;color=&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;520&#34; height=&#34;400&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=14715111&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=1&amp;amp;color=&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esta es una &#34;&lt;em&gt;one-scene&lt;/em&gt;&#34;, una simple clase de laboratorio, creada en Max sobre la que se ha hecho un traveling de cámara para que se puedan observar todos los detalles de esta. Hace bastante que V-Ray se desmarcó del pelotón de los motores de render y esto lo demuestra. Dicen que utilizaron Lens Flare (&lt;em&gt;pero eso ya salta a la vista&lt;/em&gt;) y no hay mucha más información sobre los valores de spots, efectos o render... y que yo mataría por saber. :-)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

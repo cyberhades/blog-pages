@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="en"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Controlling your garage doors with an ESP32 - Part 1 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/en/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Home</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Sections</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Books</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Spanish Posts</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Controlling your garage doors with an ESP32 - Part 1</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>5 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2018-09-19T21:04:56-04:00">September 19, 2018</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/en/categories/cyberlab/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberlab
+    </a>
+    
+    <a href="/en/categories/esp32/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      ESP32
+    </a>
+    
+    <a href="/en/categories/iot/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      IoT
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg" alt="Garage"></p>
+<center>*Garage*</center>
+<p>Four years ago, I got to wire up a Raspberry Pi to a 2 channel relay and a couple of sensors, and hook it up to my garage door openers. This allowed me to open/close any of the doors, as well as to see if the doors were open or closed. Here is blog post I wrote then explaining all I did: 
+<a href="https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/ (Spanish)
+</a>. This setup suffered a couple evolutions, adding into the picture an MQTT broker (
+<a href="https://mosquitto.org/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   mosquitto
+</a>), an Android app and even an application for my good old Pebble watch. Although I never published any of theses evolutions, here you can watch a video opening my garage door (as you can see is also a different house&hellip; military life&hellip;):</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/RbQGZDgv0Jc?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<p>Although the setup worked pretty nicely, during this time I had to replace the SD Card at least twice, plus sometimes due to power outages, I had some issues with network connectivity, requiring a device restart.
+Because of that and the fact you don&rsquo;t really need much power for driving a relay this way, I decided to go with an ESP32 micro controller, in particular with 
+<a href="https://www.adafruit.com/product/3269"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   this development board
+</a>. Also I would like to mention, the boot up time in the micro controller is way better, since there is not operating system.</p>
+<p>The wiring is pretty simple. We need four wires, the power of the relay (VCC) will connect to the 5V output pin in our board, the ground (GND) to one of the GND pins in the board, and then we need to more wires for each channel, in my case I connected the left channel to GPIO 32 and the right one to GPIO 33. Here is the schema:</p>
+<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/esp32-relay-wiringpng_29856913017_o_opt.png" alt="ESP32-relay-wiring"></p>
+<center>*ESP32-relay wiring*</center>
+<p>To program the micro controller, I used the 
+<a href="https://docs.espressif.com/projects/esp-idf/en/latest/index.html"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ESP-IDF (Espressif IoT Development Framework)
+</a>.</p>
+<p>The way we&rsquo;ll communicate with our micro controller, will be through an MQTT broker, in this case I&rsquo;m using Mosquitto, but it should work with any other broker. All the source code is also published on 
+<a href="https://github.com/tuxotron/garage-esp32"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   this Github repository
+</a>, and lastly, I am using 
+<a href="https://github.com/espressif/esp-mqtt"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   this esp-mqtt component
+</a>, which you will have to install separately following their installation process.</p>
+<p>Assuming you already have installed the ESP-IDF and the esp-mqtt component mentioned above, the first thing you need to do is to clone the repository:</p>
+<pre><code>git clone https://github.com/tuxotron/garage-esp32
+</code></pre>
+<p>Once you have done that, you need to configure your project by running:</p>
+<pre><code>make menuconfig
+</code></pre>
+<p>And you should see something like this:</p>
+<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/menuconfigpng_44743991742_o_opt.png" alt="menuconfig"></p>
+<center>*make menuconfig*</center>
+<p>The first thing you want to do here is to configure your Serial communication, device and speed (the development board I am using accepts up to 921600 baud).</p>
+<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/serialpng_29857260807_o_opt.png" alt="Serial"></p>
+<center>*Serial configuration*</center>
+<p>The next you want to configure are the parameters for our project (Garage Door Opener option), in particular you need to provide an SSID and its password, and an MQTT broker, MQTT username and password (in this case, for testing purposes, I&rsquo;m using mqtt://iot.eclipse.org, which doesn&rsquo;t required authentication, so we can leave the the username and password blank).</p>
+<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/garage-menupng_42982197180_o_opt.png" alt="Garage Door Opener menu option"></p>
+<center>*Garage Door Opener menu option*</center>
+<p>Once you have done that if everything is working properly, then your ESP32 will be listening (subscribed) to two topics: <em>/garage/door/left</em> and <em>/garage/door/right</em>. When a message arrives to any of these channels, we&rsquo;ll check the value of such message and if the value is <em>PUSH</em>, then we close the relay for .5 seconds, otherwise we discard the message and do nothing.</p>
+<p>Let&rsquo;s go through some of the important parts of the code.</p>
+<pre><code>static const char *LEFT_DOOR_TOPIC = &quot;/garage/door/left&quot;;
+static const char *RIGHT_DOOR_TOPIC = &quot;/garage/door/right&quot;;
+
+#define LEFT_DOOR_GPIO 32
+#define RIGHT_DOOR_GPIO 33
+</code></pre>
+<p>These are some of the constants where we define the topic names and the GPIO ports our relay is connected.</p>
+<p>During the initialization part, besides connecting to the WIFI, etc. We need to set the LEFT_DOOR_GPIO and RIGH_DOOR_GPIO as <em>output</em> and <em>high</em>.</p>
+<pre><code>void app_main()
+{
+    ...
+
+    gpio_pad_select_gpio(LEFT_DOOR_GPIO);
+    gpio_pad_select_gpio(RIGHT_DOOR_GPIO);
+    /* Set the GPIO as a push/pull output */
+    gpio_set_direction(LEFT_DOOR_GPIO, GPIO_MODE_OUTPUT);
+    gpio_set_direction(RIGHT_DOOR_GPIO, GPIO_MODE_OUTPUT);
+    /* Set these PINs high */
+    gpio_set_level(LEFT_DOOR_GPIO, 1);
+    gpio_set_level(RIGHT_DOOR_GPIO, 1);
+
+    ...
+}
+</code></pre>
+<p>Finally, inside our handling function is where we process the messages we receive to any of the channels we mentioned before:</p>
+<pre><code>static esp_err_t mqtt_event_handler(esp_mqtt_event_handle_t event)
+{
+    esp_mqtt_client_handle_t client = event-&gt;client;
+    int msg_id;
+    
+    switch (event-&gt;event_id) {
+        ...
+        case MQTT_EVENT_DATA:
+            ...
+            // Get the topic name
+            char *topic = malloc(event-&gt;topic_len);
+            memcpy(topic, event-&gt;topic, event-&gt;topic_len);
+            topic[event-&gt;topic_len] = '\0';
+
+            // Get the data
+            char *data = malloc(event-&gt;data_len);
+            memcpy(data, event-&gt;data, event-&gt;data_len);
+            data[event-&gt;data_len] = '\0';
+
+            if (strcmp(topic, LEFT_DOOR_TOPIC) == 0) {
+                if (strcmp(data, &quot;PUSH&quot;) == 0) {
+                    gpio_set_level(LEFT_DOOR_GPIO, 0);
+                    vTaskDelay(500 / portTICK_PERIOD_MS);
+                    gpio_set_level(LEFT_DOOR_GPIO, 1);
+                }
+
+            } else if (strcmp(topic, RIGHT_DOOR_TOPIC) == 0) {
+                if (strcmp(data, &quot;PUSH&quot;) == 0) {
+                    gpio_set_level(RIGHT_DOOR_GPIO, 0);
+                    vTaskDelay(500 / portTICK_PERIOD_MS);
+                    gpio_set_level(RIGHT_DOOR_GPIO, 1);
+                }
+            }
+            ...
+    }
+    return ESP_OK;
+}
+</code></pre>
+<p>The next step will be to test our setup. For that you can use any MQTT client, but first we need to upload our code to chip. Make sure your device is connected to your computer and run:</p>
+<pre><code>    make flash
+</code></pre>
+<p>or if you want to see the log messages and what&rsquo;s going on:</p>
+<pre><code>    make monitor
+</code></pre>
+<p>or you can just do both in one shot:</p>
+<pre><code>    make flash monitor
+</code></pre>
+<p>I&rsquo;m using the <em>mosquitto_pub</em> application. Which I run the following commands:</p>
+<pre><code>mosquitto_pub -h iot.eclipse.org -t &quot;/garage/door/right&quot; -m &quot;PUSH&quot;
+
+mosquitto_pub -h iot.eclipse.org -t &quot;/garage/door/left&quot; -m &quot;PUSH&quot;
+</code></pre>
+<p>The first command sends the message PUSH to the right door, and second one to the left door.</p>
+<p>Here is short video showing these commands running:</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/7D8qI7m6t6M?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<p>In the next parts of this series, we&rsquo;ll add some sensors, install the device in the garage and create a mobile application to interact with it. Stay tuned!</p>
+<p>Esta 
+<a href="https://www.cyberhades.com/2018/09/20/controlando-las-puertas-de-un-garaje-con-un-esp32---parte-1/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   entrada también está disponible en español
+</a>.</p>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/en/tags/garage/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Garage
+      </a>
+        <a href="/en/tags/relay/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Relay
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> and <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

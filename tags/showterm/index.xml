@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Showterm on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/showterm/</link>
+		<description>Recent content in Showterm on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 16 Aug 2013 02:44:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/showterm/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Screencasts en modo texto</title>
+				<link>https://www.cyberhades.com/2013/08/16/screencasts-en-modo-texto/</link>
+				<pubDate>Fri, 16 Aug 2013 02:44:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/16/screencasts-en-modo-texto/</guid>
+				<description>&lt;a title=&#34;showterm.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/showtermpng_9521373534_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;showterm.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/showtermpng_9521373534_o_opt.png&#34; width=&#34;263&#34; height=&#34;233&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Muchos conocemos el concepto de &lt;a href=&#34;http://es.wikipedia.org/wiki/Screencast&#34;&gt;screencast&lt;/a&gt;, el cual es básicamente es grabar en vídeo todas las acciones que vas haciendo en tu escritorio. Muy usado para la creación de tutoriales por ejemplo.&lt;/p&gt;&#xA;&lt;p&gt;Pero si lo que estás grabando es por ejemplo un tutorial sobre la línea de comandos o alguna utilidad que ejecutas en modo texto, ¿Por qué no grabar el &amp;ldquo;vídeo&amp;rdquo; en modo texto? ¿Que ventajas tienes? Pues por ejemplo puedes hacer click en enlaces o copiar y pegar el texto del screencast, cosa que no podrías hacer desde un vídeo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

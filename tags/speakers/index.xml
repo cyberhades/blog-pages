@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Speakers on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/speakers/</link>
+		<description>Recent content in Speakers on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 03 Jan 2011 14:24:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/speakers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Shellcode parlante</title>
+				<link>https://www.cyberhades.com/2011/01/03/shellcode-parlante/</link>
+				<pubDate>Mon, 03 Jan 2011 14:24:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/03/shellcode-parlante/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;shell-code by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/shell-code_5319510927_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/shell-code_5319510927_o_opt.jpg&#34; alt=&#34;shell-code&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Normalmente una &lt;a href=&#34;http://es.wikipedia.org/wiki/Shellcode&#34;&gt;shellcode&lt;/a&gt; lo que lanza es una shell en un sistema vulnerable, de ahí su nombre.&#xA;&lt;p&gt;Pero el otro día me encontré con esta &lt;a href=&#34;http://skypher.com/index.php/2010/12/31/w32-speaking-shellcode-pwn-in-style/&#34;&gt;entrada&lt;/a&gt; en &lt;a href=&#34;http://skypher.com/&#34;&gt;skypher.com&lt;/a&gt;, donde su autor habla sobre una shellcode que lo que hace es decir por los altavoces &amp;ldquo;You got pwned!&amp;rdquo; :-)&lt;/p&gt;&#xA;&lt;p&gt;Esta shellcode usa la &lt;a href=&#34;http://msdn.microsoft.com/en-us/library/ee705648.aspx&#34;&gt;API de Microsoft Speech&lt;/a&gt;, por lo tanto este payload sólo funciona bajo Windows y tiene un tamaño de 242 bytes.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

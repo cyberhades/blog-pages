@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Almacenadas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/almacenadas/</link>
+		<description>Recent content in Almacenadas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Jun 2010 05:29:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/almacenadas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Network Password Recovery, recupera contraseñas desde tu LAN</title>
+				<link>https://www.cyberhades.com/2010/06/10/network-password-recovery-recupera-contrasenas-desde-tu-lan/</link>
+				<pubDate>Thu, 10 Jun 2010 05:29:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/10/network-password-recovery-recupera-contrasenas-desde-tu-lan/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/Network_Password_Recovery.png&#34;&gt;&lt;img class=&#34;size-full wp-image-14183 aligncenter&#34; title=&#34;Network_Password_Recovery&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/Network_Password_Recovery.png&#34; alt=&#34;&#34; width=&#34;449&#34; height=&#34;228&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Las contraseñas y los nombres de usuario se almacenan en &lt;strong&gt;Windows XP y Vista&lt;/strong&gt; en el &lt;em&gt;Stored User Names&lt;/em&gt;. En &lt;strong&gt;Windows 7&lt;/strong&gt; este almacén se llama &lt;a href=&#34;http://4sysops.com/archives/windows-vault-windows-stored-user-passwords/&#34;&gt;Windows Vault&lt;/a&gt;. Pues esta fantástica herramienta gratuita de Nirsoft&lt;strong&gt; permite recuperar contraseñas de estos almacenes tanto en XP, Vista y Windows 7&lt;/strong&gt;. Es un problema almacenar las contraseñas de red en el equipo y este programa lo demuestra.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Aunque todas las contraseñas del &lt;strong&gt;Windows Vault&lt;/strong&gt; están ecriptadas, se pueden ver si conoces una cuenta de administrador en el ordenador. Esto es porque Windows almacena la contraseña en texto plano antes de encriptarla.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

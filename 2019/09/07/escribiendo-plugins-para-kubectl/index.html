@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Escribiendo plugins para kubectl | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Escribiendo plugins para kubectl</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>6 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2019-09-07T14:42:01-04:00">7 de septiembre de 2019</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/kubernetes/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Kubernetes
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/kubectl-plugin.png" alt="Kubectl"></p>
+<center>*Kubectl Plugin*</center>
+<p>Como posiblemente ya sabrás 
+<a href="https://kubernetes.io/docs/reference/kubectl/overview/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   <em>kubectl</em>
+</a> es la herramienta de línea de comandos oficial para interactuar con 
+<a href="https://kubernetes.io/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Kubernetes
+</a>. Desde ésta puedes hacer prácticamente cualquier cosa en Kubernetes siempre y cuando, obviamente, tengas permiso para ello. Además de todas las posibilidades que esta herramienta ofrece, también tienes la posibilidad de expandirla a través del sistema de plugins.</p>
+<p>Un 
+<a href="https://kubernetes.io/docs/tasks/extend-kubectl/kubectl-plugins/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   plugin para kubectl
+</a> no es más que un fichero que cumpla las siguientes tres características:</p>
+<ul>
+<li>Que sea ejecutable (binario o script)</li>
+<li>Que se encuentre en el PATH del sistema</li>
+<li>Que el nombre del fichero empierce por kubectl- (¡guión incluído!)</li>
+</ul>
+<p>Los sistema de plugins en <em>kubectl</em> se implementó en la versión 1.8.0 como versión <em>alpha</em>, y luego hubo una reescritura de esta característica en la versión 1.12.0, cuya versión es la mínima recomendada.</p>
+<p>Vamos a escribir nuestro primer plugin. Para ello vamos a escribirlo en bash. Así que creemos un fichero llamada <code>kubectl-hello</code> con el siguiente contenido:</p>
+<pre><code>#!/bin/bash
+
+echo &quot;Hello, Hello!&quot;
+</code></pre>
+<p>Prefijando el nombre del fichero con kubectl-, cumplimos con uno de los requisitos. Otro de los requisitos es que el fichero sea ejecutable. En nuestro caso:</p>
+<pre><code>chmod +x kubectl-hello
+</code></pre>
+<p>El último requisito es que el fichero se encuentre en el PATH del sistema. Para ello puedes copiar el fichero a cualquier directorio que ya se encuentre en el PATH, o en nuestro caso lo que voy a hacer es añadir el directorio donde tengo creado el fichero al PATH. En mi caso el directorio donde he creado el plugin es ~/tmp/kplugin. Por lo tanto (esta acción sólo sobrevive a la sesión desde donde la ejecutes. Si quieres que dicha acción sea permanente tendrás que añadirla a tu ~/.bashrc, ~/.zshrc, o algún otro fichero):</p>
+<pre><code>export PATH=$PATH:~/tmp/kplugin
+</code></pre>
+<p>Una vez tenemos hecho esto, podemos ejecutar nuestro script:</p>
+<pre><code>kubectl hello
+Hello, Hello!
+</code></pre>
+<p>Este comando lo podemos ejecutar desde cualquier parte del sistema, siempre y cuando <code>kubectl</code> esté instalado correctamente.</p>
+<p>Vamos a crear ahora un plugin que sea un poco más útil. En este caso vamos a crear otro script (en <em>bash</em> de nuevo), pero éste va a hacer uso del propio comando <code>kubectl</code> para crear un fichero de configuración que pueda ser usado con el propio <code>kubectl</code>.
+Algunas veces queremos automatizar alguna tarea desde un servidor, por ejemplo desde un <em>pipeline</em> CI/CD, donde usemos <code>kubectl</code> para hacer algo en un clúster de Kubernetes. Por ejemplo la actualización o despliegue de un servcio. Para que el servidor de automatización sea capaz de poder comunicarse con Kubernetes a través de <code>kubectl</code>, éste necesita ciertos datos (dirección del clúster, credenciales, etc) en un fichero de configuración para dicha comunicación. Este fichero de configuración es el que nuestro plugin va a generar.</p>
+<p>El contenido de nuestro fichero es el siguiente:</p>
+<pre><code>#!/bin/bash
+
+set -e
+
+usage=&quot;
+USAGE: 
+  kubectl kubeconf-generator -a SERVICE_ACCOUNT -n NAMESPACE
+&quot;
+
+while getopts a:n: option
+do
+case &quot;${option}&quot;
+in
+a) SA=${OPTARG};;
+n) NAMESPACE=${OPTARG};;
+esac
+done
+
+[[ -z &quot;$SA&quot; ]] &amp;&amp; { echo &quot;Service account is required&quot; ; echo &quot;$usage&quot; ; exit 1; }
+[[ -z &quot;$NAMESPACE&quot; ]] &amp;&amp; { echo &quot;Namespace is required&quot; ; echo &quot;$usage&quot; ; exit 1; }
+
+# Get secret name
+SECRET_NAME=($(kubectl get sa $SA -n $NAMESPACE -o jsonpath='{.secrets[0].name}'))
+  
+# Get secret value
+SECRET=$(kubectl get secret $SECRET_NAME -n $NAMESPACE -o jsonpath='{.data.token}' | base64 -D)
+
+# Get cluster server name
+SERVER=$(kubectl config view --minify -o json | jq -r '.clusters[].cluster.server')
+# Get cluster name
+CLUSTER_NAME=$(kubectl config view --minify -o json | jq -r '.clusters[].name')
+
+# Get cluster certs
+CERTS=$(kubectl config view --raw --minify -o json | jq -r '.clusters[].cluster.&quot;certificate-authority-data&quot;')
+
+cat &lt;&lt; EOM
+apiVersion: v1
+kind: Config
+users:
+- name: $SA
+  user:
+    token: $SECRET
+clusters:
+- cluster:
+    certificate-authority-data: $CERTS
+    server: $SERVER
+  name: $CLUSTER_NAME
+contexts:
+- context:
+    cluster: $CLUSTER_NAME
+    user: $SAS
+  name: svcs-acct-context
+current-context: svcs-acct-context
+EOM
+</code></pre>
+<p>Este script usa además de <code>kubectl</code>, la herramienta 
+<a href="https://stedolan.github.io/jq/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   jp
+</a>. Si no la tienes instalada tendrás que instalarla.</p>
+<p>Cómo se puede observar este plugin espera dos parámetros, una cuenta de servicio y el espacio de nombres de dicha cuenta. El fichero de configuración generado, cuando sea usado, interactuará con el clúster con dicha cuenta de servicio, por lo que estará limitado a los permisos de la misma.</p>
+<p>Vamos a crearnos un fichero llamado <code>kubectl-kubeconf_generator</code> con el contenido mostrado anteriormente. Fíjate bien que hemos usado el guión necesario después de <em>kubectl</em> y un carácter de subrayado en la segunda parte del nombre. Hablaremos de este detalle más tarde. Por ahora vamos a ejecutar nuestro plugin sin parámetros:</p>
+<pre><code>kubectl kubeconf_generator
+Service account is required
+
+USAGE:
+  kubectl-kubeconf_generator -a SERVICE_ACCOUNT -n NAMESPACE
+</code></pre>
+<p>Ahora pasemos los parámetros. En este caso necesitas tener acceso a un clúster de Kubernetes. En nuestro ejemplo usaremos <code>minikube</code> (asegúrate que está arrancado):</p>
+<pre><code>kubectl kubeconf_generator -a default -n default
+apiVersion: v1
+kind: Config
+users:
+- name: default
+  user:
+    token: REDACTADO
+clusters:
+- cluster:
+    certificate-authority-data: null
+    server: https://192.168.99.110:8443
+  name: minikube
+contexts:
+- context:
+    cluster: minikube
+    user:
+  name: svcs-acct-context
+current-context: svcs-acct-context
+</code></pre>
+<p>Ese fichero de configuración nos permitirá acceder a nuestro clúster (<code>minikube</code>), con la cuenta de servicio <em>default</em> del espacio de nombres <em>default</em>. Este no es el tema de esta entrada, así que lo dejamos aquí.</p>
+<p>Volvamos al tema del nombre del plugin. En nuestro último ejemplo nombramos el fichero <strong>kubectl-kubeconf_generator</strong>, de esta forma kubectl reconoce el plugin como <em>kubeconf_generator</em> o <em>kubeconf-generator</em>, es decir podemos llamar a nuestro plugin de estas dos formas:</p>
+<pre><code>kubectl kubeconf_generator -a default -n default
+...
+</code></pre>
+<p>o
+kubectl kubeconf-generator -a default -n default
+&hellip;</p>
+<p>Ambas formas funcionan. Ahora, si renombramos nuestro plugin a <strong>kubectl-kubeconf-generator</strong>, con guión en la segunda separación, para llamarlo desde <code>kubectl</code> lo haremos con un espacio entre los nombres:</p>
+<pre><code>kubectl kubeconf generator -a default -n default
+...
+</code></pre>
+<p>Siguiendo este patrón podemos crear subcomandos. Por ejemplo podríamos crear dos plugins, uno que genere la configuración en formato <em>yaml</em> y otro en <em>json</em>, de esta forma los nombraríamos:</p>
+<pre><code>kubectl-kubeconf-generator-yaml
+kubectl-kubeconf-generator-json
+</code></pre>
+<p>Así podríamos llamarlos desde <code>kubectl</code>:</p>
+<pre><code>kubectl kubeconf generator json ...
+...
+kubectl kubeconf generator yaml ...
+...
+</code></pre>
+<p>Esto es simplemente un ejemplo para mostrar esta particularidad de cómo <code>kubectl</code> trata el tema de los nombres. Si quieres tener un plugin que permita crear la salida en distintos formatos, lo suyo sería hacerlo a través de un parámetro, y posiblente, usando el parámetro <em>-o</em> para que sea consistente con <code>kubectl</code>.</p>
+<p>Para ir terminando, una limitación que existe, es que no puedes sobreescribir un subcomando de <code>kubectl</code>, por ejemplo, <code>kubectl</code> tiene el subcomando <code>version</code>, por lo que si creas un plugin que se llame <code>kubectl-version</code>, cuando invoques <code>kubectl version</code>, se ejecutará el subcomando de <code>kubectl</code> y no tu plugin. También existen una serie de reglas a la hora de resolver conflictos de nombres entre plugins, en las que no vamos a tratar en esta entrada, pero puedes consultarlas en la documentación a través del enlace que tienes al principio de la entrada.</p>
+<p>Por último mencionar que <code>kubectl</code> nos ofrece el subcomando <code>plugin list</code>, el cual nos permite ver los plugins que tenemos en el sistema.</p>
+<pre><code>kubectl plugin list
+The following compatible plugins are available:
+
+/Users/tuxotron/tmp/kplugin/kubectl-hello
+/Users/tuxotron/tmp/kplugin/kubectl-kubeconf-generator
+</code></pre>
+<p>En otra entrada hablaremos de cómo manejar los plugins de una forma más limpia y ordenada.</p>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/kubectl/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Kubectl
+      </a>
+        <a href="/tags/plugins/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Plugins
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

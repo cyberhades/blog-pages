@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Actualizar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/actualizar/</link>
+		<description>Recent content in Actualizar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 13 May 2011 19:31:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/actualizar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Actualizando RubyGems en Ubuntu</title>
+				<link>https://www.cyberhades.com/2011/05/13/actualizando-rubygems-en-ubuntu/</link>
+				<pubDate>Fri, 13 May 2011 19:31:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/13/actualizando-rubygems-en-ubuntu/</guid>
+				<description>&lt;a title=&#34;rubygems.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rubygemspng_5716583986_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rubygemspng_5716583986_o_opt.png&#34; alt=&#34;rubygems.png&#34; width=&#34;256&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy necesitaba instalar una pequeña aplicación a través de rubygems, pero cuando ejecuté el comando:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ sudo gem i XXXX --source http://XXXX.org&#xA;ERROR:  Error installing XXXX:&#xA;XXXX requires RubyGems version &amp;gt;= 1.3.6&lt;/pre&gt;&#xA;&lt;p&gt;Crap! ¿Qué versión tengo?&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ gem --version&#xA;1.3.5&lt;/pre&gt;&#xA;&lt;p&gt;Bueno, gem tiene un parámetro para actualizar:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ gem update --system&#xA;ERROR:  While executing gem ... (RuntimeError)&#xA;gem update --system is disabled on Debian. RubyGems can be updated using the official Debian repositories by aptitude or apt-get.&lt;/pre&gt;&#xA;&lt;p&gt;Bueno que estaba. Vamos a probar con los pasos descritos en &lt;a href=&#34;http://thisworked.com/content/2009/03/update-ruby-gems-ubuntu&#34;&gt;esta entrada&lt;/a&gt;:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Por fin la BIOS se actualiza con UEFI</title>
+				<link>https://www.cyberhades.com/2011/04/17/por-fin-la-bios-se-actualiza-con-uefi/</link>
+				<pubDate>Sun, 17 Apr 2011 12:30:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/17/por-fin-la-bios-se-actualiza-con-uefi/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/LLhzHPnM-2?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya era hora, después de 25 años, parece que &lt;strong&gt;las BIOS van a desaparecer tal y como las conocemos&lt;/strong&gt;. Arrancar un equipo y entrar en la BIOS es como viajar en el tiempo con MSDOS. No había ningún motivo por el cual mantener las BIOS actuales, es más,&lt;strong&gt; están muy limitadas respecto al hardware que luego administran&lt;/strong&gt;.&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualizando un ordenador desde MSDOS a Windows 7 (video)</title>
+				<link>https://www.cyberhades.com/2011/03/03/actualizando-un-ordenador-desde-msdos-a-windows-7-video/</link>
+				<pubDate>Thu, 03 Mar 2011 20:06:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/03/actualizando-un-ordenador-desde-msdos-a-windows-7-video/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=vPnehDhGa14[/youtube]&lt;/p&gt;&#xA;&lt;p&gt;Mira lo que ocurre &lt;strong&gt;cuando intentas actualizar desde MSDOS hasta Windows 7&lt;/strong&gt; un ordenador (toda la cadena completa). Este &lt;strong&gt;experimento es posible usando VMWare&lt;/strong&gt; (más una &lt;a href=&#34;http://es.wikipedia.org/wiki/M%C3%A1quina_virtual&#34;&gt;máquina virtual&lt;/a&gt;) y grabando todo el proceso.&lt;/p&gt;&#xA;&lt;p&gt;Realmente curioso.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.howtogeek.com/news/man-upgrades-from-windows-1-0-to-windows-7-on-the-same-machine-video/3734/&#34;&gt;HowToGeek.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualiza Windows y Office sin Internet</title>
+				<link>https://www.cyberhades.com/2011/01/19/actualiza-windows-y-office-sin-internet/</link>
+				<pubDate>Wed, 19 Jan 2011 20:12:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/19/actualiza-windows-y-office-sin-internet/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;WSUSOffline by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wsusoffline_5370206003_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wsusoffline_5370206003_o_opt.jpg&#34; alt=&#34;WSUSOffline&#34; width=&#34;458&#34; height=&#34;386&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Esta herramienta portable te &lt;strong&gt;permite generar ISOs,&lt;/strong&gt; para &lt;strong&gt;grabarlo en un CD/DVD&lt;/strong&gt; ó incluso la opción para volcar los ficheros a un&lt;strong&gt; disco externo USB&lt;/strong&gt;, &lt;strong&gt;con las actualizaciones que necesites para Windows  y Office&lt;/strong&gt; en todas sus versiones (también incluye la opción de actualizar &lt;a href=&#34;http://www.cyberhades.com/2010/12/20/microsoft-security-essentials-2-0/&#34;&gt;Microsoft Security Essentials&lt;/a&gt;). Esto viene bien para entornos que no tienen conexión directa a Internet o donde no hay un &lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_Server_Update_Services&#34;&gt;WSUS&lt;/a&gt; que los actualice.&#xA;&lt;p&gt;Puedes descargarla desde &lt;a href=&#34;http://download.wsusoffline.net/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Instalando Virtual Box 4 en Ubuntu</title>
+				<link>https://www.cyberhades.com/2011/01/19/instalando-virtual-box-4-en-ubuntu/</link>
+				<pubDate>Wed, 19 Jan 2011 18:41:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/19/instalando-virtual-box-4-en-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;VirtualBox4_About.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/virtualbox4_aboutpng_5370607592_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/virtualbox4_aboutpng_5370607592_o_opt.png&#34; alt=&#34;VirtualBox4_About.png&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En esta entrada os dejo los comandos que he ejecutado para actualizar mi Virtual Box 3.2 a la última versión estable 4.0.&#xA;&lt;p&gt;Lo primero que vamos a hacer es añadir el repositorio de Oracle a nuestro sistema, así como la clave para validarnos contra dicho repositorio:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;sudo echo &#34;deb http://download.virtualbox.org/virtualbox/debian $(lsb_release -sc) contrib&#34; | sudo tee -a /etc/apt/sources.list&#xA;sudo wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -&lt;/pre&gt;&#xA;&lt;p&gt;Ahora refrescamos nuestro apt-get para que lea los paquetes disponibles en el nuevo repositorio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualizando Twitter y Facebook en su propia boda</title>
+				<link>https://www.cyberhades.com/2009/12/03/actualizando-twitter-y-facebook-en-su-propia-boda/</link>
+				<pubDate>Thu, 03 Dec 2009 09:13:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/03/actualizando-twitter-y-facebook-en-su-propia-boda/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;496&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/VSkT5XykJzo&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;496&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/VSkT5XykJzo&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Estoy seguro que al final se quedó solo en el altar ;)&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.neatorama.com/2009/12/02/man-updates-twitter-and-facebook-during-his-own-wedding/&#34;&gt;Neatorama&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualizando a Android 1.5</title>
+				<link>https://www.cyberhades.com/2009/05/06/actualizando-a-android-15/</link>
+				<pubDate>Wed, 06 May 2009 02:47:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/06/actualizando-a-android-15/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151 aligncenter&#34; title=&#34;android&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;A continuación voy a explicar los pasos que seguí para actualizar mi Android Dev Phone a la versión 1.5 de &lt;a href=&#34;http://developer.android.com/index.html&#34;&gt;Android&lt;/a&gt;. En general, según explica la &lt;a href=&#34;http://www.htc.com/www/support/android/adp.html&#34;&gt;página de HTC&lt;/a&gt;, hay 2 métodos de actualización.&lt;/p&gt;&#xA;&lt;p&gt;1.- Usando una imagen de recuperación.&#xA;2.- Usando comandos fastboot.&lt;/p&gt;&#xA;&lt;p&gt;Según la página oficial, el primero de los métodos es el más sencillo, por lo tanto es el que yo he sguido. Una última aclaración, el sistema que corre mi portatil es un &lt;a href=&#34;http://www.ubuntu.com/&#34;&gt;Ubuntu 9.04&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía gratuita, &#34;Cómo actualizar cada parte de tu PC&#34; de PCPro</title>
+				<link>https://www.cyberhades.com/2008/10/03/guia-gratuita-como-actualizar-cada-parte-de-tu-pc-de-pcpro/</link>
+				<pubDate>Fri, 03 Oct 2008 01:52:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/03/guia-gratuita-como-actualizar-cada-parte-de-tu-pc-de-pcpro/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/pcpro.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-1709  aligncenter&#34; title=&#34;pcpro&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/10/pcpro-177x300.jpg&#34; alt=&#34;&#34; width=&#34;177&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Espectacular guía en PDF donde te explica:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;actualizar placa base&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;actualizar el procesador&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;actualizar la tarjeta gráfica&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;actualizar el disco duro&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;hacer más silencioso el PC&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;instalar y añadir memoria&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Sólo tienes que introducir tu nombre y email, luego te envían a tu correo el enlace con la descarga:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.pcpro.co.uk/marketing/data/pro/jul08/data/download/&#34;&gt;&#xA;&lt;a href=&#34;http://www.pcpro.co.uk/marketing/data/pro/jul08/data/download/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.pcpro.co.uk/marketing/data/pro/jul08/data/download/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

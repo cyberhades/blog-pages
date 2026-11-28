@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Piet on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/piet/</link>
+		<description>Recent content in Piet on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 05 Mar 2009 20:00:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/piet/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El lenguaje de programación Piet</title>
+				<link>https://www.cyberhades.com/2009/03/05/el-lenguaje-de-programacion-piet/</link>
+				<pubDate>Thu, 05 Mar 2009 20:00:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/05/el-lenguaje-de-programacion-piet/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4873  aligncenter&#34; title=&#34;piet_hello_big&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/piet_hello_big.png&#34; alt=&#34;piet_hello_big&#34; width=&#34;150&#34; height=&#34;145&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pensaba que &lt;a href=&#34;http://www.cyberhades.com/2009/01/11/los-10-lenguajes-de-programacion-mas-raros-de-la-historia/&#34;&gt;ya había visto todo &lt;/a&gt;lo posible en lenguajes de programación y me encuentro en nuestra querida &lt;a href=&#34;www.microsiervos.com&#34;&gt;Microsiervos&lt;/a&gt; este fantástico artículo sobre el lenguaje de programación &amp;ldquo;&lt;a href=&#34;http://www.dangermouse.net/esoteric/piet.html&#34;&gt;Piet&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.microsiervos.com/archivo/ordenadores/piet-lenguaje-programacion.html&#34;&gt;Microsiervos&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Resumiendo, es un lenguaje de programación basado en colores. La imágen del post muestra el código para el famoso &amp;ldquo;Hello World!&amp;rdquo;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

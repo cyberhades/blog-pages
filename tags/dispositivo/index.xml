@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dispositivo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dispositivo/</link>
+		<description>Recent content in Dispositivo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 Jan 2016 15:02:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dispositivo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Crea tu propio condón USB</title>
+				<link>https://www.cyberhades.com/2016/01/10/crea-tu-propio-condon-usb/</link>
+				<pubDate>Sun, 10 Jan 2016 15:02:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/01/10/crea-tu-propio-condon-usb/</guid>
+				<description>&lt;a title=&#34;USB-Condom.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/usb-condomjpg_23924873209_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/usb-condomjpg_23924873209_o_opt.jpg&#34; alt=&#34;USB-Condom.jpg&#34; width=&#34;500&#34; height=&#34;395&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;¿Qué es un condón USB? Algun@ se preguntará.&lt;/p&gt;&#xA;&lt;p&gt;La idea del condón USB viene después de que algún investigador de seguridad demostró como un teléfono móvil se podía comprometer conectándolo a una estación de carga maliciosa. Esta técnica fue bautiza como &lt;a href=&#34;https://en.wikipedia.org/wiki/Juice_jacking&#34;&gt;Juice Jacking&lt;/a&gt; y fue demostrada en la DefCon 19 (año 2011) y en la que ya hablamos &lt;a href=&#34;http://www.cyberhades.com/2011/08/18/juice-jacking-ten-cuidado-al-cargar-tu-smartphone-en-lugares-publicos/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;A partir de ahí alguien se inventó el termino &lt;em&gt;USB Condom&lt;/em&gt;, o condón USB. Si buscas en &lt;a href=&#34;https://www.google.com/webhp?q=usb%20condom&#34;&gt;Google&lt;/a&gt; hay empresas que comercializan estos dispositivos. La idea detrás de estos, es proteger tus dispositivos móviles cuando los conectas en algún punto de carga. La forma de proteger tus dispositivos es muy sencilla.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Gooseberry, más competencia para Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2012/06/22/gooseberry-mas-competencia-para-raspberry-pi/</link>
+				<pubDate>Fri, 22 Jun 2012 03:44:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/22/gooseberry-mas-competencia-para-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;gooseberry-android-board-1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gooseberry-android-board-1jpg_7417618888_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gooseberry-android-board-1jpg_7417618888_o_opt.jpg&#34; alt=&#34;gooseberry-android-board-1.jpg&#34; width=&#34;500&#34; height=&#34;278&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Pues como bien dice el título, parece que otro minidispositivo, en este caso capaz de correr &lt;strong&gt;Android 2.3 (instalado por defecto), 4.0, Puppy Linux, Ubuntu,&lt;/strong&gt; etc, está a punto de llegar al mercado. Lo curioso, como se puede leer en la &lt;a href=&#34;http://techgadgetsreview.net/gooseberry-android-board-launches-in-the-uk-competes-with-raspberry-pi/13992&#34;&gt;fuente de la noticia&lt;/a&gt;, es que sólo tienen planeado sacar 10 unidades. No sé si llegarán muy lejos con esta producción.&lt;/p&gt;&#xA;&lt;p&gt;Este dispositivo está equipado con:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Procesador Allwinner A10 ARM Cortex A8&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Procesador gráfico Mali 400&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mini HDMI&lt;/li&gt;&#xA;&#x9;&lt;li&gt;512Mb RAM&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mini USB&lt;/li&gt;&#xA;&#x9;&lt;li&gt;4GB de almacenamiento&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Expansión microSD&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Salida auricular&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Opción con WiFi&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Botón de encendido/apagado. Característica que no tienen sus competidores.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Veremos a ver si verdaderamente verá la luz y cuales son sus críticas. Su precio: &lt;strong&gt;40 libras&lt;/strong&gt;&#xA;&lt;p&gt;Aquí también os dejo un vídeo demostración del mismo:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Te vas a poner el cortafuegos esta noche para salir?</title>
+				<link>https://www.cyberhades.com/2012/04/20/te-vas-a-poner-el-cortafuegos-esta-noche-para-salir/</link>
+				<pubDate>Fri, 20 Apr 2012 03:49:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/20/te-vas-a-poner-el-cortafuegos-esta-noche-para-salir/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pacemaker-hackingjpg_7095148691_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pacemaker-hackingjpg_7095148691_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Los cortafuegos o firewalls solían ser sistemas para proteger redes en las empresas, sus servidores, etc. Luego llegaron los cortafuegos personales hasta el punto que hoy día vienen integrados en el sistema operativo y ya hace tiempo, aunque no son muy populares todavía, empezaron a aparecer cortafuegos para teléfonos móviles.&lt;/p&gt;&#xA;&lt;p&gt;Aquí no queda la cosa. Investigadores de las prestigiosas universidades de Princeton y Purdue, han creado un prototipo de cortafuego cuyo objetivo es el de proteger dispositivos médicos, tales como marcapasos, futuros implantes cerebrales que se están desarrollando actualmente, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Escribe tu software una vez e instálalo en cualquier dispositivo móvil</title>
+				<link>https://www.cyberhades.com/2011/07/06/escribe-tu-software-una-vez-e-instalalo-en-cualquier-dispositivo-movil/</link>
+				<pubDate>Wed, 06 Jul 2011 04:37:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/06/escribe-tu-software-una-vez-e-instalalo-en-cualquier-dispositivo-movil/</guid>
+				<description>&lt;a title=&#34;coreapi_01.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coreapi_01jpg_5906864491_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coreapi_01jpg_5906864491_o_opt.jpg&#34; alt=&#34;coreapi_01.jpg&#34; width=&#34;500&#34; height=&#34;401&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esto me recuerda a los inicios de Java: Write once, run everywhere. Aunque en este caso en concreto nuestro objetivo serían los dispositivos móviles y aplicaciones HTML5.&lt;/p&gt;&#xA;&lt;p&gt;El proyecto &lt;a href=&#34;http://www.particlecode.com/&#34;&gt;Particle Code&lt;/a&gt; es una plataforma abierta y extensible, que a partir de una aplicación escrita en Java o ActionScript 3 (C# en desarrollo), es capaz de generar una aplicación nativa para prácticamente cualquier sistema móvil de los que conocemos hoy en día, además de aplicaciones HTML5.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Esnifando paquetes en redes con &#34;La Estrella Ninja&#34;</title>
+				<link>https://www.cyberhades.com/2011/02/19/esnifando-paquetes-en-redes-con-la-estrella-ninja/</link>
+				<pubDate>Sat, 19 Feb 2011 16:39:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/19/esnifando-paquetes-en-redes-con-la-estrella-ninja/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;new-throwing-star1 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/new-throwing-star1_5457108432_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/new-throwing-star1_5457108432_o_opt.jpg&#34; alt=&#34;new-throwing-star1&#34; width=&#34;470&#34; height=&#34;353&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;strong&gt;Proyecto de hardware hacker para esnifar redes&lt;/strong&gt; usando un dispositivo  con cuatro conectores hembra RJ45 y &lt;strong&gt;con forma de estrella ninja&lt;/strong&gt; ¿que más quieres? ;)&#xA;&lt;p&gt;Software necesario, con &lt;a href=&#34;http://wiki.wireshark.org/CaptureSetup/Ethernet#Capture_using_a_network_tap&#34;&gt;WireShark&lt;/a&gt; (uniendo dos interfaces) o también con &lt;a href=&#34;http://es.wikipedia.org/wiki/Tcpdump&#34;&gt;tcpdump&lt;/a&gt; y luego&lt;a href=&#34;http://www.ethereal.com/docs/man-pages/mergecap.1.html&#34;&gt; mergecap &lt;/a&gt;para procesar las capturas.&lt;/p&gt;&#xA;&lt;p&gt;Funciona con todo tipo de redes, hasta con &lt;a href=&#34;http://es.wikipedia.org/wiki/Gigabit_Ethernet&#34;&gt;Gigabit Ethernet &lt;/a&gt;y además todo es un proyecto&lt;strong&gt; Open Source&lt;/strong&gt; que puedes descargar desde &lt;a href=&#34;http://greatscottgadgets.com/throwingstar/throwing-star-20110217.tar.gz&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hackaday.com/2011/02/18/sniff-ethernet-with-a-throwing-star/#comments&#34;&gt;HackADay&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El &#34;calientamanos&#34; para Android</title>
+				<link>https://www.cyberhades.com/2011/01/23/el-calientamanos-para-android/</link>
+				<pubDate>Sun, 23 Jan 2011 01:12:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/23/el-calientamanos-para-android/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;handwarmer by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/handwarmer_5379441026_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/handwarmer_5379441026_o_opt.jpg&#34; alt=&#34;handwarmer&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;handwarmer by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/handwarmer_5379434352_o_opt.jpg&#34;&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;strong&gt;Vaya app más absurda y peligrosa llamada &#34;The Handwarmer&lt;/strong&gt;&#34;. Simplemente &lt;strong&gt;lo que hace es calentar el dispositivo Android &lt;/strong&gt;forzándolo al máximo para mantenerte las manitas siempre calentitas.&#xA;&lt;p&gt;Se me ocurren otras formas de calentarte las manos antes de quedarte sin Android usando esta aplicación.&lt;/p&gt;&#xA;&lt;p&gt;Pero bueno, ahí está &amp;hellip; por cierto, es grátis.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.elandroidelibre.com/2011/01/aplicaciones-y-rumores-android-que-se-merecen-un-wtf-o-pero-que-me-estas-contando.html&#34;&gt;ElAndroideLibre&lt;/a&gt; y &lt;a href=&#34;http://www.appbrain.com/app/the-handwarmer/com.handwarmer&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Linux &#34;wall-wart&#34;</title>
+				<link>https://www.cyberhades.com/2009/02/25/linux-wall-wart/</link>
+				<pubDate>Wed, 25 Feb 2009 21:31:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/25/linux-wall-wart/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4727 aligncenter&#34; title=&#34;marvell_sheevaplug1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/02/marvell_sheevaplug1.jpg&#34; alt=&#34;marvell_sheevaplug1&#34; width=&#34;122&#34; height=&#34;112&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://linuxdevices.com/news/NS9634061300.html&#34; target=&#34;_self&#34;&gt;SheevaPlug &lt;/a&gt;es un pequeño dispositivo del tamaño de una pequeña fuente de alimentación, de muy bajo consumo con 512MB de RAM y otros 512MB de FLASH y una CPU ARM a 1.2GHz, además de un puerto ethernet y otro USB. Corre Linux como sistema operativo. Y su precio: ~80 euros ($100). Se me ocurren todo tipo de aplicaciones para este gadget.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hardware.slashdot.org/article.pl?sid=09/02/24/1918217&amp;amp;from=rss&#34; target=&#34;_self&#34;&gt;Slashdot&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>OpenPandora</title>
+				<link>https://www.cyberhades.com/2009/01/18/openpandora/</link>
+				<pubDate>Sun, 18 Jan 2009 21:01:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/18/openpandora/</guid>
+				<description>&lt;p&gt;Buscando una alternativa a mi Archos PMA 400, me econtré con &lt;a href=&#34;http://openpandora.org/&#34; target=&#34;_self&#34;&gt;Open Pandora&lt;/a&gt;, un dispositivo de código abierto que corre el kernel de Linux y con unas características impresionantes:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;ARM® Cortex™-A8 600Mhz+ CPU running Linux&lt;/li&gt;&#xA;&lt;li&gt;430-MHz TMS320C64x+™ DSP Core&lt;/li&gt;&#xA;&lt;li&gt;PowerVR SGX OpenGL 2.0 ES compliant 3D hardware&lt;/li&gt;&#xA;&lt;li&gt;800x480 4.3&amp;quot; 16.7 million colours touchscreen LCD&lt;/li&gt;&#xA;&lt;li&gt;Wifi 802.11b/g, Bluetooth &amp;amp; High Speed USB 2.0 Host&lt;/li&gt;&#xA;&lt;li&gt;Dual SDHC card slots &amp;amp; SVideo TV output&lt;/li&gt;&#xA;&lt;li&gt;Dual Analogue and Digital gaming controls&lt;/li&gt;&#xA;&lt;li&gt;43 button QWERTY and numeric keypad&lt;/li&gt;&#xA;&lt;li&gt;Around 10+ Hours battery life&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Pero lo mejor de todo es cuando vi este video, se me cayeron dos lagrimones&amp;hellip; y es que si tuvistes un Amiga entederás el porqué.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

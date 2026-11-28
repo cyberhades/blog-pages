@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Comentarios on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/comentarios/</link>
+		<description>Recent content in Comentarios on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Nov 2011 16:25:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/comentarios/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google ya indexa comentarios de Facebook</title>
+				<link>https://www.cyberhades.com/2011/11/03/google-ya-indexa-comentarios-de-facebook/</link>
+				<pubDate>Thu, 03 Nov 2011 16:25:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/03/google-ya-indexa-comentarios-de-facebook/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;fb-comment-scoble by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fb-comment-scoble_6308812799_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fb-comment-scoble_6308812799_o_opt.jpg&#34; alt=&#34;fb-comment-scoble&#34; width=&#34;500&#34; height=&#34;308&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Imágen de &lt;a href=&#34;http://www.labnol.org/internet/google-indexes-facebook-comments/20295/&#34;&gt;DigitalInspirations&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya lo dijo &lt;a href=&#34;http://en.wikipedia.org/wiki/Matt_Cutts&#34;&gt;Matt Cutts&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;blockquote&gt;&lt;strong&gt;Googlebot es cada vez más inteligente.  Ahora tiene la habilidad de ejecutar AJAX/JavaScript para indexar algunos comentarios dinámicos..&lt;/strong&gt;&lt;/blockquote&gt;&#xA;&lt;div&gt;Antes no podía ya que estaban en&lt;strong&gt; JavaScript&lt;/strong&gt; y en un &lt;a href=&#34;http://es.wikipedia.org/wiki/Iframe&#34;&gt;iFrame&lt;/a&gt;, que lo hacía invisible al &lt;a href=&#34;http://es.wikipedia.org/wiki/Googlebot&#34;&gt;Bot de Google&lt;/a&gt;.&lt;/div&gt;&#xA;&lt;div&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.codigogeek.com/2011/11/02/google-indexa-comentarios-de-facebook/&#34;&gt;CodigoGeek&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

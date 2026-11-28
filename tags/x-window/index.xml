@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>X Window on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/x-window/</link>
+		<description>Recent content in X Window on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 04 Jul 2009 01:30:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/x-window/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>La historia de X Window</title>
+				<link>https://www.cyberhades.com/2009/07/04/la-historia-de-x-window/</link>
+				<pubDate>Sat, 04 Jul 2009 01:30:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/04/la-historia-de-x-window/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-7127 aligncenter&#34; title=&#34;x-window-system1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/07/x-window-system1-300x250.png&#34; alt=&#34;x-window-system1&#34; width=&#34;300&#34; height=&#34;250&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Repaso genial a toda la historia de nuestro querido sistema de ventanas para Linux, &lt;a href=&#34;http://es.wikipedia.org/wiki/X_Window_System&#34;&gt;X Window&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt; Que levante la mano aquel que no se haya peleado alguna vez con los ficheros de configuración de este entorno &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Ahora los tiempos han cambiado, y ahora los gestores de ventana ya vienen por defecto en la mayoría de las versiones desktop de todas las distribuciones, como Gnome o KDE.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

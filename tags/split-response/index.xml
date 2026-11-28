@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Split Response on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/split-response/</link>
+		<description>Recent content in Split Response on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 31 Jan 2012 04:15:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/split-response/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF #nullcon 2012: Web 2</title>
+				<link>https://www.cyberhades.com/2012/01/31/ctf-nullcon-2012-web-2/</link>
+				<pubDate>Tue, 31 Jan 2012 04:15:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/31/ctf-nullcon-2012-web-2/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En la segunda prueba nos encontramos con esto:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Can you redirect ME to hackim.null.co.in?&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Donde ME apunta a &lt;strong&gt;&#xA;&lt;a href=&#34;http://www.nullcon.net//challenge/wlevel-2-proc.asp?page=index.asp&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.nullcon.net//challenge/wlevel-2-proc.asp?page=index.asp&#xA;&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como de costumbre y mirando el código fuente de la página, nos encontramos con una pista:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: html&#34;&gt;&#xA;&lt;!-- 2616 --&gt;&#xA;&lt;/pre&gt;&#xA;&lt;p&gt;Aunque la pista en si no me decía mucho, después de buscar en Google algo como: web security 2616, salían muchas referencias al &lt;a href=&#34;http://www.ietf.org/rfc/rfc2616.txt&#34;&gt;RFC 2616&lt;/a&gt;. ¿ok? Tampoco me daba mucha información. Luego por el irc daban la pista: split 2616. Eso es algo más.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

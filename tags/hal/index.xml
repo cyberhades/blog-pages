@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>HAL on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hal/</link>
+		<description>Recent content in HAL on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 10 Apr 2012 03:05:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hal/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Base de datos abierta de procesadores</title>
+				<link>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</link>
+				<pubDate>Tue, 10 Apr 2012 03:05:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es un magnífico proyecto el que hospeda la Universidad de Stanford para investigadores y apasionados de los microprocesadores llamado &lt;a href=&#34;http://cpudb.stanford.edu/&#34;&gt;CPU DB&lt;/a&gt;. El proyecto se basa principalmente en construir una base de datos abierta, con los datos no sólo actuales, sino también históricos sobre los microprocesadores comerciales. Perfecto para aquellos que quieran por ejemplo hacer un estudio sobre la tendencia de estos.&lt;/p&gt;&#xA;&lt;p&gt;Puedes visualizar los &lt;a href=&#34;http://cpudb.stanford.edu/visualize&#34;&gt;datos desde el navegador&lt;/a&gt; o bajártelos en un archivo &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.zip&#34;&gt;zip&lt;/a&gt; o &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.tar.gz&#34;&gt;tar.gz&lt;/a&gt;. El formato de los datos está en &lt;a href=&#34;http://es.wikipedia.org/wiki/CSV&#34;&gt;CSV&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Gran avance de IBM hacia las máquinas inteligentes</title>
+				<link>https://www.cyberhades.com/2009/11/19/gran-avance-de-ibm-hacia-las-maquinas-inteligentes/</link>
+				<pubDate>Thu, 19 Nov 2009 04:23:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/19/gran-avance-de-ibm-hacia-las-maquinas-inteligentes/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9921 aligncenter&#34; title=&#34;hal-9000-eye&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/hal-9000-eye.jpg&#34; alt=&#34;hal-9000-eye&#34; width=&#34;172&#34; height=&#34;182&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Las computadoras que piensen igual que el cerebro humano están cada vez más cerca. Los superodenadores de hoy &lt;span style=&#34;text-decoration: underline;&#34;&gt;no son capaces de imitar&lt;/span&gt; los aspectos más básicos del pensamiento humano. El objetivo es conseguir que&lt;strong&gt; los ordenadores funcionen como el cerebro humano, pensando y razonando con abstracciones&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una computadora con un funcionamiento como el cerebro es aún un sueño, pero esta semana los investigadores de &lt;a href=&#34;http://es.wikipedia.org/wiki/IBM&#34;&gt;IBM&lt;/a&gt; informan que han conseguido simular el cortex (&lt;a href=&#34;http://es.wikipedia.org/wiki/Cortex&#34;&gt;corteza cerebral&lt;/a&gt;) de un gato, la parte pensante del cerebro, usando &lt;strong&gt;un superordenador de 147.456 microprocesadores y 144 terabytes de memoria principa&lt;/strong&gt;l (pedazo de gato tiene que ser ese que han simulado). Ya consiguieron simular el &lt;strong&gt;40% de un cerebro de ratón en 2007&lt;/strong&gt; y también un &lt;strong&gt;1% del cerebro humano&lt;/strong&gt; (esto lo han conseguido este año también).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

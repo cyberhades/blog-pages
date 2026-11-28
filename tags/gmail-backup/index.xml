@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gmail Backup on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gmail-backup/</link>
+		<description>Recent content in Gmail Backup on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 02 Oct 2011 22:02:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gmail-backup/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Gmail Backup, copia de seguridad de tus correos Gmail</title>
+				<link>https://www.cyberhades.com/2011/10/02/gmail-backup-copia-de-seguridad-de-tus-correos-gmail/</link>
+				<pubDate>Sun, 02 Oct 2011 22:02:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/02/gmail-backup-copia-de-seguridad-de-tus-correos-gmail/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;gmb-0_107 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gmb-0_107_6204489875_o_opt.png&#34;&gt;&lt;img alt=&#34;gmb-0_107&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gmb-0_107_6204489875_o_opt.png&#34; width=&#34;597&#34; height=&#34;640&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Utilidad gratuita&lt;/strong&gt; que nos vendrá bien a quienes como yo, tenemos al límite la cuenta de Gmail (la mía es de 2005 y nunca he borrado prácticamente nada). Simplemente &lt;strong&gt;introduce tus datos, la carpeta donde se volcará el backup y el intervalo de fechas para realizarlo.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El volcado se realiza en formato &lt;a href=&#34;http://www.coolutils.com/Formats/EML&#34;&gt;.EML&lt;/a&gt;, el cual se puede visualizar directamente desde Outlook Express, &lt;a href=&#34;http://www.google.es/search?gcx=c&amp;amp;sourceid=chrome&amp;amp;ie=UTF-8&amp;amp;q=open+eml+files+outlook&#34;&gt;en &lt;em&gt;Outlook 2003 y 2007&lt;/em&gt;&lt;/a&gt;, con&lt;a href=&#34;http://www.mozilla.org/es-ES/thunderbird/&#34;&gt; Thunderbird&lt;/a&gt;, &lt;del&gt;con este visor de EML gratuito&lt;/del&gt; o incluso con el &lt;em&gt;Notepad de Windows.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

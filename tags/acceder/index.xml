@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Acceder on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/acceder/</link>
+		<description>Recent content in Acceder on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 16 Oct 2012 19:40:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/acceder/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo acceder a un ordenador con Mac OS X y otro con Windows (y también la forma de evitarlo)</title>
+				<link>https://www.cyberhades.com/2012/10/16/como-acceder-a-un-ordenador-con-mac-osx-y-otro-con-windows-y-tambien-la-forma-evitarlo/</link>
+				<pubDate>Tue, 16 Oct 2012 19:40:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/16/como-acceder-a-un-ordenador-con-mac-osx-y-otro-con-windows-y-tambien-la-forma-evitarlo/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xlarge_8094564352_o_opt.jpg&#34; alt=&#34;xlarge&#34; width=&#34;620&#34; height=&#34;340&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estos dos excelentes artículos son de &lt;a class=&#34;vt-p&#34; href=&#34;http://lifehacker.com/&#34;&gt;LifeHacker&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://lifehacker.com/5681710/how-to-break-into-a-mac-and-prevent-it-from-happening-to-you?tag=evil-week&#34;&gt;How to Break Into a Mac (and prevent it from happening to you)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://lifehacker.com/5674972/how-to-break-into-a-windows-pc-and-prevent-it-from-happening-to-you?tag=evil-week&#34;&gt;How to Break Into a Windows PC (and prevent it from happening to you)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En el caso de acceder a un Mac, se basa en tener el CD de instalación del Mac OSX  y otra  usando arranque en modo &#34;&lt;em&gt;single-user&lt;/em&gt;&#34; (Command+S en el arranque)  . Luego nos explica cómo evitar estas dos situaciones de riesgo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

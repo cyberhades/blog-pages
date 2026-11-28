@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pantalla De La Muerte on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pantalla-de-la-muerte/</link>
+		<description>Recent content in Pantalla De La Muerte on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 28 May 2013 14:25:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pantalla-de-la-muerte/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Microhistorias: la pantalla de la muerte (kill screen) de otro juego clásico, Galaga, y como superarla</title>
+				<link>https://www.cyberhades.com/2013/05/28/la-pantalla-de-la-muerte-kill-screen-de-otro-juego-clasico-galaga-y-como-superarla/</link>
+				<pubDate>Tue, 28 May 2013 14:25:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/28/la-pantalla-de-la-muerte-kill-screen-de-otro-juego-clasico-galaga-y-como-superarla/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;Galaga&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_8866862782_o_opt.png&#34; width=&#34;350&#34; height=&#34;422&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Galaga, foto Wikipedia&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;La mayoría de juegos clásicos arcade tienen su propia &lt;a href=&#34;http://en.wikipedia.org/wiki/Kill_screen&#34;&gt;&lt;em&gt;kill screen&lt;/em&gt;&lt;/a&gt;&lt;/strong&gt;. Normalmente aparece cuando hemos llegado a un nivel 255 y pasamos al 256, dando en casi todos los casos errores del tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Desbordamiento_de_b%C3%BAfer&#34;&gt;&lt;em&gt;overflow&lt;/em&gt;&lt;/a&gt; con resultados inesperados y muy curiosos. En &lt;strong&gt;CyberHades&lt;/strong&gt; ya hemos hablado de algunas como la del mítico &lt;a href=&#34;http://www.cyberhades.com/2010/08/13/llegando-al-extremo-freak-con-la-pantalla-partida-del-pac-man/&#34;&gt;Pac-Man&lt;/a&gt; y &lt;a href=&#34;http://www.cyberhades.com/?s=donkey+kong+kill&#34;&gt;Donkey Kong&lt;/a&gt;. Pero lo mejor es que hay gente muy geek que no se ha conformado con llegar a estas pantallas y ver qué ocurre, también han encontrado soluciones a nivel de código (la mayoría modificando el emulador MAME) para poder superarlas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: la pantalla de la muerte (killscreen) del Donkey Kong y como superarla</title>
+				<link>https://www.cyberhades.com/2013/03/19/microhistorias-la-pantalla-de-la-muerte-killscreen-del-donkey-kong-y-como-superarla/</link>
+				<pubDate>Tue, 19 Mar 2013 19:31:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/19/microhistorias-la-pantalla-de-la-muerte-killscreen-del-donkey-kong-y-como-superarla/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;vt-p&#34; title=&#34;dkong_kill_screen_lvl_22 by CyberHades, on Flickr&#34; href=&#34;http://www.donhodges.com/how_high_can_you_get.htm&#34;&gt;&lt;img alt=&#34;dkong_kill_screen_lvl_22&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dkong_kill_screen_lvl_22_8571679633_o_opt.jpg&#34; width=&#34;448&#34; height=&#34;560&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Killscreen de Donkey Kong. Web &lt;a class=&#34;vt-p&#34; href=&#34;http://www.donhodges.com/how_high_can_you_get.htm&#34;&gt;donhodges.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Donkey_kong&#34;&gt;Donkey Kong&lt;/a&gt; también tiene su &lt;em&gt;pantalla de la muerte&lt;/em&gt; ó &lt;em&gt;killscreen&lt;/em&gt;, al igual que &lt;em&gt;Pac-Man &lt;/em&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.informatica64.com/libros.aspx?id=mh&#34;&gt;(del que hablamos en nuestro libro)&lt;/a&gt; y otros juegos de la época. Uno de los motivos por el cual estas pantallas existen es que el hardware en el cual se implementaba el juego (las máquinas recreativas) tenía bastantes limitaciones y estaban diseñadas para partidas, en teoría, &#34;cortas&#34;. Si a esta limitación técnica le sumamos el hecho que los programadores de estos juegos míticos nunca imaginaron que los jugadores llevaran la máquina hasta esos límites (qué ilusos), aparecen errores de programación que dieron lugar a las famosas &lt;em&gt;killscreen.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

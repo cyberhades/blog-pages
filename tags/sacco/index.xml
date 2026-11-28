@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sacco on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sacco/</link>
+		<description>Recent content in Sacco on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 28 Mar 2009 08:00:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sacco/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Infectando la BIOS</title>
+				<link>https://www.cyberhades.com/2009/03/28/infectando-la-bios/</link>
+				<pubDate>Sat, 28 Mar 2009 08:00:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/28/infectando-la-bios/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5444  aligncenter&#34; title=&#34;phoenix_bios&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/phoenix_bios.jpg&#34; alt=&#34;phoenix_bios&#34; width=&#34;200&#34; height=&#34;182&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En la conferencia &lt;a href=&#34;http://cansecwest.com&#34;&gt;CanSecWest&lt;/a&gt; dos investigadores (Sacco y Ortega, &lt;a href=&#34;http://cansecwest.com/csw09/csw09-sacco-ortega.pdf&#34;&gt;aquí&lt;/a&gt; podéis bajaros el PDF con la charla) de &lt;a href=&#34;http://www.coresecurity.com/&#34;&gt;Core Security Technologies &lt;/a&gt;han hablado sobre métodos para infectar una BIOS con código persistente que sobrevive a reinicios y reflasheos. Demostraron un método para parchear una &lt;a href=&#34;http://es.wikipedia.org/wiki/BIOS&#34;&gt;BIOS&lt;/a&gt;  con unas pocas líneas de código que les daba el control total de la máquina. Funcionó perfectamente en en máquinas Windows, OpenBSD y otras ejecutándose bajo VMware.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

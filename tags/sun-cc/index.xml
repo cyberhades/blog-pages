@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sun CC on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sun-cc/</link>
+		<description>Recent content in Sun CC on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 04 Apr 2012 09:30:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sun-cc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>57 programas que provocan errores en compiladores</title>
+				<link>https://www.cyberhades.com/2012/04/04/57-programas-que-provocan-errores-en-compiladores/</link>
+				<pubDate>Wed, 04 Apr 2012 09:30:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/04/57-programas-que-provocan-errores-en-compiladores/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/programaerrorc_6897231966_o_opt.jpg&#34; alt=&#34;programaerrorc&#34; width=&#34;308&#34; height=&#34;434&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No tengo clara la utilidad de estos programas que&lt;strong&gt; &#34;&lt;em&gt;paran&lt;/em&gt;&#34; la &lt;a href=&#34;http://es.wikipedia.org/wiki/Compilador&#34;&gt;compilación&lt;/a&gt;&lt;/strong&gt;, dando error (creo que hay pocos errores en la Informática que desesperen más que uno en un compilador), pero una podría ser estudiar casos típicos en fallos de programación o incluso &lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Bug&#34;&gt;bugs&lt;/a&gt;&lt;/em&gt; en dichos compiladores. De hecho algunos de estos 57 programas se pueden compilar perfectamente en otros compiladores (o incluso en una versión superior del mismo), así que los errores suelen ser más bien bugs de uno en concreto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>EFF on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/eff/</link>
+		<description>Recent content in EFF on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 06 Feb 2013 21:20:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/eff/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Microhistorias: Richard Stallman ya criticó en 1984 el Apple Macintosh</title>
+				<link>https://www.cyberhades.com/2013/02/06/microhistorias-richard-stallman-ya-critico-en-1984-el-apple-macintosh/</link>
+				<pubDate>Wed, 06 Feb 2013 21:20:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/06/microhistorias-richard-stallman-ya-critico-en-1984-el-apple-macintosh/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;StallmanVSApple&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/stallmanvsapple_8450631397_o_opt.jpg&#34; width=&#34;620&#34; height=&#34;271&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos conocemos a &lt;a href=&#34;http://es.wikipedia.org/wiki/Richard_Stallman&#34;&gt;Richard Stallman&lt;/a&gt;. A algunos les puede parecer un tipo un poco radical con sus ideas y puedes estar más o menos de acuerdo con él, pero &lt;strong&gt;todos tenemos que admitir que es un genio y todo un personaje&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;Stallman&lt;/em&gt; fundó el &lt;a href=&#34;http://es.wikipedia.org/wiki/GNU&#34;&gt;proyecto GNU&lt;/a&gt;, para &lt;strong&gt;crear un ordenador con un sistema operativo parecido a &lt;a href=&#34;http://es.wikipedia.org/wiki/Unix&#34;&gt;UNIX&lt;/a&gt; pero con software libre&lt;/strong&gt;, también programó el &lt;a href=&#34;http://es.wikipedia.org/wiki/GNU_Emacs&#34;&gt;GNU Emacs&lt;/a&gt; y el compilador &lt;a href=&#34;http://es.wikipedia.org/wiki/GCC&#34;&gt;GCC&lt;/a&gt; (y el depurador &lt;a href=&#34;http://es.wikipedia.org/wiki/GNU_Debugger&#34;&gt;GDB&lt;/a&gt;) (Amén).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

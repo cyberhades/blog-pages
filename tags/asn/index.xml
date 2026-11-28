@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>ASN on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/asn/</link>
+		<description>Recent content in ASN on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 26 Feb 2020 19:50:39 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/asn/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>asn-search, herramienta de reconocimiento</title>
+				<link>https://www.cyberhades.com/2020/02/26/asn-search-herramienta-de-reconocimiento/</link>
+				<pubDate>Wed, 26 Feb 2020 19:50:39 -0500</pubDate>
+				<guid>https://www.cyberhades.com/2020/02/26/asn-search-herramienta-de-reconocimiento/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/recon.jpg&#34; alt=&#34;Recon&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Uno de los pasos en la fase de reconocimiento o colección de datos sobre un objetivo, es averiguar que IPs están asociadas con el mismo. Para ello, una forma muy usada es buscar los &#xA;&lt;a href=&#34;https://es.wikipedia.org/wiki/Sistema_aut%C3%B3nomo&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   ASN&#xA;&lt;/a&gt; asociados a éste, y a partir de ahí usar alguna herramienta a la que le podamos pasar dicha información y nos de las IPs asociadas.&lt;/p&gt;&#xA;&lt;p&gt;Una web que ofrece datos bastante precisos es &#xA;&lt;a href=&#34;https://bgp.he.net/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Electric Hurricane&#xA;&lt;/a&gt;. De ahí podemos sacar la lista de ASNs, volcarla a un fichero y luego mandar dicho fichero a alguna herramienta como &#xA;&lt;a href=&#34;https://nmap.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   nmap&#xA;&lt;/a&gt;, &#xA;&lt;a href=&#34;https://owasp.org/www-project-amass/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   amass&#xA;&lt;/a&gt;, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

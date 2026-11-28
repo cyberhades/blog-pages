@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>PGP on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pgp/</link>
+		<description>Recent content in PGP on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 15 Dec 2008 12:54:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pgp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vida útil de datos digitales.</title>
+				<link>https://www.cyberhades.com/2008/12/15/vida-util-de-datos-digitales/</link>
+				<pubDate>Mon, 15 Dec 2008 12:54:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/15/vida-util-de-datos-digitales/</guid>
+				<description>&lt;p&gt;Cuando apareció el CD y posteriormente el DVD, todos hemos leído información acerca de la longevidad de dichos soportes, garantizando la posibilidad de acceder a nuestros datos pasados entre 50 y 100 años (excluyendo, por supuesto, marcas dudosas, como una que empieza por &amp;ldquo;prin&amp;rdquo; y termina en &amp;ldquo;co&amp;rdquo; que hace tiempo sufrí en carne propia).&lt;/p&gt;&#xA;&lt;p&gt;El caso es que esa cifra, que actualmente se nos antoja segura, palidece ante el tiempo que han perdurado algunos libros antiguos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

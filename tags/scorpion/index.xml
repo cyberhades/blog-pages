@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Scorpion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/scorpion/</link>
+		<description>Recent content in Scorpion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 18 Oct 2012 12:09:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/scorpion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El misterioso caso del dispositivo desconocido fabricado por Google</title>
+				<link>https://www.cyberhades.com/2012/10/18/el-misterioso-caso-del-dispositivo-desconocido-fabricado-por-google/</link>
+				<pubDate>Thu, 18 Oct 2012 12:09:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/18/el-misterioso-caso-del-dispositivo-desconocido-fabricado-por-google/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pluto4_8099557852_o_opt.png&#34; alt=&#34;pluto4&#34; width=&#34;640&#34; height=&#34;215&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Imagenes: &lt;a href=&#34;networking-forum.com&#34;&gt;networking-forum.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En concreto, es un &lt;em&gt;switch&lt;/em&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Conmutador_(dispositivo_de_red)&#34;&gt;commutador red&lt;/a&gt;) y se llama &lt;em&gt;Pluto Switch&lt;/em&gt;. &lt;strong&gt;Apareció en una oficina de un pueblo de Iowa&lt;/strong&gt; y lo encontró un técnico (desconocido, no se sabe quién era, sólo que eran dos personas y parece que pertecen a la empresa &lt;a href=&#34;http://en.wikipedia.org/wiki/Menards&#34;&gt;Menard’s&lt;/a&gt;) que al no reconocer el tipo de puertos (no son los típicos puertos Ethernet o de fibra), preguntó en un foro para ver si alguien le podía dar más información.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Doom para ZX Spectrum 128KB (con disquetera)</title>
+				<link>https://www.cyberhades.com/2012/01/08/doom-para-zx-spectrum-128kb-y-disquetera/</link>
+				<pubDate>Sun, 08 Jan 2012 13:47:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/08/doom-para-zx-spectrum-128kb-y-disquetera/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;httpv://youtu.be/3v7cFGneuaw&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Según el autor, dice que funciona bien en un &lt;a href=&#34;http://es.wikipedia.org/wiki/Sinclair_ZX_Spectrum#Sinclair_ZX_Spectrum_128&#34;&gt;ZX Spectrum 128KB&lt;/a&gt; pero realmente este port está creado para los clones &lt;a href=&#34;http://en.wikipedia.org/wiki/Pentagon_(computer)&#34;&gt;Pentagon&lt;/a&gt; y &lt;a href=&#34;http://en.wikipedia.org/wiki/Scorpion_(computer)#Scorpion&#34;&gt;Scorpion&lt;/a&gt; rusos del &lt;em&gt;ZX Spectrum&lt;/em&gt;. &lt;strong&gt;Estos ordenadores son similares al ZX Spectrum pero con algunas mejoras&lt;/strong&gt; como por ejemplo en la RAM. Pero según los desarrolladores, esta versión fuciona bien en un ZX  Spectrum 128KB con disquetera (siempre podemos recurrir a un emulador para probarlo). También necesitas el &lt;a href=&#34;http://es.wikipedia.org/wiki/TR-DOS&#34;&gt;TR-DOS&lt;/a&gt;, un sistema operativo de disco para los ordenadores ZX Spectrum.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

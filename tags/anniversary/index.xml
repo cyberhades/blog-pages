@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Anniversary on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/anniversary/</link>
+		<description>Recent content in Anniversary on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 08 Apr 2011 06:50:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/anniversary/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hello everybody out there...</title>
+				<link>https://www.cyberhades.com/2011/04/08/hello-everybody-out-there/</link>
+				<pubDate>Fri, 08 Apr 2011 06:50:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/08/hello-everybody-out-there/</guid>
+				<description>&lt;blockquote&gt;... using minix -&#xA;&lt;p&gt;I&amp;rsquo;m doing a (free) operating system (just a hobby, won&amp;rsquo;t be big and professional like gnu) for 386(486) AT clones. This has been brewing since april, and is starting to get ready. I&amp;rsquo;d like any feedback on things people like/dislike in minix, as my OS resembles it somewhat (same physical layout of the file-system (due to practical reasons) among other things).&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve currently ported bash(1.08) and gcc(1.40), and things seem to work. This implies that I&amp;rsquo;ll get something practical within a few months, and I&amp;rsquo;d like to know what features most people would want. Any suggestions are welcome, but I won&amp;rsquo;t promise I&amp;rsquo;ll implement them :-)&lt;/p&gt;&#xA;&lt;p&gt;Linus (&#xA;&lt;a href=&#34;mailto:torvalds@kruuna.helsinki.fi&#34;&#xA;   &gt;&#xA;   torvalds@kruuna.helsinki.fi&#xA;&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p&gt;PS. Yes – it&amp;rsquo;s free of any minix code, and it has a multi-threaded fs. It is NOT portable (uses 386 task switching etc), and it probably never will support anything other than AT-harddisks, as that&amp;rsquo;s all I have :-(.&#xA;—Linus Torvalds&lt;/blockquote&gt;</description>
+			</item>
+	</channel>
+</rss>

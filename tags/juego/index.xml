@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Juego on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/juego/</link>
+		<description>Recent content in Juego on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 22 Dec 2016 15:38:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/juego/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hackend - Se acabó el juego</title>
+				<link>https://www.cyberhades.com/2016/12/22/hackend-se-acabo-el-juego/</link>
+				<pubDate>Thu, 22 Dec 2016 15:38:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/12/22/hackend-se-acabo-el-juego/</guid>
+				<description>&lt;a title=&#34;hackend.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hackendpng_31804054315_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hackendpng_31804054315_o_opt.png&#34; alt=&#34;hackend.png&#34; width=&#34;500&#34; height=&#34;349&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.incibe.es/&#34;&gt;El Instituto Nacional de Ciberseguridad (INCIBE)&lt;/a&gt;, entidad dependiente del Ministerio de Energía, Turismo y Agenda Digital, ha puesto en marcha un nuevo servicio dirigido a microempresas y pymes. Se trata del videojuego ‘Hackend - Se acabó el juego’, una novedosa iniciativa para que los empresarios puedan conocer, de forma amena y divertida, cuáles son las principales vulnerabilidades que ponen en riesgo la seguridad de su empresa y qué medidas deben adoptar para solucionarlas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>XSS game, Google nos invita a jugar</title>
+				<link>https://www.cyberhades.com/2014/05/29/xss-game-google-nos-invita-a-jugar/</link>
+				<pubDate>Thu, 29 May 2014 12:32:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/05/29/xss-game-google-nos-invita-a-jugar/</guid>
+				<description>&lt;a title=&#34;XSS.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xsspng_14296824674_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xsspng_14296824674_o_opt.png&#34; alt=&#34;XSS.png&#34; width=&#34;500&#34; height=&#34;210&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://xss-game.appspot.com/&#34;&gt;XSS game&lt;/a&gt; es una web creada por Google en la que nos invitan a jugar. Según Google, las vulnerabilidades &lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;XSS o Cross Site Scripting&lt;/a&gt; son las más comunes y peligrosas en aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;Google nos ofrece esta plataforma de aprendizaje de forma totalmente gratuita. En estos momentos dispones de 6 niveles. XSS game está orientado más a los desarrolladores que al profesional de la seguridad, sobre todo para concienciar a estos del peligro de este tipo de errores.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ingeniería inversa de Strike Commander</title>
+				<link>https://www.cyberhades.com/2014/01/23/ingenieria-inversa-de-strike-commander/</link>
+				<pubDate>Thu, 23 Jan 2014 18:07:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/23/ingenieria-inversa-de-strike-commander/</guid>
+				<description>&lt;a title=&#34;1060292546-00.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/1060292546-00jpg_12104942076_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;1060292546-00.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/1060292546-00jpg_12104942076_o_opt.jpg&#34; width=&#34;395&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El sitio web the Fabien Sanglard ya es bien conocida por nosotros y han sido &lt;a href=&#34;http://www.cyberhades.com/?s=fabien&#34;&gt;varias las entradas&lt;/a&gt; que hemos publicado haciendo referencia a éste.&lt;/p&gt;&#xA;&lt;p&gt;Ayer mismo empezó una &lt;a href=&#34;http://fabiensanglard.net/reverse_engineering_strike_commander/index.php&#34;&gt;nueva serie&lt;/a&gt; (no terminada aún) sobre los detalles técnicos de la estructura interna de otro gran juego de los 90: &lt;a href=&#34;http://en.wikipedia.org/wiki/Strike_Commander&#34;&gt;Strike Commander&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;A modo de anécdota, parece ser que después de que Origin System fuera adquirida en septiembre de 1992 por Electronic Arts, uno de los desarrolladores que se incorporó al equipo, en su primer día de trabajo borró el directorio de red donde se encontraba todo el código fuente del mismo y todo el equipo de IT se pasó 72 horas recuperando el código fuente de las máquinas del resto de programadores, según podemos ver en el siguiente vídeo donde se entrevistan a dos miembros del equipo que desarrolló dicho juego:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Arreglando el peor juego de la historia: E.T. El extraterrestre</title>
+				<link>https://www.cyberhades.com/2013/04/06/arreglando-el-peor-juego-de-la-historia-e-t-el-extraterrestre/</link>
+				<pubDate>Sat, 06 Apr 2013 18:06:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/06/arreglando-el-peor-juego-de-la-historia-e-t-el-extraterrestre/</guid>
+				<description>&lt;div class=&#34;separator&#34; style=&#34;clear: both; text-align: center;&#34;&gt;&lt;a style=&#34;margin-left: 1em; margin-right: 1em;&#34; href=&#34;http://4.bp.blogspot.com/-6Uwvy07NV0U/UWBLtSxHVdI/AAAAAAAAAJI/3HUDm9EDFFY/s1600/banner.png&#34;&gt;&lt;img alt=&#34;&#34; src=&#34;http://4.bp.blogspot.com/-6Uwvy07NV0U/UWBLtSxHVdI/AAAAAAAAAJI/3HUDm9EDFFY/s320/banner.png&#34; width=&#34;320&#34; height=&#34;96&#34; border=&#34;0&#34; /&gt;&lt;/a&gt;&lt;/div&gt;&#xA;Una de las historias que os contamos en el &lt;a title=&#34;Microhistorias&#34; href=&#34;http://www.microhistorias.es&#34;&gt;libro&lt;/a&gt; trata sobre el que considera el peor juego de la historia: E.T. El extraterrestre.&#xA;&lt;p&gt;En el libro puedes ver el motivo o algunos de los motivos de el por qué este juego fue un fracaso para Atari, aunque para gustos los colores, porque hay &lt;a href=&#34;http://www.randomterrain.com/atari-2600-memories-et.html&#34; target=&#34;_blank&#34;&gt;alguna gente que no piensa que éste fuese el peor juego de la historia&lt;/a&gt;. Hay incluso una &lt;a href=&#34;http://www.randomterrain.com/atari-2600-memories-et-appreciation.html&#34; target=&#34;_blank&#34;&gt;página de apreciación&lt;/a&gt; o quién incluso ha creado una serie de vídeos en youtube, explicando sus razones por las que E.T. no fue el pero juego de la historia (parece que el autor intentó crear una serie de 6 vídeos, pero sólo he podido encontrar 3 de ellos):&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>StarCraft II: Heart Of The Swarm </title>
+				<link>https://www.cyberhades.com/2013/02/15/starcraft-ii-heart-of-the-swarm/</link>
+				<pubDate>Fri, 15 Feb 2013 17:30:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/15/starcraft-ii-heart-of-the-swarm/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/MVbeoSPqRs4?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Aliens: Colonial Marines</title>
+				<link>https://www.cyberhades.com/2013/01/03/aliens-colonial-marines/</link>
+				<pubDate>Thu, 03 Jan 2013 11:47:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/01/03/aliens-colonial-marines/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/rQTxxCnMWJw?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/4qLuOVI1Fic?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Tiene buena pinta, se parece a &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Dead_Space&#34;&gt;&lt;em&gt;Dead Space&lt;/em&gt; &lt;/a&gt;pero en el universo de &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Alien,_el_octavo_pasajero&#34;&gt;&lt;em&gt;Alien&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Disponible a mediados de Febrero de este nuevo año 2013.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Roll20, jugando al rol de verdad por Internet</title>
+				<link>https://www.cyberhades.com/2012/06/27/roll20-jugando-al-rol-de-verdad-por-internet/</link>
+				<pubDate>Wed, 27 Jun 2012 23:08:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/27/roll20-jugando-al-rol-de-verdad-por-internet/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/fs-cT-ZZXuM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Roll20 es un proyecto que busca financiación (ya ha recaudado 40.000$, ocho veces la cantidad que necesitaba) para crear una&lt;strong&gt; plataforma que permita jugar al &lt;a href=&#34;http://es.wikipedia.org/wiki/Juego_de_rol&#34;&gt;rol tradicional&lt;/a&gt; pero a través de Internet&lt;/strong&gt;.&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;Mapas interactivos, chat, videoconferecias, efectos de sonido, etc,&lt;/em&gt; todo controlado por el maestro de juego para hacer la experiencia lo más intensa, interesante y sobre todo, lo más parecida posible a una partida de rol de las clásicas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Halo 4 gameplay</title>
+				<link>https://www.cyberhades.com/2012/06/05/halo-4-gameplay/</link>
+				<pubDate>Tue, 05 Jun 2012 21:00:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/05/halo-4-gameplay/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/QWWzhpjS62I?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;a href=&#34;http://halo.xbox.com/halo4&#34;&gt;Halo 4&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo hacer tu propia aventura de texto usando Python</title>
+				<link>https://www.cyberhades.com/2012/05/12/como-hacer-tu-propia-aventura-de-texto-usando-python/</link>
+				<pubDate>Sat, 12 May 2012 09:00:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/12/como-hacer-tu-propia-aventura-de-texto-usando-python/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;zork by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/zork_7178991582_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/zork_7178991582_o_opt.jpg&#34; alt=&#34;zork&#34; width=&#34;471&#34; height=&#34;463&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(El famoso juego &lt;a href=&#34;http://en.wikipedia.org/wiki/Zork&#34;&gt;Zork I&lt;/a&gt; en ejecución)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;... o cómo aprender Python creando una aventura de texto.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En principio puede parecer un poco extraño programar una aventura de texto en estos días con esos espectaculares juegos con gráficos 3D alucinantes. Pero si eres tan viejuno como yo, recordarás esa magia de los juegos de texto (también llamados &#34;&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Aventura_conversacional&#34;&gt;conversacionales&lt;/a&gt;&lt;/em&gt;&#34; ó &lt;a href=&#34;http://en.wikipedia.org/wiki/MUD&#34;&gt;MUDs&lt;/a&gt;) los cuales algunos tenían gráficos estáticos, pero &lt;strong&gt;otros eran puro texto y nada más&lt;/strong&gt;. Estos juegos se acercan mucho a los juegos de rol, donde la imaginación hace el trabajo en vez de la&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Unidad_de_procesamiento_gr%C3%A1fico&#34;&gt; GPU&lt;/a&gt;&lt;/em&gt; ;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Juega al PONG por turnos y otras 36 formas diferentes de disfrutar de este clásico</title>
+				<link>https://www.cyberhades.com/2012/04/14/juega-al-pong-por-turnos-y-otras-36-formas-diferentes-de-disfrutar-de-este-clasico/</link>
+				<pubDate>Sat, 14 Apr 2012 08:48:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/14/juega-al-pong-por-turnos-y-otras-36-formas-diferentes-de-disfrutar-de-este-clasico/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;http://www.pippinbarr.com/games/pongs/Pongs.html&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/pong_6929786734_o_opt.jpg&#34; alt=&#34;PONG&#34; width=&#34;611&#34; height=&#34;448&#34; /&gt;&lt;/a&gt;&#xA;&lt;em&gt;(Click en la imagen para jugar) &lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Me reído bastante al ver estas &lt;strong&gt;versiones del clásico &lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Pong&#34;&gt;PONG&lt;/a&gt;&lt;/em&gt; para jugar online&lt;/strong&gt;, ya que no tienen nada que ver con la versión original (aunque el aspecto y jugabilidad es la misma), como la opción &lt;em&gt;&lt;strong&gt;(6) Turn Based Pong&lt;/strong&gt;&lt;/em&gt; (Pong basado en turnos),  &lt;em&gt;&lt;strong&gt;(O) Pong Sans Frotieres&lt;/strong&gt;&lt;/em&gt; (Pong sin fronteras) o el &lt;em&gt;&lt;strong&gt;(I) Epilepsy Pong&lt;/strong&gt;&lt;/em&gt; (Pong epiléctico) que realmente son originales y divertidas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

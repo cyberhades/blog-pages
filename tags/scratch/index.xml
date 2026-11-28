@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Scratch on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/scratch/</link>
+		<description>Recent content in Scratch on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2015 01:32:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/scratch/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hora de programación con Star Wars</title>
+				<link>https://www.cyberhades.com/2015/12/20/hora-de-programacion-con-star-wars/</link>
+				<pubDate>Sun, 20 Dec 2015 01:32:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/20/hora-de-programacion-con-star-wars/</guid>
+				<description>&lt;a title=&#34;starwars_hourofcode.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/starwars_hourofcodepng_23560605690_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/starwars_hourofcodepng_23560605690_o_opt.png&#34; alt=&#34;starwars_hourofcode.png&#34; width=&#34;500&#34; height=&#34;179&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya hemos hablado anteriormente del sitio &lt;a href=&#34;http://www.cyberhades.com/2015/11/17/hora-de-programacion-con-minecraft-por-microsoft/&#34;&gt;Hour of Code&lt;/a&gt;. Un sitio web pensado para enseñar a programar a niños, aunque realmente para cualquiera que quiera introducirse en este mundillo.&lt;/p&gt;&#xA;&lt;p&gt;La nueva clase se basa en el que es el tema de actualidad en círculos geek: &lt;a href=&#34;https://code.org/starwars&#34;&gt;Star Wars&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Tienes dos formas de poder hacer dicha clase: a través de &lt;a href=&#34;https://code.org/api/hour/begin/starwarsblocks&#34;&gt;bloques&lt;/a&gt; (al estilo scratch) o &lt;a href=&#34;https://code.org/api/hour/begin/starwars&#34;&gt;escribiendo código en Javascript&lt;/a&gt;, éste último para aquellos que se quieran acercar más a la programación real.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Scratch</title>
+				<link>https://www.cyberhades.com/2009/09/13/scratch/</link>
+				<pubDate>Sun, 13 Sep 2009 10:53:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/13/scratch/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8296  aligncenter&#34; title=&#34;gr_logo_scratchr&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/gr_logo_scratchr.png&#34; alt=&#34;gr_logo_scratchr&#34; width=&#34;230&#34; height=&#34;80&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://scratch.mit.edu/&#34;&gt;Scratch&lt;/a&gt; es un lenguaje de programación educativo para niños. Donde éstos pueden crear sus historias, animaciones, juegos, música y arte. Además te permite compartir tus creaciones a través de la propia web.&#xA;Este lenguaje ha sido desarrollado, ni más ni menos que por la archiconocida MIT. Está disponible tanto para MacOS X, Windows y Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Frameworks on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/frameworks/</link>
+		<description>Recent content in Frameworks on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 08 Nov 2015 04:36:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/frameworks/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Documentación organizada para desarrolladores</title>
+				<link>https://www.cyberhades.com/2015/11/08/documentacion-organizada-para-desarrolladores/</link>
+				<pubDate>Sun, 08 Nov 2015 04:36:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/08/documentacion-organizada-para-desarrolladores/</guid>
+				<description>&lt;a title=&#34;devdocs.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/devdocspng_22239592234_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/devdocspng_22239592234_o_opt.png&#34; alt=&#34;devdocs.png&#34; width=&#34;500&#34; height=&#34;247&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La cantidad de tecnología con la que un desarrollador tiene que lidiar hoy en día es agobiante. El tener a mano la documentación necesaria en cualquier momento, conectado a internet o no, es esencial, sobre todo en el segundo de los casos.&lt;/p&gt;&#xA;&lt;p&gt;Son muchos los lenguajes, frameworks, etc que proveen de una API con acceso a la documentación del mismo (o de terceros), de forma que permite a los propios desarrolladores, crear herramientas o funcionalidades que hagan uso de dichas APIs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Javascript Frameworks y jQuery (Infografía)</title>
+				<link>https://www.cyberhades.com/2011/06/19/javascript-frameworks-y-jquery-infografia/</link>
+				<pubDate>Sun, 19 Jun 2011 05:56:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/19/javascript-frameworks-y-jquery-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;javascriptIGfinal.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/javascriptigfinaljpg_5844389746_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/javascriptigfinaljpg_5844389746_o_opt.jpg&#34; alt=&#34;javascriptIGfinal.jpg&#34; width=&#34;460&#34; height=&#34;1024&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.webappers.com/2011/06/14/javascript-frameworks-and-jquery-infographic/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Data Mining on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/data-mining/</link>
+		<description>Recent content in Data Mining on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 28 Dec 2012 00:13:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/data-mining/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Libros gratuitos sobre Datascience y Machine Learning</title>
+				<link>https://www.cyberhades.com/2012/12/28/libros-gratuitos-sobre-datascience-y-machine-learning/</link>
+				<pubDate>Fri, 28 Dec 2012 00:13:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/12/28/libros-gratuitos-sobre-datascience-y-machine-learning/</guid>
+				<description>&lt;img alt=&#34;data&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/data_8315266195_o_opt.png&#34; width=&#34;600&#34; height=&#34;486&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Foto: http://www.gpcworks.com/blog.html&lt;/em&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Data_science&#34;&gt;Datascience &lt;/a&gt;&lt;/strong&gt;se encarga del análisis de información usando técnicas y teorías en muchos campos como las matemáticas, la estadística, reconocimiento de patrones, visualización, etc, con el objetivo final de obtener datos.&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Machine_learning&#34;&gt;Machine Learning &lt;/a&gt;&lt;/strong&gt;es un término asociado a la &lt;a href=&#34;http://es.wikipedia.org/wiki/Inteligencia_artificial&#34;&gt;Inteligencia Artificial &lt;/a&gt;que trata sobre el estudio de sistemas que pueden aprender a partir del análisis de los datos que reciben.&lt;/p&gt;&#xA;&lt;p&gt;En estos enlaces encontrarás libros gratuitos que tratan sobre estas dos interesantes materias:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

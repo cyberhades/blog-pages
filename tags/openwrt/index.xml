@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Openwrt on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/openwrt/</link>
+		<description>Recent content in Openwrt on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 30 Apr 2013 16:53:05 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/openwrt/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ataques Man-In-The-Middle y otras pruebas pentesting usando hardware barato</title>
+				<link>https://www.cyberhades.com/2013/04/30/ataques-man-in-the-middle-y-otras-pruebas-pentesting-usando-hardware-barato/</link>
+				<pubDate>Tue, 30 Apr 2013 16:53:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/30/ataques-man-in-the-middle-y-otras-pruebas-pentesting-usando-hardware-barato/</guid>
+				<description>&lt;img alt=&#34;updated-wifi-pineapple&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/updated-wifi-pineapple_8696419028_o_opt.jpg&#34; width=&#34;580&#34; height=&#34;444&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;http://penturalabs.wordpress.com/2013/04/25/blue-for-the-pineapple/&#34;&gt;&lt;em&gt;Foto: Penturalabs&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este proyecto utiliza un&lt;em&gt; router&lt;/em&gt; modelo &lt;a href=&#34;http://www.amazon.com/TP-LINK-TL-WR703N-Portable-802-11n-Wireless/dp/B0083Z54P0&#34;&gt;TP-LINK TL-WR703N&lt;/a&gt;  (21€, que entre otras características es portátil y puede funcionar como punto de acceso WiFi) ó el &lt;a href=&#34;http://www.amazon.es/TP-LINK-TL-MR3020-100Base-T-802-11b-802-11g/dp/B00634PLTW/ref=sr_1_1?ie=UTF8&amp;amp;qid=1367335137&amp;amp;sr=8-1&amp;amp;keywords=TL-WR703N&#34;&gt;TP-LINK TL-MR3020 (27€, es un poco más grande que el anterior)&lt;/a&gt; para&lt;strong&gt; crear un sistema de ataques tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Ataque_Man-in-the-middle&#34;&gt;Man-In-The-Middle&lt;/a&gt; desde hardware que puedes llevarte a cualquier parte&lt;/strong&gt;. El sistema que se instala en el dispositivo es un viejo amigo que ya conocemos, &lt;a href=&#34;https://openwrt.org/&#34;&gt;OpenWrt.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El objetivo es construir un sistema de &lt;em&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Penetration_test&#34;&gt;pentesting&lt;/a&gt;&lt;/em&gt; parecido al &lt;a href=&#34;http://hakshop.myshopify.com/products/wifi-pineapple&#34;&gt;WiFi Pineapple&lt;/a&gt; (de hecho utiliza el mismo &lt;a href=&#34;http://wifipineapple.com/index.php?downloads&amp;amp;downloadUpgrade=2.8.0&#34;&gt;&lt;em&gt;firmware&lt;/em&gt;&lt;/a&gt;), el cual es un poco más caro (&lt;em&gt;100$ dólares USA&lt;/em&gt; la versión &lt;em&gt;standard&lt;/em&gt;) pero es más profesional (si puedes permitírtelo, no lo dudes, el &lt;em&gt;WiFi Pineapple&lt;/em&gt; es realmente una máquina espectacular). Pero si quieres algo parecido mucho más barato, esta podría ser una opción.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

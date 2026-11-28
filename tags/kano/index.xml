@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kano on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/kano/</link>
+		<description>Recent content in Kano on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 05 Dec 2013 03:48:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/kano/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kano, un ordenador para todas las edades</title>
+				<link>https://www.cyberhades.com/2013/12/05/kano-un-ordenador-para-todas-las-edades/</link>
+				<pubDate>Thu, 05 Dec 2013 03:48:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/05/kano-un-ordenador-para-todas-las-edades/</guid>
+				<description>&lt;a title=&#34;5da6f8fb5864fddce26a6fa31ca58330_large.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/5da6f8fb5864fddce26a6fa31ca58330_largepng_11215016164_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;5da6f8fb5864fddce26a6fa31ca58330_large.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/5da6f8fb5864fddce26a6fa31ca58330_largepng_11215016164_o_opt.png&#34; width=&#34;500&#34; height=&#34;417&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.kickstarter.com/projects/alexklein/kano-a-computer-anyone-can-make/&#34;&gt;Kano&lt;/a&gt; es un proyecto en forma de kickstarter cuya promesa es la de proveer un kit para montar tu propio ordenador inicialmente pensado para niños.&lt;/p&gt;&#xA;&lt;p&gt;El kit contiene lo siguiente:&lt;/p&gt;&#xA;&lt;a title=&#34;cfff2dce494db65cb35681f8e1a61cb7_large.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cfff2dce494db65cb35681f8e1a61cb7_largepng_11215162523_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;cfff2dce494db65cb35681f8e1a61cb7_large.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cfff2dce494db65cb35681f8e1a61cb7_largepng_11215162523_o_opt.png&#34; width=&#34;500&#34; height=&#34;386&#34; /&gt;&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Raspberry Pi Modelo B&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Fuente de alimentación&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Tarjeta de memoria (8 Gb) con el sistema ya instalado (Kano OS)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Adaptador USB inaĺámbrico&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cable HDMI&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cable mini-usb&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Teclado con touchpad&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Carcasa para el Raspberry Pi&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Altavoz&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Pegatinas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Dos libros&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Level 1: Make a computer. En éste te explican como poner todas las piezas juntas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Level 2: Levels. En este otro te enseñan como programar, hacer música, etc.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Aunque Kano inicialmente fue creado para niños, una vez montado es un ordenador totalmente funcional y por lo tanto puede ser usado por cualquier persona. Kano OS, estando basado en Debian, puedes prácticamente hacer casi cualquier cosa con él que esté al alcance de un sistema Debian.&#xA;&lt;p&gt;Aquí puedes ver un vídeo de presentación del kit:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

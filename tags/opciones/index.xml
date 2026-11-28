@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Opciones on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/opciones/</link>
+		<description>Recent content in Opciones on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 17 Feb 2010 06:00:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/opciones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Modificar el orden de arranque en Ubuntu con Grub 2</title>
+				<link>https://www.cyberhades.com/2010/02/17/modificar-el-orden-de-arranque-en-ubuntu-con-grub-2/</link>
+				<pubDate>Wed, 17 Feb 2010 06:00:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/17/modificar-el-orden-de-arranque-en-ubuntu-con-grub-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/Startupmanager.png&#34;&gt;&lt;img class=&#34;size-full wp-image-12172 aligncenter&#34; title=&#34;Startupmanager&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/Startupmanager.png&#34; alt=&#34;&#34; width=&#34;352&#34; height=&#34;324&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Linux&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si como yo, tienes instalados &lt;strong&gt;varios Sistemas Operativos&lt;/strong&gt; en tu equipo (XP, Vista y Linux por ejemplo), seguro que has tenido que pelearte tarde o temprano con &lt;strong&gt;Grub&lt;/strong&gt;, &lt;a href=&#34;http://www.ubuntu-es.org/node/15321&#34;&gt;modificando el fichero &lt;/a&gt;&lt;strong&gt;/boot/grub/menu.lst&lt;/strong&gt; para jugar con el orden de arranque y otros parámetros. Pero ahora con &lt;a href=&#34;http://osluvi.uvigo.es/osluvi/index.php/es/archivo-de-noticias/58-software/113-grub-2-en-ubuntu-910-karmic-koala.html&#34;&gt;Grub 2&lt;/a&gt;, es más complicado hacerlo desde la línea de comandos. Pero tenemos una solución muy sencilla, existe una aplicación que nos facilita todo el trabajo, &lt;a href=&#34;http://www.guia-ubuntu.org/index.php?title=StartUp_Manager&#34;&gt;StartUp Manager&lt;/a&gt;. Puedes cambiar parámetros de seguridad, aspecto, orden y más opciones avanzadas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Opciones de seguridad en Bash</title>
+				<link>https://www.cyberhades.com/2009/06/29/opciones-de-seguridad-en-bash/</link>
+				<pubDate>Mon, 29 Jun 2009 10:46:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/06/29/opciones-de-seguridad-en-bash/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-533 aligncenter&#34; title=&#34;300px-bash_screenshot&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/300px-bash_screenshot.png&#34; alt=&#34;300px-bash_screenshot&#34; width=&#34;300&#34; height=&#34;292&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.securitybydefault.com&#34;&gt;security by default&lt;/a&gt; hicieron público un artículo donde comentan algunas de las bondades que nos ofrece la shell de bash desde el punto de vista de la seguridad. Un artículo muy ameno de leer y que nos introduce muchas curiosidades que al menos yo no conocía.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.securitybydefault.com/2009/06/opciones-de-seguridad-en-bash.html&#34;&gt;Aquí&lt;/a&gt; podéis encontrar la entrada original.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DShutdown, aplicación para apagar el equipo y mucho más</title>
+				<link>https://www.cyberhades.com/2008/12/10/dshutdown-aplicacion-para-apagar-el-equipo-y-mucho-mas/</link>
+				<pubDate>Wed, 10 Dec 2008 01:00:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/10/dshutdown-aplicacion-para-apagar-el-equipo-y-mucho-mas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/dshutdown.gif&#34;&gt;&lt;img class=&#34;size-medium wp-image-3017  aligncenter&#34; title=&#34;dshutdown&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/dshutdown-294x300.gif&#34; alt=&#34;&#34; width=&#34;294&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Muy buena utilidad para apagar y encender equipos tanto locales como remotos con un montón de opciones adicionales. Puedes apagar el equipo cuando una aplicación termine, según en ancho banda (ideal para apagarlo cuando un programa termina de descargar algo), según el uso de CPU y muchas otras más opciones.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes descargarlo desde &lt;a href=&#34;http://dimio.altervista.org/stats/download.php?id=2&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Página original:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://dimio.altervista.org/eng/&#34;&gt;&#xA;&lt;a href=&#34;http://dimio.altervista.org/eng/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://dimio.altervista.org/eng/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

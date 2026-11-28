@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Xoom on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/xoom/</link>
+		<description>Recent content in Xoom on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 09 Mar 2011 18:18:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/xoom/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Corriendo Ubuntu en el Motorola Xoom</title>
+				<link>https://www.cyberhades.com/2011/03/09/corriendo-ubuntu-en-el-motorola-xoom/</link>
+				<pubDate>Wed, 09 Mar 2011 18:18:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/09/corriendo-ubuntu-en-el-motorola-xoom/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.motorola.com/Consumers/US-EN/Consumer-Product-and-Services/Tablets/ci.MOTOROLA-XOOM-US-EN.overview&#34;&gt;Motorola Xoom&lt;/a&gt; es quizás a día de hoy el competidor más robusto del iPad de Apple. Esta nueva tableta es muy atractiva y corre &lt;strong&gt;Android 3.0&lt;/strong&gt; (Honeycumb) y un procesador &lt;strong&gt;Dual Core a 1Ghz&lt;/strong&gt;, una pantalla de &lt;strong&gt;10,1&amp;quot; HD&lt;/strong&gt; y cámara frontal y trasera, entre otras características.&lt;/p&gt;&#xA;&lt;p&gt;Viendo la potencia que nos ofrece este dispositivo, podría correr un sistema operativo más potente.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://trsohmers.com/2011/03/06/how-to-run-ubuntu-on-the-motorola-xoom/&#34;&gt;este enlace&lt;/a&gt; nos dan todos los pasos necesarios a seguir para instalar Ubuntu (ARM) en una de estas tabletas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

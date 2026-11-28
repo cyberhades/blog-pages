@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Botnets on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/botnets/</link>
+		<description>Recent content in Botnets on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Mar 2011 19:51:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/botnets/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Dentro del negocio del malware (infografía)</title>
+				<link>https://www.cyberhades.com/2011/03/24/dentro-del-negocio-del-malware-infografia/</link>
+				<pubDate>Thu, 24 Mar 2011 19:51:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/24/dentro-del-negocio-del-malware-infografia/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://computerschool.org/computers/malware/&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/malware_5556031181_o_opt.jpg&#34; alt=&#34;malware&#34; width=&#34;466&#34; height=&#34;1024&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Click para ver la infografía a tamaño completo)&lt;/p&gt;&#xA;Genial infografía donde nos muestran&lt;strong&gt; el funcionamiento interno del negocio del malware, spam y botnets.&lt;/strong&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://computerschool.org/computers/malware/&#34;&gt;ComputerSchool&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Command and Control</title>
+				<link>https://www.cyberhades.com/2009/09/27/command-and-control/</link>
+				<pubDate>Sun, 27 Sep 2009 15:07:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/27/command-and-control/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Comando_y_control&#34;&gt;Command and control&lt;/a&gt; es una de las técnicas usadas por las botnets, donde los PCs zombies or infectados reciben ordenes que a continuación son ejecutadas. Ultimamente, el uso de esta técnica se está extendiendo hacia las redes sociales, de manera que dichas botnets no dependen de servidores propietarios el cual el creador tiene que mantener. Si hace unas semanas, era Symantec quien descubría un nuevo troyano al que bautizaron como &lt;a href=&#34;http://www.symantec.com/connect/blogs/google-groups-trojan&#34;&gt;Google Group Trojan&lt;/a&gt; el cuál hace uso de los grupos de Google para lanzar las ordenes que los ordenadores infectados recibirán y ejecutarán, ahora también podemos ver una prueba de concepto de lo mismo, pero esta vez haciendo uso de los servicios de Twitter.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

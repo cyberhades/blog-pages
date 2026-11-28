@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tags on Cyberhades</title>
+		<link>https://www.cyberhades.com/en/tags/</link>
+		<description>Recent content in Tags on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 29 Aug 2026 01:00:42 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/en/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Certificates</title>
+				<link>https://www.cyberhades.com/en/tags/certificates/</link>
+				<pubDate>Sat, 29 Aug 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/certificates/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>X509</title>
+				<link>https://www.cyberhades.com/en/tags/x509/</link>
+				<pubDate>Sat, 29 Aug 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/x509/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Docker</title>
+				<link>https://www.cyberhades.com/en/tags/docker/</link>
+				<pubDate>Sun, 10 May 2020 02:23:28 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/docker/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Doig</title>
+				<link>https://www.cyberhades.com/en/tags/doig/</link>
+				<pubDate>Sun, 10 May 2020 02:23:28 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/doig/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Bugbounty</title>
+				<link>https://www.cyberhades.com/en/tags/bugbounty/</link>
+				<pubDate>Sun, 12 Apr 2020 08:18:50 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/bugbounty/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pentesting</title>
+				<link>https://www.cyberhades.com/en/tags/pentesting/</link>
+				<pubDate>Sun, 12 Apr 2020 08:18:50 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/pentesting/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kubectl</title>
+				<link>https://www.cyberhades.com/en/tags/kubectl/</link>
+				<pubDate>Sat, 07 Sep 2019 15:42:01 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/kubectl/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Plugins</title>
+				<link>https://www.cyberhades.com/en/tags/plugins/</link>
+				<pubDate>Sat, 07 Sep 2019 15:42:01 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/plugins/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>DigitalOcean</title>
+				<link>https://www.cyberhades.com/en/tags/digitalocean/</link>
+				<pubDate>Sun, 03 Feb 2019 08:08:39 -0500</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/digitalocean/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Flickr</title>
+				<link>https://www.cyberhades.com/en/tags/flickr/</link>
+				<pubDate>Sun, 03 Feb 2019 08:08:39 -0500</pubDate>
+				<guid>https://www.cyberhades.com/en/tags/flickr/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

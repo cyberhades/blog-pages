@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Internet Interplanetaria on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/internet-interplanetaria/</link>
+		<description>Recent content in Internet Interplanetaria on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 21 Nov 2008 21:52:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/internet-interplanetaria/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>La &#34;Internet Interplanetaria&#34; pasa el primer test</title>
+				<link>https://www.cyberhades.com/2008/11/21/la-internet-interplanetaria-pasa-el-primer-test/</link>
+				<pubDate>Fri, 21 Nov 2008 21:52:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/21/la-internet-interplanetaria-pasa-el-primer-test/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/interplenetaria.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2663  aligncenter&#34; title=&#34;interplenetaria&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/interplenetaria.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;229&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;La &lt;a href=&#34;http://www.lanasa.net/&#34;&gt;NASA&lt;/a&gt; ha concluido con éxito una prueba de lo que sería la Internet Interplanetaria. La prueba ha consistido en enviar imágenes de Marte y de Fobos entre computadoras en la Tierra y la sonda espacial Epoxi. Se ha usado un nuevo protocolo (como el &lt;a href=&#34;http://es.wikipedia.org/wiki/TCP/IP&#34;&gt;TCP/IP&lt;/a&gt;) de comunicaciones llamado &amp;ldquo;&lt;a href=&#34;http://en.wikipedia.org/wiki/Delay_Tolerant_Networking&#34;&gt;disruption/relay tolerant networking&lt;/a&gt;&amp;rdquo; creado por &lt;a href=&#34;http://es.wikipedia.org/wiki/Vinton_Cerf&#34;&gt;Vinton Cerf &lt;/a&gt;(el padre de Internet). Este protocolo permitirá hacer que las naves espaciales actúen igual que un &lt;a href=&#34;http://es.wikipedia.org/wiki/Router&#34;&gt;router&lt;/a&gt;, de esta forma en vez de enviar los datos a la Tierra los podrá enviar a otra nave de esta forma se podría buscar el camino óptimo para hacer llegar toda la información tanto a la Tierra como a otra nave espacial &amp;hellip; increible.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

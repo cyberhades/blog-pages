@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Forensics Analysis on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/forensics-analysis/</link>
+		<description>Recent content in Forensics Analysis on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 Apr 2012 03:54:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/forensics-analysis/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Plantilla para el análisis forense de la memoria</title>
+				<link>https://www.cyberhades.com/2012/04/26/plantilla-para-el-analisis-forense-de-la-memoria/</link>
+				<pubDate>Thu, 26 Apr 2012 03:54:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/26/plantilla-para-el-analisis-forense-de-la-memoria/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2jpg_7114576303_o_opt.jpg&#34; alt=&#34;image&#34; /&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://forensicmethods.com&#34;&gt;forensicmethods.com&lt;/a&gt; han creado una &lt;a href=&#34;http://forensicmethods.com/wp-content/uploads/2012/04/Memory-Forensics-Cheat-Sheet-v1.pdf&#34;&gt;plantilla&lt;/a&gt; (PDF) o cheat sheet sobre el análisis forense de la memoria. Dicha plantilla está orientada al uso de la herramienta &lt;a href=&#34;https://www.volatilesystems.com/default/volatility&#34;&gt;Volatility&lt;/a&gt; y el creador de la misma (Chad Tilbury), se basó en la clase sobre Análisis Forense de Windows (&lt;a href=&#34;https://www.sans.org/security-training/advanced-computer-forensic-analysis-incident-response-98-mid&#34;&gt;FOR408&lt;/a&gt;: Windows Forensics) impartida por SANS.&lt;/p&gt;&#xA;&lt;p&gt;Muy buena para tenerla a mano.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>UEFI on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/uefi/</link>
+		<description>Recent content in UEFI on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 19 Oct 2015 18:18:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/uefi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Introducción a BIOS y SMM</title>
+				<link>https://www.cyberhades.com/2015/10/19/introduccion-a-bios-y-smm/</link>
+				<pubDate>Mon, 19 Oct 2015 18:18:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/10/19/introduccion-a-bios-y-smm/</guid>
+				<description>&lt;a title=&#34;droppedImage.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/droppedimagejpg_22319439981_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/droppedimagejpg_22319439981_o_opt.jpg&#34; alt=&#34;droppedImage.jpg&#34; width=&#34;500&#34; height=&#34;374&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://opensecuritytraining.info/&#34;&gt;OpenSecurityTraining&lt;/a&gt; ha liberado/actualizado el material de otra de sus magníficas clases. En este caso una clase de nivel avanzada llamada: &lt;em&gt;&lt;a href=&#34;http://opensecuritytraining.info/IntroBIOS.html&#34;&gt;Introduction to BIOS and SMM&lt;/a&gt; (System Management Mode)&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;La clase se recomienda que se tome en 2 ó 3 días. Los objetivos de la misma son:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Entender diferencias y similitudes entre UEFI y una BIOS regular.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Entender el entorno de arranque de BIOS/UEFI y cómo interactúan con la arquitectura del sistema.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo configurar BIOS/UEFI para maximizar la seguridad, y cómo los atacantes han saltado dichos mecanismos.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo SMM es inicializado y debe ser protegido.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo SMM puede ser usado para añadir nuevas capas de seguridad.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo el chip de la BIOS debería protegerse apropiadamente y qué tipo de ataques se podrían llevar a cabo si éste no es protegido.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Aprender cómo hacer ingeniería inversa a módulos UEFI.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Aprender cómo investigar por tu cuenta en este campo.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;El material está disponible en PDF o PPTX (Powerpoint). Puedes acceder a las diapositivas de forma individual o &lt;a href=&#34;http://opensecuritytraining.info/IntroBIOS_files/IntroBIOS_AllSlides_10-14-2015.zip&#34;&gt;todo el material en ambos formatos&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>Por fin la BIOS se actualiza con UEFI</title>
+				<link>https://www.cyberhades.com/2011/04/17/por-fin-la-bios-se-actualiza-con-uefi/</link>
+				<pubDate>Sun, 17 Apr 2011 12:30:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/17/por-fin-la-bios-se-actualiza-con-uefi/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/LLhzHPnM-2?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya era hora, después de 25 años, parece que &lt;strong&gt;las BIOS van a desaparecer tal y como las conocemos&lt;/strong&gt;. Arrancar un equipo y entrar en la BIOS es como viajar en el tiempo con MSDOS. No había ningún motivo por el cual mantener las BIOS actuales, es más,&lt;strong&gt; están muy limitadas respecto al hardware que luego administran&lt;/strong&gt;.&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Honeycomb on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/honeycomb/</link>
+		<description>Recent content in Honeycomb on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 06 Jan 2011 04:16:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/honeycomb/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Android 3.0, Honeycomb</title>
+				<link>https://www.cyberhades.com/2011/01/06/android-3-0-honeycomb/</link>
+				<pubDate>Thu, 06 Jan 2011 04:16:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/06/android-3-0-honeycomb/</guid>
+				<description>&lt;p&gt;Hoy han publicado una &lt;a href=&#34;http://googlemobile.blogspot.com/2011/01/sneak-peak-of-android-30-honeycomb.html&#34;&gt;entrada&lt;/a&gt; en el blog oficial de Google Mobile relacionada con la nueva versión de Android 3, Honeycomb.&lt;/p&gt;&#xA;&lt;p&gt;Entre algunas de las características a destacar de esta nueva versión se encuentra la nueva interfaz gráfica, una interfaz holográfica virtual, totalmente futurista. Según se puede leer en la entrada, se ha rediseñado todo el sistema desde abajo. Mejorando la experiencia 3D, las notificaciones y la multitarea. Además de todo esto, se han mejorado el navegador, la sincronización con Google Chrome, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Honeycomb corriendo sobre un tablet de Motorola</title>
+				<link>https://www.cyberhades.com/2010/12/11/honeycomb-corriendo-sobre-un-tablet-de-motorola/</link>
+				<pubDate>Sat, 11 Dec 2010 19:08:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/11/honeycomb-corriendo-sobre-un-tablet-de-motorola/</guid>
+				<description>&lt;p&gt;Alguno se preguntará que es Honeycomb. Honeycomb es el nombre en clave de la versión 3.0 de Android. De esta versión a día de hoy se sabe muy poco, pero según el jefe de proyecto de Android, Andy Rubin, unas de las mejoras de esta versión es que viene optimizada tanto para smartphones como para tablets. Por lo tanto habrá sólo una versión de Android que correrá en ambos tipos de dispositivos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

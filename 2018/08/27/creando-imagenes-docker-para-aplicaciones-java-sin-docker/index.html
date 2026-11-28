@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Creando imágenes Docker para aplicaciones Java, sin Docker | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Creando imágenes Docker para aplicaciones Java, sin Docker</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>4 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2018-08-27T16:47:48-04:00">27 de agosto de 2018</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/docker/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Docker
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/jib-build-docker-java-container-imagepng_44309207511_o_opt.png" alt="Jib"></p>
+<center>*Jib*</center>
+<p>De la misma forma que un contenedor Docker no es más que un proceso Linux, una imagen Docker no es más que la suma de sus capas, dónde cada capa es un archivo <em>tar</em>.</p>
+<p>Dicho esto, por lo tanto crear una imagen Docker no es tan complejo como puede parecer, de hecho, no sólo no necesitas escribir tu fichero <em>Dockerfile</em>, sino que ni si quiera necesitas tener Docker instalado.</p>
+<p>
+<a href="https://github.com/GoogleContainerTools/jib"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Jib
+</a> es una herramienta, que actualmente, viene en forma de plugin para 
+<a href="https://github.com/GoogleContainerTools/jib/tree/master/jib-gradle-plugin"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Gradle
+</a> y 
+<a href="https://github.com/GoogleContainerTools/jib/tree/master/jib-maven-plugin"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Maven
+</a>. Esta está enfocada a la creación de imágenes Docker para aplicaciones Java, optimizando el tiempo de creación de la misma y su contexto. Jib no sólo genera la imagen, sino que también la sube a un registro Docker (el cual puedes especificar).</p>
+<p>Jib, por defecto, usa la imagen base sin distribucion (<em>distroless</em>) de Java, una de las que ya 
+<a href="https://www.cyberhades.com/2018/08/20/im%C3%A1genes-docker-sin-sistema/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   hablamos anteriormente
+</a>, aunque esto es configurable y podemos especificar la imagen base qu queramos. Esto implica que el tamaño de la imagen es mínimo. Además, la capa de la aplicación la divide en 3 capas distintas: dependencias, recursos y clases.
+Prácticamente, Jib crea una imagen similar a la que crearía un fichero <em>Dockerfile</em> con el siguiente contenido:</p>
+<pre><code>    FROM gcr.io/distroless/java
+    COPY target/dependencies /app/dependencies
+    COPY target/resources /app/resources
+    COPY target/classes /app/classes
+
+    ENTRYPOINT java -cp /app/dependencies/*:/app/resources:/app/classes my.app.Main
+</code></pre>
+<p>Como puedes ver, se crean 3 capas, en el orden de cambios con menor probabilidad para acelerar la creación de las imágenes. Si no conoces como funciona esto de las capas en Docker, la caché y buenas prácticas, te recomiendo encarecidamente este 
+<a href="https://0xword.com/es/libros/103-docker-secdevops.html"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   recurso
+</a> :) <em>shameful plug, I know!</em></p>
+<p>Otra cosa de la Jib nos ayuda, es en minimizar el contexto de la aplicación, de forma que tambien nos ahorra escribir nuestro propio fichero <em>.dockerignore</em>. Si no sabes que es esto del contexto, te hago referencia al recurso enlazado anteriormente ;)</p>
+<p>Después de haberte vendido la moto, veamos algún ejemplo. Para ello necesitas una aplicación Java (puedes jugar con 
+<a href="https://github.com/tuxotron/jibdemo"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   esta
+</a>, la cual ya tiene el plugin añadido), con Maven o Gradle. En nuestro caso usaremos Maven. Todo lo que tienes que hacer as anadir el plugin Jib a tu <em>pom.xml</em>:</p>
+<pre><code>&lt;project&gt;
+...
+&lt;build&gt;
+    &lt;plugins&gt;
+    ...
+    &lt;plugin&gt;
+        &lt;groupId&gt;com.google.cloud.tools&lt;/groupId&gt;
+        &lt;artifactId&gt;jib-maven-plugin&lt;/artifactId&gt;
+        &lt;version&gt;0.9.9&lt;/version&gt;
+        &lt;configuration&gt;
+        &lt;to&gt;
+            &lt;image&gt;registry.hub.docker.com/my-docker-id/my-app&lt;/image&gt;
+        &lt;/to&gt;
+        &lt;/configuration&gt;
+    &lt;/plugin&gt;
+    ...
+    &lt;/plugins&gt;
+&lt;/build&gt;
+...
+&lt;/project&gt;
+</code></pre>
+<p>Con esto le decimos a Jib que nos genere una imagen llamada <em>my-app</em> y la suba al registro the Docker Hub bajo la cuenta <em>my-docker-id</em>.</p>
+<p>Tambien tenemos la opción de usar Google Container Registry (GCR):</p>
+<pre><code>&lt;image&gt;gcr.io/my-gcp-project/my-app&lt;/image&gt;
+</code></pre>
+<p>Amazon Elastic Container Registry (ECR):</p>
+<pre><code>&lt;image&gt;aws_account_id.dkr.ecr.region.amazonaws.com/my-app&lt;/image&gt;
+</code></pre>
+<p>O nuestro propio registro:</p>
+<pre><code>&lt;image&gt;localhost:5000/my-image:tag&lt;/image&gt;
+</code></pre>
+<p>Las credenciales de autentificación, como el nombre de la imagen, o el resto de parámetros, las podemos especificar de varias maneras:</p>
+<p>En el propio pom.xml:</p>
+<pre><code>&lt;to&gt;
+&lt;image&gt;gcr.io/my-gcp-project/my-app&lt;/image&gt;
+&lt;auth&gt;
+    &lt;username&gt;username&lt;/username&gt;
+    &lt;password&gt;pasword&lt;/password&gt;
+&lt;/auth&gt;
+&lt;/to&gt;
+</code></pre>
+<p>Con variables de entorno:</p>
+<pre><code>&lt;to&gt;
+&lt;image&gt;gcr.io/my-gcp-project/my-app&lt;/image&gt;
+&lt;auth&gt;
+    &lt;username&gt;${env.REGISTRY_USERNAME}&lt;/username&gt;
+    &lt;password&gt;${env.REGISTRY_PASSWORD}&lt;/password&gt;
+&lt;/auth&gt;
+&lt;/to&gt;
+</code></pre>
+<p>O a través de la línea de comandos:</p>
+<pre><code>    mvn compile jib:build -Djib.to.auth.username=user -Djib.to.auth.password=pass
+</code></pre>
+<p>Como decía antes, por defecto Jib usa la image base <em>distroless</em> de Java, pero podemos usar otra imagen distinta:</p>
+<pre><code>&lt;configuration&gt;
+&lt;from&gt;
+    &lt;image&gt;openjdk:alpine&lt;/image&gt;
+&lt;/from&gt;
+...
+&lt;/configuration&gt;
+</code></pre>
+<p>Y si nuestro registro necesita autentificación:</p>
+<pre><code>&lt;configuration&gt;
+...
+&lt;from&gt;
+    &lt;image&gt;aws_account_id.dkr.ecr.region.amazonaws.com/my-base-image&lt;/image&gt;
+    &lt;auth&gt;
+    &lt;username&gt;my_username&lt;/username&gt;
+    &lt;password&gt;my_password&lt;/password&gt;
+    &lt;/auth&gt;
+&lt;/from&gt;
+...
+&lt;/configuration&gt;
+</code></pre>
+<p>Una vez tenemos configurado nuestro fichero <em>pom.xml</em>, podemos generar y subir nuestra imagen con el siguiente comando:</p>
+<pre><code>mvn compile jib:dockerBuild
+</code></pre>
+<p>Tan simple como eso. No tienes que crear ficheros <em>Dockerfile</em>, <em>.dockerignore</em>, ejecutar <em>docker build</em> y <em>docker push</em>. En esta image puedes ver la diferencia entre el proceso de publicación de una imagen usando Docker vs Jib:</p>
+<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/docker-vs-jibpng_30442384818_o_opt.png" alt="Docker vs Jib"></p>
+<center>*Diferencia entre Docker y Jib*</center>
+<p>El plugin también nos ofrece otras posibilidades, como la creación de la imagen en un archivo <em>tar</em>:</p>
+<pre><code>mvn compile jib:buildTar
+</code></pre>
+<p>El cual luego podriamos importar a Docker:</p>
+<pre><code>docker load --input target/jib-image.tar
+</code></pre>
+<p>Y si aún prefieres usar Docker para crear tu image, Jib también te permite crear el contexto Docker para tu aplicación:</p>
+<pre><code>mvn compile jib:exportDockerContext
+</code></pre>
+<p>Esto te generaría el directorio target/jib-docker-context con el fichero Dockerfile y el contenido que tu imagen necesita.</p>
+<p>Echa un vistazo a las páginas enlazadas si quieres ver el resto de funcionalidades que ofrece esta herramienta.</p>
+<p>Os dejo también una presentación sobre Jib:</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/H6gR_Cv4yWI?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<p>Aún hay cosas que le faltan como el manejo de volúmenes, etc, pero es una herramienta que está en desarrollo activo y veremos mejoras constantemente.</p>
+<p>Esta es una herramienta perfecta para el desarrollador que no quiere tener que preocuparse de saber como funciona Docker y sólo se quiere enfocar en escribir codigo.</p>
+<p>
+<a href="https://cloudplatform.googleblog.com/2018/07/introducing-jib-build-java-docker-images-better.html"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Entrada oficial
+</a></p>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/jib/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Jib
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

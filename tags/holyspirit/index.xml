@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Holyspirit on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/holyspirit/</link>
+		<description>Recent content in Holyspirit on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 14 Jun 2012 06:19:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/holyspirit/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Holyspirit, juego RPG open source</title>
+				<link>https://www.cyberhades.com/2012/06/14/holyspirit-juego-rpg-open-source/</link>
+				<pubDate>Thu, 14 Jun 2012 06:19:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/14/holyspirit-juego-rpg-open-source/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/holyspirit-linux-diablo-like-gamepng_7370497112_o_opt.png&#34; alt=&#34;holyspirit&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.holyspirit.fr/?lang=_en&#34;&gt;Holyspirit&lt;/a&gt; es un juego inspirado en Diablo, un juego de acción RPG (Role Playing Game). Es código abierto y esta en fase de desarrollo, aunque es jugable y está disponible para &lt;strong&gt;BSD, Windows y Linux&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos que uséis linux, en &lt;a href=&#34;http://www.ubuntuvibes.com/2012/06/holyspirit-free-and-open-source-diablo.html&#34;&gt;esta entrada&lt;/a&gt; os explican como puedes instalarlo.&lt;/p&gt;&#xA;&lt;p&gt;Aquí tenéis un pequeño vídeo del juego:&lt;/p&gt;&#xA;&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/eNVbSARi4t8?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Podéis descargarlo desde &lt;a href=&#34;http://sourceforge.net/projects/lechemindeladam/&#34;&gt;aquí&lt;/a&gt;. Y si queréis también podéis acceder al &lt;a href=&#34;http://lechemindeladam.svn.sourceforge.net/viewvc/lechemindeladam/&#34;&gt;código fuente&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

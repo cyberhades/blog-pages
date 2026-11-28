@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>140 Bytes on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/140-bytes/</link>
+		<description>Recent content in 140 Bytes on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 18 Feb 2012 22:54:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/140-bytes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Un juego de tetris programado en 140 bytes (más o menos el tamaño de un tweet de twitter)</title>
+				<link>https://www.cyberhades.com/2012/02/18/un-juego-de-tetris-programado-en-140-bytes-mas-o-menos-el-tamano-de-un-tweet-de-twitter/</link>
+				<pubDate>Sat, 18 Feb 2012 22:54:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/18/un-juego-de-tetris-programado-en-140-bytes-mas-o-menos-el-tamano-de-un-tweet-de-twitter/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tetris_6898649071_o_opt.jpg&#34; alt=&#34;tetris&#34; width=&#34;130&#34; height=&#34;229&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;¿Es posible escribir un programa que no sea más grande que un tweet de twitter, o sea, 140 bytes?.&lt;/strong&gt; La página web &lt;a href=&#34;http://140byt.es/&#34;&gt;140byt.es&lt;/a&gt; dice que sí y &lt;strong&gt;lo ha demostrado programado un juego de &lt;a href=&#34;http://es.wikipedia.org/wiki/Tetris&#34;&gt;Tetris&lt;/a&gt; que ocupa 140 bytes.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;A eso se dedica dicha web, a &lt;strong&gt;recopilar programas en Javascript que no ocupen más que un SMS o un tweet.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esta implementacion espectacular de un juego de Tetris en 140 bytes tiene sólo dos tipos de bloques (lo llaman &#34;Tetris Binario&#34;) y no se puede rotar, pero en líneas generales se comporta como el juego original. Los bloques van cayendo desde la arriba de la pantalla y tienes que hacerlos encajar correctamente abajo.  &lt;strong&gt;Puedes probar&lt;/strong&gt; desde &lt;a href=&#34;http://jsbin.com/egiqul/49&#34;&gt;este enlace&lt;/a&gt; la demo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>sc140, a ritmo de 140 bytes</title>
+				<link>https://www.cyberhades.com/2009/10/26/sc140-a-ritmo-de-140-bytes/</link>
+				<pubDate>Mon, 26 Oct 2009 20:35:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/26/sc140-a-ritmo-de-140-bytes/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9315  aligncenter&#34; title=&#34;nota_musical&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/nota_musical.jpg&#34; alt=&#34;nota_musical&#34; width=&#34;150&#34; height=&#34;189&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Un total de 22 canciones (suena más a tono de móvil que a otra cosa) podemos encontrar en &lt;a href=&#34;http://supercollider.sourceforge.net/sc140/&#34;&gt;este álbum&lt;/a&gt; llamado sc140. La particularidad del mismo, es que todas las pistas han sido creadas con 140 bytes de código. Muy curioso sin duda alguna.&#xA;&lt;a href=&#34;http://www.archive.org/download/sc140/sc140_sourcecode.txt&#34;&gt;Aquí&lt;/a&gt; podéis ver el código fuente de cada pista y desde aquí te puedes &lt;a href=&#34;http://www.archive.org/download/sc140/sc140_vbr_mp3.zip&#34;&gt;descargar el álbum completo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

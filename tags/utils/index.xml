@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Utils on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/utils/</link>
+		<description>Recent content in Utils on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Sep 2012 03:48:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/utils/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Plantillas sobre GNU Coreutils y Util Linux</title>
+				<link>https://www.cyberhades.com/2012/09/10/plantillas-sobre-gnu-coreutils-y-util-linux/</link>
+				<pubDate>Mon, 10 Sep 2012 03:48:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/09/10/plantillas-sobre-gnu-coreutils-y-util-linux/</guid>
+				<description>&lt;a title=&#34;220px-Spicker_trinkflasche.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/220px-spicker_trinkflaschejpg_7967910590_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/220px-spicker_trinkflaschejpg_7967910590_o_opt.jpg&#34; alt=&#34;220px-Spicker_trinkflasche.jpg&#34; width=&#34;220&#34; height=&#34;330&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Peteris Krumins de &lt;a href=&#34;http://www.catonmat.net&#34;&gt;Cantoman&lt;/a&gt; ha creado dos plantillas o chuletas que nos pueden venir muy bien a los usuarios de GNU/Linux. Una trata sobre las &lt;a href=&#34;http://www.gnu.org/software/coreutils/&#34;&gt;GNU Coreutils&lt;/a&gt; y la otra sobre las &lt;a href=&#34;http://www.kernel.org/pub/linux/utils/util-linux/&#34;&gt;Util-Linux&lt;/a&gt;. Son muy simples, pero como guía rápida nos puede venir muy bien.&lt;/p&gt;&#xA;&lt;p&gt;La &lt;a href=&#34;http://www.catonmat.net/blog/util-linux-cheat-sheet/&#34;&gt;plantilla util-linux&lt;/a&gt; la puedes bajar en distintos formatos: &lt;small&gt;&lt;a href=&#34;http://www.catonmat.net/download/util-linux-cheat-sheet.pdf&#34;&gt;PDF&lt;/a&gt; | &lt;a href=&#34;http://www.catonmat.net/download/util-linux-cheat-sheet.png&#34;&gt;PNG&lt;/a&gt; | &lt;a href=&#34;http://www.catonmat.net/download/util-linux-cheat-sheet.xlsx&#34;&gt;XLSX&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;&#xA;&lt;p&gt;La de &lt;a href=&#34;http://www.catonmat.net/blog/gnu-coreutils-cheat-sheet/&#34;&gt;GNU Coreutils&lt;/a&gt; la tienes en los mismos formatos: &lt;small&gt;&lt;a href=&#34;http://www.catonmat.net/download/gnu-coreutils-cheat-sheet.pdf&#34;&gt;PDF&lt;/a&gt; | &lt;a href=&#34;http://www.catonmat.net/download/gnu-coreutils-cheat-sheet.png&#34;&gt;PNG&lt;/a&gt; | &lt;a href=&#34;http://www.catonmat.net/download/gnu-coreutils-cheat-sheet.xlsx&#34;&gt;XLSX&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

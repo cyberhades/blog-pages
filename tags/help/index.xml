@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Help on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/help/</link>
+		<description>Recent content in Help on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 08 Jul 2011 04:07:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/help/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ejemplos para la línea de comandos</title>
+				<link>https://www.cyberhades.com/2011/07/08/ejemplos-para-la-linea-de-comandos/</link>
+				<pubDate>Fri, 08 Jul 2011 04:07:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/08/ejemplos-para-la-linea-de-comandos/</guid>
+				<description>&lt;a title=&#34;linux_command_line.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux_command_linepng_5914295484_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux_command_linepng_5914295484_o_opt.png&#34; alt=&#34;linux_command_line.png&#34; width=&#34;350&#34; height=&#34;255&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Muchas veces la documentación no es suficiente o no lo suficientemente clara cuando necesitamos ejecutar un comando más o menos complejo o que al menos requiera varios parámetros. En estos casos nada mejor que un ejemplo práctico para guiarnos.&lt;/p&gt;&#xA;&lt;p&gt;Una de las webs que nos pueden ayudar en esta tarea es &lt;a href=&#34;http://www.commandlinefu.com/&#34;&gt;commandlinefu.com&lt;/a&gt;, de la que ya hablamos &lt;a href=&#34;http://www.cyberhades.com/2009/02/05/command-line-fu/&#34;&gt;aquí&lt;/a&gt; hace un tiempo, pero como dos es mejor que uno, aquí os traigo otro servicio llamado &lt;a href=&#34;http://examplenow.com/&#34;&gt;examplenow&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Privacidad on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/privacidad/</link>
+		<description>Recent content in Privacidad on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 07 Jun 2017 22:04:15 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/privacidad/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Puntos invisibles en impresoras</title>
+				<link>https://www.cyberhades.com/2017/06/07/puntos-invisibles-en-impresoras/</link>
+				<pubDate>Wed, 07 Jun 2017 22:04:15 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/06/07/puntos-invisibles-en-impresoras/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dotspng_35128917396_o_opt.png&#34; alt=&#34;Puntos Invisibles&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Puntos Invisibles*&lt;/center&gt;&#xA;&lt;p&gt;Hace un par de días saltó la &amp;ldquo;noticia&amp;rdquo; sobre un nuevo documento filtrado de la NSA con información confidencial sobre el posible ataque de Rusia a máquinas de votos días antes de las elecciones estadounidense.&#xA;Poco después que la noticia se &#xA;&lt;a href=&#34;https://theintercept.com/2017/06/05/top-secret-nsa-report-details-russian-hacking-effort-days-before-2016-election/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   hiciera pública&#xA;&lt;/a&gt; y el documento fuera publicado, también se convirtió en noticia la detención de la presunta persona que filtró dicho documento.&lt;/p&gt;&#xA;&lt;p&gt;Por lo visto esta persona identificada con el nombre &lt;em&gt;&amp;ldquo;Reality Leigh Winner&amp;rdquo;&lt;/em&gt;, contratista de la NSA, fue identificada a través de las marcas o puntos invisibles (son puntos amarillas prácticamente invisible al ojo humano) que algunas impresoras dejan como rastro cuando imprimen.&#xA;Aunque esta técnica no es nueva, en este caso parece haber sido efectiva.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Siete herramientas que hicieron posible el rodaje de CITIZENFOUR</title>
+				<link>https://www.cyberhades.com/2015/02/28/siete-herramientas-que-hicieron-posible-el-rodaje-de-citizenfour/</link>
+				<pubDate>Sat, 28 Feb 2015 18:54:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/02/28/siete-herramientas-que-hicieron-posible-el-rodaje-de-citizenfour/</guid>
+				<description>&lt;a title=&#34;citizenfour_tools.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/citizenfour_toolspng_16486278820_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/citizenfour_toolspng_16486278820_o_opt.png&#34; alt=&#34;citizenfour_tools.png&#34; width=&#34;500&#34; height=&#34;196&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Antes de nada para aquellos que no los sepan, &lt;a href=&#34;https://citizenfourfilm.com/&#34;&gt;CITIZENFOUR&lt;/a&gt; es un documental que Laura Poitras creó basado en la historia detrás de Edward Snowden y la revelación de documentos sobre los programas secretos de la NSA y otras agencias de inteligencia.&lt;/p&gt;&#xA;&lt;p&gt;Dicho documental también fue ganador del &lt;a href=&#34;https://www.eff.org/deeplinks/2015/02/laura-poitras-citizenfour-awarded-oscar-best-documentary-2014&#34;&gt;Oscar al mejor documental 2014&lt;/a&gt;. Al final del documental, Laura Poitras menciona la lista de herramientas que ella considera fueron esenciales y sin éstas, dicho documental no hubiera sido posible.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TAILS, el sistema operativo usado por Edward Snowden</title>
+				<link>https://www.cyberhades.com/2014/04/17/tails-el-sistema-operativo-usado-por-edward-snowden/</link>
+				<pubDate>Thu, 17 Apr 2014 02:48:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/04/17/tails-el-sistema-operativo-usado-por-edward-snowden/</guid>
+				<description>&lt;a title=&#34;Snowden_1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/snowden_1jpg_13906641794_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/snowden_1jpg_13906641794_o_opt.jpg&#34; alt=&#34;Snowden_1.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://tails.boum.org/index.en.html&#34;&gt;The Amnesic Incognito Live System&lt;/a&gt; o quizás más conocido como TAILS, es un sistema operativo de estos que puedes arrancar y usar desde un DVD, lápiz USB, tarjeta de memoria, etc. Más conocido como sistema vivo o Live.&lt;/p&gt;&#xA;&lt;p&gt;La principal característica de este sistema operativo es que está construido con la privacidad como pilar principal. Es un sistema Linux basado en Debian y que integra varias herramientas ya configuradas para usar la red Tor, GPG, OTR (Off The Record), cifrado de discos y particiones (LUKS), etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cifrando redes sociales</title>
+				<link>https://www.cyberhades.com/2013/02/20/cifrando-redes-sociales/</link>
+				<pubDate>Wed, 20 Feb 2013 23:37:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/20/cifrando-redes-sociales/</guid>
+				<description>&lt;a title=&#34;surveillance_big.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/surveillance_bigjpg_8492597077_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;surveillance_big.jpg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/surveillance_bigjpg_8492597077_o_opt.jpg&#34; width=&#34;480&#34; height=&#34;439&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hace tiempo que el futuro de internet me preocupa. &lt;a href=&#34;http://www.youtube.com/watch?v=5fvwoHKj6cs&#34;&gt;SOPA&lt;/a&gt;, PIPA, &lt;a href=&#34;http://www.cyberhades.com/2012/01/30/22923/&#34;&gt;ACTA&lt;/a&gt; o la ley Sinde ya no son simples intentos aislados de censurar internet, son una realidad que cada vez pega con más fuerza.&#xA;La &lt;a href=&#34;http://www.orbooks.com/catalog/cypherpunks/&#34;&gt;vigilancia masiva&lt;/a&gt; y el &lt;a href=&#34;http://www.youtube.com/watch?v=QNsePZj_Yks&#34;&gt;acoso&lt;/a&gt; al que nos vemos sometidos es un hecho.&lt;/p&gt;&#xA;&lt;p&gt;Existen multitud de iniciativas que intentan paliar estos hechos. Tenemos Tor, Freenet, Diaspora, etc, sin embargo, todas estas aplicaciones requieren conocimientos avanzados por parte del usuario o, al menos, no es algo que cualquier usuario de a pie sea capaz de hacer.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: La Revolución virtual &#34;El precio de lo gratuito&#34;</title>
+				<link>https://www.cyberhades.com/2012/12/14/er-docu-der-finde-la-revolucion-virtual-el-precio-de-lo-gratuito/</link>
+				<pubDate>Fri, 14 Dec 2012 10:15:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/12/14/er-docu-der-finde-la-revolucion-virtual-el-precio-de-lo-gratuito/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/9CghMhaNdZI?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Cómo las aplicaciones móviles estás invadiendo tu privacidad (Infografía)</title>
+				<link>https://www.cyberhades.com/2012/05/31/como-las-aplicaciones-moviles-estas-invadiendo-tu-privacidad-infografia/</link>
+				<pubDate>Thu, 31 May 2012 12:22:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/31/como-las-aplicaciones-moviles-estas-invadiendo-tu-privacidad-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;MobileAppsPrivacyIG.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mobileappsprivacyigjpg_7307561704_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mobileappsprivacyigjpg_7307561704_o_opt.jpg&#34; alt=&#34;MobileAppsPrivacyIG.jpg&#34; width=&#34;583&#34; height=&#34;3883&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://mashable.com/2012/05/30/mobile-apps-privacy-infographic/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Qué es Tor?</title>
+				<link>https://www.cyberhades.com/2011/06/09/%c2%bfque-es-tor/</link>
+				<pubDate>Thu, 09 Jun 2011 03:53:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/09/%c2%bfque-es-tor/</guid>
+				<description>&lt;a title=&#34;TorPosterOriginalLarge.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/torposteroriginallargejpg_5813879454_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/torposteroriginallargejpg_5813879454_o_opt.jpg&#34; alt=&#34;TorPosterOriginalLarge.jpg&#34; width=&#34;361&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Fuente: &lt;a href=&#34;https://www.eff.org/whatistor&#34;&gt;EFF&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Privacidad a lo Geek!</title>
+				<link>https://www.cyberhades.com/2010/10/22/privacidad-a-lo-geek/</link>
+				<pubDate>Fri, 22 Oct 2010 21:48:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/22/privacidad-a-lo-geek/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;493&#34; height=&#34;321&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/rKhbUjVyKIc?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;493&#34; height=&#34;321&#34; src=&#34;http://www.youtube.com/v/rKhbUjVyKIc?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Impresoras que dejan huella y las que no</title>
+				<link>https://www.cyberhades.com/2010/06/22/impresoras-que-dejan-huella-y-las-que-no/</link>
+				<pubDate>Tue, 22 Jun 2010 03:02:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/22/impresoras-que-dejan-huella-y-las-que-no/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;dots&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dots_4723150342_o_opt.jpg&#34; alt=&#34;dots&#34; width=&#34;250&#34; height=&#34;188&#34; /&gt;&lt;/p&gt;&#xA;Hace bastante tiempo, años, que salió a la luz que algunas (muchas) impresoras del mercado, en cada folio que imprimías dejaba una marca de agua que es invisible al ojo humano, con identificación sobre la impresora. Es decir, que si usas una de esas impresoras e imprimes un plan de ataque terrorista y estos papeles caen en manos de la policía, posiblemente lleguen a ti leyendo la marca de agua o huella dactilar que tu impresora deja. &lt;a href=&#34;http://www.eff.org/issues/printers&#34;&gt;Aquí&lt;/a&gt; tienes algo más de información al respecto.&#xA;&lt;p&gt;En la web de &lt;a href=&#34;http://www.eff.org/&#34;&gt;Electronic Frontier Foundation&lt;/a&gt;, están creando una &lt;a href=&#34;http://www.eff.org/pages/list-printers-which-do-or-do-not-display-tracking-dots&#34;&gt;lista de las impresoras&lt;/a&gt; láser a color que dejan está huella y las que no. Obviamente, dicho listado no está completo y como dicen en el artículo en cuestión todavía están trabajando en ella y por lo tanto esta lista irá variando con el tiempo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TrackMeNot</title>
+				<link>https://www.cyberhades.com/2009/02/03/trackmenot/</link>
+				<pubDate>Tue, 03 Feb 2009 09:00:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/03/trackmenot/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4079 aligncenter&#34; title=&#34;firefoxlogo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/01/firefoxlogo.jpg&#34; alt=&#34;firefoxlogo&#34; width=&#34;180&#34; height=&#34;178&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.mrl.nyu.edu/~dhowe/trackmenot/&#34; target=&#34;_self&#34;&gt;TrackMeNot&lt;/a&gt; es una extensión para Firefox que te ayuda a que los buscadores no creen un perfil sobre ti. Para ello no usa encriptación ni nada parecido, sino que lo que hace es que periódicamente lanza consultas aleatorias, con lo que consigue camuflar las búsquedas reales del usuario con consultas basura. De esta forma, el buscador creará un perfil tuyo, pero incorrecto. Actualmente soporta AOL, Yahoo!, Google y MSN.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

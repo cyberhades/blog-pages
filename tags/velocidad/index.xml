@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Velocidad on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/velocidad/</link>
+		<description>Recent content in Velocidad on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 12 Oct 2011 11:58:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/velocidad/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo encontrar y configurar el servidor DNS más rápido para tu conexión</title>
+				<link>https://www.cyberhades.com/2011/10/12/como-encontrar-y-configurar-el-servidor-dns-mas-rapido-para-tu-conexion/</link>
+				<pubDate>Wed, 12 Oct 2011 11:58:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/12/como-encontrar-y-configurar-el-servidor-dns-mas-rapido-para-tu-conexion/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/light-speed_6237333980_o_opt.jpg&#34; alt=&#34;Light Speed&#34; width=&#34;580&#34; height=&#34;420&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;TM &amp;amp; ©&lt;script type=&#34;text/javascript&#34;&gt;&lt;/script&gt;2011 Lucasfilm Ltd. All rights reserved&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows y Mac&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya sabemos que &lt;strong&gt;cuando introduces una dirección en tu navegador, lo primero que hace el ordenador es resolverla, o sea, encontrar la IP correspondiente&lt;/strong&gt; a esa dirección (&lt;a href=&#34;http://es.wikipedia.org/wiki/Url&#34;&gt;URL)&lt;/a&gt;. Para ello se conecta a los llamados servidores &lt;a href=&#34;http://es.wikipedia.org/wiki/Domain_Name_System&#34;&gt;DNS (Domain Name Servers)&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Por ejemplo:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;&lt;strong&gt;www.cyberhades.com&lt;/strong&gt;&lt;/span&gt; tiene asignada una IP como esta: &lt;strong&gt;94.23.234.76&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Cada proveedor de Internet tiene sus propias DNS, pero &lt;strong&gt;eso no significa que sean las mejores y las más rápidas&lt;/strong&gt;. &lt;strong&gt;El más rápido, a menudo suele ser el que está más cerca de tu ubicación geográfica&lt;/strong&gt;. Si cambias a otro DNS más rápido, esto implica que estas direcciones se resuelven más rápidamente, incrementando tu velocidad de navegación. Otro de los posibles problemas que tenemos al usar un DNS de un proveedor son los posibles bloqueos a determinados servicios o filtros de contenido. Siempre tienes la opción de usar servicios DNS gratuitos alternativos como &lt;a href=&#34;http://lifehacker.com/212589/speed-up-web-pages-with-open-dns&#34;&gt;OpenDNS&lt;/a&gt; ó &lt;a href=&#34;http://lifehacker.com/5418211/google-public-dns-aims-to-speed-up-your-browsing&#34;&gt;Google Public DNS&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CommTest, aplicación gratuita para comprobar la velocidad de la red</title>
+				<link>https://www.cyberhades.com/2011/04/07/commtest-aplicacion-gratuita-para-comprobar-la-velocidad-de-la-red/</link>
+				<pubDate>Thu, 07 Apr 2011 11:40:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/07/commtest-aplicacion-gratuita-para-comprobar-la-velocidad-de-la-red/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Test_network_speed__ComTest_thumb by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/test_network_speed__comtest_thumb_5597754374_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/test_network_speed__comtest_thumb_5597754374_o_opt.png&#34; alt=&#34;Test_network_speed__ComTest_thumb&#34; width=&#34;441&#34; height=&#34;218&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Simple aplicación para &lt;strong&gt;medir la velocidad de la red entre dos ordenadores&lt;/strong&gt;. Sólo tienes que ejecutarla en cada uno de ellos (es portable)  y luego &lt;strong&gt;dar la IP de cada una &lt;/strong&gt;(ó el nombre de máquina en dominio). &lt;span style=&#34;text-decoration: underline;&#34;&gt;El puerto 65000 &lt;/span&gt;debe de estar abierto en el cortafuegos para poder realizar la prueba.&lt;/p&gt;&#xA;&lt;p&gt;Una vez conectado, empezará a enviar datos y nos dará la transferencia en KB/s y también la latencia.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo cambian los tiempos, anuncio Seat 850</title>
+				<link>https://www.cyberhades.com/2011/03/28/como-cambian-los-tiempos-anuncio-seat-850/</link>
+				<pubDate>Mon, 28 Mar 2011 09:00:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/28/como-cambian-los-tiempos-anuncio-seat-850/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ComoLocos by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/comolocos_5562331913_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/comolocos_5562331913_o_opt.jpg&#34; alt=&#34;ComoLocos&#34; width=&#34;505&#34; height=&#34;640&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Madre mía, lo que son las cosas &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Visto en un tweet de &lt;a href=&#34;http://twitter.com/#!/spectrumgomas&#34;&gt;spectrumgomas&lt;/a&gt;, original de &lt;a href=&#34;http://halondisparado.com/?p=3748&#34;&gt;HalonDisparado&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El terremoto de Japón altera el eje y la velocidad de rotación de nuestro planeta</title>
+				<link>https://www.cyberhades.com/2011/03/12/el-terremoto-de-japon-altera-el-eje-y-la-velocidad-de-rotacion-de-nuestro-planeta/</link>
+				<pubDate>Sat, 12 Mar 2011 06:48:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/12/el-terremoto-de-japon-altera-el-eje-y-la-velocidad-de-rotacion-de-nuestro-planeta/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;earth-axis by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/earth-axis_5518639787_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/earth-axis_5518639787_o_opt.jpg&#34; alt=&#34;earth-axis&#34; width=&#34;280&#34; height=&#34;300&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;Según la NASA y otros institutos de Geofísica alrededor del mundo, &lt;strong&gt;el eje de rotación de nuestro planeta se ha inclinado 25 centímetros y la velocidad de rotación se ha reducido unos 1,6 microsegundos&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Desde aquí todo nuestro ánimo a nuestros amigos y amigas japoneses en este duro momento.&lt;/p&gt;&#xA;&lt;p&gt;Visto &lt;a href=&#34;http://www.nationalpost.com/news/Japan+quake+shifted+earth+axis/4426465/story.html&#34;&gt;aquí&lt;/a&gt; y &lt;a href=&#34;http://au.news.yahoo.com/japan-tsunami/a/-/article/8997844/snapshot-developments-after-major-japan-earthquake/&#34;&gt;aquí&lt;/a&gt;. También lo ví en un&lt;a href=&#34;http://twitter.com/#!/kirai&#34;&gt; tweet de Kirai&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Actualización&lt;/em&gt;: parece que en &lt;a href=&#34;http://c.microsiervos.com/&#34;&gt;Microsiervos&lt;/a&gt; han encontrado motivos para no creer del todo estas afirmaciones, puedes verlo &lt;a href=&#34;http://www.proyectosandia.com.ar/2011/03/5-mitos-sobre-el-terremoto-en-japon.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evita sorpresas por exceso de velocidad</title>
+				<link>https://www.cyberhades.com/2010/03/14/evita-sorpresas-por-exceso-de-velocidad/</link>
+				<pubDate>Sun, 14 Mar 2010 05:11:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/14/evita-sorpresas-por-exceso-de-velocidad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img src=&#34;file:///tmp/moz-screenshot.png&#34; alt=&#34;&#34; /&gt;&lt;img class=&#34;size-full wp-image-12741  aligncenter&#34; title=&#34;spain_radars&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/spain_radars1.png&#34; alt=&#34;&#34; width=&#34;408&#34; height=&#34;350&#34; /&gt;&lt;/p&gt;&#xA;Tal y como está la economía hoy en día y el tema de los puntos, lo que menos queremos es recibir ninguna cartita de tráfico por exceso de velocidad. Aunque contra &lt;a href=&#34;http://www.cyberhades.com/2010/03/05/guille-los-nuevos-radares-inteligentes/&#34;&gt;los nuevos radares&lt;/a&gt; hay poco que hacer.&#xA;&lt;p&gt;Pero con respecto a los radares de velocidad sin inteligencia artificial, sí que podemos hacer algo, por ejemplo marcar en nuestro GPS dónde se encuentran dichos radares. Pero caramba, cada vez que hagamos un viaje tenemos que planear la ruta y buscar los radares que se encuentren en nuestra ruta. Un poco pesado ¿no?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Esquema de &#34;Velocidad x Costo&#34; de Internet. </title>
+				<link>https://www.cyberhades.com/2009/10/30/esquema-de-velocidad-x-costo-de-internet/</link>
+				<pubDate>Fri, 30 Oct 2009 14:18:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/30/esquema-de-velocidad-x-costo-de-internet/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9412 alignnone&#34; title=&#34;internet-534a091027&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/internet-534a091027.jpg&#34; alt=&#34;internet-534a091027&#34; width=&#34;534&#34; height=&#34;615&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El gráfico muestra la relación costo/velocidad del servicio de Internet en los 20 países participantes del ITIF Broadband Ranking.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Atención a Japón... y a España.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://www.tecnopadres.com/2009/10/30/internet-costo-y-velocidad-mapa/&#34; target=&#34;_blank&#34;&gt;tecnopadres.com&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

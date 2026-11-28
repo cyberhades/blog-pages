@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Detection on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/detection/</link>
+		<description>Recent content in Detection on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Dec 2013 06:00:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/detection/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sistema de análisis de detección de intrusión para Macs</title>
+				<link>https://www.cyberhades.com/2013/12/11/sistema-de-analisis-de-deteccion-de-intrusion-para-macs/</link>
+				<pubDate>Wed, 11 Dec 2013 06:00:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/11/sistema-de-analisis-de-deteccion-de-intrusion-para-macs/</guid>
+				<description>&lt;a title=&#34;Facebook-Like-e1350487302224.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/facebook-like-e1350487302224png_11317462816_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Facebook-Like-e1350487302224.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/facebook-like-e1350487302224png_11317462816_o_opt.png&#34; width=&#34;500&#34; height=&#34;433&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.facebook.com/notes/protect-the-graph/midas-intrusion-detection-for-macs/&#34;&gt;Mac Intrusion Detection Analysis System&lt;/a&gt; o MIDAS (no tiene nada que ver con el rey) es un framework o serie de utilidades que nos facilita la implementación de un sistema de análisis de detección de intrusiones sobre sistemas Mac.&lt;/p&gt;&#xA;&lt;p&gt;Es una idea iniciada por el equipo de seguridad de Facebook, pero en la que &lt;a href=&#34;http://www.etsy.com/&#34;&gt;Etsy&lt;/a&gt; se embarcó y actualmente es desarrollado y mantenido por los equipos de seguridad de ambas empresas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hacking Techniques and Intrusion Detection</title>
+				<link>https://www.cyberhades.com/2013/11/04/hacking-techniques-and-intrusion-detection/</link>
+				<pubDate>Mon, 04 Nov 2013 02:37:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/04/hacking-techniques-and-intrusion-detection/</guid>
+				<description>&lt;a title=&#34;Penetration_Testing_Execution_03.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/penetration_testing_execution_03png_10660313144_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Penetration_Testing_Execution_03.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/penetration_testing_execution_03png_10660313144_o_opt.png&#34; width=&#34;500&#34; height=&#34;343&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://opensecuritytraining.info/HTID.html&#34;&gt;Hacking Techniques and Intrusion Detection&lt;/a&gt; es una nueva clase disponible en &lt;a href=&#34;http://opensecuritytraining.info&#34;&gt;Open Security Training&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;La clase cubre los métodos más usados en ataques informáticos con la intención de aprender a defendernos y protegernos de ellos. En comparación con otras clases ofrecidas en Open Security Training, ésta es bastante extensa. El tiempo recomendado de la misma es de 5 a 6 días de clase intensos o entre 10-15 días, si prefieres un horario más relajado.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

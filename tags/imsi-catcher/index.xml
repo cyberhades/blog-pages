@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Imsi Catcher on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/imsi-catcher/</link>
+		<description>Recent content in Imsi Catcher on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 01 May 2015 02:48:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/imsi-catcher/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AIMSICD, un detector de StingRays</title>
+				<link>https://www.cyberhades.com/2015/05/01/aimsicd-un-detector-de-stingrays/</link>
+				<pubDate>Fri, 01 May 2015 02:48:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/01/aimsicd-un-detector-de-stingrays/</guid>
+				<description>&lt;a title=&#34;AIMSICD-Teaser.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aimsicd-teaserpng_17141004519_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/aimsicd-teaserpng_17141004519_o_opt.png&#34; alt=&#34;AIMSICD-Teaser.png&#34; width=&#34;500&#34; height=&#34;216&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Antes de hablar de AIMSICD y StingRays, tenemos que hablar de IMSI-Catcher.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/IMSI-catcher&#34;&gt;IMSI (International Mobile Subscriber Identity) Catcher&lt;/a&gt; es una tecnología de escucha o monitorización del tráfico generado por teléfonos móviles. Es básicamente una torre false de telefonía móvil que se sitúa entre un teléfono y una torre legítima. Lo que se conoce como un &lt;em&gt;&lt;a href=&#34;https://es.wikipedia.org/wiki/Ataque_Man-in-the-middle&#34;&gt;man in the middle&lt;/a&gt;&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Este tipo de dispositivos es conocido que los usan las fuerzas del orden y agencias de inteligencia en los EEUU, aunque parece que también se usan &lt;a href=&#34;https://en.wikipedia.org/wiki/Stingray_phone_tracker#Usage_by_law_enforcement_outside_the_United_States&#34;&gt;afuera de las fronteras del país estadounidense&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

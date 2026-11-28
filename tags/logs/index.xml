@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Logs on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/logs/</link>
+		<description>Recent content in Logs on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 27 Jan 2012 11:58:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/logs/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF #nullcon 2012: Análisis de logs 1</title>
+				<link>https://www.cyberhades.com/2012/01/27/ctf-nullcon-2012-analisis-de-logs-1/</link>
+				<pubDate>Fri, 27 Jan 2012 11:58:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/27/ctf-nullcon-2012-analisis-de-logs-1/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta primera prueba se nos da un &lt;a href=&#34;http://www.nullcon.net/challenge/data/report&#34;&gt;fichero de logs&lt;/a&gt; (&lt;a href=&#34;http://cirt.net/nikto2&#34;&gt;Nikto&lt;/a&gt;) no muy largo con lo cual muy rápido de analizar. Entre las líneas del mismo podemos ver esto:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: html&#34;&gt;&#xA;...&#xA;+ OSVDB-3092: GET /test.txt : This might be interesting...&#xA;+ OSVDB-3092: GET /phpmyadmin/ : phpMyAdmin is for managing MySQL databases, and should be protected or limited to authorized hosts.&#xA;+ OSVDB-3268: GET /challenge/logically_insane/ : Directory indexing is enabled: /challenge/logically_insane/&#xA;+ OSVDB-3268: GET /icons/ : Directory indexing is enabled: /icons&#xA;+ OSVDB-3268: GET /images/ : Directory indexing is enabled: /images&#xA;...&#xA;&lt;/pre&gt;&#xA;&lt;p&gt;/challenge/logically_insane/ me llamó la atención. Según el escáner ese directorio tiene habilitado la función de listar. Pues accedamos al mismo:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Visualizando un ataque VoIP</title>
+				<link>https://www.cyberhades.com/2011/03/09/visualizando-un-ataque-voip/</link>
+				<pubDate>Wed, 09 Mar 2011 14:41:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/09/visualizando-un-ataque-voip/</guid>
+				<description>&lt;p&gt;En este vídeo podemos ver de una forma visual como se lleva a cabo un ataque VoIP. En el vídeo nos van explicando que va ocurriendo y el significado de los círculos, etc.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;500&#34; height=&#34;375&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;movie&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=19997906&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=1&amp;amp;color=00ADEF&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;500&#34; height=&#34;375&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=19997906&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=1&amp;amp;color=00ADEF&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/19997906&#34;&gt;Visualizing a cyber attack on a VOIP server&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/dataviz&#34;&gt;Ben Reardon, Dataviz Australia&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En este segundo vídeo lo que podemos ver es simplemente el tráfico HTTP de una web personal. Los círculos de la izquierda representan los accesos a la web (sacados del log de acceso de Apache). Los círculos pequeños representan peticiones pequeñas y los más grandes, peticiones más grandes. El color indica la procedencia. Y en la parte derecha representa una petición o acceso del referente (referrer). Los números están calculados en base a la media de peticiones por minuto de los últimos 10 minutos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

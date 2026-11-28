@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gif on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gif/</link>
+		<description>Recent content in Gif on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Nov 2011 21:01:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gif/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Analizando el formato GIF, a fondo</title>
+				<link>https://www.cyberhades.com/2011/11/24/analizando-el-formato-gif-a-fondo/</link>
+				<pubDate>Thu, 24 Nov 2011 21:01:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/24/analizando-el-formato-gif-a-fondo/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;gif_file_stream by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gif_file_stream_6396106007_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gif_file_stream_6396106007_o_opt.gif&#34; alt=&#34;gif_file_stream&#34; width=&#34;620&#34; height=&#34;181&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En &lt;a href=&#34;http://matthewflickinger.com/lab/whatsinagif/bits_and_bytes.asp&#34;&gt;este artículo&lt;/a&gt; puedes encontrar un gran análisis a fondo del &lt;strong&gt;formato de imágen &lt;a href=&#34;http://es.wikipedia.org/wiki/Graphics_Interchange_Format&#34;&gt;GIF&lt;/a&gt;.&lt;/strong&gt; Toda la explicación se complemente con un GIF de ejemplo donde se explican todos sus bytes uno por uno.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Básicamente, &lt;strong&gt;un GIF está formado por diferentes bloques de datos y todos con una misma estructura&lt;/strong&gt;. Luego estos bloques se repiten hasta llegar al final del fichero (trailer). Echa un vistazo al diagrama que encabeza este post donde se muestra perfectamente dicha estructura de bloques repetitiva.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Escenas memorables del cine animadas en .gif</title>
+				<link>https://www.cyberhades.com/2011/10/19/escenas-memorables-del-cine-animadas-en-gif/</link>
+				<pubDate>Wed, 19 Oct 2011 13:50:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/19/escenas-memorables-del-cine-animadas-en-gif/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;tumblr_ldvvy3QLJP1qe0eclo1_r7_500 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tumblr_ldvvy3qljp1qe0eclo1_r7_500_6260498292_o_opt.gif&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tumblr_ldvvy3qljp1qe0eclo1_r7_500_6260498292_o_opt.gif&#34; alt=&#34;tumblr_ldvvy3QLJP1qe0eclo1_r7_500&#34; width=&#34;500&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a title=&#34;tumblr_ldsq207kj41qe0eclo1_r3_500 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tumblr_ldsq207kj41qe0eclo1_r3_500_6259981295_o_opt.gif&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tumblr_ldsq207kj41qe0eclo1_r3_500_6259981295_o_opt.gif&#34; alt=&#34;tumblr_ldsq207kj41qe0eclo1_r3_500&#34; width=&#34;500&#34; height=&#34;226&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a title=&#34;tumblr_le73jyCRk31qe0eclo1_r3_500 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tumblr_le73jycrk31qe0eclo1_r3_500_6259991691_o_opt.gif&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tumblr_le73jycrk31qe0eclo1_r3_500_6259991691_o_opt.gif&#34; alt=&#34;tumblr_le73jyCRk31qe0eclo1_r3_500&#34; width=&#34;500&#34; height=&#34;222&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Preciosas &amp;ldquo;&lt;em&gt;postales&lt;/em&gt;&amp;rdquo; animadas en &lt;a href=&#34;http://es.wikipedia.org/wiki/Graphics_Interchange_Format&#34;&gt;.gif&lt;/a&gt; (en un bucle hipnótico) con&lt;strong&gt; momentos inolvidables del cine&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Para ver más visita el blog &lt;a href=&#34;http://cavemancircus.com/2011/10/18/a-collection-of-cinemagraphs-from-my-favorite-movies/#more-10165&#34;&gt;SuperPunch&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Retos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/retos/</link>
+		<description>Recent content in Retos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 03 Apr 2017 20:32:46 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/retos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Retos de algoritmos y estructuras de datos en Python para entrevistas de trabajo</title>
+				<link>https://www.cyberhades.com/2017/04/03/retos-en-python-para-entrevistas-de-trabajo/</link>
+				<pubDate>Mon, 03 Apr 2017 20:32:46 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/04/03/retos-en-python-para-entrevistas-de-trabajo/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/stack_queue_wikipediapng_33696619551_o_opt.png&#34; alt=&#34;Pila&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Operaciones con pilas*&lt;/center&gt;&#xA;&lt;p&gt;Si estás buscando trabajo como programador o te lo estás pensando, es muy importante que vayas bien preparado a las entrevistas de trabajos, no sólo tendrás más opciones para conseguir que te contraten, sino que además podrás negociar tu sueldo de acuerdo a las habilidades que has demostrado.&lt;/p&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;https://github.com/donnemartin/interactive-coding-challenges&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Interactive Coding Challenges&#xA;&lt;/a&gt; es un proyecto alojado en &lt;em&gt;Github&lt;/em&gt; en el que se recogen, hasta la fecha, un total de 120 retos de programación interactivos, sacados de preguntas comunes en entrevistas de trabajo. Además de los retos, también se incluyen las soluciones y &#xA;&lt;a href=&#34;https://apps.ankiweb.net/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Anki Flashcards&#xA;&lt;/a&gt; (tarjetas de memorización). Todos los retos constan en resolver preguntas relacionadas con estructuras de datos y algoritmos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Pon a prueba tus conocimientos sobre Bash</title>
+				<link>https://www.cyberhades.com/2017/02/06/pon-a-prueba-tus-conocimientos-sobre-bash/</link>
+				<pubDate>Mon, 06 Feb 2017 12:30:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2017/02/06/pon-a-prueba-tus-conocimientos-sobre-bash/</guid>
+				<description>&lt;a title=&#34;cmdchallenge.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cmdchallengepng_32702689306_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cmdchallengepng_32702689306_o_opt.png&#34; alt=&#34;cmdchallenge.png&#34; width=&#34;500&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Un buen conocimiento sobre la línea de comandos es una habilidad esencial que cualquier profesional de la informática (programadores, administradores de sistema, seguridad, etc) debe desarrollar con soltura.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;https://cmdchallenge.com&#34;&gt;cmdchallenge.com&lt;/a&gt; podemos encontrar, como su nombre indica, varios retos que debemos resolver usando comandos de Bash. Todo lo que necesitas es un navegador con javascript y algo de tiempo. Actualmente contiene 15 retos, pero siempre puedes añadir los tuyos propios. El código fuente del proyecto está disponible en &lt;a href=&#34;https://github.com/jarv/cmdchallenge&#34;&gt;Github&lt;/a&gt;, y allí también tienes las instrucciones necesarias para añadir tus propios retos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>HACKvent 2015</title>
+				<link>https://www.cyberhades.com/2015/12/15/hackvent-2015/</link>
+				<pubDate>Tue, 15 Dec 2015 12:38:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/15/hackvent-2015/</guid>
+				<description>&lt;a title=&#34;hackvent.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hackventpng_23683286081_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hackventpng_23683286081_o_opt.png&#34; alt=&#34;hackvent.png&#34; width=&#34;500&#34; height=&#34;204&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En la misma línea del &lt;a href=&#34;http://www.cyberhades.com/2015/12/02/advent-of-code/&#34;&gt;Advent of Code&lt;/a&gt;, &lt;a href=&#34;http://hackvent.hacking-lab.com/index.php&#34;&gt;HACKvent 2015&lt;/a&gt; consiste en resolver retos de hacking, al estilo de un CTF.&lt;/p&gt;&#xA;&lt;p&gt;Los retos comenzaron el 1 de diciembre y continuarán hasta el 24. Está organizado por Hacklab y por lo tanto necesitas estar registrado con estos. Los puntos conseguidos también se te sumarán a tu usuario (esto es interesante si te mantienes activo dentro de Hacklab).&lt;/p&gt;&#xA;&lt;p&gt;Happy hacking!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Advent of Code</title>
+				<link>https://www.cyberhades.com/2015/12/02/advent-of-code/</link>
+				<pubDate>Wed, 02 Dec 2015 03:06:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/02/advent-of-code/</guid>
+				<description>&lt;a title=&#34;keep-calm-and-solve-puzzles-27.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/keep-calm-and-solve-puzzles-27png_22831397793_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/keep-calm-and-solve-puzzles-27png_22831397793_o_opt.png&#34; alt=&#34;keep-calm-and-solve-puzzles-27.png&#34; width=&#34;429&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;blockquote&gt;Un calendario de adviento es un símbolo de la estación de Adviento, celebrada en diciembre cerca de las Navidades. Es un calendario de &#34;cuenta-atrás&#34; desde el 1 de diciembre hasta el 24 de diciembre (Nochebuena). Suele elaborarse para los niños y tiene forma de &#34;conteo&#34; para saber cuánto falta antes de Navidad. &lt;a href=&#34;https://es.wikipedia.org/wiki/Calendario_de_Adviento&#34;&gt;&lt;em&gt;Según la wikipedia&lt;/em&gt;&lt;/a&gt;.&lt;/blockquote&gt;&#xA;&lt;a href=&#34;http://adventofcode.com/&#34;&gt;Code of Advent&lt;/a&gt; es un sitio web de retos o pequeños puzles de programación. Durante el mes de diciembre desde el día 1 hasta el 25, se publicará un reto nuevo, aumentando cada su dificultad. Ya está disponible el &lt;a href=&#34;http://adventofcode.com/day/1&#34;&gt;primer reto&lt;/a&gt;. No está restringido a ningún tipo de lenguaje o herramienta así que usa la más te guste, o incluso mejor, usa un lenguaje que no hayas usado antes y así tienes doble diversión :)&#xA;&lt;p&gt;La zona horaria del sitio es la de la costa este de EEUU, así que el segundo reto estará disponible en tres horas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Retos de programación sobre criptografía</title>
+				<link>https://www.cyberhades.com/2015/11/16/retos-de-programacion-sobre-criptografia/</link>
+				<pubDate>Mon, 16 Nov 2015 13:24:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/16/retos-de-programacion-sobre-criptografia/</guid>
+				<description>&lt;a title=&#34;crypto_logo.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/crypto_logopng_22669007279_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/crypto_logopng_22669007279_o_opt.png&#34; alt=&#34;crypto_logo.png&#34; width=&#34;500&#34; height=&#34;231&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta entrada no vamos a hablar de los &lt;a href=&#34;http://cryptopals.com/&#34;&gt;retos de matasano&lt;/a&gt;, aunque lo acabo de hacer :), sino de otra web: &lt;a href=&#34;https://id0-rsa.pub/&#34;&gt;id0-rsa.pub&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Ésta, está en la misma onda que matasano, alberga una serie de retos orientados a la criptografía que tenemos que resolver con programación. Son retos enfocados al aprendizaje de la criptografía aplicada, por lo que no se necesitan conocimientos previos sobre dicho tema, pero sí se necesitan conocimientos de programación.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Retos y ejercicios de ingeniería inversa</title>
+				<link>https://www.cyberhades.com/2015/11/13/retos-y-ejercicios-de-ingenieria-inversa/</link>
+				<pubDate>Fri, 13 Nov 2015 04:02:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/13/retos-y-ejercicios-de-ingenieria-inversa/</guid>
+				<description>&lt;a title=&#34;screenshot-from-2013-09-29-142227.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2013-09-29-142227png_22583923609_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2013-09-29-142227png_22583923609_o_opt.png&#34; alt=&#34;screenshot-from-2013-09-29-142227.png&#34; width=&#34;500&#34; height=&#34;313&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://yurichev.com/&#34;&gt;Dennis Yurichev&lt;/a&gt;, autor del libro &lt;a href=&#34;http://www.cyberhades.com/2013/07/03/introduccion-rapida-a-la-ingenieria-inversa/&#34;&gt;Ingeniería inversa para principiantes&lt;/a&gt; ha ido creando una serie retos y ejercicios sobre dicho tema que iba publicando en su &lt;a href=&#34;http://yurichev.com/blog/index.html&#34;&gt;blog&lt;/a&gt; (algunos también están en el libro) y para poner un poco de orden ha creado un sitio web nuevo llamado &lt;a href=&#34;http://challenges.re/&#34;&gt;challenges.re&lt;/a&gt;, dónde ha reagrupado y organizado dichos retos.&lt;/p&gt;&#xA;&lt;p&gt;Aunque en su blog actual ha ido publicando las soluciones a los retos que creaba, en este nuevo sitio no las va a publicar y por consiguiente, tampoco publicará las soluciones de futuros retos ni en dicha web ni en el blog. Además pide que no se publiquen las soluciones en sitios públicos: blogs, foros, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Retos para el aburrimiento</title>
+				<link>https://www.cyberhades.com/2015/01/23/retos-para-el-aburrimiento/</link>
+				<pubDate>Fri, 23 Jan 2015 01:39:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/01/23/retos-para-el-aburrimiento/</guid>
+				<description>&lt;a title=&#34;programming-635x335.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/programming-635x335jpg_16343427032_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/programming-635x335jpg_16343427032_o_opt.jpg&#34; alt=&#34;programming-635x335.jpg&#34; width=&#34;500&#34; height=&#34;264&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los que tengáis el privilegio de poder aburriros, nada mejor como un buen reto para le mente, pero cómo aquí nos encanta la programación y la seguridad, el contenido de esta entrada es una lista de recursos/enlaces sobre retos de programación y seguridad, valga la redundancia.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://hackertainment.net/&#34;&gt;Hackertainment&lt;/a&gt; recopila una amplia y valiosa lista de enlaces, muchos de ellos bien conocidos y otros muchos quizás no tanto, y algunos ya publicados en este blog.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>16 retos de Cross-site Scripting (XSS)</title>
+				<link>https://www.cyberhades.com/2013/10/13/16-retos-de-cross-site-scripting-xss/</link>
+				<pubDate>Sun, 13 Oct 2013 13:42:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/13/16-retos-de-cross-site-scripting-xss/</guid>
+				<description>&lt;a title=&#34;Selection_006.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_006png_10244925874_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_006.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_006png_10244925874_o_opt.png&#34; width=&#34;500&#34; height=&#34;253&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Encontrar vulnerabilidades &lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;XSS o Cross-site Scripting&lt;/a&gt; es una tarea esencial para un auditor de seguridad de aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;Con &lt;a href=&#34;http://escape.alf.nu/&#34;&gt;escape.alf.nu&lt;/a&gt; nunca ha sido más fácil aprender a saltarnos filtros de escape en aplicaciones web. Y digo nunca ha sido más fácil, porque la interfaz de este sitio nos muestra el código javascript que tenemos que atacar, un campo de texto donde escribimos nuestra inyección y en tiempo real, a medida que vamos escribiendo, nos va mostrando en otro campo de texto lo que el servidor recibe y la interpretación o ejecución del mismo. Esto nos ayuda muchísimo a la hora de conseguir una inyección exitosa, porque nos permite corregir rápidamente nuestra entrada y por lo tanto creo que es una idea genial para aprender y/o mejorar nuestros ataques XSS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Retos BlueHat de Microsoft</title>
+				<link>https://www.cyberhades.com/2013/08/01/retos-bluehat-de-microsoft/</link>
+				<pubDate>Thu, 01 Aug 2013 05:00:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/01/retos-bluehat-de-microsoft/</guid>
+				<description>&lt;a title=&#34;5554.avatar.png-550x0.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/5554avatarpng-550x0png_9413112528_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;5554.avatar.png-550x0.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/5554avatarpng-550x0png_9413112528_o_opt.png&#34; width=&#34;500&#34; height=&#34;262&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Inspirado en los &lt;a href=&#34;http://www.matasano.com/articles/crypto-challenges/&#34;&gt;retos de cifrado de Matasano&lt;/a&gt;, Microsoft ha creado una serie de retos basados en ingeniería inversa, descubrimiento de vulnerabilidades y trucos de manipulación del navegador web a nivel de diseño. Éste último la verdad que no tengo muy claro de que va.&lt;/p&gt;&#xA;&lt;p&gt;Los retos están abierto a cualquiera que lo desee. Para participar tienes mandar un email a &#xA;&lt;a href=&#34;mailto:bhchall@microsoft.com&#34;&#xA;   &gt;&#xA;   bhchall@microsoft.com&#xA;&lt;/a&gt; y en el mensaje debes incluir &lt;a href=&#34;mailto:bhchall@microsoft.com?subject=[reverse]&amp;amp;body=Sign%20me%20up%21&#34;&gt;[reverse]&lt;/a&gt;, &lt;a href=&#34;mailto:bhchall@microsoft.com?subject=[vulns]&amp;amp;body=Sign%20me%20up%21&#34;&gt;[vulns]&lt;/a&gt; o &lt;a href=&#34;mailto:bhchall@microsoft.com?subject=[web]&amp;amp;body=Sign%20me%20up%21&#34;&gt;[web]&lt;/a&gt;, dependiendo de a los retos que te quieres suscribir. Si quieres participar en los 3 o en 2 de ellos, debes mandar 3 o 2 emails respectivamente, uno por cada tipo de reto.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Retos sobre criptografía</title>
+				<link>https://www.cyberhades.com/2012/04/05/retos-sobre-criptografia/</link>
+				<pubDate>Thu, 05 Apr 2012 03:25:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/05/retos-sobre-criptografia/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/crypto-wedding-ringsjpg_6900598276_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/crypto-wedding-ringsjpg_6900598276_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si te gustan los reotos criptográficos, en &lt;a href=&#34;http://www.mysterytwisterc3.org/index.php&#34;&gt;MTC3 (Mystery Twister C3)&lt;/a&gt; puedes encontrar más de 100 retos (128 en el momento que escribo esta entrada), más que suficientes para mantenerte distraído por un buen rato.&#xA;Los retos están divididos en cuatro niveles: I, II, III y X. Los tres primeros van de más fácil a más difícil y el cuarto (X), son retos denominados misteriosos. Se denominan así, porque se desconoce su solución o incluso no se sabe si tienen solución.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

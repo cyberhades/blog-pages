@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Anonymous on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/anonymous/</link>
+		<description>Recent content in Anonymous on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 15 Mar 2012 03:30:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/anonymous/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Anonymous-OS</title>
+				<link>https://www.cyberhades.com/2012/03/15/anonymous-os/</link>
+				<pubDate>Thu, 15 Mar 2012 03:30:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/15/anonymous-os/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/anonymous-os-01png_6983622997_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/anonymous-os-01png_6983622997_o_opt.png&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pues como lo &lt;del&gt;oyes&lt;/del&gt; lees, Anonymous ha sacado, &lt;a href=&#34;http://anonymous-os.tumblr.com/&#34;&gt;Anonymous-OS&lt;/a&gt;, su propio sistema operativo basado en Ubuntu 11.10 y usa &lt;a href=&#34;http://mate-desktop.org/&#34;&gt;Mate&lt;/a&gt; como escritorio.&lt;/p&gt;&#xA;&lt;p&gt;Estas son algunas de las herramientas de las que disponemos:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;ParolaPass Password Generator&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Find Host IP&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Anonymous HOIC&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Ddosim&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Pyloris&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Slowloris&lt;/li&gt;&#xA;&#x9;&lt;li&gt;TorsHammer&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Sqlmap&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Havij&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Sql Poison&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Admin Finder&lt;/li&gt;&#xA;&#x9;&lt;li&gt;John the Ripper&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Hash Identifier&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Tor&lt;/li&gt;&#xA;&#x9;&lt;li&gt;XChat IRC&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Pidgin&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Vidalia&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Polipo&lt;/li&gt;&#xA;&#x9;&lt;li&gt;JonDo&lt;/li&gt;&#xA;&#x9;&lt;li&gt;i2p&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Wireshark&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Zenmap&lt;/li&gt;&#xA;&#x9;&lt;li&gt;…and more&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Incluye el driver inalámbrico para Broadcom BCM43xx.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Lo puedes descargar desde &lt;a href=&#34;http://anonymous-os.tumblr.com/download&#34;&gt;aquí.&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://thehackernews.com/2012/03/anonymous-os-01-anonymous-hackers.html&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TorProxy y Shadow</title>
+				<link>https://www.cyberhades.com/2009/09/15/torproxy-y-shadow/</link>
+				<pubDate>Tue, 15 Sep 2009 12:05:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/15/torproxy-y-shadow/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8352  aligncenter&#34; title=&#34;torproxy&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/09/torproxy.gif&#34; alt=&#34;torproxy&#34; width=&#34;89&#34; height=&#34;50&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En muy pocas palabras, &lt;a href=&#34;http://torproject.org/&#34;&gt;Tor&lt;/a&gt; es una red que te permite la navegación anónima por Internet.&#xA;En la universidad de Cambridge, Connel Gauld, has escrito 2 aplicaciones (en lo que respecta a esta entrada) para Android. La primera llamada &lt;a href=&#34;http://www.cl.cam.ac.uk/research/dtg/android/tor/&#34;&gt;TorProxy&lt;/a&gt; que hace uso de la red Tor a través de &lt;a href=&#34;http://onioncoffee.sourceforge.net/&#34;&gt;OnionCoffe&lt;/a&gt; (cliente para usar la red Tor escrito en Java). Y la segunda llamada &lt;a href=&#34;http://www.cl.cam.ac.uk/research/dtg/android/tor/&#34;&gt;Shadow&lt;/a&gt;, que no es más que un navegador que usa TorProxy para navegar de forma anónima por la red desde nuestro dispositivo móvil.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

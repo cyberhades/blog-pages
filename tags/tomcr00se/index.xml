@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tomcr00se on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tomcr00se/</link>
+		<description>Recent content in Tomcr00se on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Jul 2014 03:20:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tomcr00se/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF en vivo, protagonista principal: tomcr00se</title>
+				<link>https://www.cyberhades.com/2014/07/25/ctf-en-vivo-protagonista-principal-tomcr00se/</link>
+				<pubDate>Fri, 25 Jul 2014 03:20:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/25/ctf-en-vivo-protagonista-principal-tomcr00se/</guid>
+				<description>&lt;a title=&#34;George_Hotz.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/george_hotzjpg_14738275565_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/george_hotzjpg_14738275565_o_opt.jpg&#34; alt=&#34;George_Hotz.jpg&#34; width=&#34;450&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El domingo pasado &lt;a href=&#34;http://livectf.blogspot.com/&#34;&gt;geohot&lt;/a&gt;, también conocido en los CTFs como tomcr00se, decidió hacer streaming en vivo de él mismo jugando al &lt;a href=&#34;http://overthewire.org/wargames/vortex/&#34;&gt;wargame vortex alojado en overthewire.org&lt;/a&gt;. Según geohot, las razones por las que decidió grabarse en directo, es para atraer a más empresas y corporaciones, y así intentar hacer de este tipo de competiciones un &amp;ldquo;e-sport&amp;rdquo;.&#xA;Si quieres ver el vídeo del evento, &lt;a href=&#34;http://www.twitch.tv/tomcr00s3/b/549466799&#34;&gt;aquí&lt;/a&gt; lo tienes.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object id=&#34;clip_embed_player_flash&#34; width=&#34;620&#34; height=&#34;378&#34; bgcolor=&#34;#000000&#34; data=&#34;http://www.twitch.tv/widgets/archive_embed_player.swf&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;param name=&#39;movie&#39; value=&#39;http://www.twitch.tv/widgets/archive_embed_player.swf&#39; /&gt;&lt;param name=&#39;allowScriptAccess&#39; value=&#39;always&#39; /&gt;&lt;param name=&#39;allowNetworking&#39; value=&#39;all&#39; /&gt;&lt;param name=&#39;allowFullScreen&#39; value=&#39;true&#39; /&gt;&lt;param name=&#39;flashvars&#39; value=&#39;title=overthewire.org%2Bvortex%2Bspeedrun&amp;amp;channel=tomcr00s3&amp;amp;auto_play=false&amp;amp;start_volume=25&amp;amp;archive_id=549466799&#39; /&gt;&lt;/object&gt;&#xA;&lt;a class=&#34;trk&#34; style=&#34;padding: 2px 0px 4px; display: block; width: 320px; font-weight: normal; font-size: 10px; text-decoration: underline; text-align: center;&#34; href=&#34;http://www.twitch.tv/tomcr00s3&#34;&gt;Watch live video from tomcr00s3 on Twitch&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Servo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/servo/</link>
+		<description>Recent content in Servo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 15 Mar 2009 10:00:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/servo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arduino: Servos de Rotación Continua</title>
+				<link>https://www.cyberhades.com/2009/03/15/arduino-servos-de-rotacion-continua/</link>
+				<pubDate>Sun, 15 Mar 2009 10:00:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/15/arduino-servos-de-rotacion-continua/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/duemilanove.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-4836&#34; title=&#34;duemilanove&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/duemilanove-300x213.jpg&#34; alt=&#34;duemilanove&#34; width=&#34;300&#34; height=&#34;213&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Extisten diferentes opciones para el desplazamiento de robots: Motores Paso a Paso, Motores DC, Servos de Rotación Contínua&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;En nuestro caso hemos utilizado los Servos de Rotación Contínua dado que poseen su propia circuitería y permiten ser utilizado directamente con cualquier microcontrolador por PWM sin necesidad de componentes externos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

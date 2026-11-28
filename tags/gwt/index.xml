@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gwt on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gwt/</link>
+		<description>Recent content in Gwt on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 06 Feb 2011 14:42:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gwt/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pentesting en aplicaciones GWT</title>
+				<link>https://www.cyberhades.com/2011/02/06/pentesting-en-aplicaciones-gwt/</link>
+				<pubDate>Sun, 06 Feb 2011 14:42:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/06/pentesting-en-aplicaciones-gwt/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;gwtsec.jpeg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gwtsecjpeg_5421022615_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gwtsecjpeg_5421022615_o_opt.jpg&#34; alt=&#34;gwtsec.jpeg&#34; width=&#34;141&#34; height=&#34;197&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://code.google.com/webtoolkit/&#34;&gt;GWT o Google Web Toolkit&lt;/a&gt; es un framework para el desarrollo de aplicaciones RIA a partir de aplicaciones escritas en java propiedad de, como su nombre indica, Google.&#xA;&lt;p&gt;GWT-Penetration-Testing-Toolset es un conjunto de scripts escritos en python especialmente orientados a testear la seguridad de aplicaciones GWT. Ahora mismo se compone de 3 scripts:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;gwtenum&lt;/strong&gt; - capaz de sacar información del GWT-RPC y de los ficheros xxx.cache.html.&#xA;&lt;strong&gt;gwtfuzzer&lt;/strong&gt; - este inyecta basura a las peticiones html cambiando la entrada de usuario.&#xA;&lt;strong&gt;gwtparser&lt;/strong&gt; - parsea las peticiones GWT-RPC y es capaz de extraer los datos de entrada de los usuarios.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Quake 2 escrito en Javascript y HTML5</title>
+				<link>https://www.cyberhades.com/2010/04/03/quake-escrito-en-javascript-y-html5/</link>
+				<pubDate>Sat, 03 Apr 2010 03:30:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/03/quake-escrito-en-javascript-y-html5/</guid>
+				<description>&lt;p&gt;Originalmente los autores de este proyecto escribieron una versión en Java llamada &lt;a href=&#34;http://bytonic.de/html/jake2.html&#34;&gt;Jake2&lt;/a&gt;. Luego usaron &lt;a href=&#34;http://code.google.com/webtoolkit&#34;&gt;GWT&lt;/a&gt; para convertir el código de Java a Javascript y con la ayuda de WebGL, el API del Canvas y algunas otras novedades del nuevo HTML5 han llegado a esta impresionante versión de Quake 2 jugable desde el propio navegador.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;469&#34; height=&#34;303&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/XhMN0wlITLk&amp;amp;rel=0&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;469&#34; height=&#34;303&#34; src=&#34;http://www.youtube.com/v/XhMN0wlITLk&amp;amp;rel=0&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://code.google.com/p/quake2-gwt-port/&#34;&gt;Esta&lt;/a&gt; es la web del proyecto, desde la que entre otras cosas te puedes descargar el código fuente.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

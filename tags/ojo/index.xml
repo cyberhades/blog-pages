@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ojo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ojo/</link>
+		<description>Recent content in Ojo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Jul 2014 10:00:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ojo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Er docu der finde: Lo que el ojo no ve</title>
+				<link>https://www.cyberhades.com/2014/07/25/er-docu-der-finde-lo-que-el-ojo-no-ve/</link>
+				<pubDate>Fri, 25 Jul 2014 10:00:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/25/er-docu-der-finde-lo-que-el-ojo-no-ve/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/_4kAJBuM8Fw?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Programadores &#43; Graffitero = EyeWriter</title>
+				<link>https://www.cyberhades.com/2009/11/15/programadores-graffitero-eyewriter/</link>
+				<pubDate>Sun, 15 Nov 2009 01:39:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/15/programadores-graffitero-eyewriter/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-9816  aligncenter&#34; title=&#34;eyewriter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/eyewriter-300x142.jpg&#34; alt=&#34;eyewriter&#34; width=&#34;300&#34; height=&#34;142&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.eyewriter.org/&#34;&gt;EyeWriter&lt;/a&gt; es un impresionante proyecto en continuo desarrollo, el cual permite a personas que padecen &lt;a href=&#34;http://es.wikipedia.org/wiki/Esclerosis_lateral_amiotr%C3%B3fica&#34;&gt;ELA&lt;/a&gt; (Esclerosis Lateral Amiotrófica) el poder dibujar usando el movimiento de los ojos. Es un proyecto libre y de código abierto. El hardware que han usado es un dispositivo Eye de Sony (PS3) modificado enganchado a unas gafas y el software ha sido escrito en C++ y principalmente se compone de 2 partes: 1 la parte que se comunica con el ojo y 2 la parte que propiamente dibuja en la pantalla.&#xA;No te pierdas el vídeo porque merece mucho la pena verlo. El personaje del mismo es un graffitero que fue diagnosticado con ELA en 2003 y actualmente sólo puede mover los ojos.&#xA;Una vez más como el desarrollo de proyectos libres abre muchas puertas a todo tipo de personas a muy bajo coste.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

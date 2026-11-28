@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Md5 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/md5/</link>
+		<description>Recent content in Md5 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Jan 2012 17:48:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/md5/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF #nullcon 2012: Programación 5</title>
+				<link>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-programacion-5/</link>
+				<pubDate>Mon, 30 Jan 2012 17:48:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-programacion-5/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Bueno llegamos a la quinta prueba de la categoría y que como veremos no tiene nada de programación, a menos que te quieras crear tu propio crackeador de MD5.&lt;/p&gt;&#xA;&lt;p&gt;La prueba consistía en lo siguiente: tenemos una &lt;a href=&#34;http://www.nullcon.net//challenge/plevel-5-salt.asp&#34;&gt;página&lt;/a&gt; dónde introducimos cualquier texto y nos devolvía un hash. Si miramos el código fuente de dicha página una vez nos ha dado el hash, encontramos una pista:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: html&#34;&gt;&lt;!-- password + salt = md5 hash --&gt;&lt;/pre&gt;&#xA;&lt;p&gt;Es decir, password en este case es el texto que nosotros introducimos, a éste se le añade un texto que no conocemos (&lt;em&gt;salt&lt;/em&gt;) y se calcula el MD5. Nuestro objetivo es averiguar dicha &lt;em&gt;salt&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Inyección de SQL con raw MD5 hashes</title>
+				<link>https://www.cyberhades.com/2010/11/29/inyeccion-de-sql-con-raw-md5-hashes/</link>
+				<pubDate>Mon, 29 Nov 2010 04:47:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/29/inyeccion-de-sql-con-raw-md5-hashes/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;sqlinjection by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sqlinjection_5216898712_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sqlinjection_5216898712_o_opt.jpg&#34; alt=&#34;sqlinjection&#34; width=&#34;450&#34; height=&#34;313&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Acabo de leer en este &lt;a href=&#34;http://cvk.posterous.com/sql-injection-with-raw-md5-hashes?&#34;&gt;post&lt;/a&gt;, sobre esta nueva técnica, al menos nueva para mi, sobre la &lt;a href=&#34;http://es.wikipedia.org/wiki/Inyecci%C3%B3n_SQL&#34;&gt;inyección de código SQL&lt;/a&gt; usando raw &lt;a href=&#34;http://es.wikipedia.org/wiki/MD5&#34;&gt;MD5 hashes&lt;/a&gt;.&#xA;&lt;p&gt;Normalmente la autentificación (más común y sencilla) de un usuario en una aplicación web, suele lanzar una query de este tipo:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;SELECT usuario FROM usuarios WHERE password = (hash del password)&lt;/pre&gt;&#xA;&lt;p&gt;Es decir, una vez hayamos introducido los credenciales, lo que realmente comparamos con &amp;ldquo;password&amp;rdquo; es su hash, porque tu no guardas los passwords en texto plano, ¡a qué no! (Nota, hoy en día el uso de MD5 no se aconseja).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Servicio online de búsqueda de hashes MD5</title>
+				<link>https://www.cyberhades.com/2010/03/27/servicio-online-de-busqueda-de-hashes-md5/</link>
+				<pubDate>Sat, 27 Mar 2010 03:49:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/27/servicio-online-de-busqueda-de-hashes-md5/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12979  aligncenter&#34; title=&#34;hash&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/hash.jpg&#34; alt=&#34;&#34; width=&#34;510&#34; height=&#34;383&#34; /&gt;&lt;/p&gt;&#xA;Un hash es la forma más común a la hora de guardar una contraseña en una base de datos. Por que es un mecanismo de cifrado de sólo un camino, lo que quiere decir que a través del hash no podemos averiguar la contraseña, a menos, que generemos los hashes para todas las contraseñas conocidas y los guardemos en algún medio que nos permita su búsqueda a posteriori, como una base de datos.&#xA;&lt;p&gt;Ya son muchos los servicios online que almacenan bases de datos gigantes con millones de hashes pregenerados, también conocidas como Rainbow Tables y de las que ya en cyberhades hemos hecho &lt;a href=&#34;http://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/&#34;&gt;referencia&lt;/a&gt; alguna vez.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

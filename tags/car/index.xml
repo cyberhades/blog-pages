@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Car on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/car/</link>
+		<description>Recent content in Car on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Jul 2014 03:33:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/car/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Manual del coche para hackers</title>
+				<link>https://www.cyberhades.com/2014/07/17/manual-del-coche-para-hackers/</link>
+				<pubDate>Thu, 17 Jul 2014 03:33:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/17/manual-del-coche-para-hackers/</guid>
+				<description>&lt;a title=&#34;front-cover.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/front-coverjpg_14486971119_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/front-coverjpg_14486971119_o_opt.jpg&#34; alt=&#34;front-cover.jpg&#34; width=&#34;355&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://opengarages.org/&#34;&gt;opengarages.org&lt;/a&gt; ha publicado un libro titulado: &lt;a href=&#34;http://opengarages.org/handbook/&#34;&gt;Car Hacker&amp;rsquo;s Handbook&lt;/a&gt;. Éste trata de como podemos &amp;ldquo;atacar&amp;rdquo; a los sistemas de los coches modernos, que cada vez usan más tecnología moderna como: acceso a internet, Wifi, bluetooth, etc.&lt;/p&gt;&#xA;&lt;p&gt;El libro contempla varios vectores de ataques con los que se podrían comprometer la seguridad de los vehículos. Simplemente echando un vistazo al índice da un poco de escalofrío:&lt;/p&gt;&#xA;&lt;ul style=&#34;color: #000000;&#34;&gt;&#xA;&#x9;&lt;li&gt;Intro&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Understanding Attack Surfaces&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Infotainment Systems&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Vehicle Communication Systems&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Engine Control Unit&lt;/li&gt;&#xA;&#x9;&lt;li&gt;CAN Bus Reversing Methodology&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Breaking the Vehicle&lt;/li&gt;&#xA;&#x9;&lt;li&gt;CAN Bus Tools&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Weaponizing CAN Findings&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Attacking TPMS&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Ethernet Attacks&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Attacking Keyfobs and Immobilizers&lt;/li&gt;&#xA;&#x9;&lt;li&gt;FLASHBACK - Hotwiring&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Attacking ECUs and other Embedded Systems&lt;/li&gt;&#xA;&#x9;&lt;li&gt;What does your hacker garage need?&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;El libro lo puedes comprar en papel o de forma electrónica desde &lt;a href=&#34;http://www.amazon.com/2014-Hackers-Manual-Craig-Smith/dp/0990490106/ref=sr_1_1?ie=UTF8&amp;amp;qid=1405445024&amp;amp;sr=8-1&amp;amp;keywords=2014+car+hacker%27s+manual&#34;&gt;Amazon&lt;/a&gt; o &lt;a href=&#34;http://www.barnesandnoble.com/w/2014-car-hackers-manual-craig-smith/1119918583?ean=9780990490111&#34;&gt;Barnes &amp;amp; Noble&lt;/a&gt;, pero también lo puedes descargar de forma totalmente gratuita en formato &lt;a href=&#34;http://opengarages.org/handbook/2014_car_hackers_handbook.pdf&#34;&gt;PDF&lt;/a&gt; o &lt;a href=&#34;http://opengarages.org/handbook/2014_car_hackers_handbook.epub&#34;&gt;ePub&lt;/a&gt; y tienen una licencia &lt;a href=&#34;http://creativecommons.org/licenses/by-nc-sa/3.0/&#34;&gt;Creative Commons Attribution-Noncommercial-ShareAlike&lt;/a&gt;.&#xA;&lt;p&gt;PD: en el momento de publicar esta entrada, el sitio web está muy lento posiblemente por el volumen de tráfico que la divulgación del libro por muchos otros medios. Así que paciencia :)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>War Texting, weaponizing Machine 2 Machine</title>
+				<link>https://www.cyberhades.com/2011/08/11/war-texting-weaponizing-machine-2-machine/</link>
+				<pubDate>Thu, 11 Aug 2011 04:16:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/11/war-texting-weaponizing-machine-2-machine/</guid>
+				<description>&lt;a title=&#34;remote_image20110730-9437-hq8yw0-0.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/remote_image20110730-9437-hq8yw0-0jpg_6031163444_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/remote_image20110730-9437-hq8yw0-0jpg_6031163444_o_opt.jpg&#34; alt=&#34;remote_image20110730-9437-hq8yw0-0.jpg&#34; width=&#34;320&#34; height=&#34;212&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Una de las charlas que más expectación a levantado en la &lt;a href=&#34;https://www.blackhat.com/html/bh-us-11/bh-us-11-home.html&#34;&gt;Black Hat 2011&lt;/a&gt;, es la que dieron los investigadores Don Bailey y Matthew Solnik de iSec Partners.&lt;/p&gt;&#xA;&lt;p&gt;En la presentación demostraron como los dispositivos &lt;a href=&#34;http://es.wikipedia.org/wiki/M2M&#34;&gt;M2M&lt;/a&gt; (Machine 2 Machine) son vulnerables a una técnica que definen como &amp;ldquo;War texting&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;Básicamente es como hacer un &lt;a href=&#34;http://es.wikipedia.org/wiki/MitM&#34;&gt;MITM&lt;/a&gt; entre los dispositivos que hablan entre ellos y de esta forma poder esnifar los datos de autenticación usados y mandando mensajes al dispositivo receptor usando SMS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;Hackeando&#34; coches de policía</title>
+				<link>https://www.cyberhades.com/2011/05/03/hackeando-coches-de-policia/</link>
+				<pubDate>Tue, 03 May 2011 18:12:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/03/hackeando-coches-de-policia/</guid>
+				<description>&lt;a title=&#34;Selection_007.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_007png_5684288400_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_007png_5684288400_o_opt.png&#34; alt=&#34;Selection_007.png&#34; width=&#34;500&#34; height=&#34;350&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Muchas veces hemos visto en el telediario la típica fuga de delicuentes por las carreteras de los EEUU perseguido no por uno, si no por varios coches de policías. Cualquier sistema de seguridad de seguridad que ayude a la captura de dichos individuos, no sólo en perseciones por la carretera, sino en cualquier otra situación donde se cometa un delito, es poca.&lt;/p&gt;&#xA;&lt;p&gt;Una de las medidas de seguridad que ha adoptado la policía en los EEUU es la instalación de sistemas de vídeo &lt;strong&gt;conectados a la central&lt;/strong&gt; que toque para la grabación de situaciones que lo requiera.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ex-empleado deshabilita más de 100 coches remotamente</title>
+				<link>https://www.cyberhades.com/2010/03/18/ex-empleado-deshabilita-mas-de-100-coches-remotamente/</link>
+				<pubDate>Thu, 18 Mar 2010 03:41:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/18/ex-empleado-deshabilita-mas-de-100-coches-remotamente/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12813  aligncenter&#34; title=&#34;towed-car&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/towed-car.jpg&#34; alt=&#34;&#34; width=&#34;454&#34; height=&#34;340&#34; /&gt;&lt;/p&gt;&#xA;Un concesionario de coches en Austin, Texas, recibió las quejas de más de 100 de sus clientes por problemas con su coche. Algunos no podían arrancar el coche y otros se quejaban de que el coche empezaba a pitar de forma descontrolada por las noches y la única forma de pararlo era desconectando la batería del mismo. Suena gracioso, pero ponte en su situación!&#xA;&lt;p&gt;El concesionario se dio cuenta de dónde venía el problema cuando reiniciaban unas cajas negras que instalan detrás del salpicadero de sus coches. Estás cajas se comunican con un sistema central (sitio web) a través de un sistema de mensajes (paging system) y son usadas para inmovilizar el vehículo en caso de que el cliente deje de pagar (&lt;a href=&#34;http://www.payteck.cc/&#34;&gt;Pay Techologies&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Conduciendo desde tu iPhone</title>
+				<link>https://www.cyberhades.com/2009/11/14/conduciendo-desde-tu-iphone/</link>
+				<pubDate>Sat, 14 Nov 2009 10:20:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/14/conduciendo-desde-tu-iphone/</guid>
+				<description>&lt;p&gt;A esto se le llama un persona de recursos. No te pierdas el vídeo creado por la gente de &lt;a href=&#34;http://www.engineerawesome.com/&#34;&gt;Waterloo Labs&lt;/a&gt;, donde nos muestran como han creado un sistema, totalmente casero, para conducir desde un iPhone.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;560&#34; height=&#34;340&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/_x5IziyOcAg&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;560&#34; height=&#34;340&#34; src=&#34;http://www.youtube.com/v/_x5IziyOcAg&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

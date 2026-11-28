@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Emulation on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/emulation/</link>
+		<description>Recent content in Emulation on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Aug 2010 03:04:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/emulation/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title> Emulador de Game Boy escrito en Javascript: La Memoria</title>
+				<link>https://www.cyberhades.com/2010/08/11/emulador-de-game-boy-escrito-en-javascript-la-memoria/</link>
+				<pubDate>Wed, 11 Aug 2010 03:04:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/11/emulador-de-game-boy-escrito-en-javascript-la-memoria/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gameboy_4831480676_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;200&#34; height=&#34;240&#34; /&gt;&lt;/p&gt;&#xA;Ya podemos leer el segundo post sobre la emulación de una Game Boy en javascript. En &lt;a href=&#34;http://imrannazar.com/GameBoy-Emulation-in-JavaScript:-Memory&#34;&gt;esta ocasión&lt;/a&gt; trata sobre el funcionamiento de la memoria.&#xA;&lt;p&gt;Ya hablamos del primer post &lt;a href=&#34;http://www.cyberhades.com/2010/07/26/emulador-de-game-boy-escrito-en-javascript/&#34;&gt;aquí&lt;/a&gt; el cual hablaba sobre la CPU.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Laboratorio de física</title>
+				<link>https://www.cyberhades.com/2010/04/11/laboratorio-de-fisica/</link>
+				<pubDate>Sun, 11 Apr 2010 03:25:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/11/laboratorio-de-fisica/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13266  aligncenter&#34; title=&#34;fisica1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/fisica1.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;561&#34; /&gt;&lt;/p&gt;&#xA;Desde &lt;a href=&#34;http://www.myphysicslab.com/index.html&#34;&gt;myphisycallb&lt;/a&gt; podemos acceder a una serie de applets que emulan diferentes aspectos de la física. Dispones de emulaciones de muelles, péndulos, moléculas, colisiones, etc. Dichos applets también nos permiten personalizar el comportamiento de los objetos involucrados, como la gravedad, elasticidad, longitud, etc.</description>
+			</item>
+	</channel>
+</rss>

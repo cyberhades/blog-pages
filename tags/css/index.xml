@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>CSS on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/css/</link>
+		<description>Recent content in CSS on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 20 May 2013 17:12:56 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/css/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Intro original de Star Wars en HTML, CSS y JavaScript</title>
+				<link>https://www.cyberhades.com/2013/05/20/intro-original-de-star-wars-en-html-css-y-javascript/</link>
+				<pubDate>Mon, 20 May 2013 17:12:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/20/intro-original-de-star-wars-en-html-css-y-javascript/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;StarWarsIntroCode by CyberHades, on Flickr&#34; href=&#34;http://codepen.io/TimPietrusky/pen/eHGfj&#34;&gt;&lt;img alt=&#34;StarWarsIntroCode&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/starwarsintrocode_8757427145_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;263&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;En&lt;a href=&#34;http://codepen.io/TimPietrusky/pen/eHGfj&#34;&gt; este enlace&lt;/a&gt; o haciendo click en la imagen que encabeza este post, puedes verlo en ejecución con su código fuente correspondiente en &lt;strong&gt;HTML&lt;/strong&gt;, &lt;strong&gt;CSS&lt;/strong&gt; y &lt;strong&gt;JavaScript&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo perder peso en el navegador</title>
+				<link>https://www.cyberhades.com/2013/03/15/como-perder-peso-en-el-navegador/</link>
+				<pubDate>Fri, 15 Mar 2013 02:08:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/15/como-perder-peso-en-el-navegador/</guid>
+				<description>&lt;a title=&#34;superman.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/supermanpng_8557748533_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;superman.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/supermanpng_8557748533_o_opt.png&#34; width=&#34;320&#34; height=&#34;393&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El rendimiento de una aplicación web es fundamental. Al usuario no le gusta esperar y cada vez que acceda a tu aplicación web y se mueva por ella, quiere que sea amigable, de utilidad obviamente y por supuesto que sea rápida. Por ahí afuera puedes encontrar cientos o miles de sitios con trucos y buenas prácticas para hacer que tu sitio web responda lo más rápido posible.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Mario 5 escrito en Javascript, incluye código fuente</title>
+				<link>https://www.cyberhades.com/2012/06/08/mario-5-escrito-en-javascript-incluye-codigo-fuente/</link>
+				<pubDate>Fri, 08 Jun 2012 02:17:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/08/mario-5-escrito-en-javascript-incluye-codigo-fuente/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/articlepng_7350045386_o_opt.png&#34; alt=&#34;mario5&#34; /&gt;&#xA;&lt;p&gt;Son muchos los juegos y otras aplicaciones que se han portado al navegador creando estos en Javascript. Especialmente desde que se liberó HTML5 y CSS3. Estas dos tecnologías junto con la potencia infravalorada de Javascript se pueden hacer cosas muy interesantes.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.codeproject.com/Articles/396959/Mario5&#34;&gt;esta entrada&lt;/a&gt; nos van explicando paso a paso la creación de este Mario 5, con trozos de código, HTML y CSS y sus correspondientes explicaciones. Además si eres capaz de entender y seguir el artículo podrás incluso fácilmente extender este mismo juego.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Juego creado íntegramente en CSS</title>
+				<link>https://www.cyberhades.com/2012/01/19/juego-creado-integramente-en-css/</link>
+				<pubDate>Thu, 19 Jan 2012 18:44:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/19/juego-creado-integramente-en-css/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://jsrun.it/GeckoTang/4rXg/&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/juegocss_6726509673_o_opt.jpg&#34; alt=&#34;JuegoCSS&#34; width=&#34;338&#34; height=&#34;393&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Este sencillo juego que puedes ver aquí, está creado íntegramente en &lt;a href=&#34;http://es.wikipedia.org/wiki/Hojas_de_estilo_en_cascada&#34;&gt;CSS&lt;/a&gt; (no hay javascript). Puedes echarle un &lt;a href=&#34;view-source:http://jsrun.it/GeckoTang/4rXg/&#34;&gt;vistazo al código&lt;/a&gt; (enlace al código con &lt;em&gt;Chrome&lt;/em&gt;) y verás que es cierto. Podríamos catalogar este programa de &lt;strong&gt;programación CSS extrema&lt;/strong&gt;, ya que el sistema de funcionamiento es bastante ingenioso. Por ejemplo, las imágenes utilizadas para los elementos gráficos, están incorporadas en formato&lt;a href=&#34;http://es.wikipedia.org/wiki/Png&#34;&gt; png&lt;/a&gt; y codificados en&lt;a href=&#34;http://es.wikipedia.org/wiki/Base64&#34;&gt; base64&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Un código fuente muy interesante para echarle un vistazo y aprender un poco más sobre CSS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>0day CSS exploit en IE sobre Windows 7</title>
+				<link>https://www.cyberhades.com/2010/12/20/0day-css-exploit-en-ie-sobre-windows-7/</link>
+				<pubDate>Mon, 20 Dec 2010 22:45:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/20/0day-css-exploit-en-ie-sobre-windows-7/</guid>
+				<description>&lt;p&gt;Aquí os dejo un vídeo que acaban de publicar en la web de &lt;a href=&#34;http://www.offensive-security.com&#34;&gt;Offensive Security&lt;/a&gt;, donde muestran como sobre un Windows 7 totalmente actualizado, ejecutan código local a través de un ataque CSS contra IE, en esta caso abren la calculadora.&lt;/p&gt;&#xA;&lt;iframe src=&#34;http://player.vimeo.com/video/18023495&#34; width=&#34;400&#34; height=&#34;250&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/18023495&#34;&gt;Internet Explorer CSS 0day on Windows 7&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/user3671545&#34;&gt;Offensive Security&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;Esta es la &lt;a href=&#34;http://www.offensive-security.com/offsec/internet-explorer-css-0day-on-windows-7/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=internet-explorer-css-0day-on-windows-7&#34;&gt;entrada original&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>Tutorial, Mastering CSS Parte 1 y 2</title>
+				<link>https://www.cyberhades.com/2009/08/16/tutorial-mastering-css-parte-1/</link>
+				<pubDate>Sun, 16 Aug 2009 01:02:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/16/tutorial-mastering-css-parte-1/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7800 aligncenter&#34; title=&#34;css-awesome&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/08/css-awesome.jpg&#34; alt=&#34;css-awesome&#34; width=&#34;157&#34; height=&#34;155&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ultimamente vengo trasteando un poco con &lt;a href=&#34;http://es.wikipedia.org/wiki/Css&#34;&gt;CSS&lt;/a&gt;, uno de los lenguajes más importantes para crear webs con un diseño avanzado. Tanto si eres nuevo o un usuario experimentado, este tutorial es &lt;strong&gt;excelente para aprender o mejorar&lt;/strong&gt; este lenguaje artificial &lt;strong&gt;para crear hojas de estilo&lt;/strong&gt; para &lt;a href=&#34;http://es.wikipedia.org/wiki/HTML&#34;&gt;HTML&lt;/a&gt; o &lt;a href=&#34;http://es.wikipedia.org/wiki/XML&#34;&gt;XML&lt;/a&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/XHTML&#34;&gt;XHTML&lt;/a&gt;). Algunas de las técnicas mostradas también usan &lt;a href=&#34;http://es.wikipedia.org/wiki/Javascript&#34;&gt;Javascript&lt;/a&gt; y XHTML.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;De momento esto es lo que hay publicado (en inglés):&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Css&#34;&gt;Parte 1&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

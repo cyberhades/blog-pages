@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Flash Player on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/flash-player/</link>
+		<description>Recent content in Flash Player on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 17 Sep 2010 13:33:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/flash-player/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Star Trek requires Flash Player 258.1</title>
+				<link>https://www.cyberhades.com/2010/09/17/requires-flash-player-258-1/</link>
+				<pubDate>Fri, 17 Sep 2010 13:33:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/17/requires-flash-player-258-1/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;star trek flash player by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/star-trek-flash-player_4998587604_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/star-trek-flash-player_4998587604_o_opt.jpg&#34; alt=&#34;star trek flash player&#34; width=&#34;221&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Link &lt;a href=&#34;http://abstrusegoose.com/303&#34; target=&#34;_blank&#34;&gt;abstrusegoose&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Flash &#43; Firefox &#43; Karmic Koala 64bits</title>
+				<link>https://www.cyberhades.com/2009/11/09/flash-firefox-karmic-koala-64bits/</link>
+				<pubDate>Mon, 09 Nov 2009 23:04:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/09/flash-firefox-karmic-koala-64bits/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-556  aligncenter&#34; title=&#34;adobe_flash_1470_14701&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/adobe_flash_1470_14701.jpg&#34; alt=&#34;adobe_flash_1470_14701&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Después de haber instalado la última versión de Ubuntu (Karmic Koala) todo ha ido de maravilla y la verdad es que estoy muy contento con el sistema por ahora. Pero nada en esta vida es perfecto y hoy me tropecé con el que es uno de los talones de aquiles en Linux a día de hoy, Flash!&#xA;Me di cuenta de que los vídeos empotrados en páginas web no funcionaban. Podía ver la imagen de uno de los fotogramas, pero cuando pulsaba play dicho vídeo no se movía. Así que buscando en el &lt;a href=&#34;http://www.google.com&#34;&gt;sabio&lt;/a&gt;, di con esta &lt;a href=&#34;http://adammichaelroach.com/blog/110309-installing-adobe-flash-64-bit-ubuntu-910-karmic-koala&#34;&gt;entrada&lt;/a&gt; donde la solución que propone el autor me funcionó a la perfección&amp;hellip; por ahora. Un apunte más, el sistema que uso es 64 bits.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

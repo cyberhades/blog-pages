@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Debug on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/debug/</link>
+		<description>Recent content in Debug on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Mar 2013 04:58:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/debug/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Colección de estructuras de datos del núcleo de Windows</title>
+				<link>https://www.cyberhades.com/2013/03/02/coleccion-de-estructuras-de-datos-del-nucleo-de-windows/</link>
+				<pubDate>Sat, 02 Mar 2013 04:58:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/02/coleccion-de-estructuras-de-datos-del-nucleo-de-windows/</guid>
+				<description>&lt;a title=&#34;figure_datastructure_1.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/figure_datastructure_1png_8520589256_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;figure_datastructure_1.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/figure_datastructure_1png_8520589256_o_opt.png&#34; width=&#34;500&#34; height=&#34;130&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Desde &lt;a href=&#34;http://www.codemachine.com/&#34;&gt;CodeMachine&lt;/a&gt; podemos acceder a un &lt;a href=&#34;http://www.codemachine.com/article_kernelstruct.html&#34;&gt;artículo&lt;/a&gt; muy útil para aquellos que de alguna forma tengan que enfrentarse a la ardua tarea de depurar una aplicación en Windows y tenga que tratar con algún driver del sistema o el propio núcleo.&lt;/p&gt;&#xA;&lt;p&gt;En dicho artículo se nos detallan varias de las estructuras de datos internas del núcleo de Windows. Por cada estructura se nos da una breve explicación sobre la misma, más algunos detalles sobres los campos más importantes de ésta.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurando sobre IRC</title>
+				<link>https://www.cyberhades.com/2009/10/17/depurando-sobre-irc/</link>
+				<pubDate>Sat, 17 Oct 2009 10:39:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/17/depurando-sobre-irc/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9012  aligncenter&#34; title=&#34;gdb&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/10/gdb.jpg&#34; alt=&#34;gdb&#34; width=&#34;200&#34; height=&#34;125&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Con la recién salida versión 7 de &lt;a href=&#34;http://www.gnu.org/software/gdb/&#34;&gt;gdb&lt;/a&gt;, el depurador por excelencia de &lt;a href=&#34;http://www.gnu.org/&#34;&gt;GNU&lt;/a&gt; y el soporte de &lt;a href=&#34;http://www.python.org/&#34;&gt;Python&lt;/a&gt; dentro del mismo, las posibilidades de depuración se han ampliado enormemente. En este &lt;a href=&#34;http://blogs.gnome.org/alexl/2009/10/09/gdb-over-irc/&#34;&gt;post&lt;/a&gt; podemos ver un ejemplo de como depurar una aplicación a través de &lt;a href=&#34;http://www.xchat.org/&#34;&gt;xchat&lt;/a&gt; usando un pequeño &lt;a href=&#34;http://www.gnome.org/~alexl/git/xchat-gdb.git/&#34;&gt;script en Python&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurando ficheros bash</title>
+				<link>https://www.cyberhades.com/2009/08/26/depurando-ficheros-bash/</link>
+				<pubDate>Wed, 26 Aug 2009 15:24:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/26/depurando-ficheros-bash/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-533  aligncenter&#34; title=&#34;300px-bash_screenshot&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/300px-bash_screenshot.png&#34; alt=&#34;300px-bash_screenshot&#34; width=&#34;300&#34; height=&#34;292&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos que tengan que lidiar con scripts escritos en Bash, en este &lt;a href=&#34;http://aymanh.com/how-debug-bash-scripts&#34;&gt;post&lt;/a&gt; hay algunos trucos que nos ayudarán a depurar y tracear la ejecución de los mismos.&#xA;Gracias al &lt;a href=&#34;http://aymanh.com/how-debug-bash-scripts&#34;&gt;post&lt;/a&gt; mencionado anteriormente, también me entero de la existencia de &lt;a href=&#34;http://bashdb.sourceforge.net/&#34;&gt;bashdb&lt;/a&gt;, un depurador para scripts Bash que desconocía por completo. Tiene muy buena pinta. Habrá que probarlo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

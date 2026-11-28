@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Organizar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/organizar/</link>
+		<description>Recent content in Organizar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Nov 2011 16:38:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/organizar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Proyecto de programación en Python para organizar ficheros de música MP3</title>
+				<link>https://www.cyberhades.com/2011/11/10/proyecto-de-programacion-en-python-para-organizar-ficheros-de-musica-mp3/</link>
+				<pubDate>Thu, 10 Nov 2011 16:38:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/10/proyecto-de-programacion-en-python-para-organizar-ficheros-de-musica-mp3/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;flowchart by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/flowchart_6332179454_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/flowchart_6332179454_o_opt.jpg&#34; alt=&#34;flowchart&#34; width=&#34;476&#34; height=&#34;381&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Excelente &lt;a href=&#34;http://www.pyroelectro.com/tutorials/mp3-tags-1/index.html&#34;&gt;proyecto/tutorial de PyroElectro&lt;/a&gt; para c&lt;strong&gt;rear un programa en&lt;a href=&#34;http://www.python.org/&#34;&gt; Python&lt;/a&gt; que organice toda tu música en MP3&lt;/strong&gt;. Para llevar a cabo esta tarea, que nos ahorrará mucho tiempo a la hora de guardar y ordenar nuestros ficheros de audio, &lt;strong&gt;se basa en los datos &lt;a href=&#34;http://www.id3.org/&#34;&gt;ID3&lt;/a&gt;&lt;/strong&gt;.  El objetivo es abrir cualquier número de ficheros MP3, leer los datos de la etiqueta ID3 y guardarlos según un determinado patrón.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>PStart, organiza tu dispositivo usb</title>
+				<link>https://www.cyberhades.com/2011/04/16/pstart-organiza-tu-dispositivo-usb/</link>
+				<pubDate>Sat, 16 Apr 2011 10:11:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/16/pstart-organiza-tu-dispositivo-usb/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;start03 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/start03_5623514335_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/start03_5623514335_o_opt.gif&#34; alt=&#34;start03&#34; width=&#34;200&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ahora que todos tenemos pendrives de 8,16,32GB etc donde almacenamos de todo, no viene mal &lt;strong&gt;instalar alguna aplicación para organizarlas para acceder más rápidamente a ellas. &lt;/strong&gt;Ya lleva tiempo publicada pero ahora se vuelve más interesante que nunca.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.pegtop.de/start/&#34;&gt;PStart &lt;/a&gt;se instala en el dispositivo usb (antes he mencionado pendrives pero también se puede usar en discos duros externos) como un lanzador de aplicaciones y ubicaciones. Puedes ejecutarlo y luego definir qué &lt;strong&gt;aplicaciones&lt;/strong&gt; importantes &lt;a href=&#34;http://www.pegtop.de/start/portableapps.htm&#34;&gt;portables&lt;/a&gt; tienes en el dispositivo y &lt;strong&gt;también ubicaciones,&lt;/strong&gt; así como&lt;strong&gt; notas &lt;/strong&gt;(este es especialmente útil), &lt;strong&gt;búsquedas&lt;/strong&gt;, etc .&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

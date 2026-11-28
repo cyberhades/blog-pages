@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Generator on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/generator/</link>
+		<description>Recent content in Generator on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 15 Jun 2011 23:00:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/generator/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Generador de llaves casero</title>
+				<link>https://www.cyberhades.com/2011/06/15/generador-de-llaves-casero/</link>
+				<pubDate>Wed, 15 Jun 2011 23:00:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/15/generador-de-llaves-casero/</guid>
+				<description>&lt;a title=&#34;in_lock-700x466.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/in_lock-700x466jpg_5837302144_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/in_lock-700x466jpg_5837302144_o_opt.jpg&#34; alt=&#34;in_lock-700x466.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hablamos de un generador de llaves de verdad, de esas que usas para entrar y salir de casa por ejemplo. Vale, alguno usará el bluetooth del móvil o una patada ninja para abrir la puerta, pero seguro que es la minoría.&lt;/p&gt;&#xA;&lt;p&gt;Con la ayuda de una &lt;a href=&#34;http://reprap.org/wiki/Main_Page&#34;&gt;impresora RepRap&lt;/a&gt; 3D, reglas, calibradores, un puñado de llaves y cerraduras compradas en &lt;a href=&#34;http://www.ebay.com&#34;&gt;eBay&lt;/a&gt; y &lt;a href=&#34;http://www.openscad.org/&#34;&gt;OpenSCAD&lt;/a&gt;, podemos ver en &lt;a href=&#34;http://eclecti.cc/hardware/physical-keygen-duplicating-house-keys-on-a-3d-printer&#34;&gt;esta entrada&lt;/a&gt; como crearte tu propio generador de llaves.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Mochila que genera electricidad</title>
+				<link>https://www.cyberhades.com/2009/10/02/mochila-que-genera-electricidad/</link>
+				<pubDate>Fri, 02 Oct 2009 14:39:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/02/mochila-que-genera-electricidad/</guid>
+				<description>&lt;p&gt;En este vídeo visto en &lt;a href=&#34;http://hackaday.com/2009/10/01/power-generating-backpack/&#34;&gt;Hack a day&lt;/a&gt;, podemos ver una introducción a esta mochila que incorpora un mecanismo capaz de generar energía con el movimiento producido cuando andamos o corremos. Pensada sobre todo para el campo militar, donde los soldados podrían aliviar la carga que tienen que soportar por el transporte de baterías para el equipamiento que tienen que transportar. También podría ser ideal para el senderismo, mientras que vas andando por la montaña puedes ir recargando tu GPS o teléfono móvil. También incorpora un monitor de carga y un regulador de energía.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

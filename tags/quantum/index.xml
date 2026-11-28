@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Quantum on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/quantum/</link>
+		<description>Recent content in Quantum on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 02 Oct 2011 03:58:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/quantum/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Videos sobre computación cuántica</title>
+				<link>https://www.cyberhades.com/2011/10/02/videos-sobre-computacion-cuantica/</link>
+				<pubDate>Sun, 02 Oct 2011 03:58:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/02/videos-sobre-computacion-cuantica/</guid>
+				<description>&lt;a title=&#34;quantum_computing.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/quantum_computingjpg_6202347506_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/quantum_computingjpg_6202347506_o_opt.jpg&#34; alt=&#34;quantum_computing.jpg&#34; width=&#34;500&#34; height=&#34;355&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En el &lt;a href=&#34;http://michaelnielsen.org/blog&#34;&gt;blog de Michael Nielsen&lt;/a&gt;, podemos encontrar una serie de &lt;a href=&#34;http://michaelnielsen.org/blog/quantum-computing-for-the-determined/&#34;&gt;21 vídeos&lt;/a&gt; dónde nos explica el modelo base de la computación cuántica entre otras cosas.&lt;/p&gt;&#xA;&lt;p&gt;Según el autor, para poder entender los vídeos se debe tener una buena base de álgebra linear, así como sentirte cómodo con nueva terminología matemática.&lt;/p&gt;&#xA;&lt;p&gt;Cada uno de los vídeos trata de explicar un concepto básico, desde la mecánica a la computación cuántica. Estos están inspirado en la &lt;a href=&#34;http://www.khanacademy.org/&#34;&gt;Khan Academy&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

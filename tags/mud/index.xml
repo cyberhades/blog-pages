@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MUD on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mud/</link>
+		<description>Recent content in MUD on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 12 May 2012 09:00:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mud/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo hacer tu propia aventura de texto usando Python</title>
+				<link>https://www.cyberhades.com/2012/05/12/como-hacer-tu-propia-aventura-de-texto-usando-python/</link>
+				<pubDate>Sat, 12 May 2012 09:00:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/12/como-hacer-tu-propia-aventura-de-texto-usando-python/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;zork by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/zork_7178991582_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/zork_7178991582_o_opt.jpg&#34; alt=&#34;zork&#34; width=&#34;471&#34; height=&#34;463&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(El famoso juego &lt;a href=&#34;http://en.wikipedia.org/wiki/Zork&#34;&gt;Zork I&lt;/a&gt; en ejecución)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;... o cómo aprender Python creando una aventura de texto.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En principio puede parecer un poco extraño programar una aventura de texto en estos días con esos espectaculares juegos con gráficos 3D alucinantes. Pero si eres tan viejuno como yo, recordarás esa magia de los juegos de texto (también llamados &#34;&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Aventura_conversacional&#34;&gt;conversacionales&lt;/a&gt;&lt;/em&gt;&#34; ó &lt;a href=&#34;http://en.wikipedia.org/wiki/MUD&#34;&gt;MUDs&lt;/a&gt;) los cuales algunos tenían gráficos estáticos, pero &lt;strong&gt;otros eran puro texto y nada más&lt;/strong&gt;. Estos juegos se acercan mucho a los juegos de rol, donde la imaginación hace el trabajo en vez de la&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Unidad_de_procesamiento_gr%C3%A1fico&#34;&gt; GPU&lt;/a&gt;&lt;/em&gt; ;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Realm of the Mad God: juego de fantasía online gratuito multiplayer estilo 8bits</title>
+				<link>https://www.cyberhades.com/2012/02/22/realm-of-the-mad-god-juego-de-fantasia-online-gratuito-multiplayer-estilo-8bits/</link>
+				<pubDate>Wed, 22 Feb 2012 21:14:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/22/realm-of-the-mad-god-juego-de-fantasia-online-gratuito-multiplayer-estilo-8bits/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/realm_6775200704_o_opt.jpg&#34; alt=&#34;Realm&#34; width=&#34;610&#34; height=&#34;445&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.realmofthemadgod.com/&#34;&gt;Realm Of The Mad God&lt;/a&gt;, es un &lt;strong&gt;juego al más estilo retro de los 80 multiplayer &lt;a href=&#34;http://es.wikipedia.org/wiki/MUD&#34;&gt;MUD&lt;/a&gt;&lt;/strong&gt;. Con sólo jugar un rato podrás comprobar lo adictivo que llega a ser. No es complicado, pasearte por escenarios, matar todo tipo de criaturas, recolectar oro e incluso visitar mazmorras. Tiene un tutorial al comienzo y es gratuito, con opción de pago para por ejemplo, tener dos personajes.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Es como sería un juego online en los 80, si hubiera existido Internet ;)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

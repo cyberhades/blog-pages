@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Modo XP on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/modo-xp/</link>
+		<description>Recent content in Modo XP on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 28 Apr 2009 10:30:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/modo-xp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Windows 7 incluirá un &#34;Modo Windows XP&#34;</title>
+				<link>https://www.cyberhades.com/2009/04/28/windows-7-llevara-un-modo-windows-xp/</link>
+				<pubDate>Tue, 28 Apr 2009 10:30:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/28/windows-7-llevara-un-modo-windows-xp/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34; alt=&#34;windows7.jpg&#34; width=&#34;277&#34; height=&#34;172&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Parece que Microsoft quiere que la gente acepte al nuevo &lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_7&#34;&gt;Windows 7&lt;/a&gt; y la mejor manera es dar la opción de poder convertirlo en un XP usando este modo. Pero no creas que es sólo estético, realmente este modo es una copia &lt;a href=&#34;http://es.wikipedia.org/wiki/Virtualizacion&#34;&gt;virtualizada&lt;/a&gt; de un &lt;strong&gt;Windows XP con Service Pack 3&lt;/strong&gt; (¿hay algo más compatible?) que se ejecuta bajo el programa &lt;a href=&#34;http://es.wikipedia.org/wiki/Virtual_PC&#34;&gt;Virtual PC&lt;/a&gt; que está perfectamente integrado y es totalmente amigable para el usuario no avanzado.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

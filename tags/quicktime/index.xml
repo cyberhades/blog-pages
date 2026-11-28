@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>QuickTime on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/quicktime/</link>
+		<description>Recent content in QuickTime on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 05 Sep 2010 17:10:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/quicktime/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>&#34;Jugando&#34; con QuickTime en Windows, por el blog SeguridadApple </title>
+				<link>https://www.cyberhades.com/2010/09/05/jugando-con-quicktime-en-windows-por-el-blog-seguridadapple/</link>
+				<pubDate>Sun, 05 Sep 2010 17:10:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/05/jugando-con-quicktime-en-windows-por-el-blog-seguridadapple/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/09/metaquick1.jpg&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/09/metaquick.png&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/09/metaquick1.png&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/09/metaquick2.jpg&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/09/metaquick3.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-15506 aligncenter&#34; title=&#34;metaquick&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/09/metaquick3.jpg&#34; alt=&#34;&#34; width=&#34;491&#34; height=&#34;148&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/09/metaquick.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;strong&gt;Apple también tiene problemas de seguridad&lt;/strong&gt; en todas sus plataformas y para estar al día sobre estos problemas y amenazas de seguridad, &lt;strong&gt;tienes que visitar el fantástico blog&lt;/strong&gt; &lt;a href=&#34;http://www.seguridadapple.com/&#34;&gt;SeguridadApple&lt;/a&gt;, donde &lt;strong&gt;podrás ver desde noticias hasta ejemplos prácticos&lt;/strong&gt; como este que comentamos aquí. Pero este artículo que vamos a comentar afecta al&lt;strong&gt; programa QuickTime de Apple en todas las versiones de Windows&lt;/strong&gt;.&#xA;&lt;p&gt;El post se llama &amp;ldquo;&lt;a href=&#34;http://www.seguridadapple.com/2010/09/explotando-con-metasploit-el-0-day-en.html&#34;&gt;Explotando con Metasploit el 0-day en QuickTime publicado por Reversemode&lt;/a&gt;&amp;rdquo; y en él tendrás una buena ocasión para ver una clase práctica de cómo utilizar un &lt;a href=&#34;http://en.wikipedia.org/wiki/Zero-day_attack&#34;&gt;exploit 0-day &lt;/a&gt;(detectado por &lt;a href=&#34;http://www.reversemode.com/&#34;&gt;Reversemode&lt;/a&gt;) usando &lt;a href=&#34;http://es.wikipedia.org/wiki/Metasploit&#34;&gt;metaesploit&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

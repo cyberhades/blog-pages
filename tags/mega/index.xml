@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mega on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mega/</link>
+		<description>Recent content in Mega on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 27 Mar 2009 12:00:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mega/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arduino Mega ya a la venta</title>
+				<link>https://www.cyberhades.com/2009/03/27/arduino-mega-ya-a-la-venta/</link>
+				<pubDate>Fri, 27 Mar 2009 12:00:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/27/arduino-mega-ya-a-la-venta/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/arduinomega.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-5410&#34; title=&#34;arduinomega&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/arduinomega.jpg&#34; alt=&#34;arduinomega&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya esta a la venta el Nuevo Arduino Mega en &lt;a href=&#34;http://www.bricogeek.com/shop/133-arduino-mega.html&#34;&gt;BricoGeek&lt;/a&gt; por 49 € + iva.&#xA;Como ya habiamos comentado en CyberHades el Nuevo Arduino Mega viene con más memoria para el programa, más RAM y más pines. 100% compatible con la versión Duemilanove.&lt;/p&gt;&#xA;&lt;p&gt;Para programarlo hay que usar la nueva &lt;a href=&#34;http://arduino.cc/en/Main/Software&#34;&gt;Version 0015&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ffffff;&#34;&gt;Características:&lt;/span&gt;&lt;/strong&gt;&#xA;Microcontrolador: ATmega1280&#xA;Tensión de alimentación: 5V&#xA;Tensión de entrada recomendada: 7-12V&#xA;Límite de entrada: 6-20V&#xA;&lt;strong&gt; Pines digitales: 54 (14 con PW&lt;/strong&gt;&lt;strong&gt;M)&lt;/strong&gt;&#xA;&lt;strong&gt; Entradas analógicas: 16&lt;/strong&gt;&#xA;Corriente máxima por pin: 40 mA&#xA;Corriente máxima para el pin 3.3V: 50 mA&#xA;Memoria flash: 128 KB (4 KB usado por el bootloader)&#xA;SRAM: 8 KB&#xA;EEPROM: 4 KB&#xA;Velocidad de reloj: 16 MHz&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nuevo Arduino MEGA</title>
+				<link>https://www.cyberhades.com/2009/03/18/nuevo-arduino-mega/</link>
+				<pubDate>Wed, 18 Mar 2009 15:52:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/18/nuevo-arduino-mega/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/arduino_mega.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/arduino_mega-300x162.jpg&#34; alt=&#34;arduino_mega&#34; title=&#34;arduino_mega&#34; width=&#34;300&#34; height=&#34;162&#34; class=&#34;aligncenter size-medium wp-image-5221&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Inminente incorporación de una nueva placa a la familia Arduino: &lt;strong&gt;Arduino MEGA&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Incluye mucha mas memoria, mas pines, etc.. pero siendo compatible con la anterior versión Duemilanove (Conserva los pines en la misma posición, lo que hace compatibles las placas Shield disponibles hasta el momento).&lt;/p&gt;&#xA;&lt;p&gt;Muy interesante la ampliación a&lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;strong&gt; &lt;/strong&gt;&lt;/span&gt;&lt;em&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;strong&gt;4 puertos serie&lt;/strong&gt;&lt;/span&gt;&lt;/em&gt;, ahora podremos conectar al mismo tiempo varios dispositivos que funcionen mediante un puerto série, como un GPS o un controlador Ethernet.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

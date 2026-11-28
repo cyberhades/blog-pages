@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Glenn Greenwald on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/glenn-greenwald/</link>
+		<description>Recent content in Glenn Greenwald on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Apr 2014 02:48:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/glenn-greenwald/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>TAILS, el sistema operativo usado por Edward Snowden</title>
+				<link>https://www.cyberhades.com/2014/04/17/tails-el-sistema-operativo-usado-por-edward-snowden/</link>
+				<pubDate>Thu, 17 Apr 2014 02:48:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/04/17/tails-el-sistema-operativo-usado-por-edward-snowden/</guid>
+				<description>&lt;a title=&#34;Snowden_1.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/snowden_1jpg_13906641794_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/snowden_1jpg_13906641794_o_opt.jpg&#34; alt=&#34;Snowden_1.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://tails.boum.org/index.en.html&#34;&gt;The Amnesic Incognito Live System&lt;/a&gt; o quizás más conocido como TAILS, es un sistema operativo de estos que puedes arrancar y usar desde un DVD, lápiz USB, tarjeta de memoria, etc. Más conocido como sistema vivo o Live.&lt;/p&gt;&#xA;&lt;p&gt;La principal característica de este sistema operativo es que está construido con la privacidad como pilar principal. Es un sistema Linux basado en Debian y que integra varias herramientas ya configuradas para usar la red Tor, GPG, OTR (Off The Record), cifrado de discos y particiones (LUKS), etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

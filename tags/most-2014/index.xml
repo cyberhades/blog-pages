@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Most 2014 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/most-2014/</link>
+		<description>Recent content in Most 2014 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 17 Jun 2014 15:35:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/most-2014/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Presentaciones de Mobile Security Technologies (MoST) 2014</title>
+				<link>https://www.cyberhades.com/2014/06/17/presentaciones-de-mobile-security-technologies-most-2014/</link>
+				<pubDate>Tue, 17 Jun 2014 15:35:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/06/17/presentaciones-de-mobile-security-technologies-most-2014/</guid>
+				<description>&lt;a title=&#34;most_2014.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/most_2014png_14257776700_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/most_2014png_14257776700_o_opt.png&#34; alt=&#34;most_2014.png&#34; width=&#34;169&#34; height=&#34;207&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://mostconf.org&#34;&gt;Mobile Security Technologies (MoST)&lt;/a&gt; es un conferencia de solamente un día en la que se reúnen y presentan los últimos avances en investigación sobre la seguridad en tecnologías móviles. Ésta tuvo lugar en San Jose, California, el pasado 17 de mayo.&lt;/p&gt;&#xA;&lt;p&gt;Las &lt;a href=&#34;http://mostconf.org/2014/&#34;&gt;presentaciones y trabajos presentados este año&lt;/a&gt; son las siguientes:&lt;/p&gt;&#xA;&lt;p style=&#34;color: #000000;&#34;&gt;&lt;b&gt;Data Driven Authentication: On the Effectiveness of User Behaviour Modelling with Mobile Device Sensors&lt;/b&gt; [&lt;a style=&#34;color: #666666;&#34; href=&#34;http://mostconf.org/2014/papers/s1p1.pdf&#34;&gt;Paper&lt;/a&gt;] [&lt;a style=&#34;color: #666666;&#34; href=&#34;http://mostconf.org/2014/slides/s1p1-slides.pdf&#34;&gt;Slides&lt;/a&gt;]&#xA;Gunes Kayacik, Mike Just, Lynne Baillie (&lt;i&gt;Glasgow Caledonian University&lt;/i&gt;), David Aspinall (&lt;i&gt;University of Edinburgh&lt;/i&gt;) and Nicholas Micallef (&lt;i&gt;Glasgow Caledonian University&lt;/i&gt;)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

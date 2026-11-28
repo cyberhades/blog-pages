@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>FET on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fet/</link>
+		<description>Recent content in FET on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 13 Jun 2011 22:22:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fet/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ya tenemos el primer circuito integrado de grafeno</title>
+				<link>https://www.cyberhades.com/2011/06/13/ya-tenemos-el-primer-circuito-integrado-de-grafeno/</link>
+				<pubDate>Mon, 13 Jun 2011 22:22:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/13/ya-tenemos-el-primer-circuito-integrado-de-grafeno/</guid>
+				<description>&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a title=&#34;FETGrafeno by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fetgrafeno_5830214806_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fetgrafeno_5830214806_o_opt.jpg&#34; alt=&#34;FETGrafeno&#34; width=&#34;453&#34; height=&#34;306&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y como no, tenía que ser &lt;a href=&#34;http://es.wikipedia.org/wiki/IBM&#34;&gt;IBM&lt;/a&gt; la primera en fabricarlo. Exactamente, el circuito integrado es un&lt;strong&gt; transistor FET &lt;/strong&gt;(&lt;a href=&#34;http://es.wikipedia.org/wiki/Transistor_de_efecto_campo&#34;&gt;Transistor de Efecto de Campo)&lt;/a&gt;. Ventajas, una es por ejemplo que este transistor podría trabajar a velocidades de &lt;a href=&#34;http://es.wikipedia.org/wiki/Hercio&#34;&gt;terahercios&lt;/a&gt; (10^12 Hercios). Otra gran ventaja (aparte de la ya famosa &lt;strong&gt;&lt;em&gt;superconductividad&lt;/em&gt;&lt;/strong&gt; que les caracteriza) es la temperatura, ya que los circuitos fabricados con &lt;a href=&#34;http://es.wikipedia.org/wiki/Grafeno&#34;&gt;grafeno&lt;/a&gt; se calientan mucho menos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Aún quedan algunos años hasta que los circuitos de grafeno sustituyan a los de silicio actuales, que por cierto, &lt;strong&gt;llegarán a su límite de integración a finales de esta década&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Creado el primer transistor superconductor</title>
+				<link>https://www.cyberhades.com/2008/12/06/creado-el-primer-transistor-superconductor/</link>
+				<pubDate>Sat, 06 Dec 2008 08:00:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/06/creado-el-primer-transistor-superconductor/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/transistor1.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2943  aligncenter&#34; title=&#34;transistor1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/transistor1-300x299.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;299&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(&lt;a href=&#34;http://www.porticus.org/bell/images/transistor1.jpg&#34;&gt;Foto del primer transistor&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Uno de los logros de la ciencia que hace tiempo venían buscando físicos de todo el mundo,  ya está aquí. Y esto promete ser una gran revolución en los ordenadores, ya que la velocidad de proceso de los mismos puede evolucionar y aumentar de forma espectacular.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El tipo de &lt;a href=&#34;http://es.wikipedia.org/wiki/Transistor&#34;&gt;transistor&lt;/a&gt; superconductor conseguido es un &lt;a href=&#34;http://es.wikipedia.org/wiki/Transistor_de_efecto_campo&#34;&gt;FET, transistor de efecto de campo&lt;/a&gt;, muy usado en aparatos digitales. Recuerda que el transistor es el componente básico de los microprocesadores.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

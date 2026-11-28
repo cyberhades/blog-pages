@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hotlink on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hotlink/</link>
+		<description>Recent content in Hotlink on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 21 Jan 2010 20:44:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hotlink/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Evitando el hotlink</title>
+				<link>https://www.cyberhades.com/2010/01/21/evitando-el-hotlink/</link>
+				<pubDate>Thu, 21 Jan 2010 20:44:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/21/evitando-el-hotlink/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;Queridos/as amigos/as, hemos tenido que tomar medidas contra el &lt;a href=&#34;http://blog.vermiip.es/2008/05/08/que-es-hotlink/&#34;&gt;hotlink&lt;/a&gt; (definición del blog &lt;a href=&#34;http://blog.vermiip.es&#34;&gt;vermip.es&lt;/a&gt;), así que desde aquí &lt;strong&gt;os pedimos por favor que nos aviséis&lt;/strong&gt; (en la página &#34;&lt;a href=&#34;http://www.cyberhades.com/info/&#34;&gt;Info&lt;/a&gt;&#34; tienes nuestros datos de contacto) de cualquier molestia que os pueda ocasionar para intentar resolverlo lo antes posible (sobre todo si os aparece la imágen de hotlink en algún lector rss).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¡Gracias por vuestra colaboración!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

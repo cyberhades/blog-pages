@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kaitai Struct on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/kaitai-struct/</link>
+		<description>Recent content in Kaitai Struct on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 22 Dec 2016 03:36:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/kaitai-struct/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Definiendo estructuras de datos desconocidas</title>
+				<link>https://www.cyberhades.com/2016/12/22/definiendo-estructuras-de-datos-desconocidas/</link>
+				<pubDate>Thu, 22 Dec 2016 03:36:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/12/22/definiendo-estructuras-de-datos-desconocidas/</guid>
+				<description>&lt;a title=&#34;kaitai_srtuct.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/kaitai_srtuctpng_31794843605_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/kaitai_srtuctpng_31794843605_o_opt.png&#34; alt=&#34;kaitai_srtuct.png&#34; width=&#34;500&#34; height=&#34;208&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando tenemos que enfrentarnos a ficheros binarios del tipo ELF, PE, etc, o cualquier otro tipo de fichero cuya estructura es conocida, es &amp;ldquo;relativamente fácil&amp;rdquo; extraer mucha información sobre los mismos. Cuando tenemos que lidiar con ficheros o simplemente datos binarios (paquetes de datos de red, datos en memoria, etc) cuya estructura es desconocida, es prácticamente imposible extraer información útil, a menos que le demos forma a los datos de forma que tenga sentido.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

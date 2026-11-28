@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Comprometido on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/comprometido/</link>
+		<description>Recent content in Comprometido on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 21 Feb 2016 15:57:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/comprometido/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Imágenes de Linux Mint comprometidas</title>
+				<link>https://www.cyberhades.com/2016/02/21/imagenes-de-linux-mint-comprometidas/</link>
+				<pubDate>Sun, 21 Feb 2016 15:57:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/02/21/imagenes-de-linux-mint-comprometidas/</guid>
+				<description>&lt;a title=&#34;linux-702x336.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux-702x336jpg_24540037624_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/linux-702x336jpg_24540037624_o_opt.jpg&#34; alt=&#34;linux-702x336.jpg&#34; width=&#34;500&#34; height=&#34;239&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La famosa distribución &lt;a href=&#34;http://www.linuxmint.com/&#34;&gt;Linux Mint&lt;/a&gt; (&lt;del&gt;el sitio está actualmente abajo&lt;/del&gt;), ha &lt;a href=&#34;http://blog.linuxmint.com/?p=2994&#34;&gt;publicado una entrada&lt;/a&gt; dónde avisan que las imágenes ISO de la versión 17.3 con el escrito Cinnamon han sido modificadas e incluyen una puerta trasera (&lt;em&gt;backdoor&lt;/em&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Aunque no se han dado detalles de lo ocurrido, parece que la intrusión se produjo a través de &lt;em&gt;Wordpress&lt;/em&gt;, desde donde los atacantes fueron capaces de conseguir una &lt;em&gt;shell&lt;/em&gt; en el sistema con permisos &lt;em&gt;www-data&lt;/em&gt; (normalmente el usuario propietario del contenido de dicha plataforma).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Apache comprometido</title>
+				<link>https://www.cyberhades.com/2009/08/28/apache-comprometido/</link>
+				<pubDate>Fri, 28 Aug 2009 17:39:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/28/apache-comprometido/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/09/hack-300x198.jpg&#34; alt=&#34;hack&#34; width=&#34;300&#34; height=&#34;198&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Según una nota en el blog the &lt;a href=&#34;http://blogs.apache.org/infra/entry/apache_org_downtime_initial_report&#34;&gt;Apache&lt;/a&gt;, el host del famoso servidor web ha sido comprometido. Por lo visto, el intruso accedió  través de una de las cuentas de backups hospedada en &lt;a href=&#34;http://minotaur.apache.org&#34;&gt;minotaur.apache.org&lt;/a&gt;, usando una llave SSH. El/los intrusos consiguieron subir algunos ficheros a &#xA;&lt;a href=&#34;https://www.apache.org&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   www.apache.org&#xA;&lt;/a&gt; incluso algunos CGI.&#xA;Hasta ahora se cree que ningún usuario ha sido afectado, pero todavía siguen con la investigación.&lt;/p&gt;&#xA;&lt;p&gt;Más información en &lt;a href=&#34;http://news.netcraft.com/archives/2009/08/28/apacheorg_compromised.html&#34;&gt;Netcraft&lt;/a&gt; y &lt;a href=&#34;http://blogs.zdnet.com/security/?p=4147&#34;&gt;ZDNet&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dingoo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dingoo/</link>
+		<description>Recent content in Dingoo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 15 Oct 2011 11:01:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dingoo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutorial paso a paso para construir tu propia máquina arcade en miniatura</title>
+				<link>https://www.cyberhades.com/2011/10/15/tutorial-paso-a-paso-para-construir-tu-propia-maquina-arcade-en-miniatura/</link>
+				<pubDate>Sat, 15 Oct 2011 11:01:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/15/tutorial-paso-a-paso-para-construir-tu-propia-maquina-arcade-en-miniatura/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/BiO08w9Y558?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este tutorial te ayudará a &lt;strong&gt;construir paso a paso una máquina recreativa totalmente funcional (además en Linux)&lt;/strong&gt;, pero si como yo, no tienes espacio en casa para montarte una de las grandes, a&lt;strong&gt;quí se explica la construcción de una pequeña, exactamente de 20x40x23&lt;/strong&gt;. ¿El secreto?, pues que el corazón es una fantástica &lt;a href=&#34;http://www.cyberhades.com/2010/05/19/dingoo-a320/&#34;&gt;Dingoo&lt;/a&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Overclock&#34;&gt;overcloked&lt;/a&gt;) &lt;strong&gt;A320&lt;/strong&gt; (yo tengo una y es espectacular) y la pantalla es un &lt;strong&gt;LCD de PS&lt;/strong&gt; (que se obtiene muy barato por eBay).&lt;/p&gt;&#xA;&lt;a title=&#34;arc_front_dingux by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/arc_front_dingux_6246015144_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/arc_front_dingux_6246015144_o_opt.jpg&#34; alt=&#34;arc_front_dingux&#34; width=&#34;640&#34; height=&#34;428&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ampliación de memoria para la Dingoo A320</title>
+				<link>https://www.cyberhades.com/2010/06/11/ampliacion-de-memoria-para-la-dingoo-a320/</link>
+				<pubDate>Fri, 11 Jun 2010 04:41:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/11/ampliacion-de-memoria-para-la-dingoo-a320/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/dingooram64MB1.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-14202&#34; title=&#34;dingooram64MB&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/06/dingooram64MB1.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;243&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;NOP y yo, &lt;a href=&#34;http://www.cyberhades.com/2010/05/19/dingoo-a320/&#34;&gt;ya sabéis que tenemos una Dingoo&lt;/a&gt;, y la verdad es que estamos muy contentos con ella. Sobre todo jugando a los juegos del&lt;a href=&#34;http://es.wikipedia.org/wiki/Multiple_Arcade_Machine_Emulator&#34;&gt; MAME&lt;/a&gt;, donde funciona casi mejor que en el mismo ordenador.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En HackADay, nos muestran un extenso y muy explicado tutorial para cambiar la memoria del A320, que son 32MB, a 64MB. Los chips se pueden encontrar en &lt;a href=&#34;http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&amp;amp;name=W9825G6EH-6-ND&#34;&gt;Digikey&lt;/a&gt; por &lt;strong&gt;12,50$&lt;/strong&gt; cada uno.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

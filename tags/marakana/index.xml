@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Marakana on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/marakana/</link>
+		<description>Recent content in Marakana on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 31 May 2011 04:32:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/marakana/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Marakana TechTV: Android bootcamp</title>
+				<link>https://www.cyberhades.com/2011/05/31/marakana-techtv-android-bootcamp/</link>
+				<pubDate>Tue, 31 May 2011 04:32:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/31/marakana-techtv-android-bootcamp/</guid>
+				<description>&lt;a title=&#34;java-android.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/java-androidjpg_5779264158_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/java-androidjpg_5779264158_o_opt.jpg&#34; alt=&#34;java-android.jpg&#34; width=&#34;500&#34; height=&#34;315&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con un total de 18 clases, ya no tienes excusas para iniciarte en el desarrollo de aplicaciones para Android si se te pasó alguna vez por la cabeza.&lt;/p&gt;&#xA;&lt;p&gt;Los vídeos tienen muy buena pinta y van desde una completa introducción a Android hasta el control de sensores de localización, pasando por la creación de servicios, manejo de base de datos, publicación en el mercado, etc&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=Mf7z_mrce00&#34;&gt;Clase 1 Parte 1 - A 9,000 foot overview&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=0gELwUFooaQ&#34;&gt;Clase 1 Parte 2 - Helloworld (anatomy of an Android app)&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=SW82-YOOMIs&#34;&gt;Clase 1 Parte 3 - Main Building Blocks&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=lESZqCflB0o&#34;&gt;Clase 1 Parte 4 - Android UI&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=Kkoh3gFMKQA&#34;&gt;Clase 2 Parte 1 - Spicing up the UI&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=7DQ4CRSBwLo&#34;&gt;Clase 2 Parte 2 - Drawables&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=rkN1ed35314&#34;&gt;Clase 2 Parte 3 - Traceview&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=uzJmi59b6oI&#34;&gt;Clase 2 Parte 4 - AsyncTask, Preferences, and Options Menu&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=jd_V7a6xhQc&#34;&gt;Clase 3 Parte 1 - Application Object&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=yfWsp9IHX1Y&#34;&gt;Clase 3 Parte 2 - Android Service Example&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=v61A90qlK9s&#34;&gt;Clase 3 Parte 3 - Databases&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=E3rQCB7IDsA&#34;&gt;Clase 4 Parte 1 - StatusData&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=wJOt0ANLOn0&#34;&gt;Clase 4 Parte 2 - TimelineActivity&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=FP2gElnwTSs&#34;&gt;Clase 4 Parte 3 - Lists and Adapters&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=VN3srmr70iY&#34;&gt;Clase 5 Parte 1 - BaseActivity&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=FDpawCaXNjo&#34;&gt;Clase 5 Parte 2 - Publishing to Android Market&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=3yt506_MBmU&#34;&gt;Clase 5 Parte 3 - BroadcastReceivers&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a rel=&#34;nofollow&#34; href=&#34;http://www.youtube.com/watch?v=aRhos52bZGA&#34;&gt;Clase 5 Parte 4 - Location Sensors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Fuente &lt;a href=&#34;http://www.youtube.com/user/MarakanaTechTV#g/c/E953C0B85B50AB62&#34;&gt;original&lt;/a&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

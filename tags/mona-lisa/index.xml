@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mona Lisa on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mona-lisa/</link>
+		<description>Recent content in Mona Lisa on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 24 Feb 2009 12:56:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mona-lisa/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mona Lisa en HTML</title>
+				<link>https://www.cyberhades.com/2009/02/24/mona-lisa-en-html/</link>
+				<pubDate>Tue, 24 Feb 2009 12:56:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/24/mona-lisa-en-html/</guid>
+				<description>&lt;p&gt;Aquí os dejo un video donde podéis ver la generación de la Mona Lisa en HTML usando notepad. No deja de ser curioso.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;425&#34; height=&#34;344&#34; data=&#34;http://www.youtube.com/v/xzpLKQTOp5k&amp;amp;hl=en&amp;amp;fs=1&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/xzpLKQTOp5k&amp;amp;hl=en&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

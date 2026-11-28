@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Back Track on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/back-track/</link>
+		<description>Recent content in Back Track on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 31 Jan 2010 12:22:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/back-track/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo crackear una WiFi con seguridad WEP (Video)</title>
+				<link>https://www.cyberhades.com/2010/01/31/como-crackear-una-wifi-con-seguridad-wep-video/</link>
+				<pubDate>Sun, 31 Jan 2010 12:22:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/31/como-crackear-una-wifi-con-seguridad-wep-video/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff0000;&#34;&gt;Aviso:&lt;/span&gt;&lt;/strong&gt; este es sólo un video instructivo, que sobre todo quiere hacer ver lo &lt;strong&gt;INSEGURO que es usar &lt;a href=&#34;http://es.wikipedia.org/wiki/WEP&#34;&gt;WEP&lt;/a&gt;&lt;/strong&gt; &lt;strong&gt;en una red WiFi&lt;/strong&gt;. No seas &lt;a href=&#34;http://es.wikipedia.org/wiki/Script_Kiddie&#34;&gt;script kiddie&lt;/a&gt; y usa este video como algo donde aprender un poco sobre seguridad (para hacer auditorías) y Linux.&lt;/p&gt;&#xA;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;489&#34; height=&#34;311&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/jETwvEDaJeQ&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;489&#34; height=&#34;311&#34; src=&#34;http://www.youtube.com/v/jETwvEDaJeQ&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; Se utiliza el fantástico &lt;em&gt;Live CD Linux&lt;/em&gt; llamado &lt;a href=&#34;http://www.backtrack-linux.org/&#34;&gt;Back Track &lt;/a&gt;&lt;strong&gt;4&lt;/strong&gt; para todo el proceso.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://lifehacker.com/5459822/crack-a-wi+fi-networks-wep-password-with-backtrack-the-fancy-video-version&#34;&gt;LifeHacker&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>TAS on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tas/</link>
+		<description>Recent content in TAS on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 05 Apr 2011 17:17:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Haciendo 4 Marios a la vez</title>
+				<link>https://www.cyberhades.com/2011/04/05/haciendo-4-marios-a-la-vez/</link>
+				<pubDate>Tue, 05 Apr 2011 17:17:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/05/haciendo-4-marios-a-la-vez/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=L_AerCVhoTM[/youtube]&lt;/p&gt;&#xA;&lt;p&gt;Esto fue posible a una técnica llamada &lt;a href=&#34;http://en.wikipedia.org/wiki/Tool-assisted_speedrun&#34;&gt;tool-assisted speedrun&lt;/a&gt; (TAS). Esto es en muy resumidas palabras ralentizar la velocidad de los frames  y así poder jugar &amp;ldquo;a cámara lenta&amp;rdquo;, normalmente usando un emulador.&lt;/p&gt;&#xA;&lt;p&gt;Esto me recuerda a mi Action Replay cuando lo ponía a cámara lenta para lanzar los penalties en los juegos de fútbol :p&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.wired.com/gamelife/2011/04/super-mario-quadrun/&#34;&gt;Wired&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

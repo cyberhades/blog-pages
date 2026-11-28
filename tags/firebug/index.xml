@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Firebug on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/firebug/</link>
+		<description>Recent content in Firebug on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 12 Feb 2009 13:00:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/firebug/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>LogDigger</title>
+				<link>https://www.cyberhades.com/2009/02/12/logdigger/</link>
+				<pubDate>Thu, 12 Feb 2009 13:00:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/12/logdigger/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4079 aligncenter&#34; title=&#34;firefoxlogo&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/01/firefoxlogo.jpg&#34; alt=&#34;firefoxlogo&#34; width=&#34;180&#34; height=&#34;178&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si eres programador Java y desarrollas sobre Firefox, esta extensión te puede interesar.&#xA;&lt;a href=&#34;http://logdigger.com/&#34; target=&#34;_self&#34;&gt;LogDigger&lt;/a&gt; es una extensión para Firefox y Firebug que recoje los mensajes de log de Log4j de peticiones de URL y los escribe en la consola de salida de Firebug.&#xA;LogDigger es gratis, tanto para uso personal como profesional.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

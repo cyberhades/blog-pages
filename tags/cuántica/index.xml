@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cuántica on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cu%C3%A1ntica/</link>
+		<description>Recent content in Cuántica on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 10 May 2013 10:00:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cu%C3%A1ntica/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Er docu der finde: ¿Y tú qué sabes?</title>
+				<link>https://www.cyberhades.com/2013/05/10/er-docu-der-finde-y-tu-que-sabes/</link>
+				<pubDate>Fri, 10 May 2013 10:00:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/10/er-docu-der-finde-y-tu-que-sabes/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/PL50Q0DoWag?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Videos sobre computación cuántica</title>
+				<link>https://www.cyberhades.com/2011/10/02/videos-sobre-computacion-cuantica/</link>
+				<pubDate>Sun, 02 Oct 2011 03:58:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/02/videos-sobre-computacion-cuantica/</guid>
+				<description>&lt;a title=&#34;quantum_computing.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/quantum_computingjpg_6202347506_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/quantum_computingjpg_6202347506_o_opt.jpg&#34; alt=&#34;quantum_computing.jpg&#34; width=&#34;500&#34; height=&#34;355&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En el &lt;a href=&#34;http://michaelnielsen.org/blog&#34;&gt;blog de Michael Nielsen&lt;/a&gt;, podemos encontrar una serie de &lt;a href=&#34;http://michaelnielsen.org/blog/quantum-computing-for-the-determined/&#34;&gt;21 vídeos&lt;/a&gt; dónde nos explica el modelo base de la computación cuántica entre otras cosas.&lt;/p&gt;&#xA;&lt;p&gt;Según el autor, para poder entender los vídeos se debe tener una buena base de álgebra linear, así como sentirte cómodo con nueva terminología matemática.&lt;/p&gt;&#xA;&lt;p&gt;Cada uno de los vídeos trata de explicar un concepto básico, desde la mecánica a la computación cuántica. Estos están inspirado en la &lt;a href=&#34;http://www.khanacademy.org/&#34;&gt;Khan Academy&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Loop Quantum Cosmology, o la teoría del Universo Reciclado</title>
+				<link>https://www.cyberhades.com/2009/01/03/loop-quantum-comology-o-la-teoria-del-universo-reciclado/</link>
+				<pubDate>Sat, 03 Jan 2009 13:11:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/03/loop-quantum-comology-o-la-teoria-del-universo-reciclado/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-3592  aligncenter&#34; title=&#34;beforebigbang1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/01/beforebigbang1.jpg&#34; alt=&#34;beforebigbang1&#34; width=&#34;500&#34; height=&#34;366&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Interesante teoría y muy completo artículo donde nos explica que el Universo actual fue la causa del colapso de otro Universo anterior, &lt;a href=&#34;http://chep.het.brown.edu/lqc.pdf&#34;&gt;LQC&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Por lo tanto existió otro Universo que colapsó en un momento del tiempo y dio lugar al nuestro, con lo que se abren muchas nuevas teorías tanto científicas como &amp;ldquo;existenciales&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;Todos los experimentos realizados para llegar a esta conclusión se han realizado utilizando una combinación de la &lt;a href=&#34;http://es.wikipedia.org/wiki/Einstein&#34;&gt;Teoría de la Gravedad de Einstein &lt;/a&gt;con la &lt;a href=&#34;http://es.wikipedia.org/wiki/Mecanica_cuantica&#34;&gt;Teoría de mecánica cuántica&lt;/a&gt;, con experimentos a niveles microscópicos con fuerzas gravitacionales extremas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

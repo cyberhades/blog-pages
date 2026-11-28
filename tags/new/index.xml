@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>New on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/new/</link>
+		<description>Recent content in New on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 06 Jan 2011 04:16:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/new/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Android 3.0, Honeycomb</title>
+				<link>https://www.cyberhades.com/2011/01/06/android-3-0-honeycomb/</link>
+				<pubDate>Thu, 06 Jan 2011 04:16:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/06/android-3-0-honeycomb/</guid>
+				<description>&lt;p&gt;Hoy han publicado una &lt;a href=&#34;http://googlemobile.blogspot.com/2011/01/sneak-peak-of-android-30-honeycomb.html&#34;&gt;entrada&lt;/a&gt; en el blog oficial de Google Mobile relacionada con la nueva versión de Android 3, Honeycomb.&lt;/p&gt;&#xA;&lt;p&gt;Entre algunas de las características a destacar de esta nueva versión se encuentra la nueva interfaz gráfica, una interfaz holográfica virtual, totalmente futurista. Según se puede leer en la entrada, se ha rediseñado todo el sistema desde abajo. Mejorando la experiencia 3D, las notificaciones y la multitarea. Además de todo esto, se han mejorado el navegador, la sincronización con Google Chrome, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nueva interfaz de la tira geek xkcd</title>
+				<link>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</link>
+				<pubDate>Thu, 01 Apr 2010 22:31:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/xkcd.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-13088  aligncenter&#34; title=&#34;xkcd&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/xkcd.jpg&#34; alt=&#34;&#34; width=&#34;503&#34; height=&#34;131&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Impresionante la interfaz que han implementado en la web &lt;a href=&#34;http://xkcd.com/&#34;&gt;xkcd.com&lt;/a&gt;, la famosa tira geek.&#xA;&lt;p&gt;La nueva interfaz pretende emular una shell o línea de comandos a través de la cual podemos navegar por las distintas tiras o por la propia web en general.&lt;/p&gt;&#xA;&lt;p&gt;Ahora mismo dispones de los siguientes comandos:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;next &lt;/strong&gt;: te lleva a la siguiente tira. Si acabas de abrir la página y ejecutas este comando, te devolverá un error diciendo que la imagen no existe. Esto es porque ya estás viendo la última tira y no hay una siguiente.&#xA;&lt;strong&gt;prev &lt;/strong&gt;: visualiza la tira anterior&#xA;&lt;strong&gt;first &lt;/strong&gt;: muestra la primera tira.&#xA;&lt;strong&gt;last &lt;/strong&gt;: muestra la última.&#xA;&lt;strong&gt;display &lt;/strong&gt;: muestra una tira determinada.&#xA;&lt;strong&gt;random &lt;/strong&gt;: muestra una tira aleatoria.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nuevo iPod</title>
+				<link>https://www.cyberhades.com/2010/03/28/nuevo-ipod/</link>
+				<pubDate>Sun, 28 Mar 2010 03:46:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/28/nuevo-ipod/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/ipod.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/ipod.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-13003  aligncenter&#34; title=&#34;ipod&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/ipod.jpg&#34; alt=&#34;&#34; width=&#34;491&#34; height=&#34;326&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://9gag.com/photo/20146_full.jpg&#34;&gt;Foto original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Keylogger on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/keylogger/</link>
+		<description>Recent content in Keylogger on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Mar 2011 15:09:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/keylogger/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutorial para fabricar un WiFi keylogger por hardware </title>
+				<link>https://www.cyberhades.com/2011/03/10/tutorial-para-fabricar-un-wifi-keylogger-por-hardware/</link>
+				<pubDate>Thu, 10 Mar 2011 15:09:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/10/tutorial-para-fabricar-un-wifi-keylogger-por-hardware/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;wireless_keylogger_operation by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wireless_keylogger_operation_5514377123_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wireless_keylogger_operation_5514377123_o_opt.gif&#34; alt=&#34;wireless_keylogger_operation&#34; width=&#34;500&#34; height=&#34;235&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;Este &lt;a href=&#34;http://es.wikipedia.org/wiki/Keylogger&#34;&gt;keylogger&lt;/a&gt; se coloca en un puerto PS2 y &lt;strong&gt;envía toda la información que vaya capturando del teclado a otro equipo que puede estar situado hasta 18 metros&lt;/strong&gt; (a esta distancia es segura la recepción, pero puede funcionar hasta 30 metros) tiempo real. Pedazo de herramienta para el &amp;ldquo;road warrior&amp;rdquo; de la seguridad informática.&lt;/p&gt;&#xA;&lt;p&gt;Como ya hemos dicho, consta de dos bloques fundamentales: el emisor y el receptor. El emisor se instala en el puerto PS2 y lleva incorporado un transmisor inalámbrico de 2,4GHz. Podemos capturar todas las pulsaciones de teclas y transmitirlas en tiempo real vía radio al receptor. Dicho receptor es otro módulo inalámbrico con interface USB que &lt;strong&gt;vuelca los datos desde un puerto COM virtual &lt;/strong&gt;(por lo tanto podemos visualizar la información con&lt;a href=&#34;http://es.wikipedia.org/wiki/L%C3%ADnea_de_comandos&#34;&gt; cualquier terminal&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

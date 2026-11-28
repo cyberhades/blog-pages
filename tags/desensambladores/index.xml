@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Desensambladores on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/desensambladores/</link>
+		<description>Recent content in Desensambladores on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 01 Dec 2008 12:30:27 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/desensambladores/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Los mejores programas de depuración (debugging) y desensambladores</title>
+				<link>https://www.cyberhades.com/2008/12/01/los-mejores-programas-de-depuracion-debugging-y-desensambladores/</link>
+				<pubDate>Mon, 01 Dec 2008 12:30:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/01/los-mejores-programas-de-depuracion-debugging-y-desensambladores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/olg.gif&#34;&gt;&lt;img class=&#34;size-medium wp-image-2846  aligncenter&#34; title=&#34;olg&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/11/olg-300x161.gif&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;161&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si te dedicas a esto de la infomática desde hace tiempo, sabrás que dominar el ensamblador implica dominar totalmente el ordenador. A veces la única forma de entender lo que realmente hace un programa es estudiar su &lt;a href=&#34;http://es.wikipedia.org/wiki/Ensamblador&#34;&gt;código ensamblador&lt;/a&gt;, ya que de la mayoría puede que no tengas el &lt;a href=&#34;http://es.wikipedia.org/wiki/Codigo_fuente&#34;&gt;código fuente &lt;/a&gt;en su lenguaje original. Otra de las grandes utilidades de usar estos programas es el análisis para la búsqueda de programas maliciosos o usarlos cómo herramientas para la &lt;a href=&#34;http://es.wikipedia.org/wiki/Ingenier%C3%ADa_inversa&#34;&gt;ingeniería inversa&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estas son algunas de las mejores herramientas para &lt;a href=&#34;http://es.wikipedia.org/wiki/Desensamblador&#34;&gt;desemsamblar&lt;/a&gt; y hacer &lt;a href=&#34;http://en.wikipedia.org/wiki/Debugging&#34;&gt;debugging&lt;/a&gt; de programas:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>JQuery on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/jquery/</link>
+		<description>Recent content in JQuery on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 19 Jun 2011 05:56:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/jquery/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Javascript Frameworks y jQuery (Infografía)</title>
+				<link>https://www.cyberhades.com/2011/06/19/javascript-frameworks-y-jquery-infografia/</link>
+				<pubDate>Sun, 19 Jun 2011 05:56:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/19/javascript-frameworks-y-jquery-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;javascriptIGfinal.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/javascriptigfinaljpg_5844389746_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/javascriptigfinaljpg_5844389746_o_opt.jpg&#34; alt=&#34;javascriptIGfinal.jpg&#34; width=&#34;460&#34; height=&#34;1024&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.webappers.com/2011/06/14/javascript-frameworks-and-jquery-infographic/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>45 Técnicas y herramientas útiles (y nuevas) para JavaScript y JQuery</title>
+				<link>https://www.cyberhades.com/2010/03/13/45-tecnicas-y-herramientas-utiles-y-nuevas-para-javascript-y-jquery/</link>
+				<pubDate>Sat, 13 Mar 2010 12:00:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/13/45-tecnicas-y-herramientas-utiles-y-nuevas-para-javascript-y-jquery/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/javascript-techniques-82.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12724 aligncenter&#34; title=&#34;javascript-techniques-82&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/javascript-techniques-82.jpg&#34; alt=&#34;&#34; width=&#34;305&#34; height=&#34;229&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En esta selección podrás encontrar desde &lt;strong&gt;calendarios, formularios, botones, navegación, debugging, optimización, etc&lt;/strong&gt;. También algunos plugins&lt;a href=&#34;http://es.wikipedia.org/wiki/Jquery&#34;&gt; JQuery &lt;/a&gt;para ayudarte a extender la funcionalidad de tu web y aumentar la experiencia del usuario con componentes preparados para usar o soluciones con código.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La última parte también ofrece &lt;span style=&#34;text-decoration: underline;&#34;&gt;recursos útiles para aprender,&lt;/span&gt; por ejemplo, a mejorar la compilación, técnicas de programación &lt;a href=&#34;http://es.wikipedia.org/wiki/JavaScript&#34;&gt;JavaScript&lt;/a&gt;, algunos &lt;a href=&#34;http://es.wikipedia.org/wiki/Framework&#34;&gt;frameworks &lt;/a&gt;de JavaScript, etc.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todo en la fantástica &lt;a href=&#34;http://www.smashingmagazine.com/2010/03/12/45-fresh-useful-javascript-and-jquery-techniques-and-tools/&#34;&gt; SmashingMagazine&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>10 Técnicas impresionantes y ejemplos de animación con jQuery</title>
+				<link>https://www.cyberhades.com/2009/11/03/10-tecnicas-impresionantes-y-ejemplos-de-animacion-con-jquery/</link>
+				<pubDate>Tue, 03 Nov 2009 12:10:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/03/10-tecnicas-impresionantes-y-ejemplos-de-animacion-con-jquery/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;http://themeforest.s3.amazonaws.com/116_parallax/tutorial-source-files/tut-index.html&#34;&gt;&lt;img class=&#34;size-full wp-image-9494 aligncenter&#34; title=&#34;scrolling_background&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/11/scrolling_background.jpg&#34; alt=&#34;scrolling_background&#34; width=&#34;428&#34; height=&#34;172&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si programas páginas web, conoceras seguro &lt;a href=&#34;http://es.wikipedia.org/wiki/JQuery&#34;&gt;jQuery&lt;/a&gt;. Esta &lt;strong&gt;impresionante biblioteca de Javascript&lt;/strong&gt; te permite crear, entre otras muchas cosas, &lt;span style=&#34;text-decoration: underline;&#34;&gt;alucinantes animaciones para tus páginas&lt;/span&gt;. Todo lo que necesitas es aprender a manejar su &lt;a href=&#34;http://api.jquery.com/&#34;&gt;API&lt;/a&gt; que es bastante intuitiva, y con un poco de creatividad podrás crear efectos como estos:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.gayadesign.com/diy/puffing-smoke-effect-in-jquery/&#34;&gt;&lt;strong&gt;Efectos de humo&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://www.gayadesign.com/scripts/smokeeffect/&#34;&gt;Ejemplo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://buildinternet.com/2009/08/crafting-an-animated-postcard-with-jquery/&#34;&gt;&lt;strong&gt;Tarjetas animadas&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://buildinternet.com/live/postcard/&#34;&gt;Ejemplo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.adrianpelletier.com/2009/05/31/create-a-realistic-hover-effect-with-jquery-ui/&#34;&gt;&lt;strong&gt;Efectos de flotación de objetos, reflejos y sombras&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://adrianpelletier.com/sandbox/jquery_hover_nav/&#34;&gt;Ejemplo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://youlove.us/blog/the-youloveus-scrolling-background-effect-explained&#34;&gt;&lt;strong&gt;Efectos de scroll para el fondo&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://youlove.us/&#34;&gt;Ejemplo.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

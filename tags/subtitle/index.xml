@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Subtitle on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/subtitle/</link>
+		<description>Recent content in Subtitle on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 25 Dec 2010 05:47:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/subtitle/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Base de datos de subtítulos</title>
+				<link>https://www.cyberhades.com/2010/12/25/base-de-datos-de-subtitulos/</link>
+				<pubDate>Sat, 25 Dec 2010 05:47:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/25/base-de-datos-de-subtitulos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/12/opensubtitles.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-17337  aligncenter&#34; title=&#34;opensubtitles&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/12/opensubtitles.jpg&#34; alt=&#34;&#34; width=&#34;465&#34; height=&#34;325&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.opensubtitles.org/es/player&#34;&gt;opensubtitles.org&lt;/a&gt; es un servicio totalmente que almacena la base de datos más grande gratuita  de subtítulos online. Soportan varios idiomas y además ponen a disposición una API que puedes usar desde tu propia aplicación. De hecho ya hay muchas &lt;a href=&#34;http://trac.opensubtitles.org/projects/opensubtitles/wiki/ProgramsUsingAPI&#34;&gt;aplicaciones y reproductores de vídeo&lt;/a&gt; (más de 220 en estos momentos) que son capaces de enlazar con este servicio, como por ejemplo &lt;a href=&#34;http://smplayer.sourceforge.net/&#34;&gt;SMPlayer&lt;/a&gt;. También mencionar que este servicio tiene su &lt;a href=&#34;http://www.opensubtitles.org/es/player&#34;&gt;propio reproductor&lt;/a&gt; multimedia, que obviamente está totalmente integrado con el mismo (en este momento sólo para Windows).&#xA;&lt;p&gt;Si quieres enlazar con este servicio desde tu aplicación, échale un vistazo al &lt;a href=&#34;http://trac.opensubtitles.org/projects/opensubtitles/wiki&#34;&gt;wiki&lt;/a&gt; del proyecto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Protección on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/protecci%C3%B3n/</link>
+		<description>Recent content in Protección on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 09 Aug 2013 03:26:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/protecci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Realmante te protege tu contraseña?</title>
+				<link>https://www.cyberhades.com/2013/08/09/realmante-te-protege-tu-contrasena/</link>
+				<pubDate>Fri, 09 Aug 2013 03:26:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/09/realmante-te-protege-tu-contrasena/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;online-password-protection1.png by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/online-password-protection1png_9467453699_o_opt.png&#34;&gt;&lt;img alt=&#34;online-password-protection1.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/online-password-protection1png_9467453699_o_opt.png&#34; width=&#34;591&#34; height=&#34;5760&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Image: Flickr, &lt;a href=&#34;http://www.flickr.com/people/picturepurrfect685/&#34; target=&#34;_blank&#34;&gt;Jennuine Captures&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;http://mashable.com/2013/08/08/security-password-infographic/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rompiendo WPA en 10 horas (o menos)</title>
+				<link>https://www.cyberhades.com/2011/12/29/rompiendo-wpa-en-10-horas-o-menos/</link>
+				<pubDate>Thu, 29 Dec 2011 12:40:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/29/rompiendo-wpa-en-10-horas-o-menos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Wireless-Internet-Security.jpg by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wireless-internet-securityjpg_6593502913_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/wireless-internet-securityjpg_6593502913_o_opt.jpg&#34; alt=&#34;Wireless-Internet-Security.jpg&#34; width=&#34;400&#34; height=&#34;398&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;&lt;a href=&#34;http://techgenie.com/latest/how-to-choose-the-correct-wireless-security-mode/&#34;&gt;Web &lt;/a&gt;de la imágen&lt;/em&gt;&lt;/p&gt;&#xA;&lt;em&gt;&lt;strong&gt;Linux&lt;/strong&gt;&lt;/em&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Al menos eso dice el autor de esta aplicación llamada &#34;&lt;a href=&#34;http://www.tacnetsol.com/products/&#34;&gt;reaver&lt;/a&gt;&#34;, una herramienta para atacar puntos de acceso con &lt;a href=&#34;http://es.wikipedia.org/wiki/Wi-fi_protected_setup&#34;&gt;WPS.&lt;/a&gt; Se basa en obtener el pin del punto de acceso y luego realizar un &lt;strong&gt;ataque de fuerza bruta&lt;/strong&gt;. El el siguiente paso es la contraseña utilizada en &lt;a href=&#34;http://es.wikipedia.org/wiki/WPA2&#34;&gt;WPA/WPA2&lt;/a&gt;.&lt;/p&gt;&#xA;Su funcionamiento es muy sencillo:&#xA;&lt;pre class=&#34;brush: text&#34;&gt; # reaver -i mon0 -b 00:01:02:03:04:05&lt;/pre&gt;&#xA;&#34;&lt;em&gt;Reaver&lt;/em&gt;&#34; es una aplicación &lt;em&gt;open source&lt;/em&gt; aunque tiene otra versión comercial con más funciones.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.devttys0.com/2011/12/cracking-wpa-in-10-hours-or-less/&#34;&gt;Web del autor.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Todo lo que tienes que saber sobre la protección solar (Infografía)</title>
+				<link>https://www.cyberhades.com/2011/07/20/todo-lo-que-tienes-que-saber-sobre-la-proteccion-solar-infografia/</link>
+				<pubDate>Wed, 20 Jul 2011 23:36:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/20/todo-lo-que-tienes-que-saber-sobre-la-proteccion-solar-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;sunscreen_smokescreen-lg.png by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sunscreen_smokescreen-lgpng_5958345447_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sunscreen_smokescreen-lgpng_5958345447_o_opt.png&#34; alt=&#34;sunscreen_smokescreen-lg.png&#34; width=&#34;550&#34; height=&#34;5263&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://lifehacker.com/5820179/what-you-need-to-know-about-sunscreen-in-one-infographic&#34;&gt;Lifehacker&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tres formas de proteger tu ordenador ante un acceso físico no autorizado</title>
+				<link>https://www.cyberhades.com/2010/09/01/tres-formas-de-proteger-tu-ordenador-ante-un-acceso-fisico/</link>
+				<pubDate>Wed, 01 Sep 2010 06:59:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/01/tres-formas-de-proteger-tu-ordenador-ante-un-acceso-fisico/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;seguridad_hackers by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/seguridad_hackers_4945787055_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/seguridad_hackers_4945787055_o_opt.gif&#34; alt=&#34;seguridad_hackers&#34; width=&#34;262&#34; height=&#34;234&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Imágen: &lt;a href=&#34;http://www.techlatina.com&#34;&gt;http://www.techlatina.com&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&#xA;&lt;p&gt;Ya puedes tener firewalls, proxy, antivirus, contraseñas seguras etc &amp;hellip;&lt;strong&gt; si alguien tiene acceso físico a tus ordenadores (vamos, que alguien se pueda sentar delante de él), tienes un problema de seguridad&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En el artículo original, lo titulan &amp;ldquo;&lt;a href=&#34;http://4sysops.com/archives/how-to-prevent-cleaning-lady-hacks/&#34;&gt;3 ways how to prevent cleaning lady hacks&lt;/a&gt;&amp;rdquo;, haciendo alusión a cualquiera que pueda acceder físicamente (incluido la persona que limpie la oficina) a uno de tus ordenadores. Por ejemplo. usando la &amp;ldquo;herramienta de seguridad&amp;rdquo; &lt;a href=&#34;http://www.piotrbania.com/all/kon-boot/&#34;&gt;Kon-Boot&lt;/a&gt;, &lt;strong&gt;puedes entrar en cualquier máquina Windows y modificarla en unos segundos para crear una cuenta de usuario con privilegios de administrador&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Las aplicaciones más conocidas olvidan las protecciones de seguridad en Windows</title>
+				<link>https://www.cyberhades.com/2010/07/07/las-aplicaciones-mas-conocidas-olvidan-las-protecciones-de-seguridad-en-windows/</link>
+				<pubDate>Wed, 07 Jul 2010 03:50:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/07/las-aplicaciones-mas-conocidas-olvidan-las-protecciones-de-seguridad-en-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/07/DEPASLR.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-14674 aligncenter&#34; title=&#34;DEPASLR&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/07/DEPASLR-236x300.jpg&#34; alt=&#34;&#34; width=&#34;236&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Y es una pena, &lt;strong&gt;la mayoría de las aplicaciones que más se utilizan en entornos Windows no sacan ventaja de las &#34;nuevas&#34; características de protección implementadas en Windows 7, Vista y XP (SP2).&lt;/strong&gt;&#xA;&lt;p&gt;&lt;strong&gt;Casi todos los ataques están basados en exploits que escriben datos o realizan operaciones en la memoria del sistema operativo.&lt;/strong&gt; Una de estas características que ya implementó en Vista es la llamada &lt;strong&gt;Address Space Layout Randomization&lt;/strong&gt; (&lt;a href=&#34;http://en.wikipedia.org/wiki/Address_space_layout_randomization&#34;&gt;ASLR&lt;/a&gt;), la cual mueve constantemente los punteros de memoria a diferentes posiciones. Otra es la llamada &lt;strong&gt;Data Execution Prevention&lt;/strong&gt; (&lt;a href=&#34;http://en.wikipedia.org/wiki/Data_Execution_Prevention&#34;&gt;DEP&lt;/a&gt;), que &lt;em&gt;ya se implementó en Windows XP Service Pack 2 en 2004&lt;/em&gt;, la cual permite que aunque un atacante pudiera acceder a una localización de memoria, el código almacenado en dicha posición no se podría ejecutar.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo (des) proteger un documento Excel 2007</title>
+				<link>https://www.cyberhades.com/2010/04/19/como-des-proteger-un-documento-excel-2007/</link>
+				<pubDate>Mon, 19 Apr 2010 13:16:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/19/como-des-proteger-un-documento-excel-2007/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13405 aligncenter&#34; title=&#34;Proteccion&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/Proteccion.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;226&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El gran &lt;a href=&#34;http://elladodelmal.blogspot.com/&#34;&gt;Chema Alonso &lt;/a&gt;(&lt;em&gt;&lt;strong&gt;Maligno&lt;/strong&gt;&lt;/em&gt; para los amigos) ha publicado un post muy interesante sobre el f&lt;strong&gt;uncionamiento de la protección de un documento en Excel 2007&lt;/strong&gt; y algunas de sus debilidades.&lt;/p&gt;&#xA;No os lo perdáis, &lt;a href=&#34;http://elladodelmal.blogspot.com/2010/04/des-proteger-un-documento-excel-2007.html&#34;&gt;este es el enlace al post&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

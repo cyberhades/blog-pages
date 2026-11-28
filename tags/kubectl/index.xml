@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kubectl on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/kubectl/</link>
+		<description>Recent content in Kubectl on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 07 Sep 2019 14:42:01 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/kubectl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Escribiendo plugins para kubectl</title>
+				<link>https://www.cyberhades.com/2019/09/07/escribiendo-plugins-para-kubectl/</link>
+				<pubDate>Sat, 07 Sep 2019 14:42:01 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2019/09/07/escribiendo-plugins-para-kubectl/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/kubectl-plugin.png&#34; alt=&#34;Kubectl&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Kubectl Plugin*&lt;/center&gt;&#xA;&lt;p&gt;Como posiblemente ya sabrás &#xA;&lt;a href=&#34;https://kubernetes.io/docs/reference/kubectl/overview/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   &lt;em&gt;kubectl&lt;/em&gt;&#xA;&lt;/a&gt; es la herramienta de línea de comandos oficial para interactuar con &#xA;&lt;a href=&#34;https://kubernetes.io/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Kubernetes&#xA;&lt;/a&gt;. Desde ésta puedes hacer prácticamente cualquier cosa en Kubernetes siempre y cuando, obviamente, tengas permiso para ello. Además de todas las posibilidades que esta herramienta ofrece, también tienes la posibilidad de expandirla a través del sistema de plugins.&lt;/p&gt;&#xA;&lt;p&gt;Un &#xA;&lt;a href=&#34;https://kubernetes.io/docs/tasks/extend-kubectl/kubectl-plugins/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   plugin para kubectl&#xA;&lt;/a&gt; no es más que un fichero que cumpla las siguientes tres características:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo kubectl usa la API de Kubernetes</title>
+				<link>https://www.cyberhades.com/2019/08/19/c%C3%B3mo-kubectl-usa-la-api-de-kubernetes/</link>
+				<pubDate>Mon, 19 Aug 2019 10:09:27 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2019/08/19/c%C3%B3mo-kubectl-usa-la-api-de-kubernetes/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/kubectl.png&#34; alt=&#34;kubectl&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*kubectl Fuente: https://blog.risingstack.com/what-is-kubernetes-how-to-get-started/*&lt;/center&gt;&#xA;&lt;p&gt;Como ya sabes, y si no lo sabes te lo cuento ahora, en &#xA;&lt;a href=&#34;https://kubernetes.io/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Kubernetes&#xA;&lt;/a&gt;, cualquier tipo de consulta o comando se lleva a cabo a través de llamadas a la &#xA;&lt;a href=&#34;https://kubernetes.io/docs/concepts/overview/kubernetes-api/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   API&#xA;&lt;/a&gt; del mismo. El componente encargado de recibir y procesar dichas peticiones se llama: API Server. Este componente se encuentra en el nodo o nodos maestros del cluster.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/api-server.png&#34; alt=&#34;API Server&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Fuente: https://blog.openshift.com/kubernetes-deep-dive-api-server-part-1/*&lt;/center&gt;&#xA;&lt;p&gt;Mi compañero y amigo &#xA;&lt;a href=&#34;https://twitter.com/cybercaronte&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Cybercaronte&#xA;&lt;/a&gt; y yo ya hemos publicado &#xA;&lt;a href=&#34;https://www.elladodelmal.com/search?q=kubernetes&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   varios artículos&#xA;&lt;/a&gt; relacionados con Kubernetes, en los cuales si has leído, sabrás que existe una herramienta con la que podemos intereactuar con nuestro clúster desde la línea de comandos: &lt;code&gt;kubectl&lt;/code&gt;. Aunque existen interfaces gráficas, la forma más común y usada es a través de dicha herramienta.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

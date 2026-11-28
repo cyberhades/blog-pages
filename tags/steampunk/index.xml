@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Steampunk on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/steampunk/</link>
+		<description>Recent content in Steampunk on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 06 Jul 2011 20:47:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/steampunk/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>30 Ilustraciones Steampunk. Pasados alternativos.</title>
+				<link>https://www.cyberhades.com/2011/07/06/30-ilustraciones-steampunk-pasados-alternativos/</link>
+				<pubDate>Wed, 06 Jul 2011 20:47:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/06/30-ilustraciones-steampunk-pasados-alternativos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;steampunk-28-500x698 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/steampunk-28-500x698_5909652740_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/steampunk-28-500x698_5909652740_o_opt.jpg&#34; alt=&#34;steampunk-28-500x698&#34; width=&#34;360&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a title=&#34;steampunk-6-500x675 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/steampunk-6-500x675_5909652814_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/steampunk-6-500x675_5909652814_o_opt.jpg&#34; alt=&#34;steampunk-6-500x675&#34; width=&#34;360&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a title=&#34;steampunk-5-500x617 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/steampunk-5-500x617_5909652854_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/steampunk-5-500x617_5909652854_o_opt.jpg&#34; alt=&#34;steampunk-5-500x617&#34; width=&#34;360&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;El término &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Steampunk&#34; target=&#34;_blank&#34;&gt;Steampunk&lt;/a&gt;&lt;/strong&gt;  lo acuña por primera vez el escritor K. W. Jeter refiriéndose a la nueva tendencia a realizar ilustraciones basadas en conceptos pertenecientes a las primeras historias de ciencia ficción o a las tecnologías del siglo XIX. Es una sutil y deliciosa mezcla entre las historias de &lt;a title=&#34;Julio Verne&#34; href=&#34;http://es.wikipedia.org/wiki/Julio_Verne&#34; target=&#34;_blank&#34;&gt;Julio Verne&lt;/a&gt; y &lt;a title=&#34;H.G. Wells&#34; href=&#34;http://es.wikipedia.org/wiki/H.G._Wells&#34; target=&#34;_blank&#34;&gt;H.G. Wells&lt;/a&gt;, de máquinas sumadoras de &lt;a title=&#34;Charles Babbage&#34; href=&#34;http://es.wikipedia.org/wiki/Charles_Babbage&#34;&gt;Charles Babbage&lt;/a&gt; y de vapor y carbón a partes iguales.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DIY Laptop V2, el portátil casero</title>
+				<link>https://www.cyberhades.com/2009/03/18/diy-laptop-v2-el-portatil-casero/</link>
+				<pubDate>Wed, 18 Mar 2009 13:30:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/18/diy-laptop-v2-el-portatil-casero/</guid>
+				<description>&lt;img class=&#34;alignnone size-full wp-image-5194&#34; title=&#34;laptop_frontview&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/03/laptop_frontview.jpg&#34; alt=&#34;laptop_frontview&#34; width=&#34;481&#34; height=&#34;321&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Como se indica en el post original &#34;reinventando la rueda&#34;, pero está bastante chulo y es un buen proyecto geek (todo seguro que hemos pensado en hacer nuestro propio ordenador). El objetivo del creador es poder fabricar con &lt;a href=&#34;http://es.wikipedia.org/wiki/Microcontrolador&#34;&gt;microcontroladores&lt;/a&gt; un PC parecido a los de los 80.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Totalmente casero, desde el hard hasta el soft (programado también), estas son sus características:&lt;/p&gt;&#xA;&lt;ul style=&#34;text-align: justify;&#34;&gt;&#xA;&#x9;&lt;li&gt;Almacenamiento: 256 kb, usando 4 &lt;a href=&#34;http://www.datasheetsite.com/datasheet/24FC512&#34;&gt;EEPROM 24FC512&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;RAM: 16kb&lt;/li&gt;&#xA;&#x9;&lt;li&gt;CPU: &lt;a href=&#34;http://en.wikipedia.org/wiki/PICAXE&#34;&gt;Picaxe&lt;/a&gt; 28X-1&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Controlador E/S: otro Picaxe 28X-1 sirve como controlador de entrada y salida para la CPU.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Sonido: Dual-mono, con variedad de beeps.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Display: pantallita LCD de 24x8 caracteres.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Carcasa: de madera con toque &lt;a href=&#34;http://www.cyberhades.com/2008/07/08/steampunk/&#34;&gt;Steampunk&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Batería: pack de 4 pilas tipo AAA.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y sobre el software, ha creado un sistema operativo llamado  &lt;em&gt;&lt;strong&gt;Linaxe&lt;/strong&gt;&lt;/em&gt; que ocupa 4Kb. Variedad de comandos &#34;ls&#34;, &#34;rm&#34;, &#34;wipe&#34; y &#34;PONG&#34; (el juego también). Puedes ver un listado completo en el post original. Incluso tiene un editor de texto llamado &#34;EMAXE&#34;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Steampunk</title>
+				<link>https://www.cyberhades.com/2008/07/08/steampunk/</link>
+				<pubDate>Tue, 08 Jul 2008 20:32:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/07/08/steampunk/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/steampunkpc.bmp&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-510&#34; title=&#34;steampunkpc&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/07/steampunkpc.bmp&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://es.wikipedia.org/wiki/Steampunk&#34;&gt;Steampunk&lt;/a&gt;&#xA;&lt;p&gt;Es un término que define la ciencia ficción digamos &amp;ldquo;de época&amp;rdquo;, tecnología avanzada usando por ejemplo el vapor como energía, estética &amp;ldquo;victoriana&amp;rdquo;, etc &amp;hellip; (arriba tienes un enlace la WikiPedia donde lo explica mejor).&lt;/p&gt;&#xA;&lt;p&gt;Una película (que no es una maravilla pero muestra el estilo perfectamente) SteamPunk es &amp;ldquo;Wild Wild West&amp;rdquo;, otro ejemplo podría ser el submarino Nautilos del Capitán Nemo, etc &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Si quieres saber más:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

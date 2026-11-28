@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Raspberry Pi, interactuando con GPIO desde la línea de comandos | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Raspberry Pi, interactuando con GPIO desde la línea de comandos</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>7 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2013-01-18T05:05:06&#43;00:00">18 de enero de 2013</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/cyberlab/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberlab
+    </a>
+    
+    <a href="/categories/linux/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Linux
+    </a>
+    
+    <a href="/categories/hardware/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hardware
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><a title="2013-01-12_23-14-50_804.jpg by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg"><img class="aligncenter" alt="2013-01-12_23-14-50_804.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg" width="500" height="282" /></a></p>
+<p>En esta nueva entrada vamos a hablar un poco del GPIO y como podemos interactuar con el hardware de nuestro dispositivo a través del sistema.</p>
+<p>Como ya hemos <a href="http://www.cyberhades.com/2013/01/13/26294/">comentado anteriormente</a>, el sistema elegido por los ingenieros que crearon Raspberry Pi fue Linux. Inicialmente la “distribución por defecto” era simple y llanamente Debian Wheezy. Digo por defecto porque era la recomendada por la fundación Raspberry Pi, no porque viniera con el dispositivo. De hecho el dispositivo, a menos que compres algún tipo de “pack”, viene pelado, es decir, no viene con ningún tipo de cable, carcasa o tarjeta de memoria.</p>
+<p>Poco después de que empezaron a enviar los primeros dispositivos, la comunidad rápidamente creó <strong><a href="http://www.raspbian.org/">Raspbian</a></strong>, una distribución basada en Debian Wheezy, pero optimizada para mejorar el rendimiento de nuestro RPi y es actualmente la distribución recomendada y la que yo tengo instalada actualmente, por lo que el resto de la entrada está basada sobre Raspbian, aunque debería ser aplicable a cualquier distribución Linux.</p>
+<p>El kernel de mi RPi es:</p>
+<p>[code]
+root@raspberrypi:~# uname -a
+Linux raspberrypi 3.2.27+ #250 PREEMPT Thu Oct 18 19:03:02 BST 2012 armv6l GNU/Linux
+[/code]</p>
+<p>La forma que vamos a usar interactuar con con GPIO es a través de lo que se conoce como <strong>Sysfs</strong>.</p>
+<p>Sysfs no tiene nada que ver con Raspberry Pi, sino con Linux. Es un sistema de ficheros virtual que exporta información sobre el dispositivo y sus drivers desde el espacio del núcleo (<em>kernel space</em>) al de usuario (<em>user space</em>). Éste es parte del kernel de Linux.</p>
+<p>Gracias a Sysfs y a que <strong>todo en Linux (*nix) es un fichero</strong>, veremos lo sencillo que es interactuar con el hardware.</p>
+<p>En nuestro caso, Raspbian nos mapea la interface GPIO en <strong>/sys/class/gpio</strong>. Este directorio contiene tres tipos de ficheros:</p>
+<ul>
+	<li><strong>Ficheros de Control de Interface</strong>. <strong>Inicialmente GPIO está sólo disponible en el espacio del núcleo</strong> y para poder usarlo, tenemos que pedir al núcleo que nos exporte al espacio de usuario el pin que queremos usar. Por lo tanto los ficheros de control nos sirven para pedir al núcleo el uso de cierto GPIO y también para liberar el mismo una vez hayamos terminado.</li>
+	<li><strong>Los propios GPIOs</strong>. Estos aparecen en forma de directorios. Veremos más adelante que contienen.</li>
+	<li><strong>Controlador GPIO</strong>. Este es también otro directorio con ciertos ficheros que proveen información sobre el chip GPIO de la placa.</li>
+</ul>
+Vamos a ver que tenemos en /sys/class/gpio:
+<p>[code]
+root@raspberrypi:~# ls -l /sys/class/gpio/
+total 0
+&ndash;w&mdash;&mdash;- 1 root root 4096 Jan 12 20:06 export
+lrwxrwxrwx 1 root root    0 Jan 12 18:19 gpiochip0 -&gt; ../../devices/virtual/gpio/gpiochip0
+&ndash;w&mdash;&mdash;- 1 root root 4096 Jan 12 21:54 unexport
+[/code]</p>
+<p>Como podemos ver, tenemos dos ficheros: <strong>export</strong> y <strong>unexport</strong>. Estos son los <strong>ficheros de control</strong> y un directorio, gpiochip0. Este contiene varios ficheros dentro a los que no prestaremos mucha cuenta. Por curiosidad vamos a ver que contiene el fichero <em>label</em>:</p>
+<p>[code]
+root@raspberrypi:~# cat /sys/class/gpio/gpiochip0/label
+bcm2708_gpio
+[/code]</p>
+<p>Como vemos nos da información sobre el chip integrado en la placa.</p>
+<p>Como dijimos antes, los GPIOs aparecen en forma de directorios. Y como también comentamos al principio estos sólo están disponibles en el espacio del núcleo y para usarlos tenemos que exportarlos al espacio de usuario.</p>
+<p>Para <strong>exportar un GPIO concreto</strong>, todo lo que tenemos es hacer una petición a <strong>export</strong> con el <strong>comando echo</strong>:</p>
+<p>[code]
+root@raspberrypi:<del># echo 0 &gt; /sys/class/gpio/export
+root@raspberrypi:</del># ls -l /sys/class/gpio/
+total 0
+&ndash;w&mdash;&mdash;- 1 root root 4096 Jan 12 22:16 export
+lrwxrwxrwx 1 root root    0 Jan 12 22:17 gpio0 -&gt; ../../devices/virtual/gpio/gpio0
+lrwxrwxrwx 1 root root    0 Jan 12 18:19 gpiochip0 -&gt; ../../devices/virtual/gpio/gpiochip0
+&ndash;w&mdash;&mdash;- 1 root root 4096 Jan 12 21:54 unexport
+[/code]</p>
+<p>El primer comando <em>echo 0 &gt; /sys/class/gpio/export</em>, exporta el pin 0 al espacio de usuario. Si quisiéramos exportar el pin 1: echo 1 &gt; /sys/class/gpio/export. El parámetro del echo es el número del pin que queremos exportar.
+El segundo comando lanzado es un simple ls que nos muestra el listado de /sys/class/gpio. Ahora vemos un directorio más (un enlace a un directorio) correspondiente a nuestro <strong>pin 0 (gpio0):</strong></p>
+<p>[code]
+gpio0 -&gt; ../../devices/virtual/gpio/gpio0
+[/code]</p>
+<p>Si listamos el contenido de este directorio:</p>
+<p>[code]
+root@raspberrypi:~# ls -l /sys/class/gpio/gpio0/
+total 0
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 22:21 active_low
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 22:21 direction
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 22:21 edge
+drwxr-xr-x 2 root root    0 Jan 12 22:21 power
+lrwxrwxrwx 1 root root    0 Jan 12 22:16 subsystem -&gt; ../../../../class/gpio
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 22:16 uevent
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 22:21 value
+[/code]</p>
+<p>Aquí vemos varios ficheros, de los cuales hablaremos y usaremos 2 de ellos:</p>
+<ul>
+	<li><em><strong>direction</strong></em>: este fichero contiene “<strong><em>in</em></strong>” o “<strong><em>out</em></strong>” dependiendo si estamos leyendo (<em>in</em>) o escribiendo (<em>out</em>) información. Este fichero podría no aparecer si el núcleo no permite el cambio de dirección.</li>
+	<li><em><strong>value</strong></em>: contiene <strong>0 (low) ó 1 (high)</strong>. Si la dirección de este pin es “out” lo que hacemos es sobre escribir el valor. Cualquier valor distinto de 0 (low) se convierte en 1 (high), es decir, si le mandamos un 2, -1 ó 5, el valor que se almacena es 1.</li>
+</ul>
+Los <strong>ficheros ueven y edge</strong> se usan para el control de <strong>interrupciones</strong>, pero por lo pronto no trataremos con estos.
+<p>En este punto ya tenemos suficiente información para una pequeña prueba. Lo que haremos es conectar a nuestro RPi un LED que encenderemos y apagaremos usando los comandos que hemos visto.</p>
+<p><em><strong>A partir de este punto se requiere la conexión física de un par de cables al dispositivo. RPi no proporciona ningún tipo de protección, como por ejemplo Arduino, por lo que nos equivocamos y metemos corriente por el sitio equivicado puedes dañar tu RPi. Por lo tanto ten mucho cuidado y no nos hacemos responsables de cualquie daño causado al dispositivo.</strong></em></p>
+<p>Otro apunte a tener en cuenta. Yo estoy usando un RPi modelo B revisión 1. La revisión 2 varía no sólo en el número de GPIOs, sino en la localización de los mismos. Por ejemplo en la revisión 1 el GPIO 0 es el pin número 3, mientras que este pin se corresponde con el GPIO 2 en la revisión 2.</p>
+<p>Aquí puedes ver el esquema de los pines:</p>
+<p style="text-align: center;"><a title="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-1-e1347664808358png_8390453601_o_opt.png">
+<img class="aligncenter" alt="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-1-e1347664808358png_8390453601_o_opt.png" width="500" height="236" /></a>
+Revisión 1</p>
+<p style="text-align: center;"><a title="Raspberry-Pi-GPIO-Layout-Revision-2-e1347664831557.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-2-e1347664831557png_8390453871_o_opt.png">
+<img class="aligncenter" alt="Raspberry-Pi-GPIO-Layout-Revision-2-e1347664831557.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-2-e1347664831557png_8390453871_o_opt.png" width="500" height="236" /></a>
+Revisión 2</p>
+El esquema que voy a seguir es el visto en la siguiente imagen, con la salvedad que el cable amarillo irá al pin número 3, correspondiente a nuestro GPIO 0.
+<p style="text-align: center;"><a title="1led_gpio_bb1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/1led_gpio_bb1jpg_8391542494_o_opt.jpg">
+<img class="aligncenter" alt="1led_gpio_bb1.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/1led_gpio_bb1jpg_8391542494_o_opt.jpg" width="446" height="500" /></a>
+https://projects.drogon.net/wp-content/uploads/2012/06/1led_gpio_bb1.jpg</p>
+El material que necesitamos además del RPi:
+<ul>
+	<li>Placa de pruebas</li>
+	<li>Dos cables. Idealmente con las macho/hembra. Yo los cables que tengo son machos (mu machos!) por ambos extremos y para no soldar nada al RPi, rebusqué por un cajón y me encontré con un cable IDE (disco duro) el cual me hizo el avío, como puedes ver en la imagen que encabeza la entrada.</li>
+	<li>1 LED</li>
+	<li>Una resistencia idealmente entre 220 y 330 ohmios.</li>
+</ul>
+Ya que lo tenemos todo conectado y el sistema arrancado, vamos al lío. Lo primero que vamos a hacer es decir al kernel que queremos usar el GPIO 0 (recuerda, si as seguido el mismo esquema y tienes la revisión 2, tendrías que exportar el GPIO 2).
+<p>[code]
+root@raspberrypi:~# echo 0 &gt; /sys/class/gpio/export
+[/code]</p>
+<p>Listemos el contenido de nuestro gpio0 para asegurarnos que está allí:</p>
+<p>[code]
+root@raspberrypi:~# ls -l /sys/class/gpio/gpio0/
+total 0
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 23:44 active_low
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 23:44 direction
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 23:44 edge
+drwxr-xr-x 2 root root    0 Jan 12 23:44 power
+lrwxrwxrwx 1 root root    0 Jan 12 23:43 subsystem -&gt; ../../../../class/gpio
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 23:43 uevent
+-rw-r&ndash;r&ndash; 1 root root 4096 Jan 12 23:44 value
+[/code]</p>
+<p>Ahora lo que haremos es establecer la dirección. Lo pondremos como salida (<em>out</em>)</p>
+<p>[code]
+root@raspberrypi:~# echo out &gt; /sys/class/gpio/gpio0/direction
+[/code]</p>
+<p>Y si todo ha ido bien, encendamos el LED:</p>
+<p>[code]
+root@raspberrypi:~# echo 1 &gt; /sys/class/gpio/gpio0/value
+[/code]</p>
+<p>Y ahora apaguémoslo:</p>
+<p>[code]
+root@raspberrypi:~# echo 0 &gt; /sys/class/gpio/gpio0/value
+[/code]</p>
+<p>Para consultar el valor establecido en cualquiera de los ficheros, podemos usar el comando <em>cat</em><strong>:</strong></p>
+<p>[code]
+root@raspberrypi:<del># cat /sys/class/gpio/gpio0/direction
+out
+root@raspberrypi:</del># cat /sys/class/gpio/gpio0/value
+0
+[/code]</p>
+<p>Una vez que hayamos terminado de usar el GPIO, deberíamos liberarlo:</p>
+<p>[code]
+root@raspberrypi:~# echo 0 &gt; /sys/class/gpio/unexport
+[/code]</p>
+<p>Hasta aquí hemos llegado. Ya veremos en futuras entradas más cositas de este gran dispositivo.</p>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/raspberry-pi/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Raspberry Pi
+      </a>
+        <a href="/tags/rpi/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Rpi
+      </a>
+        <a href="/tags/gpio/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Gpio
+      </a>
+        <a href="/tags/sysfs/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Sysfs
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

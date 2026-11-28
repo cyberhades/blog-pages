@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Máquina Recreativa on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/m%C3%A1quina-recreativa/</link>
+		<description>Recent content in Máquina Recreativa on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 05 Nov 2012 22:15:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/m%C3%A1quina-recreativa/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Como construir una mesa máquina recreativa MAME con Raspberry PI</title>
+				<link>https://www.cyberhades.com/2012/11/05/como-construir-una-mesa-maquina-recreativa-mame-con-raspberry-pi/</link>
+				<pubDate>Mon, 05 Nov 2012 22:15:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/11/05/como-construir-una-mesa-maquina-recreativa-mame-con-raspberry-pi/</guid>
+				<description>&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mesaarriba_8159038408_o_opt.jpg&#34; alt=&#34;MesaArriba&#34; width=&#34;620&#34; height=&#34;428&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya tienes un &lt;strong&gt;nuevo proyecto geek para sacar partido a tu flamante &lt;a class=&#34;vt-p&#34; href=&#34;http://www.raspberrypi.org/&#34;&gt;Raspberry PI&lt;/a&gt;&lt;/strong&gt; (si es que has conseguido uno y no estas esperando meses como nosotros). Este es posiblemente el proyecto más asequible y fácil para construir una verdadera máquina recreativa &lt;a class=&#34;vt-p&#34; href=&#34;http://mamedev.org/&#34;&gt;MAME&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; title=&#34;MesaAbajo by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mesaabajo_8159038490_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/mesaabajo_8159038490_o_opt.jpg&#34; alt=&#34;MesaAbajo&#34; width=&#34;620&#34; height=&#34;407&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Los componentes más caros son el &lt;em&gt;Raspberry PI&lt;/em&gt; y el &lt;strong&gt;monitor de 24 pulgadas LCD&lt;/strong&gt; que se ha utilizado como pantalla (aunque estas pantallas cada vez son más baratas de encontrar, sobre todo de segunda mano). De hecho, prácticamente todo el proyecto utiliza material reciclado como por ejemplo los altavoces y la madera.&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.instructables.com/id/Coffee-Table-Pi/?ALLSTEPS&#34;&gt;Aquí&lt;/a&gt; tienes todas las instrucciones de montaje.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Todo en uno, PC, Wii, Xbox 360 y PS3 en un solo mueble, creando la máquina de videojuegos definitiva</title>
+				<link>https://www.cyberhades.com/2010/02/27/todo-en-uno-pc-wii-xbox-360-y-ps3-en-un-solo-mueble-creando-la-maquina-de-videojuegos-definitiva/</link>
+				<pubDate>Sat, 27 Feb 2010 03:16:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/27/todo-en-uno-pc-wii-xbox-360-y-ps3-en-un-solo-mueble-creando-la-maquina-de-videojuegos-definitiva/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12373   aligncenter&#34; title=&#34;maquinadefinitiva&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/02/maquinadefinitiva.jpg&#34; alt=&#34;&#34; width=&#34;373&#34; height=&#34;270&#34; /&gt;&lt;/p&gt;&#xA;Indicaciones para &lt;strong&gt;realizar la mayor ambición del ser humano ;)&lt;/strong&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;crear una máquina recreativa que incluya la Wii, la PS3, Xbox 360 y un PC&lt;/span&gt; (para emular juegos &lt;a href=&#34;http://es.wikipedia.org/wiki/Multiple_Arcade_Machine_Emulator&#34;&gt;MAME&lt;/a&gt;). También se explica el consumo eléctrico, la forma de commutar entre los diferentes modos de video, etc ...&#xA;&lt;p&gt;Visto en&lt;a href=&#34;http://www.bit-tech.net/custompc/features/605043/readers-drives---c-maccs/&#34;&gt; Bit-Tech&lt;/a&gt; y &lt;a href=&#34;http://hacknmod.com/hack/all-in-one-wii-xbox-360-ps3-arcade-cabinet/&#34;&gt;HacknMod&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Physics on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/physics/</link>
+		<description>Recent content in Physics on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Jun 2011 18:26:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/physics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Programando la física del movimiento (con ejemplos)</title>
+				<link>https://www.cyberhades.com/2011/06/06/programando-la-fisica-del-movimiento-con-ejemplos/</link>
+				<pubDate>Mon, 06 Jun 2011 18:26:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/06/programando-la-fisica-del-movimiento-con-ejemplos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;real-pong-300x232 by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/real-pong-300x232_5805039816_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/real-pong-300x232_5805039816_o_opt.jpg&#34; alt=&#34;real-pong-300x232&#34; width=&#34;300&#34; height=&#34;232&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Excelente artículo llamado &#34;&lt;a href=&#34;http://www.wildbunny.co.uk/blog/2011/04/06/physics-engines-for-dummies/&#34;&gt;Physics engines for dummies&lt;/a&gt;&#34; donde aprenderemos, con unos conocimientos básicos de matemáticas y geometría, a &lt;strong&gt;programar todo tipo movimientos, colisiones, etc&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El artículo tiene unos ejemplos bastante didácticos, y &lt;strong&gt;te explica la teoría completa &lt;/strong&gt;(a partir de aquí ya podrías programarlo tú mismo en el lenguaje que quieras) y nos muestra parte del código/pseudocódigo (si quieres el código fuente de todos los ejemplos tenemos que comprarlo por 5,99$, en &lt;a href=&#34;http://es.wikipedia.org/wiki/ActionScript&#34;&gt;Actionscript 3.0&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Visualizando un ataque VoIP</title>
+				<link>https://www.cyberhades.com/2011/03/09/visualizando-un-ataque-voip/</link>
+				<pubDate>Wed, 09 Mar 2011 14:41:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/09/visualizando-un-ataque-voip/</guid>
+				<description>&lt;p&gt;En este vídeo podemos ver de una forma visual como se lleva a cabo un ataque VoIP. En el vídeo nos van explicando que va ocurriendo y el significado de los círculos, etc.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;500&#34; height=&#34;375&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;movie&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=19997906&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=1&amp;amp;color=00ADEF&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;500&#34; height=&#34;375&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=19997906&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=1&amp;amp;color=00ADEF&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/19997906&#34;&gt;Visualizing a cyber attack on a VOIP server&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/dataviz&#34;&gt;Ben Reardon, Dataviz Australia&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En este segundo vídeo lo que podemos ver es simplemente el tráfico HTTP de una web personal. Los círculos de la izquierda representan los accesos a la web (sacados del log de acceso de Apache). Los círculos pequeños representan peticiones pequeñas y los más grandes, peticiones más grandes. El color indica la procedencia. Y en la parte derecha representa una petición o acceso del referente (referrer). Los números están calculados en base a la media de peticiones por minuto de los últimos 10 minutos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Laboratorio de física</title>
+				<link>https://www.cyberhades.com/2010/04/11/laboratorio-de-fisica/</link>
+				<pubDate>Sun, 11 Apr 2010 03:25:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/11/laboratorio-de-fisica/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13266  aligncenter&#34; title=&#34;fisica1&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/04/fisica1.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;561&#34; /&gt;&lt;/p&gt;&#xA;Desde &lt;a href=&#34;http://www.myphysicslab.com/index.html&#34;&gt;myphisycallb&lt;/a&gt; podemos acceder a una serie de applets que emulan diferentes aspectos de la física. Dispones de emulaciones de muelles, péndulos, moléculas, colisiones, etc. Dichos applets también nos permiten personalizar el comportamiento de los objetos involucrados, como la gravedad, elasticidad, longitud, etc.</description>
+			</item>
+	</channel>
+</rss>

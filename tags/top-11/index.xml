@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Top 11 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/top-11/</link>
+		<description>Recent content in Top 11 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 10 Dec 2010 21:39:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/top-11/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Las 11 mejores aplicaciones de hacking y seguridad para Linux </title>
+				<link>https://www.cyberhades.com/2010/12/10/las-11-mejores-aplicaciones-de-hacking-y-seguridad-para-linux/</link>
+				<pubDate>Fri, 10 Dec 2010 21:39:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/10/las-11-mejores-aplicaciones-de-hacking-y-seguridad-para-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-none aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/nmap0trinity.jpg&#34; alt=&#34;nmap0trinity.jpg&#34; /&gt;&lt;/p&gt;&#xA;Dando alguna vuelta por Internet,&lt;a href=&#34;http://jjmacey.net/blog/?p=158&#34;&gt; esta lista &lt;/a&gt;se repite cada año. Parece &lt;strong&gt;que esta colección de aplicaciones son imprescindibles&lt;/strong&gt;, ¿pondrías alguna más?, yo sí, &lt;span style=&#34;text-decoration: underline;&#34;&gt;la número 11&lt;/span&gt; pienso que merece estar también en la lista.:&#xA;&lt;p&gt;1.&lt;a href=&#34;http://www.openwall.com/john/&#34;&gt; &lt;strong&gt;John the Ripper&lt;/strong&gt;&lt;/a&gt;: herramienta para &lt;strong&gt;cracking de contraseñas&lt;/strong&gt;. Es una de las más conocidas y populares (también tiene versión Windows). Además de autodetectar el hash de las contraseñas, puedes configurarlo como quieras. Lo puedes usar en contraseñas encriptadas para Unix (&lt;em&gt;DES, MD5 ó Blowfish&lt;/em&gt;), Kerberos AFS y Windows. Tiene módulos adicionales para incluir hashes de contraseñas badadas en &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/MD4&#34;&gt;MD4&lt;/a&gt;&lt;/strong&gt; y almacenadas en LDAP, MySQL y otros.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

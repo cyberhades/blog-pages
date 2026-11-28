@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Juegos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/juegos/</link>
+		<description>Recent content in Juegos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 05 Dec 2016 22:59:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/juegos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo entrenar a tu IA</title>
+				<link>https://www.cyberhades.com/2016/12/05/como-entrenar-a-tu-ia/</link>
+				<pubDate>Mon, 05 Dec 2016 22:59:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/12/05/como-entrenar-a-tu-ia/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;View &#39;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/31406720546_7496797da3_o_opt.png&#39; on Flickr.com&#34; href=&#34;https://openai.com/blog/universe/&#34;&gt;&lt;img style=&#34;display: block; margin-left: auto; margin-right: auto;&#34; title=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/31406720546_7496797da3_o_opt.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/31406720546_7496797da3_o_opt.png&#34; alt=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/31406720546_7496797da3_o_opt.png&#34; width=&#34;500&#34; height=&#34;252&#34; border=&#34;0&#34; /&gt;&lt;/a&gt;&lt;span style=&#34;font-family: Helvetica; font-size: 11px;&#34;&gt;&lt;em&gt; Fotos: Web OpenAI&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;¿Tienes una IA pero no sabes cómo probarla? &lt;/strong&gt;&lt;/p&gt;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues ya no tienes que preocuparte, &lt;a href=&#34;https://openai.com/blog/universe/&#34;&gt;OpenAI&lt;/a&gt; te ofrece su nueva plataforma llamada &lt;a href=&#34;https://universe.openai.com&#34;&gt;Universe&lt;/a&gt; la cual te permite comprobar y entrenar una &lt;a href=&#34;https://es.wikipedia.org/wiki/Inteligencia_artificial&#34;&gt;IA&lt;/a&gt; utilizando juegos, páginas web ó incluso aplicaciones como medio de pruebas.&lt;/p&gt;&lt;p style=&#34;text-align: justify;&#34;&gt;La base de su funcionamiento es sencillo: &lt;strong&gt;hacer que un agente (la IA) utilice un ordenador igual como lo haría un ser humano, es decir, mirando la pantalla (en su caso identificando pixeles) y utilizando el ratón y el teclado&lt;/strong&gt;. Por lo tanto sólo tenemos que elegir en qué entorno queremos probar nuestra IA y dejamos que vaya adquiriendo experiencia poco a poco. Como hemos comentado antes, los agentes utilizan las interfaces comunes, por lo tanto el agente de la IA funcionará controlando un escritorio remoto observando los pixeles proyectados en la pantalla y generando respuestas tanto en el teclado como en el ratón. El sistema está basado en servidores &lt;a href=&#34;https://es.wikipedia.org/wiki/VNC&#34;&gt;VNC&lt;/a&gt; y la &lt;a href=&#34;https://github.com/openai/universe&#34;&gt;librería propia de &lt;em&gt;Universe&lt;/em&gt;&lt;/a&gt; permite al agente conectar con ellos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: Buffer Overflows. Trick or “Threat”?</title>
+				<link>https://www.cyberhades.com/2016/07/11/microhistorias-buffer-overflows-trick-or-threat/</link>
+				<pubDate>Mon, 11 Jul 2016 20:18:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/07/11/microhistorias-buffer-overflows-trick-or-threat/</guid>
+				<description>&lt;a title=&#34;JumpToEsp.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/jumptoesppng_28139429242_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/jumptoesppng_28139429242_o_opt.png&#34; alt=&#34;JumpToEsp.png&#34; width=&#34;500&#34; height=&#34;253&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Entre mediados de los 90s y la primera década del siglo XXI, los ataques por desbordamiento de memoria ocuparon muchos titulares en la prensa técnica.&lt;/p&gt;&#xA;&lt;p&gt;Un error de desbordamiento de memoria o más conocido como &lt;em&gt;buffer overflow&lt;/em&gt;, aparece cuando un programa no gestiona correctamente la asignación de memoria (direccionamiento) en una operación de carga de datos a la memoria. Por lo tanto el programa está intentando almacenar una cantidad de datos en esa sección de la memoria (&lt;em&gt;buffer&lt;/em&gt;) mayor de la que puede contener. Esto provoca un error en la ejecución del programa el cual puede corromper la información, detener la ejecución o en el peor de la casos, deja una puerta abierta a la ejecución de código malicioso. Es aquí donde aparece el ataque por desbordamiento de memoria. La técnica consiste básicamente en provocar el error &lt;em&gt;buffer overflow&lt;/em&gt; para alterar la ejecución del programa y redireccionarlo a un fragmento de código diferente, tomando el control total del mismo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Google añade &#34;motivación&#34; a su IA para poder entrenarse con videojuegos</title>
+				<link>https://www.cyberhades.com/2016/06/14/google-anade-motivacion-a-su-ia-para-poder-entrenarse-con-videojuegos/</link>
+				<pubDate>Tue, 14 Jun 2016 11:48:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/06/14/google-anade-motivacion-a-su-ia-para-poder-entrenarse-con-videojuegos/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/0yI2wJ6F8r0?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si tienes una &lt;a href=&#34;https://es.wikipedia.org/wiki/Inteligencia_artificial&#34;&gt;Inteligencia Artificial&lt;/a&gt; (IA) ¿cómo la entrenarías? Antes la base era suministrarle el máximo de información posible para que la IA lo procesara y de esa forma asimilar nuevos conceptos y &lt;em&gt;parecer&lt;/em&gt;  inteligente. En cambio esto ya ha cambiado desde hace tiempo. Ahora se aplican nuevas técnicas como  &amp;ldquo;&lt;em&gt;&lt;a href=&#34;https://es.wikipedia.org/wiki/Aprendizaje_autom%C3%A1tico&#34;&gt;machine learning&lt;/a&gt;&lt;/em&gt;&amp;rdquo; las cuales se centran más en el autoaprendizaje de los sistemas.&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Código fuente (ensamblador) documentado de Star Raiders</title>
+				<link>https://www.cyberhades.com/2016/04/06/codigo-fuente-ensamblador-documentado-de-star-raiders/</link>
+				<pubDate>Wed, 06 Apr 2016 03:04:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/04/06/codigo-fuente-ensamblador-documentado-de-star-raiders/</guid>
+				<description>&lt;a title=&#34;Star-raiders-game-manual-cover.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/star-raiders-game-manual-coverjpg_26263284345_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/star-raiders-game-manual-coverjpg_26263284345_o_opt.jpg&#34; alt=&#34;Star-raiders-game-manual-cover.jpg&#34; width=&#34;300&#34; height=&#34;394&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Allá por 1979 se lanzó un juego para Atari llamado &lt;a href=&#34;https://en.wikipedia.org/wiki/Star_Raiders&#34;&gt;Star Raiders&lt;/a&gt;, un juego de 8 bits en forma de cartucho, que para la época fue muy innovador, por varias de las técnicas usadas.&lt;/p&gt;&#xA;&lt;p&gt;Éste era un simulador espacial en 3D. Hacía uso de lo que llamaban &lt;i&gt;player-missile graphics,&lt;/i&gt; esto era la &amp;ldquo;versión &lt;em&gt;sprites&lt;/em&gt;&amp;rdquo; de Atari, hacía uso de cálculo de puntos 3D, la pantalla se dividía en partes con distintas funcionalidades, usaba gráficos de fondo, etc. Bastantes cosas que no parecen fuera de lo común, pero que para la época eran bastante impresionantes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Juega a Tron por SSH</title>
+				<link>https://www.cyberhades.com/2016/03/09/juega-a-tron-por-ssh/</link>
+				<pubDate>Wed, 09 Mar 2016 12:55:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/03/09/juega-a-tron-por-ssh/</guid>
+				<description>&lt;a title=&#34;sshtron.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sshtronpng_25547792141_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sshtronpng_25547792141_o_opt.png&#34; alt=&#34;sshtron.png&#34; width=&#34;500&#34; height=&#34;225&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://sshtron.zachlatta.com/&#34;&gt;SSH Tron&lt;/a&gt; es el típico juego de Tron, jugable desde la consola a través de SSH. Sólo tienes que conectarte a:&lt;/p&gt;&#xA;&lt;p&gt;ssh sshtron.zachlatta.com&lt;/p&gt;&#xA;&lt;p&gt;Para moverte tienes que usar las teclas HJKL (típicas en Vim) o WASD. No uses los cursores.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El videojuego de David Bowie</title>
+				<link>https://www.cyberhades.com/2016/01/19/el-videojuego-de-david-bowie/</link>
+				<pubDate>Tue, 19 Jan 2016 09:49:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/01/19/el-videojuego-de-david-bowie/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2016/01/01see12801280_10.jpg&#34; rel=&#34;attachment wp-att-29895&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-29895&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2016/01/01see12801280_10-300x240.jpg&#34; alt=&#34;01see12801280_10&#34; width=&#34;300&#34; height=&#34;240&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Allá por el año 1999, salió para PC y Dreamcast un videojuego llamado &amp;ldquo;Omikron: The Nomad Soul&amp;rdquo;: un juego de rol que, en su momento pasó sin pena ni gloria, pero que contaba con algunas características muy interesantes, como una gran profundidad en la historia o un estilo cinematográfico que no se había visto hasta entonces y que posteriormente se fue popularizando en el mundo de los videojuegos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Flappy Bird escrito en 90 líneas de código python</title>
+				<link>https://www.cyberhades.com/2015/11/22/flappy-bird-escrito-en-90-lineas-de-codigo-python/</link>
+				<pubDate>Sun, 22 Nov 2015 23:10:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/22/flappy-bird-escrito-en-90-lineas-de-codigo-python/</guid>
+				<description>&lt;a title=&#34;flappybird.jpg, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/flappybirdjpg_22827979957_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/flappybirdjpg_22827979957_o_opt.jpg&#34; alt=&#34;flappybird.jpg&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://es.wikipedia.org/wiki/Flappy_Bird&#34;&gt;Flappy Bird&lt;/a&gt; es un juego que no necesita presentación alguna, pero si te cojo con la guardia bajada, decirte que es un juego para móviles que se lanzó en mayo de 2013. A finales de enero del 2014 se convirtió en el juego más descargado de la iOS App Store. Según su autor el juego llegó a generar 50.000 dólares diarios en publicidad y ventas.&lt;/p&gt;&#xA;&lt;p&gt;El juego empezó a recibir críticas sobre su dificultad e incluso plagiarismo y su autor de forma sorprendente lo borró tanto de la App Store como de Google play.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Desarrollo de juegos para NES</title>
+				<link>https://www.cyberhades.com/2015/11/11/desarrollo-de-juegos-para-nes/</link>
+				<pubDate>Wed, 11 Nov 2015 04:24:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/11/desarrollo-de-juegos-para-nes/</guid>
+				<description>&lt;a title=&#34;nes_game_development.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nes_game_developmentpng_22745611080_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nes_game_developmentpng_22745611080_o_opt.png&#34; alt=&#34;nes_game_development.png&#34; width=&#34;500&#34; height=&#34;495&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los sistemas de 8-bits siempre me han llamado la atención, entre otras cosas porque resultan muy fácil de entender en comparación con arquitecturas actuales y porque, no sé, tienen su encanto.&lt;/p&gt;&#xA;&lt;p&gt;Como ya he dicho muchas veces, no hay nada mejor que aprender jugando, o en este caso creando un juego. Este es el material de un curso sobre el desarrollo de juegos para la consola de vídeo juegos más exitosa de su época (mediados - finales de los 80s), la &lt;a href=&#34;https://es.wikipedia.org/wiki/Nintendo_Entertainment_System&#34;&gt;NES de Nintendo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Colección de libros (retro) sobre programación de juegos</title>
+				<link>https://www.cyberhades.com/2015/06/15/coleccion-de-libros-retro-sobre-programacion-de-juegos/</link>
+				<pubDate>Mon, 15 Jun 2015 19:22:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/06/15/coleccion-de-libros-retro-sobre-programacion-de-juegos/</guid>
+				<description>&lt;a title=&#34;libros_retro.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libros_retropng_18214836274_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/libros_retropng_18214836274_o_opt.png&#34; alt=&#34;libros_retro.png&#34; width=&#34;500&#34; height=&#34;409&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Allá por los 80s hubo una serie de libros de la editorial Usborne enfocados a la programación aplicada a vídeo juegos para ordenadores de 8 bits: ZX Spectrum, ZX81, VIC 20, Apple, Pet, TRS-80, BBC, etc&lt;/p&gt;&#xA;&lt;p&gt;Dichos libros contenían el código fuente completo del juego, más explicación del mismo, como jugar y explicación de las rutinas del código que eran más relevantes.&lt;/p&gt;&#xA;&lt;p&gt;En su mayor parte el código fuente estaba escrito en Basic, pero uno de los libros está totalmente enfocado a aprender ensamblador y código máquina. Los libros a penas llegan a las 50 páginas y después de haber ojeado algunos de ellos, tienen una pinta muy buena y se ven muy educativos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Colección de programas de Apple ][ protegidos y cómo &#34;crackearlos&#34;</title>
+				<link>https://www.cyberhades.com/2015/05/24/coleccion-de-programas-de-apple-protegidos-y-como-crackearlos/</link>
+				<pubDate>Sun, 24 May 2015 12:26:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/24/coleccion-de-programas-de-apple-protegidos-y-como-crackearlos/</guid>
+				<description>&lt;a title=&#34;4am.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/4ampng_18033862712_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/4ampng_18033862712_o_opt.png&#34; alt=&#34;4am.png&#34; width=&#34;500&#34; height=&#34;72&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El término &lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Cracking_(software)&#34;&gt;crackear&lt;/a&gt;&lt;/em&gt; (traducción &amp;ldquo;ilegal&amp;rdquo; del verbo &lt;em&gt;to crack&lt;/em&gt; en inglés) siempre se ha usado, en el ámbito del software, para hacer referencia a cómo saltarse las protecciones de copia/instalación que las empresas o creadores aplican para evitar la piratería de sus creaciones.&lt;/p&gt;&#xA;&lt;p&gt;El &lt;em&gt;crackeo&lt;/em&gt; de software en los 80s y 90s era una práctica muy común e iban además acompañado de arte. Se convirtió en una especie de competición entre distintos grupos de &lt;em&gt;crackers&lt;/em&gt;, que además de romper las protecciones de los programas (mayormente juegos), introducían su &lt;em&gt;intro&lt;/em&gt;, la cual identificaba al grupo. Dichas &lt;em&gt;intros&lt;/em&gt; solían ser algún tipo de animación gráfica y normalmente acompañada de algo de música. &lt;a href=&#34;http://www.cracktros.org/top10.php#top&#34;&gt;Aquí&lt;/a&gt; tienes algunos ejemplos, de Amiga por supuesto! :).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

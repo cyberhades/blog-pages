@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cody Brocious on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cody-brocious/</link>
+		<description>Recent content in Cody Brocious on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 Jul 2012 04:59:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cody-brocious/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hacker gana acceso a 4 millones de habitaciones de hotel con un microcontrolador Arduino</title>
+				<link>https://www.cyberhades.com/2012/07/26/hacker-gana-acceso-a-4-millones-de-habitaciones-de-hotel-con-un-microcontrolador-arduino/</link>
+				<pubDate>Thu, 26 Jul 2012 04:59:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/26/hacker-gana-acceso-a-4-millones-de-habitaciones-de-hotel-con-un-microcontrolador-arduino/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screen-shot-2012-07-23-at-111631-ampng_7647983774_o_opt.png&#34; alt=&#34;hotelroom&#34; /&gt;&#xA;&lt;p&gt;Todos sabemos que en estos momentos se está celebrando la &lt;a href=&#34;http://www.blackhat.com/&#34;&gt;Black Hat USA 2012&lt;/a&gt; en las Vegas, una de las conferencias sobre seguridad con más prestigio del mundo.&lt;/p&gt;&#xA;&lt;p&gt;Un hacker, &lt;a href=&#34;http://daeken.com&#34;&gt;Cody Brocious&lt;/a&gt;, desarrollador de software de Mozilla ha demostrado como usando un dispositivo Arduino puede acceder a las habitaciones de hotel, concretamente a aquellas que usan cierta cerradura electrónica de la marca &lt;a href=&#34;http://www.onity.com/&#34;&gt;Onity&lt;/a&gt;, de la que según parece hay 4 millones instaladas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

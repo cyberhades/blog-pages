@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Flare VM on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/flare-vm/</link>
+		<description>Recent content in Flare VM on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 27 Jul 2017 07:28:40 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/flare-vm/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Distribución de seguridad basada en Windows</title>
+				<link>https://www.cyberhades.com/2017/07/27/distribucion-de-seguridad-basada-en-windows/</link>
+				<pubDate>Thu, 27 Jul 2017 07:28:40 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/07/27/distribucion-de-seguridad-basada-en-windows/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/fig3png_35361811784_o_opt.png&#34; alt=&#34;FLARE VM&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*FLARE VM*&lt;/center&gt;&#xA;&lt;p&gt;Inspirada en la archi conocida distribución &#xA;&lt;a href=&#34;https://www.kali.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Kali Linux&#xA;&lt;/a&gt;, &#xA;&lt;a href=&#34;https://github.com/fireeye/flare-vm&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   FLARE VM&#xA;&lt;/a&gt; es una distribución basada en Windows para el análisis de malware, respuesta de incidentes y auditorías de seguridad.&lt;/p&gt;&#xA;&lt;p&gt;Esta distribución se instala sobre Windows 7 o posterior. Todo lo que tienes que hacer es acceder a través de Internet Explorer (otro navegador no sirve) a:&lt;/p&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;http://boxstarter.org/package/url?[FLAREVM_SCRIPT]&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://boxstarter.org/package/url?[FLAREVM_SCRIPT]&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Donde FLAREVM_SCRIPT es el fichero que quieres instalar. Por ejemplo para instalar la edición de análisis de malware (única disponible hasta el momento):&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

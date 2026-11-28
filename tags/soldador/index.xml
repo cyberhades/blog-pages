@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Soldador on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/soldador/</link>
+		<description>Recent content in Soldador on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 13 Dec 2008 15:00:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/soldador/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Montando un soldador de calor frío </title>
+				<link>https://www.cyberhades.com/2008/12/13/montando-un-soldador-de-calor-frio/</link>
+				<pubDate>Sat, 13 Dec 2008 15:00:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/13/montando-un-soldador-de-calor-frio/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-3073  aligncenter&#34; title=&#34;calorfrio&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2008/12/calorfrio-300x225.jpg&#34; alt=&#34;calorfrio&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt; &lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;NOTA: ante todo, cuidado con la electricidad en este montaje. Ni el autor ni nosotros somos responsables de las consecuencias.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Un soldador normal de electrónica, lo que hace es calentar el hierro de su estructura para derretir el estaño. El problema es que a veces, el soldador tiene demasiada potencia y puede derretir también los cables y dañar los componentes alrededor del punto en el cual queremos soldar. Con estos soldadores de calor frío, el calor no se expande y se concentra en el punto de soldadora, evitando daños a otros componentes y al elemento a soldar.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

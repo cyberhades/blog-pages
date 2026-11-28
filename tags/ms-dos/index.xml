@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MS-DOS on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ms-dos/</link>
+		<description>Recent content in MS-DOS on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 25 Mar 2014 18:43:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ms-dos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Microsoft libera el código fuente de MS-DOS y Microsoft Word for Windows</title>
+				<link>https://www.cyberhades.com/2014/03/25/microsoft-libera-el-codigo-fuente-de-ms-dos-y-microsoft-word-for-windows/</link>
+				<pubDate>Tue, 25 Mar 2014 18:43:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/03/25/microsoft-libera-el-codigo-fuente-de-ms-dos-y-microsoft-word-for-windows/</guid>
+				<description>&lt;a title=&#34;MS-DOSProducts_1523_thumb_2CA4543B.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ms-dosproducts_1523_thumb_2ca4543bpng_13408330703_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;MS-DOSProducts_1523_thumb_2CA4543B.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ms-dosproducts_1523_thumb_2ca4543bpng_13408330703_o_opt.png&#34; width=&#34;500&#34; height=&#34;334&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Microsoft ha donado al &lt;a href=&#34;http://www.computerhistory.org/&#34;&gt;Museo de la historia del ordenador&lt;/a&gt;, el código fuente de dos los programas más usados en los 80s: MS DOS y Microsoft Word for Windows.&lt;/p&gt;&#xA;&lt;p&gt;Las versiones donadas son &lt;a href=&#34;http://www.computerhistory.org/atchm/microsoft-ms-dos-early-source-code&#34;&gt;MS DOS 1.1 y 2.0&lt;/a&gt; y &lt;a href=&#34;http://www.computerhistory.org/atchm/microsoft-word-for-windows-1-1a-source-code&#34;&gt;MS Word for Windows 1.1a&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El archivo zip de MS DOS contiene:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;v11source: 7 ficheros escritos en ensamblador y un email explanatorio de Tim Paterson.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;v11object: 27 ficheros binarios y algunos ejemplos.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;v20source: 118 ficheros de texto, la mayoría código ensamblador y algo de documentación.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;v20object: 38 ficheros binarios y algo de documentación.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Microsoft Word ocupa 7MB en un archivo zip. Contiene 1021 ficheros, 33 directorios y está mayormente escrito en C y algo de ensamblador.&#xA;&lt;p&gt;Esto es sin duda alguna un reliquia histórica. ¿Sabías que Microsoft fue la empresa que poseía más sistemas operativos en los 80s? ¿O cómo Microsoft influyó en el desarrollo de Unix en los ordenadores personales?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: el primer juego para IBM PC, Bill Gates y los chicos de Apple Macintosh</title>
+				<link>https://www.cyberhades.com/2011/03/19/microhistorias-el-primer-juego-para-ibm-pc-bill-gates-y-los-chicos-de-apple-macintosh/</link>
+				<pubDate>Sat, 19 Mar 2011 18:49:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/19/microhistorias-el-primer-juego-para-ibm-pc-bill-gates-y-los-chicos-de-apple-macintosh/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;donkey by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/donkey_5540502530_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/donkey_5540502530_o_opt.png&#34; alt=&#34;donkey&#34; width=&#34;500&#34; height=&#34;324&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Otra de esas &lt;a href=&#34;http://www.cyberhades.com/category/microhistoria/&#34;&gt;Microhistorias&lt;/a&gt; en las que &lt;strong&gt;Microsoft y Apple &lt;/strong&gt;se cruzan y que tanto os gustan (sobre todo a nuestros amigos de &lt;a href=&#34;http://www.seguridadapple.com/&#34;&gt;Seguridad Apple&lt;/a&gt;)  ;)&lt;strong&gt; &lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Vayamos  a &lt;strong&gt;1981, fecha en la que salió al mercado el&lt;a href=&#34;http://es.wikipedia.org/wiki/IBM_PC&#34;&gt; IBM PC &lt;/a&gt;&lt;/strong&gt;original el cual llevaba el sistema operativo &lt;a href=&#34;http://es.wikipedia.org/wiki/PC-DOS&#34;&gt;PC-DOS &lt;/a&gt;(el PC-DOS era un&lt;a href=&#34;http://es.wikipedia.org/wiki/MS-DOS&#34;&gt; MS-DOS &lt;/a&gt;puro y duro, sólo que cuando se vendía junto a un PC de IBM se le llamaba así, PC-DOS, si se vendía por separado se llamaba MS-DOS) creado por &lt;strong&gt;Microsoft&lt;/strong&gt;. Para probar las “maravillas” en gráficos y sonido de la criatura, el &lt;strong&gt;PC-DOS incluía (entre otras aplicaciones) un juego escrito en &lt;/strong&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/BASIC&#34;&gt;BASIC&lt;/a&gt; llamado DONKEY&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

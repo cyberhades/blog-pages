@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Puerto on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/puerto/</link>
+		<description>Recent content in Puerto on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 27 Aug 2013 18:14:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/puerto/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Servicios Linux escuchando por el mismo puerto</title>
+				<link>https://www.cyberhades.com/2013/08/27/servicios-linux-escuchando-por-el-mismo-puerto/</link>
+				<pubDate>Tue, 27 Aug 2013 18:14:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/27/servicios-linux-escuchando-por-el-mismo-puerto/</guid>
+				<description>&lt;a title=&#34;rpc-diagram.png, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpc-diagrampng_9605345733_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;rpc-diagram.png&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpc-diagrampng_9605345733_o_opt.png&#34; width=&#34;348&#34; height=&#34;283&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando leí sobre la nueva funcionalidad introducida en el núcleo de Linux en su versión 3.9 me acordé de la entrada &lt;a href=&#34;http://www.securitybydefault.com/2013/08/https-ssh-y-openvpn-en-un-mismo-puerto.html&#34;&gt;HTTPS, SSH y OpenVPN en un mismo puerto, ¿magia?&lt;/a&gt; en &lt;a href=&#34;http://www.securitybydefault.com/&#34;&gt;SecurityByDefault&lt;/a&gt; aunque son cosas distintas.&lt;/p&gt;&#xA;&lt;p&gt;Como decía en la versión del núcleo de Linux 3.9, se introdujo una nueva característica relacionada con los &lt;a href=&#34;http://es.wikipedia.org/wiki/Socket_de_Internet&#34;&gt;Sockets&lt;/a&gt;, la cual permite poner a más de un servicio o demonio escuchando por el mismo puerto. Esto se consigue a través de una nueva opción llamada SO_REUSEPORT. Los parches para esta nueva funcionalidad fueron implementados por Tom Herbert, un ingeniero de Google.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>The Pragmatic Programmer on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/the-pragmatic-programmer/</link>
+		<description>Recent content in The Pragmatic Programmer on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Feb 2011 10:07:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/the-pragmatic-programmer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Guía de referencia rápida para The Pragmatic Programmer, en español</title>
+				<link>https://www.cyberhades.com/2011/02/24/guia-de-referencia-rapida-para-the-pragmatic-programmer/</link>
+				<pubDate>Thu, 24 Feb 2011 10:07:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/24/guia-de-referencia-rapida-para-the-pragmatic-programmer/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;The_pragmatic_programmer by CyberHades, on Flickr&#34; href=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/the_pragmatic_programmer_5471555620_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/the_pragmatic_programmer_5471555620_o_opt.jpg&#34; alt=&#34;The_pragmatic_programmer&#34; width=&#34;289&#34; height=&#34;381&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;El libro &#34;&lt;a href=&#34;http://www.pragprog.com/the-pragmatic-programmer&#34;&gt;The Pragmatic Programmer&lt;/a&gt;&#34; es para nosotros (y para muchos) todo un &lt;strong&gt;libro de culto&lt;/strong&gt;. No sólo sirve para aconsejar al programador, lo puedes usar para casi cualquier otro proyecto. Un libro indispensable para el informático, ya que tarde o temprano, te tocará programar y este libro te dará consejos que realmente no olvidarás.&#xA;&lt;p&gt;En la web &lt;a href=&#34;http://www.codinghorror.com&#34;&gt;Coding Horror &lt;/a&gt;hemos visto esta &lt;a href=&#34;http://www.codinghorror.com/blog/2004/10/a-pragmatic-quick-reference.html&#34;&gt;Pragmatic Quick Refence&lt;/a&gt; y para honrar este magnífico libro, nos hemos tomado la libertad de traducirlo entre tuxotron y yo para tener esta misma guía pero en español, esperamos que os guste:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
