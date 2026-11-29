@@ -155,8 +155,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="rpc-diagram.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpc-diagrampng_9605345733_o_opt.png">
-<img class="aligncenter" alt="rpc-diagram.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpc-diagrampng_9605345733_o_opt.png" width="348" height="283" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="rpc-diagram.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rpc-diagrampng_9605345733_o_opt.png">
+<img class="aligncenter" alt="rpc-diagram.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rpc-diagrampng_9605345733_o_opt.png" width="348" height="283" /></a>
 <p>Cuando leí sobre la nueva funcionalidad introducida en el núcleo de Linux en su versión 3.9 me acordé de la entrada <a href="http://www.securitybydefault.com/2013/08/https-ssh-y-openvpn-en-un-mismo-puerto.html">HTTPS, SSH y OpenVPN en un mismo puerto, ¿magia?</a> en <a href="http://www.securitybydefault.com/">SecurityByDefault</a> aunque son cosas distintas.</p>
 <p>Como decía en la versión del núcleo de Linux 3.9, se introdujo una nueva característica relacionada con los <a href="http://es.wikipedia.org/wiki/Socket_de_Internet">Sockets</a>, la cual permite poner a más de un servicio o demonio escuchando por el mismo puerto. Esto se consigue a través de una nueva opción llamada SO_REUSEPORT. Los parches para esta nueva funcionalidad fueron implementados por Tom Herbert, un ingeniero de Google.</p>
 <p>Algunos de los argumentos que Tom Herbert puso sobre la mesa para implementar esta característica fueron:</p>
@@ -170,16 +170,16 @@ Esta nueva opción se puede utilizar tanto con sockets TCP como UDP. Tenemos que
 	<li>Los servicios que compartan puerto, deben tener un User ID efectivo y éste debe ser el mismo que el primer servicio que abrió el puerto. Con esto se consigue evitar el secuestro de puertos. De otra forma, un usuario malo malísimo, podría poner a escuchar algún servicio malicioso por un puerto con un servicio legítimo.</li>
 </ol>
 Veamos un pequeño ejemplo de como usar esta nueva opción. Para ello necesitamos un sistema con un núcleo Linux 3.9 o mayor. En mi caso voy a usar la versión inestable de Ubuntu 13.10, que tiene la versión 3.11:
-<a title="nucleo_version.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nucleo_versionpng_9605593869_o_opt.png">
-<img class="aligncenter" alt="nucleo_version.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nucleo_versionpng_9605593869_o_opt.png" width="500" height="58" /></a>
+<a title="nucleo_version.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nucleo_versionpng_9605593869_o_opt.png">
+<img class="aligncenter" alt="nucleo_version.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nucleo_versionpng_9605593869_o_opt.png" width="500" height="58" /></a>
 <p>Vamos a usar el siguiente script escrito en Ruby:</p>
 <iframe src="http://pastebin.com/embed_iframe.php?i=J4aTR8Hc" style="border:none;width:100%"></iframe>
 <p>La línea 10 es la clave. Ahí es donde decimos que queremos compartir el puerto. Todo lo que nuestro servicio va a hacer es repetir lo que el cliente le mande, con el prefijo &ldquo;Version 1&rdquo; en este caso. Por lo tanto si arrancamos 2 servicios y nos conectamos al puerto 5555 varias veces:</p>
-<a title="dos_servicios.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dos_serviciospng_9609570330_o_opt.png">
-<img class="aligncenter" alt="dos_servicios.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dos_serviciospng_9609570330_o_opt.png" width="500" height="394" /></a>
+<a title="dos_servicios.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dos_serviciospng_9609570330_o_opt.png">
+<img class="aligncenter" alt="dos_servicios.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dos_serviciospng_9609570330_o_opt.png" width="500" height="394" /></a>
 <p>Otra de las bondades de esta nueva opción es que podemos agregar nuevos servicios en cualquier momento. Digamos que hemos arreglado un error en nuestro script y queremos ponerlo a escuchar. Vamos a modificar la salida del script a: &ldquo;Version 2&rdquo;, más lo que nos mande el cliente:</p>
-<a title="v2.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/v2png_9609693414_o_opt.png">
-<img class="aligncenter" alt="v2.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/v2png_9609693414_o_opt.png" width="500" height="395" /></a>
+<a title="v2.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/v2png_9609693414_o_opt.png">
+<img class="aligncenter" alt="v2.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/v2png_9609693414_o_opt.png" width="500" height="395" /></a>
 <p>Como vemos, ahora tenemos corriendo dos servicios &ldquo;Version 1&rdquo; y un servicio &ldquo;Version 2&rdquo;. De esta forma podemos tener nuestro servicio corriendo sin coste en el tiempo de despliego (deployment), con lo cual nunca dejamos de dar servicio. Una vez que tengamos corriendo nuestro nueva versión, podemos ir cerrando las &ldquo;Versiones 1&rdquo; e ir dejando levantando &ldquo;Versiones 2&rdquo;.</p>
 <p>Creo que es una característica que da mucho juego. Como nota final decir que aunque esto haya llegado a Linux recientemente, es una característica que los sistemas BSD desde hace años.</p>
 <p>Fuentes

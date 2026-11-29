@@ -141,8 +141,8 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">CTF #nullcon 2012: Programación 5</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="nullcon1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="nullcon1.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
 <p>Bueno llegamos a la quinta prueba de la categoría y que como veremos no tiene nada de programación, a menos que te quieras crear tu propio crackeador de MD5.</p>
 <p>La prueba consistía en lo siguiente: tenemos una <a href="http://www.nullcon.net//challenge/plevel-5-salt.asp">página</a> dónde introducimos cualquier texto y nos devolvía un hash. Si miramos el código fuente de dicha página una vez nos ha dado el hash, encontramos una pista:</p>
 <pre class="brush: html"><!-- password + salt = md5 hash --></pre>
@@ -174,7 +174,7 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Inyección de SQL con raw MD5 hashes</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="sqlinjection by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sqlinjection_5216898712_o_opt.jpg"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/sqlinjection_5216898712_o_opt.jpg" alt="sqlinjection" width="450" height="313" /></a></p>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="sqlinjection by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sqlinjection_5216898712_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sqlinjection_5216898712_o_opt.jpg" alt="sqlinjection" width="450" height="313" /></a></p>
 Acabo de leer en este <a href="http://cvk.posterous.com/sql-injection-with-raw-md5-hashes?">post</a>, sobre esta nueva técnica, al menos nueva para mi, sobre la <a href="http://es.wikipedia.org/wiki/Inyecci%C3%B3n_SQL">inyección de código SQL</a> usando raw <a href="http://es.wikipedia.org/wiki/MD5">MD5 hashes</a>.
 <p>Normalmente la autentificación (más común y sencilla) de un usuario en una aplicación web, suele lanzar una query de este tipo:</p>
 <pre class="brush:bash">SELECT usuario FROM usuarios WHERE password = (hash del password)</pre>
@@ -205,7 +205,7 @@ Acabo de leer en este <a href="http://cvk.posterous.com/sql-injection-with-raw-m
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Servicio online de búsqueda de hashes MD5</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><img class="size-full wp-image-12979  aligncenter" title="hash" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2010/03/hash.jpg" alt="" width="510" height="383" /></p>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><img class="size-full wp-image-12979  aligncenter" title="hash" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/hash.jpg" alt="" width="510" height="383" /></p>
 Un hash es la forma más común a la hora de guardar una contraseña en una base de datos. Por que es un mecanismo de cifrado de sólo un camino, lo que quiere decir que a través del hash no podemos averiguar la contraseña, a menos, que generemos los hashes para todas las contraseñas conocidas y los guardemos en algún medio que nos permita su búsqueda a posteriori, como una base de datos.
 <p>Ya son muchos los servicios online que almacenan bases de datos gigantes con millones de hashes pregenerados, también conocidas como Rainbow Tables y de las que ya en cyberhades hemos hecho <a href="http://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/">referencia</a> alguna vez.</p></div></header>
             </div>

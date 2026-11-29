@@ -165,8 +165,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="20151212_141833.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151212_141833jpg_24163494090_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151212_141833jpg_24163494090_o_opt.jpg" alt="20151212_141833.jpg" width="281" height="500" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="20151212_141833.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151212_141833jpg_24163494090_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151212_141833jpg_24163494090_o_opt.jpg" alt="20151212_141833.jpg" width="281" height="500" /></a>
 <p>En otro de mis proyectos &ldquo;juguete&rdquo; con Raspberry Pi, le di un poco de vida a las luces de esta pasada Navidad y añadí música y sincronización entre estas.</p>
 <p>Había querido publicar esta entrada por la época navideña, pero el tiempo no me lo permitió.</p>
 <p>Este proyecto es realmente sencillo, ya que vamos a usar <a href="http://lightshowpi.org/">lightshow</a>, un proyecto que nos va  a proporcionar la sincronización entre las luces y la música, así que todo el trabajo realmente está en el cableado de nuestros componentes.</p>
@@ -228,11 +228,11 @@ gpio_pins = 0,1,2,3,4,5,6,21
 &hellip;</code></p>
 <p>En mi caso, tampoco usé la función de retransmitir por FM. Así que nos quedaremos con la configuración por defecto usando los GPIO0-GPIO7.</p>
 <p>A continuación os dejo el esquema del cableado entre el RPi y el relé:</p>
-<p style="text-align: center;"><a title="rpi_relay.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpi_relaypng_23829642984_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rpi_relaypng_23829642984_o_opt.png" alt="rpi_relay.png" width="500" height="336" /></a>
+<p style="text-align: center;"><a title="rpi_relay.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rpi_relaypng_23829642984_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rpi_relaypng_23829642984_o_opt.png" alt="rpi_relay.png" width="500" height="336" /></a>
 <em>Rapsberry Pi - Relé</em></p>
-<p style="text-align: center;"><a title="GPIO_Pi2.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gpio_pi2png_24432762386_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gpio_pi2png_24432762386_o_opt.png" alt="GPIO_Pi2.png" width="467" height="500" /></a>
+<p style="text-align: center;"><a title="GPIO_Pi2.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gpio_pi2png_24432762386_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gpio_pi2png_24432762386_o_opt.png" alt="GPIO_Pi2.png" width="467" height="500" /></a>
 <em>Pines de Raspberry Pi 2</em></p>
 Una vez tenemos nuestros dispositivos cableados, podemos hacer la primera prueba. El relé dispone de un LED por cada canal lo que nos permite visualizar si lo hemos conectado correctamente. Lightshow dispone de un script de prueba que nos permitirá saber si hemos conectado los cables correctamente.
 <code>
@@ -250,19 +250,19 @@ Lightshow trae algunas canciones de ejemplo. Puedes probar una de ellos con este
 		</div>
 
 Una vez hemos comprobado que todos los LEDs se encienden en orden, toca conectar los enchufes. Voy a usar cuatro enchufes dobles, lo que me da un total de ocho conectores. El esquema del cableado sería algo así:</p>
-<a title="relay_sockets.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/relay_socketspng_24383145261_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/relay_socketspng_24383145261_o_opt.png" alt="relay_sockets.png" width="500" height="491" /></a>
+<a title="relay_sockets.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/relay_socketspng_24383145261_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/relay_socketspng_24383145261_o_opt.png" alt="relay_sockets.png" width="500" height="491" /></a>
 <p>Las líneas azules representan la conexión de cada enchufe a cada una de las entradas de nuestro relé y la línea marrón, es la alimentación que iría al otro par de cada una de las entradas del relé, además de alimentar el primero de los enchufes (izquierda). Las líneas verdes (cable rígido) hacen de puente entre los enchufes y pasan la corriente de uno al otro. Por último la línea negra (abajo) es la de tierra (yo no la usé, ya que las luces que conecté no tenía toma de tierra, pero la pongo como referencia).</p>
 <p>Aquí un par de fotos del montaje:</p>
-<a title="20151212_141904.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151212_141904jpg_24439401986_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151212_141904jpg_24439401986_o_opt.jpg" alt="20151212_141904.jpg" width="281" height="500" /></a>
+<a title="20151212_141904.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151212_141904jpg_24439401986_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151212_141904jpg_24439401986_o_opt.jpg" alt="20151212_141904.jpg" width="281" height="500" /></a>
 <p style="text-align: center;">Parte trasera</p>
-<a title="20151212_141819.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151212_141819jpg_24357319102_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20151212_141819jpg_24357319102_o_opt.jpg" alt="20151212_141819.jpg" width="500" height="281" /></a>
+<a title="20151212_141819.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151212_141819jpg_24357319102_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151212_141819jpg_24357319102_o_opt.jpg" alt="20151212_141819.jpg" width="500" height="281" /></a>
 <p style="text-align: center;">Parte delantera</p>
 Para conectar la corriente usé un cable de alimentación de un ordenador antiguo que tenía por ahí. Le corte el extremo que se conecta al ordenador, y de ahí salían tres cables: negro, blanco y verde (tierra). Como comenté antes, el cable de tierra (verde) no lo conecté.
-<a title="20160118_150450.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20160118_150450jpg_24465790525_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20160118_150450jpg_24465790525_o_opt.jpg" alt="20160118_150450.jpg" width="500" height="281" /></a>
+<a title="20160118_150450.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20160118_150450jpg_24465790525_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20160118_150450jpg_24465790525_o_opt.jpg" alt="20160118_150450.jpg" width="500" height="281" /></a>
 <p>Una vez tenemos montado todo el cableado, sólo nos queda probarlo y rezar por que todo salga como esperamos :).</p>
 <p>Para la música, yo personalmente <a href="https://www.google.com/?q=christmas+songs#q=christmas+songs&amp;tbm=vid">busqué en youtube</a> canciones de Navidad y allí multitud de &ldquo;vídeos&rdquo;, algunos que duran horas. Los cuales puedes descargar con algo así:</p>
 <p>youtube-dl &ndash;extract-audio &ndash;audio-format mp3 -l [URL VIDEO]</p>

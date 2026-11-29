@@ -141,8 +141,8 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Decompilador de Dex a Java</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="jadx.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/jadxpng_22698842556_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/jadxpng_22698842556_o_opt.png" alt="jadx.png" width="500" height="370" /></a>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="jadx.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/jadxpng_22698842556_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/jadxpng_22698842556_o_opt.png" alt="jadx.png" width="500" height="370" /></a>
 <p>Como la mayoría ya sabréis, <a href="https://source.android.com/devices/tech/dalvik/dex-format.html">.dex</a> es el formato de fichero ejecutable que la máquina virtual Dalvik. Y cómo muchos ya también sabéis, aunque las aplicaciones Android las escribamos en Java (a menos que uses <a href="http://developer.android.com/tools/sdk/ndk/index.html">NDK</a>, o algún framework de terceros que te permita codificar en algún otro lenguaje), pero no es el código Java o más bien el <em>bytecode</em> de Java lo que se ejecuta en el sistema, sino que hay un paso intermedio que convierte el <em>bytecode</em> de Java (.class) a <em>bytecode</em> de Dalvik (.dex) y esto es lo que se ejecuta.</p></div></header>
             </div>
             <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
@@ -170,7 +170,7 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Androguard, ingeniería inversa para Android</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a title="hackAndroid by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hackandroid_5745312117_o_opt.jpg"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/hackandroid_5745312117_o_opt.jpg" alt="hackAndroid" width="180" height="154" /></a></p>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a title="hackAndroid by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hackandroid_5745312117_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hackandroid_5745312117_o_opt.jpg" alt="hackAndroid" width="180" height="154" /></a></p>
 <p>Con esta aplicación <a href="https://code.google.com/p/androguard/"><strong>Androguard</strong> </a>(hecha en <a href="http://es.wikipedia.org/wiki/Python">Python</a>) podrás <strong>realizar <a href="http://es.wikipedia.org/wiki/Ingenier%C3%ADa_inversa">ingeniería inversa </a>a las aplicaciones Android.</strong></p>
 <p>Algunas cosas que puedes hacer:</p>
 <ul>
@@ -208,7 +208,7 @@ Puedes descargarla desde <a href="https://code.google.com/p/androguard/download
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Dalvik VM: Ficheros .dex</h2>
                     </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p>En esta entrada vamos a hablar de la estructura interna de los ficheros .dex. Lo primero, decir que, los ficheros .dex se encuentran empaquetados dentro los archivos .apk (Android Package). A continuación podemos ver una imagen con la estructura interna de estos ficheros:</p>
-<p style="text-align: center;"><a title="dex_structure by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dex_structure_5141506088_o_opt.png"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dex_structure_5141506088_o_opt.png" alt="dex_structure" width="500" height="388" /></a></p>
+<p style="text-align: center;"><a title="dex_structure by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dex_structure_5141506088_o_opt.png"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dex_structure_5141506088_o_opt.png" alt="dex_structure" width="500" height="388" /></a></p>
 Como podemos apreciar, un fichero .dex esta divido en distintas secciones llamadas “pools”. El pool de strings contiene todos los Strings que las clases dentro del .dex usan. En pool de tipos (type_ids) se guardan los distintos tipos datos usados en la aplicación, etc. Además de las secciones mostradas en la imagen, en la estructura actual de los ficheros dex existe una sección más por debajo de la de datos (data) llamada link_data o enlace de datos. En este momento dicha sección no está documentada. Todo lo que dice la documentación oficial es que en ella se guarda información sobre los ficheros enlazados estáticamente. Si el fichero no es enlazado esta sección permanece vacía y dicha documentación concluye diciendo que dicha sección se use como mejor se adecue a nuestra implementación.
 <p>Veamos la estructura de cada sección.</p></div></header>
             </div>
@@ -237,7 +237,7 @@ Como podemos apreciar, un fichero .dex esta divido en distintas secciones llamad
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Dalvik VM: Optimización</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="android_apple by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/android_apple_5030543617_o_opt.jpg"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/android_apple_5030543617_o_opt.jpg" alt="android_apple" width="410" height="500" /></a></p>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="android_apple by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_apple_5030543617_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_apple_5030543617_o_opt.jpg" alt="android_apple" width="410" height="500" /></a></p>
 Una de las tareas críticas de Dalvik es la optimización del código (byte code) para maximizar los recursos del sistema. Recordemos que Dalvik es una máquina virtual para correr sobre sistemas ligeros y con recursos escasos.
 <p>Esta fase es realmente crítica, especialmente cuando el byte code de Dalvik es generado a partir del de Java, lenguaje con fama de lento y pesado.</p>
 <p>Este proceso de optimización se lleva a cabo justo antes de que la aplicación es ejecutada por primera vez.</p></div></header>

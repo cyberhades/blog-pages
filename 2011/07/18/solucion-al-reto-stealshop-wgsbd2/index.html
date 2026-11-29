@@ -155,15 +155,15 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="Selection_001.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_001png_5950395963_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_001png_5950395963_o_opt.png" alt="Selection_001.png" width="500" height="201" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="Selection_001.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_5950395963_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_5950395963_o_opt.png" alt="Selection_001.png" width="500" height="201" /></a>
 <p>En este caso este reto consistía en un sitio web. En la página principal teníamos varios links a distintos productos y un poco más abajo otro enlace dónde decía: mostrar un objecto de forma aleatoria o algo parecido. Lo siento no tengo una captura de pantalla y hablo de memoria :p</p>
 <p>Cuando hacíamos click sobre uno de los objetos, nos aparecía algo como la imagen que vemos más arriba.</p>
 <p>Cada elemento tenía su propio nombre, ID y descripción.
 Lo primero que me dio por probar fue ver si podía sacar el valor del ID, el cual tiene toda la pinta de ser un hash.</p>
 <p>Y efectivamente, OnlineHashCrack.com me decía:</p>
-<a title="Selection_002.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_002png_5950974022_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_002png_5950974022_o_opt.png" alt="Selection_002.png" width="500" height="144" /></a>
+<a title="Selection_002.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_002png_5950974022_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_002png_5950974022_o_opt.png" alt="Selection_002.png" width="500" height="144" /></a>
 <p>Como podemos ver el hash es SHA-1 y corresponde al número 9. Probé con algún otro hash y todos eran números: 3, 5, etc.</p>
 <p>Otra cosa que importante a tener en cuenta era la URL:</p>
 <pre class="brush: text">show_item.php?id=XXXXXX</pre>
@@ -185,8 +185,8 @@ require 'digest/sha1'
 <p>Después de que el script terminó de correr, tenemos otro problema, 1111 ficheros. Por suerte la mayoría estaban vacíos, así que:</p>
 <pre class="brush: bash">find ./ -name "show*" -size 0 -exec rm {} \;</pre>
 <p>Eso nos deja con 25 ficheros. Como no sabía que buscar me puse a abrir ficheros manualmente hasta que me encontré con esto:</p>
-<a title="Selection_003.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003png_5951246972_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003png_5951246972_o_opt.png" alt="Selection_003.png" width="500" height="182" /></a>
+<a title="Selection_003.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_5951246972_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_5951246972_o_opt.png" alt="Selection_003.png" width="500" height="182" /></a>
 <p>Por lo tanto nuestro token es: <strong>This_is_th3_flag_of_the_victory</strong></p>
 <p>Para los curiosos el ID correspondiente a ese hash es el 22.</p>
 </article>

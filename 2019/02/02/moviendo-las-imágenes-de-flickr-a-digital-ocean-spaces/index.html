@@ -150,7 +150,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/spaces_opt.png" alt="Cyberhades Digital Ocean Spaces"></p>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/spaces_opt.png" alt="Cyberhades Digital Ocean Spaces"></p>
 <center>*Cyberhades Digital Ocean Spaces*</center>
 <p>En Cyberhades hemos estado usando Flickr como repositorio de imágenes desde el 2008. Incluso en los años 2015 y 2016 pagamos por una cuenta profesional, que honestamente no recuerdo la differencia entre la cuenta <em>pro</em> y la gratuita <em>free</em>, cuyo coste era de $24.95 al año. A partir del año 2017 volvimos a usar la cuenta <em>free</em>, porque no le estábamos sacando ningún beneficio a la cuenta de pago.
 Nuestra experiencia con Flickr siempre ha sido muy positiva, nunca hemos tenido problemas con el servicio, pero el año pasado 
@@ -169,7 +169,7 @@ Nuestra experiencia con Flickr siempre ha sido muy positiva, nunca hemos tenido 
 <p>El motivo de esta entreda no es publicar el hecho que hemos movido las fotos de sitio, sino el compartir cómo lo hicimos.</p>
 <p>Lo primero era decidir dónde migrar, y después de mirar varios proveedores en la nube, decidimos usar el servicio <em>Spaces</em> de Digital Ocean. Hace unos 3 años que nos movimos a este proveedor y estamos muy satisfechos con sus servicios. <em>Spaces</em>, además también tiene un <em>CDN</em> y es compatible con S3 de Amazon, es decir, puedes usar cualquier cliente o herramienta diseñada para <em>S3</em> con <em>Spaces</em>, y otra cosa que nos gusta mucho de Digital Ocean, es la política de precios, puedes contratar servicios a precio fijo, y no por uso. Personalmente no me gustan las sorpresas, sobre todo al final de mes cuando te llega la factura para pagar :)</p>
 <p>Lo siguiente que necesitamos hacer es descargar las fotos de Flickr. Por suerte, Flickr nos permite descargar todos nuestros datos, incluidas las imágenes. Para ello debes ir a la página de datos de tu cuenta, y requerir tus datos. Despueés de un rato (depende del número de fotos que tengas), tendrás disponibles los ficheros para descarga, como puede verse en la siguiente imagen:</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/flickr-data_opt.png" alt="Flickr Data"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/flickr-data_opt.png" alt="Flickr Data"></p>
 <center>*Flickr Data*</center>
 <p>Cada uno de esos archivos <em>.zip</em> contiene 500 imágenes. Después de bajarnos todos los zips y extraer el contenido, nos encontramos con el primer problema. El nombre de los ficheros no es exactamente el nombre original de la imagen. Flickr le añade un número (identificador único), más <em>_o</em>, supongo que esa &lsquo;o&rsquo; correspende a original. Es decir, cuando tu subes una imagen a Flickr, éste le asgina al nombre del fichero <em>id_o</em>, además Flickr crea varias imágenes (distintos tamaños) derivadas de la original.
 Si el fichero original es: <code>libro-microhistorias-informatica--nuevo0xword.jpg</code>, Flickr lo almacena como <code>libro-microhistorias-informatica--nuevo0xword_8768892888_o.jpg</code>. Ese número <em>8768892888</em>, sería el identificador único.
@@ -234,7 +234,7 @@ if err != nil {
 <p>Con <code>scale='min(600,iw)'</code> nos aseguramos que sólo las imágenes con una resolución mayor de 600 pixeles horizontales (width) son modificadas, y con <code>:-1</code> guardamos el aspecto de la misma.</p>
 <p>Este comando no sobreescribe el fichero original, sino que genera un fichero con el mismo nombre para añade _opt al final (antes de la extensión).</p>
 <p>Una vez tenemos nuestras imágenes ya las podemos subir a nuetro <em>space</em>.</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/spaces-files_opt.png" alt="Imágenes Cyberhades"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/spaces-files_opt.png" alt="Imágenes Cyberhades"></p>
 <center>*Imágenes Cyberhades*</center>
 <p>Como se puede ver, cada imagen tiene dos enlaces: <em>Origin</em> y <em>Edge</em>, este último es el que queremos usar, ya que es el que hace uso del <em>CDN</em>.</p>
 <p>Ya lo último que nos queda por hacer es el reemplazar los enlaces de Flickr por los nuevos en Digital Ocean:</p>
@@ -250,7 +250,7 @@ for match in matches:
             k = tokens[-2]
 
     if k in dict:
-        c = c.replace(match, &quot;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/&quot; + dict[k])
+        c = c.replace(match, &quot;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/&quot; + dict[k])
 
 print(entry)
 o = open(entry, &quot;w&quot;, encoding = &quot;ISO-8859-1&quot;)

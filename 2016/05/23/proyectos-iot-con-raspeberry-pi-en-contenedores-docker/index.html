@@ -170,8 +170,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="DockerARM.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dockerarmpng_26578034164_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dockerarmpng_26578034164_o_opt.png" alt="DockerARM.png" width="500" height="123" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="DockerARM.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerarmpng_26578034164_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerarmpng_26578034164_o_opt.png" alt="DockerARM.png" width="500" height="123" /></a>
 <p>Con anterioridad hemos publicado varias <a href="https://www.cyberhades.com/category/cyberlab/">entradas</a> dedicadas a proyectos con Raspberry Pi. Dependiendo del proyecto en si y la tecnología que uses, normalmente tienes que instalar ciertas dependencias y/o servicios. Y si por el motivo que sea necesitas tener diferentes versiones de dichas tecnologías, por ejemplo distintas versiones de ruby, python, etc aquello se puede convertir en un pequeño infierno. Para evitar este posible lío y poder fácilmente instalar tus proyectos de forma automática y sencilla, Docker es un perfecto candidato.</p>
 <p>También hemos <a href="https://www.cyberhades.com/?s=docker">hablado sobre Docker en el pasado</a> y mi afán por familiarizarme con esta tecnología, el uso de contenedores Docker en mi proyectos <a href="https://es.wikipedia.org/wiki/Internet_de_las_cosas">IoT</a> era algo que tenía pendiente.</p>
 <p>En esta entrada voy a describir los pasos que yo personalmente he seguido para hacer uso de contenedores Docker en RPi.</p>
@@ -208,15 +208,15 @@ sudo systemctl enable docker</code></p>
    https://packagecloud.io/Hypriot/Schatzkiste/debian/
 </a> <strong>wheezy</strong> main&rsquo; | sudo tee /etc/apt/sources.list.d/hypriot.list</code></p>
 <p>Este proceso te llevará un rato y si todo ha ido bien, puedes comprobar que Docker está corriendo con el comando <em>docker version</em>:</p>
-<a title="docker-version.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/docker-versionpng_26578443053_o_opt.png">
-<img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/docker-versionpng_26578443053_o_opt.png" alt="docker-version.png" width="500" height="302" /></a>
+<a title="docker-version.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/docker-versionpng_26578443053_o_opt.png">
+<img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/docker-versionpng_26578443053_o_opt.png" alt="docker-version.png" width="500" height="302" /></a>
 <p>Lo siguiente será crear nuestro contenedor. Para ello existe una <a href="https://github.com/resin-io-library/resin-rpi-raspbian">imagen basada en Raspbian</a>.</p>
 <p>Yo he creado mi propia imagen, la cual puedes descargar desde <a href="https://hub.docker.com/">hub.docker.com</a> (opcional):</p>
 <p><code>sudo docker pull tuxotron/rpi-python-gpio</code></p>
 <p>Ésta, como decía está basada en Raspbian y además lleva Python (2.7), WiringPi2 (librerías para interactuar con la interfaz GPIO) y el módulo para python RPi.GPIO.</p>
 <p>El fichero Dockerfile tiene está pinta:</p>
-<a title="Dockerfile.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dockerfilepng_27087973122_o_opt.png">
-<img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dockerfilepng_27087973122_o_opt.png" alt="Dockerfile.png" width="453" height="500" /></a>
+<a title="Dockerfile.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerfilepng_27087973122_o_opt.png">
+<img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerfilepng_27087973122_o_opt.png" alt="Dockerfile.png" width="453" height="500" /></a>
 <p>En realidad no necesitas descargarte dicha imagen (docker pull tuxotron/rpi-python-gpio) y puedes ejecutar el contenedor directamente desde <em>Docker hub</em> con el siguiente comando (la primera vez tarda un buen rato):</p>
 <p><code>sudo docker run &ndash;rm -ti &ndash;cap-add SYS_RAWIO &ndash;device /dev/mem tuxotron/rpi-python-gpio</code></p>
 <p>Dicho comando, si has usado Docker anteriormente quizás veas un par de parámetros que no son comunes. De todas formas vayamos por partes y veamos cual es la función de cada uno de los parámetros.</p>
@@ -232,8 +232,8 @@ sudo systemctl enable docker</code></p>
 <p><em><code>&ndash;cap-add SYS_RAWIO</code></em></p>
 <p>También podemos hacer esto con el parámetro <em>&ndash;privileged,</em> pero con éste prácticamente damos carta blanca al contenedor para acceder a los recursos del <em>host</em>, así que por motivos de seguridad es mejor sólo asignar los permisos mínimos.</p>
 <p>Si todo fue bien durante la ejecución del contenedor, deberías estar en una sesión de <em>bash</em> dentro del mismo. Para comprobar que el acceso al interfaz GPIO funciona propiamente podemos lanzar el comando: <em>gpio readall</em> y deberías ver algo parecido a esto:</p>
-<a title="gpio_readall.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gpio_readallpng_27183843825_o_opt.png">
-<img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/gpio_readallpng_27183843825_o_opt.png" alt="gpio_readall.png" width="500" height="299" /></a>
+<a title="gpio_readall.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gpio_readallpng_27183843825_o_opt.png">
+<img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gpio_readallpng_27183843825_o_opt.png" alt="gpio_readall.png" width="500" height="299" /></a>
 <p>Con esto tienes un contenedor con Raspbian Jessie, Python y acceso al interfaz GPIO.</p>
 <p>En futuras entradas publicaré algún ejemplo práctico usando como base la información mostrada en esta entrada.</p>
 <p><em>In the meantime happy hacking!</em></p>

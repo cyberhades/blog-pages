@@ -165,7 +165,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p><a title="2013-04-08_21-26-18_738.jpg by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg"><img class="aligncenter" alt="2013-04-08_21-26-18_738.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg" width="500" height="282" /></a></p>
+</div><article class="prose dark:prose-invert max-w-none"><p><a title="2013-04-08_21-26-18_738.jpg by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg"><img class="aligncenter" alt="2013-04-08_21-26-18_738.jpg" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg" width="500" height="282" /></a></p>
 <p>En el último <a href="http://www.cyberhades.com/2013/04/09/monitor-de-temperatura-y-humedad-con-raspberry-pi/">artículo</a> dónde hablamos como construir un monitor de temperatura y humedad con tu Raspberry Pi, os dimos algunas ideas de que hacer con él y al final de dicha entrada os comentamos que habría una segunda entrada en la que veríamos como exponer los datos del sensor en nuestra red.</p>
 <p>Si todas tus necesidades de monitorizar la temperatura y/o humedad están cubiertas con un simple trabajo <em>cron</em>, perfecto, tu Raspberry Pi posiblemente te será suficiente, pero si tus necesidades van más aĺlá, quizás necesites un sistema un poco más potente.</p>
 <p>Como siempre en informática y sobre todo en programación hay mil maneras de hacer las cosas. En esta caso, para lograr nuestro objetivo me decidí a usar un servicio <em>RESTful</em> sobre la especificación <em>JAX-RS</em> de Java. Para ello necesitamos instalar Java en nuestro Raspberry Pi. Recordemos que estamos sobre <em>Raspbian</em> y una de las mejoras/limitaciones que éste introduce con respecto a <em>Debian</em>, es que <em>Raspbian</em> no soporta el cálculo de operaciones de coma flotante por software (<em>soft-float</em>), si no sólo por hardware (<em>hard-float</em>). Por ello si intentamos instalar una versión normal de Java SE o embebida no nos funcionará, pero Oracle en su versión 8 del Java embebido han creado una versión con soporte exclusivo de <em>hard-float</em> y esa será la que instalemos en nuestro RPi.</p>
@@ -208,8 +208,8 @@ tar xzvf apache-tomee-1.5.1-jaxrs.tar.gz</code></p>
 <p><code>cd apache-tomee-jaxrs-1.5.1/bin/
 ./startup.sh</code></p>
 <p>Para probar que está funcionando, podemos abrir el navegador e ir a localhost:8080 (desde RPi) o RPi_IP:8080 (desde otra máquina de la red). Y nos debe aparecer algo así:</p>
-<a title="tomee.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tomeepng_8647560717_o_opt.png">
-<img alt="tomee.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/tomeepng_8647560717_o_opt.png" width="500" height="282" /></a>
+<a title="tomee.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tomeepng_8647560717_o_opt.png">
+<img alt="tomee.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tomeepng_8647560717_o_opt.png" width="500" height="282" /></a>
 <p>Ahora que ya tenemos que nuestro servidor de aplicaciones corriendo. Ahora toca bajarnos el código fuente del servicio <em>RESTful</em>. Para no instalar más herramientas en tu RPi y por temas de velocidad, recomiendo que esto lo hagáis desde un ordenador más potente. Para ello:</p>
 <p><code>git clone git://github.com/tuxotron/rpiSensorRestful.git</code></p>
 <p>Para compilar nuestro proyecto:</p>
@@ -224,8 +224,8 @@ mvn clean package</code></p>
 sudo chmod u+s /usr/bin/dht22</code></p>
 <p>Si todos los pasos han ido bien ya solo nos toca probar nuestro servicio. Para ello abre el navegador y ve a: http://ip_del_rpi:8080/rpitemperature/temperature</p>
 <p>Y verás algo así:</p>
-<a title="xml.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xmlpng_8647623039_o_opt.png">
-<img alt="xml.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/xmlpng_8647623039_o_opt.png" width="500" height="83" /></a>
+<a title="xml.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xmlpng_8647623039_o_opt.png">
+<img alt="xml.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xmlpng_8647623039_o_opt.png" width="500" height="83" /></a>
 <p>También lo puedes probar desde la línea de comandos:</p>
 <p><code>curl -i http://192.168.1.31:8080/rpitemperature/temperature
 HTTP/1.1 200 OK

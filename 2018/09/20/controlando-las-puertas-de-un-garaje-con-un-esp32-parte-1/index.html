@@ -160,7 +160,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg" alt="Garage"></p>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg" alt="Garage"></p>
 <center>*Garage*</center>
 <p>Hace cuatro años que cableé un Raspberry Pi con un relé de dos canales y un par de sensores, y lo conecté a las puertas de mi garaje. Aquí tenéis la entrada donde expliqué entonces este proyecto:
 
@@ -190,7 +190,7 @@ dir="ltr">
    esta placa
 </a>.</p>
 <p>En esta entrada vamos ver como conectar el relé y como interactuar con él. El cableado es muy sencillo y prácticamente igual que al de la entrada original. Aquí tenéis una imagen del mismo:</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/esp32-relay-wiringpng_29856913017_o_opt.png" alt="ESP32-relay-wiring"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/esp32-relay-wiringpng_29856913017_o_opt.png" alt="ESP32-relay-wiring"></p>
 <center>*ESP32-relay wiring*</center>
 <p>Como podéis ver sólo se necesitan cuatro cables, alimentación (VCC), tierra (GND) y un cable para cada canal. En mi caso estoy usando los GPIO 32 y 33 para los canales izquierdo y derecho respectivamente.</p>
 <p>Para programar el controlador usé: 
@@ -220,13 +220,13 @@ dir="ltr">
 <pre><code>make menuconfig
 </code></pre>
 <p>Y deberías ver algo así:</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/menuconfigpng_44743991742_o_opt.png" alt="menuconfig"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/menuconfigpng_44743991742_o_opt.png" alt="menuconfig"></p>
 <center>*make menuconfig*</center>
 <p>Una vez aquí lo primero sería configurar la comunicación serie (esta placa de desarrollo acepta hasta 921600 baudios, lo cual recomiendo, porque así ahorras tiempo durante el volcado del código):</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/serialpng_29857260807_o_opt.png" alt="Serial"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/serialpng_29857260807_o_opt.png" alt="Serial"></p>
 <center>*Serial configuration*</center>
 <p>Lo siguiete sería configurar algunos parámetros específicos del proyecto. Para ello selecionaremos la opción <em>Garage Door Opener</em>. Aquí debes introducir tu SSID y clave, servidor MQTT, usuario y contraseña (para las pruebas estoy usando mqtt://iot.eclipse.org, el cual no requiere autentificación, por lo que puedes dejar el usuario y la contraseña en blanco). Asegúrate de salvar los cambios.</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/garage-menupng_42982197180_o_opt.png" alt="Garage Door Opener menu option"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/garage-menupng_42982197180_o_opt.png" alt="Garage Door Opener menu option"></p>
 <center>*Garage Door Opener menu option*</center>
 <p>Una vez hecho esto y antes de volcar nuestro programa en el chip, vamos a ver algunas partes del código del fichero main/app_main.c</p>
 <pre><code>static const char *LEFT_DOOR_TOPIC = &quot;/garage/door/left&quot;;

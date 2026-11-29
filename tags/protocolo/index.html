@@ -141,8 +141,8 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Libro: http2 explicado</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="http2book.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/http2bookpng_22947211714_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/http2bookpng_22947211714_o_opt.png" alt="http2book.png" width="279" height="375" /></a>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="http2book.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/http2bookpng_22947211714_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/http2bookpng_22947211714_o_opt.png" alt="http2book.png" width="279" height="375" /></a>
 <p>Como muchos ya sabéis la especificación de la segunda versión del protocolo HTTP, fue publicada en mayo de este mismo año, 2015. El documento oficial dónde se definen la misma, es el <a href="https://tools.ietf.org/html/rfc7540">RFC 7540</a>.</p>
 <p>Sin entrar más en detalles sobre esta nueva versión, ya que el objetivo de esta entrada no es ese, sino la de documentación adicional explicada de forma clara y sencilla para ayudarnos a entender mejor los conceptos técnicos de esta nueva versión.</p></div></header>
             </div>
@@ -173,8 +173,8 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Envío manual de paquetes IP</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="packetsender.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/packetsenderpng_17517115138_o_opt.png">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/packetsenderpng_17517115138_o_opt.png" alt="packetsender.png" width="500" height="345" /></a>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="packetsender.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/packetsenderpng_17517115138_o_opt.png">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/packetsenderpng_17517115138_o_opt.png" alt="packetsender.png" width="500" height="345" /></a>
 <p>Cuando trabajas en redes, desarrollas alguna aplicación cliente/servidor, cuando quieres probar la seguridad de algún servicio mandándole paquetes mal formados, pruebas de estrés, etc, tener las herramientas adecuadas te harán la vida mucho más fácil.</p>
 <p>Quizás para los distintos escenarios que he enumerado anterioremente haya herramientas especializadas en cada caso, pero en esta entrada quería comentar <a href="https://packetsender.com/">Packet Sender</a>.</p>
 <p><a href="https://packetsender.com/">Packet Sender</a> es una utilidad multiplataforma (Windows, Mac y Linux) que nos permite la definición y el envío de paquetes <a href="http://es.wikipedia.org/wiki/Transmission_Control_Protocol">TCP</a> y <a href="http://es.wikipedia.org/wiki/User_Datagram_Protocol">UDP</a>. Ésta nos permite definir la dirección IP destino, el puerto, el tipo (TCP o UDP) y el contenido del paquete en sí.
@@ -207,7 +207,7 @@ También nos ofrece la posibilidad de crear conexiones TCP persistente (envío d
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">HTCPCP/1.0 - rfc2324</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="coffe_pot_internet by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coffe_pot_internet_5095533096_o_opt.jpg"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/coffe_pot_internet_5095533096_o_opt.jpg" alt="coffe_pot_internet" width="500" height="331" /></a></p>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="coffe_pot_internet by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/coffe_pot_internet_5095533096_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/coffe_pot_internet_5095533096_o_opt.jpg" alt="coffe_pot_internet" width="500" height="331" /></a></p>
 ¿Conocías este protocolo, HTCPCP? Hyper Text Coffee Pot Control Protocol. Es un protocolo definido para el control de cafeteras conectadas en red. Como bien dicen en su <a href="http://tools.ietf.org/html/rfc2324">web</a>, esto no es ningún estándar. Éste está basado, o mejor dicho funciona sobre <a href="http://tools.ietf.org/html/rfc2068">HTTP 1.1</a>. Básicamente añade algunos métodos nuevos (BREW, GET, PROPFIND y WHEN) al HTTP, así como campos de cabecera (Safe y Accept-Additions) y códigos de retorno (406 Not Acceptable, 418 I'm a teapot).
 <p>El formato de la URL sería:
 coffee-url  =  coffee-scheme &ldquo;:&rdquo; [ &ldquo;//&rdquo; host ] [&quot;/&quot; pot-designator ] [&quot;?&quot; additions-list ]</p></div></header>

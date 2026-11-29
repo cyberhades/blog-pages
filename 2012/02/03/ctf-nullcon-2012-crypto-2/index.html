@@ -160,8 +160,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
 <p>En esta prueba nos daban un enlace (
 <a href="http://www.nullcon.net//challenge/data/shhhkoinahihai"
    
@@ -171,8 +171,8 @@ dir="ltr">
 </a>). Cuando abrías dicho enlace no se veía nada, todo blanco y lo mismo si miramos el código fuente de la página.</p>
 <p>Nos bajamos el fichero, lo abrimos con un editor de textos y nada, todo blanco, pero sí que te podías mover por el contenido del fichero.
 Pero si lo abrimos con un editor hexadecimal:</p>
-<a title="Selection_001.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_001png_6809737317_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_001png_6809737317_o_opt.png" alt="Selection_001.png" width="500" height="243" /></a>
+<a title="Selection_001.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6809737317_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6809737317_o_opt.png" alt="Selection_001.png" width="500" height="243" /></a>
 <p>Vemos que lo que contiene son el carácter 20h (espacio) y el 09h (tabulador). Mi primera idea fue convertir los tabuladores en guiones y los espacios en puntos, para así tener algún tipo de <a href="http://es.wikipedia.org/wiki/C%C3%B3digo_morse">código morse</a>, pero no me llevó a ningún sitio.</p>
 <p>Después de cavilar un rato se me ocurrió convertir esos caracteres a 0 y 1 y así tener un texto en binario. Cuando lo hice, comprobé que la longitud del mismo era múltiplo de 8, lo que tenía buena pinta. Así que me escribí el script que pongo a continuación, dónde convierto el tabulador en 0 y el espacio en 1 y cada 8 bits imprimo el carácter ASCII correspondiente:</p>
 <pre class="brush: ruby">#!/usr/bin/env ruby

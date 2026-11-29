@@ -160,7 +160,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p style="text-align: center;"><a title="ethernet_mac_address by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ethernet_mac_address_5082492727_o_opt.jpg"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/ethernet_mac_address_5082492727_o_opt.jpg" alt="ethernet_mac_address" width="500" height="375" /></a></p>
+</div><article class="prose dark:prose-invert max-w-none"><p style="text-align: center;"><a title="ethernet_mac_address by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ethernet_mac_address_5082492727_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ethernet_mac_address_5082492727_o_opt.jpg" alt="ethernet_mac_address" width="500" height="375" /></a></p>
 Curiosa e interesante la idea de <a href="http://shreyassiravara.wordpress.com/2010/08/02/start-your-computer-with-a-random-mac-address/">esta entrada</a> de asignar una MAC aleatoria cada vez que reinicies tu sistema. Aunque lo que tiene miga y te puede dar mucho juego es el comando para generar la MAC:
 <pre class="brush:bash">MAC=00:`cat /dev/urandom | tr -dc A-Za-z0-9 | head -c 200 | md5sum | sed -r 's/^(.{10}).*$/\1/; s/([0-9a-f]{2})/\1:/g; s/:$//;'`;</pre>
 Con esa linea asignas una MAC aleatoria a una variable llamada MAC. Si quieres ver el contenido de la misma:

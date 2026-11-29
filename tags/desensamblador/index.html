@@ -141,7 +141,7 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">BlessR2, nueva interfaz para Radare2</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p>[embed]https://flic.kr/p/CkkWkW%5D%5Bimg%5Dhttps://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/blessr2_23847747012_o_opt.png[/embed]</p>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p>[embed]https://flic.kr/p/CkkWkW%5D%5Bimg%5Dhttps://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blessr2_23847747012_o_opt.png[/embed]</p>
 <p>Ya hemos <a href="http://www.cyberhades.com/2015/05/06/bokken-una-interfaz-grafica-encima-radare-y-pyew/">hablado anteriormente</a> sobre alguna interfaz gráfica para <a href="http://radare.org/">radare2</a>. En esta ocasión, hablaremos de una nueva interfaz, aunque no gráfica. Según su web, éÉsta está basada en node.js, r2pipe y módulos blessed, lo que provee una interacción muy amigable y dinámica con radare2, responsiva y asíncrona. Su nombre <a href="http://radare.org/r/blessr2.html">BlessR2</a>.</p>
 <p>Dicha interfaz está en versión beta y funciona bajo sistemas Linux, Mac OS y Windows.</p>
 <p>Ésta también puede ser usada para depuraración de código, permite crear marcos, interactuar con estos usando el ratón y aplicar estilos de colores, entre otras cosas. Soporta hasta 256 colores y arte ASCII.</p></div></header>
@@ -171,8 +171,8 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Destripando una instrucción en lenguaje ensamblador X86</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="CheatSheet.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cheatsheetpng_20302696621_o_opt.png">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cheatsheetpng_20302696621_o_opt.png" alt="CheatSheet.png" width="351" height="500" /></a>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="CheatSheet.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cheatsheetpng_20302696621_o_opt.png">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cheatsheetpng_20302696621_o_opt.png" alt="CheatSheet.png" width="351" height="500" /></a>
 <p>La función más importante en un desensamblador es la conversión o recomposición de las instrucciones en lenguaje ensamblador a partir de los códigos de operacion (OP / operation code).</p>
 <p>En la arquitectura X86, a diferencia de otras, la longitud en bytes de una instrucción, varía dependiendo de la instrucción en sí y de los operandos sobre las que ésta actúa.</p>
 <p>Últimamente, gracias en entre otros a proyectos como <a href="http://www.capstone-engine.org/">Capstone</a> hemos visto el lanzamiento de desensambladores de todo tipo, así como la migración o adaptación de desensambladores previamente existentes a este motor.</p></div></header>
@@ -202,8 +202,8 @@ dir="ltr">
                     <div class="flex items-center justify-between">
                          
                         <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Conversor de códigos de operación a instrucciones ensamblador online</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="cenigma.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cenigmapng_14598829310_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/cenigmapng_14598829310_o_opt.png" alt="cenigma.png" width="500" height="252" /></a>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="cenigma.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cenigmapng_14598829310_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cenigmapng_14598829310_o_opt.png" alt="cenigma.png" width="500" height="252" /></a>
 <p>Hemos visto en otras ocasiones <a href="http://www.cyberhades.com/2013/01/17/desensamblador-online/">desensambladores</a> y <a href="http://www.cyberhades.com/?s=ensamblador">ensambladores</a> online que no permiten tanto escribir nuestro código como el subir un fichero binario y obtener el resultado. En este caso la herramienta de la que os hablo, por ahora, sólo nos permite escribir código en hexadecimal (opcodes - <a href="http://es.wikipedia.org/wiki/C%C3%B3digo_de_operaci%C3%B3n">códigos de operación</a>), y ésta la convierte a las instrucciones ensamblador a las que dichos códigos corresponden.</p>
 <p>La herramienta se llama <a href="http://www.cenigma.org/index.html">CEnigma</a> y usa el framework de desensamblado quizás más moderno, <a href="http://www.capstone-engine.org/">Capstone</a>. Gracias a ello, CEnigma es capaz de convertir nuestra entrada a 8 arquitecturas distintas: Arm, Arm64 (Armv8), Mips, PowerPC, Sparc, SystemZ, XCore &amp; Intel, con distintos modos dependiendo de la arquitectura elegida.</p></div></header>
             </div>

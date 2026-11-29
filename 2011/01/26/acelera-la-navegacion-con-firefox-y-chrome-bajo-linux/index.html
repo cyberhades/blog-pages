@@ -155,8 +155,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p style="text-align: center;"><a title="firefox_chrome.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/firefox_chromepng_5388859449_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/firefox_chromepng_5388859449_o_opt.png" alt="firefox_chrome.png" width="470" height="223" /></a></p>
+</div><article class="prose dark:prose-invert max-w-none"><p style="text-align: center;"><a title="firefox_chrome.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox_chromepng_5388859449_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox_chromepng_5388859449_o_opt.png" alt="firefox_chrome.png" width="470" height="223" /></a></p>
 El otro día a través de <a href="http://hackaday.com/2011/01/11/speed-up-web-browsing-in-linux/">Hackaday</a>, llegué a <a href="http://www.linuxreaders.com/2011/01/11/firefox-chrome-cache-on-ram-drive-fedora-ubuntu/">este otro artículo</a> donde el autor nos explica a través de una serie de pasos como podemos mover la cache usada por Firefox o Chrome a memoria y así mejorar la velocidad de navegación.
 <p>Hoy día en cualquier distribución moderna de Linux, existe un dispositivo en /dev llamado shm. Este dispositivo se monta por defecto en el arranque del sistema. Es del tipo tmpfs y, por defecto en Ubuntu y CentOS, su tamaño es de la mitad de la memoria física que tengas. No sé cual será el tamaño por defecto en otras distribuciones.</p>
 <p>Para comprobar si tienes dicho dispositivo montado puedes hacer un simple ls:</p>
@@ -171,11 +171,11 @@ none                  1.9G   18M  1.9G   1% /dev/shm
 <p>Dicho esto, todos los pasos comentados en el artículo al cual hacía referencia arriba son prácticamente innecesarios. Lo único que tenemos que hacer es cambiar un dato en el registro de configuración en Firefox. Concretamente buscaremos el valor <strong>browser.cache.disk.parent_directory</strong> y asignarle el valor <strong>/dev/shm/firefox</strong>.
 El /firefox lo puedes omitir si quieres, pero si vas a redireccionar la caché de Chrome también es conveniente separarlos, ya que ambos usan el directorio Cache para guardar los ficheros.</p>
 <p>Para hacer este cambio tienes que escribir en la barra de navegación <strong>about:config</strong>. En mi caso este valor no existía. Si este tu caso también sólo tienes que hacer click con el botón derecho en el navegador y elegir añadir valor (string).</p>
-<p style="text-align: center;"><a title="firefox_registry.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/firefox_registrypng_5388859645_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/firefox_registrypng_5388859645_o_opt.png" alt="firefox_registry.png" width="500" height="98" /></a></p>
+<p style="text-align: center;"><a title="firefox_registry.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox_registrypng_5388859645_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox_registrypng_5388859645_o_opt.png" alt="firefox_registry.png" width="500" height="98" /></a></p>
 En el caso de Chrome, sólo tienes que modificar el lanzador y añadirle: <strong>--disk-cache-dir="/dev/shm/chrome"</strong>
-<p style="text-align: center;"><a title="LauncherChrome.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/launcherchromepng_5388859797_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/launcherchromepng_5388859797_o_opt.png" alt="LauncherChrome.png" width="500" height="156" /></a></p>
+<p style="text-align: center;"><a title="LauncherChrome.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/launcherchromepng_5388859797_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/launcherchromepng_5388859797_o_opt.png" alt="LauncherChrome.png" width="500" height="156" /></a></p>
 <p>Como nota final, decir que cada vez que reinicies tu sistema la caché guardada en /dev/shm desaparecerá.</p>
 </article>
 <br>

@@ -160,8 +160,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="2013-04-08_21-26-18_738.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg">
-<img class="aligncenter" alt="2013-04-08_21-26-18_738.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg" width="500" height="282" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="2013-04-08_21-26-18_738.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg">
+<img class="aligncenter" alt="2013-04-08_21-26-18_738.jpg" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-04-08_21-26-18_738jpg_8633804066_o_opt.jpg" width="500" height="282" /></a>
 <p>Otro de los proyectitos con los que estuve jugando hace algún tiempo, pero que nunca tuve la oportunidad de compartir en el blog, fue un monitor de temperatura y humedad con Raspberry Pi.</p>
 <p>La idea es muy sencilla. Es el poder saber la temperatura y humedad que hace en una habitación (o donde se encuentre nuestro Raspberry Pi) en todo momento.</p>
 <p>Para este proyecto, además de un Raspberry Pi con su conector de corriente y tu tarjeta con Raspbian, usé <a href="http://www.adafruit.com/products/385">este sensor</a>. Este sensor tiene una precisión bastante buena:</p>
@@ -170,12 +170,12 @@ dir="ltr">
 	<li>Temperatura: -40 a 80 grados centígrados con un error de 0.5 grados.</li>
 </ul>
 Una vez tenemos todas las piezas del puzzle, lo próximos es ponerlas junta. Para el montaje del sensor con nuestro Raspberry Pi, usaremos este esquema:
-<a title="dht22wiring.gif, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dht22wiringgif_8631924306_o_opt.gif">
-<img class="aligncenter" alt="dht22wiring.gif" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/dht22wiringgif_8631924306_o_opt.gif" width="500" height="375" /></a>
+<a title="dht22wiring.gif, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dht22wiringgif_8631924306_o_opt.gif">
+<img class="aligncenter" alt="dht22wiring.gif" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dht22wiringgif_8631924306_o_opt.gif" width="500" height="375" /></a>
 <p>Aquí, como vemos estamos conectando (cable azul/verde) al GPIO número 4. Si quieres, puedes usar cualquier otro the los puertos disponibles. Por cierto, si compras ese sensor, ya te viene con la resistencia.</p>
 <p>Aquí podéis ver una foto del montaje mío:</p>
-<a title="2013-04-08_21-26-01_8.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-01_8jpg_8632502653_o_opt.jpg">
-<img class="aligncenter" alt="2013-04-08_21-26-01_8.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-04-08_21-26-01_8jpg_8632502653_o_opt.jpg" width="500" height="282" /></a>
+<a title="2013-04-08_21-26-01_8.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-04-08_21-26-01_8jpg_8632502653_o_opt.jpg">
+<img class="aligncenter" alt="2013-04-08_21-26-01_8.jpg" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-04-08_21-26-01_8jpg_8632502653_o_opt.jpg" width="500" height="282" /></a>
 <p>Pues ya que tenemos el hardware listo, ahora toca probarlo. Para ello necesitaremos una librería para trabajar desde C con el chip Broadcom BCM 2835, que es el que incorpora Raspberry Pi para controlar el GPIO. Para ello podemos ejecutar los siguientes comandos desde el Raspberry Pi:</p>
 <p><code>wget 
 <a href="http://www.airspayce.com/mikem/bcm2835/bcm2835-1.25.tar.gz"

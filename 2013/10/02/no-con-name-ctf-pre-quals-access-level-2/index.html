@@ -160,15 +160,15 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="Selection_004.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_10051621984_o_opt.png">
-<img class="aligncenter" alt="Selection_004.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_10051621984_o_opt.png" width="500" height="63" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="Selection_004.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_10051621984_o_opt.png">
+<img class="aligncenter" alt="Selection_004.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_10051621984_o_opt.png" width="500" height="63" /></a>
 <p>En el segundo nivel nos enfrentamos a una aplicación Android. Lo primero que hacemos aquí es expandir el .<a href="http://ctf.noconname.org/ad4d4084729af5c8faef2df8636c450e/level.apk">apk</a> con la herramienta <em>apktool</em>.</p>
 <p>Primero miramos el contenido del fichero AndroidManifest.xml, donde podemos ver la clase inicial de la aplicacion:</p>
 <code>
 </code>
 <p>También nos encontramos en el directorio <em>res</em> con un subdirectorio llamado <em>raw</em>, el cual contiene 17 imágenes, 16 de las mismas parecen ser trozos de un QR-Code. Parece que nuestro objetivo es leer dicho código. El problema es que no sabemos el orden de los trozos.</p>
-<a title="raw_003.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raw_003png_10051479686_o_opt.png">
-<img class="aligncenter" alt="raw_003.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raw_003png_10051479686_o_opt.png" width="500" height="353" /></a>
+<a title="raw_003.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raw_003png_10051479686_o_opt.png">
+<img class="aligncenter" alt="raw_003.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raw_003png_10051479686_o_opt.png" width="500" height="353" /></a>
 <p>Lo siguiente que haremos será echar un vistazo por el código de <em>com.facebook_ctf.challenge.MainActivity</em>. Para ello usamos otra herramienta llamada <em>dex2jar</em> y luego usamos la herramienta <em>jad</em> para decompilar dicha clase.</p>
 <p>Dentro de la misma vemos un método llamado <em>public void yaaaay()</em> con el siguiente código:
 <code>
@@ -227,8 +227,8 @@ public static final int p = 0x7f040010;</p>
 }</p>
 <p>Poniendo todas las imágenes en ese orden, tenemos 4 filas por 4 columnas, todas las filas parecen estar correcta, menos la segunda. La cuarta imagen de la segunda fila parece que está en su posición, como podemos vez por la franja negra, pero las 3 primeras están en sentido contrario.</p>
 <p>Al final el código QR obtenido es el siguiente:</p>
-<a title="level.apk.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/levelapkpng_10051591904_o_opt.png">
-<img class="aligncenter" alt="level.apk.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/levelapkpng_10051591904_o_opt.png" width="427" height="426" /></a>
+<a title="level.apk.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/levelapkpng_10051591904_o_opt.png">
+<img class="aligncenter" alt="level.apk.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/levelapkpng_10051591904_o_opt.png" width="427" height="426" /></a>
 <p>Y usando mi móvil como lector, obtuve:
 <strong>788f5ff85d370646d4caa9af0a103b338dbe4c4bb9ccbd816b585c69de96d9da</strong></p>
 </article>

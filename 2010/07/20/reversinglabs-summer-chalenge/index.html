@@ -150,7 +150,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p style="text-align: center;"><a href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/124829145_4810328587_o_opt.jpg"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/124829145_4810328587_o_opt.jpg" alt="" width="512" height="212" /></a></p>
+</div><article class="prose dark:prose-invert max-w-none"><p style="text-align: center;"><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/124829145_4810328587_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/124829145_4810328587_o_opt.jpg" alt="" width="512" height="212" /></a></p>
 La web de <a href="http://blog.reversinglabs.com/">reversinglabs</a> publicó un pequeño <a href="http://blog.reversinglabs.com/2010/07/reversinglabs-summer-challenge/">reto</a> la semana pasado, que dado un archivo .zip había que encontrar la clave.
 <p>Era jueves por la noche cuando lo vi. Estaba cenando y me dije, vamos a intentarlo. El reto terminaba el domingo y la solución la harían pública el lunes.O sea, tenía un par de ratos el fin de semana.</p>
 <p>Ya hacía mucho tiempo que no participaba en ningún reto de este tipo. Además regalaban una camiseta a aquellos que lo consiguieran. A por la camiseta.</p>
@@ -158,7 +158,7 @@ La web de <a href="http://blog.reversinglabs.com/">reversinglabs</a> publicó un
 <p>De lo primero que me di cuenta fue que el tamaño del archivo original era mayor que el que salía de éste.</p>
 <p>El original tenía un tamaño de 30514 bytes y el otro de 440 bytes. Debería ser al contrario ¿no?</p>
 <p>Vamos a echar un vistazo al zip con un editor hexadecimal.</p>
-<p><a href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rzip---ghex_001_4810110803_o_opt.png"><img class="alignnone" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/rzip---ghex_001_4810110803_o_opt.png" alt="" width="415" height="306" /></a></p>
+<p><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rzip---ghex_001_4810110803_o_opt.png"><img class="alignnone" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rzip---ghex_001_4810110803_o_opt.png" alt="" width="415" height="306" /></a></p>
 <p>Los primeros 440 bytes, es decir el tamaño del fichero que nos sale después de descomprimir, son iguales y justo detrás vemos unos caracteres sospechosos 7z. mmmm, un archivo 7zip.</p>
 <p>Grabamos desde esa posición hasta el final y creamos un fichero nuevo. Yo lo llamé p.7z. Vamos a descomprimir a ver que pasa. Cool! Nos aparece un fichero llamado puzzle.cab.</p>
 <pre class="brush:bash"> cabextract -l puzzle.cab
@@ -185,7 +185,7 @@ u [JWuipwusd
 ...</pre>
 <p>Ese trozo de letras ahí, tiene pinta de ser algo codificado en Base64.</p>
 <p>Bueno lo dejamos ahí y vamos a echar un vistazo a la imagen. Suena a que hay más esteganografía de por medio. Vamos a analizar dicha imagen.</p>
-<p><a href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003_4810890446_o_opt.png"><img class="alignnone" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003_4810890446_o_opt.png" alt="" width="575" height="131" /></a></p>
+<p><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003_4810890446_o_opt.png"><img class="alignnone" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003_4810890446_o_opt.png" alt="" width="575" height="131" /></a></p>
 <p>Vemos un trozo de datos, desconocido y cuyo nombre huele a ¿password?</p>
 <p>El contenido del mismo (538B327278BBAB654747288999FBCDA1) tiene pinta de una ¿hash MD5? Después de haber mandado dicho hash a varias web con Rainbow Tables online, perece que nadie encuentra dicho hash. Pues parece que no es un hash, no creo que los del reto te pongan ahí un hash para que no busquemos por fuerza bruta, nadie conseguiría el reto a tiempo.</p>
 <p>En esta situación me encontraba el viernes por la noche. Un poco cansado me fui a dormir. Después de todo tengo el sábado. Pues no, el sábado por la mañana, mientras desayunaba, encendí el portátil y vi en la web de reversinglabs que ya habían cerrado el reto. What the heck! A tomar por saco la camiseta.Me dije, bueno le echo un rato más y si me da mucha tela, esperamos al lunes a ver la solución. Lo primero que hice fue ver si esos datos que vimos ocultos en el cab estaban o no en Base64. Creé un fichero de texto nuevo llamado chunk.txt y copié los datos.</p>

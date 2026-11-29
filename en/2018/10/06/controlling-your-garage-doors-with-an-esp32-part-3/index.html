@@ -155,7 +155,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/img_0533jpg_45138525611_o_opt.jpg" alt="ESP32 - Relay - Sensor wiring"></p>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0533jpg_45138525611_o_opt.jpg" alt="ESP32 - Relay - Sensor wiring"></p>
 <center>*ESP32 - Relay - Sensor wiring*</center>
 <p>Now that we have our ESP32 ready to rock and roll it is <em>deployment time!</em> The first thing we need to do is to use an MQTT broker with authentication. So far we have done all our tests using the free io.eclipse.org server without any kind of authentication, this means, if somebody knows the topics you are using, could open/close your garage door. Not good!</p>
 <p>There are plenty of options out there you can use, but I personally roll out my own broker, so I am going to explain what I have done.
@@ -197,11 +197,11 @@ I (3215) GARAGE: MQTT_EVENT_SUBSCRIBED, msg_id=63593
 I (3225) GARAGE: MQTT_EVENT_SUBSCRIBED, msg_id=48468
 I (3435) GARAGE: MQTT_EVENT_SUBSCRIBED, msg_id=29761
 </code></pre><p>At this point we are ready to mount the device in our garage. In my case I follow the following schema to connect the relay to both garage door openers:</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/relay_door_openerpng_12280747985_o_opt.png" alt="Relay - Opener connections"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/relay_door_openerpng_12280747985_o_opt.png" alt="Relay - Opener connections"></p>
 <center>*Relay - Opener connections*</center>
 <p>If your door opener has different connections, just look for the wires coming from the button that opens/closes your garage door and wire your relay with it.</p>
 <p>The next thing will be to mount the magnetic switches, in this case you will have find the best spot to install them. I have installed this projects in 3 different houses and I had to install the switches in different places, since the doors were different. Here is a picture of how it looks like in my current garage:</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/img_0534jpg_45089589802_o_opt.jpg" alt="Magnetic switch"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0534jpg_45089589802_o_opt.jpg" alt="Magnetic switch"></p>
 <center>*Magnetic switch*</center>
 <p>Once you have wired up your relay to the door openers and the magnetic sensors, you are good to go. Here is a video of my current installation:</p>
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">

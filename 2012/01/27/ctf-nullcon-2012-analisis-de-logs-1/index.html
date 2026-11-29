@@ -155,8 +155,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
 <p>En esta primera prueba se nos da un <a href="http://www.nullcon.net/challenge/data/report">fichero de logs</a> (<a href="http://cirt.net/nikto2">Nikto</a>) no muy largo con lo cual muy rápido de analizar. Entre las líneas del mismo podemos ver esto:</p>
 <pre class="brush: html">
 ...
@@ -168,20 +168,20 @@ dir="ltr">
 ...
 </pre>
 <p>/challenge/logically_insane/ me llamó la atención. Según el escáner ese directorio tiene habilitado la función de listar. Pues accedamos al mismo:</p>
-<a title="Selection_002.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_002png_6770143973_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_002png_6770143973_o_opt.png" alt="Selection_002.png" width="500" height="145" /></a>
+<a title="Selection_002.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_002png_6770143973_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_002png_6770143973_o_opt.png" alt="Selection_002.png" width="500" height="145" /></a>
 <p>Como vemos tenemos 2 ficheros, el primero de ellos, test.txt no nos lleva a ningún lado, nos manda a la página de inicio y el segundo, askmelater.asp, nos muestra:</p>
-<a title="Selection_003.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003png_6770150769_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_003png_6770150769_o_opt.png" alt="Selection_003.png" width="500" height="150" /></a>
+<a title="Selection_003.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_6770150769_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_6770150769_o_opt.png" alt="Selection_003.png" width="500" height="150" /></a>
 <p>Tampoco nos dice demasiado, aunque nos da una pequeña pista, que hagamos la pregunta apropiada. Echemos un vistazo al código de la página:</p>
-<a title="Selection_004.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_6770157263_o_opt.png">
-<img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_6770157263_o_opt.png" alt="Selection_004.png" width="500" height="72" /></a>
+<a title="Selection_004.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_6770157263_o_opt.png">
+<img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_6770157263_o_opt.png" alt="Selection_004.png" width="500" height="72" /></a>
 <p>Vemos en el comentario que la página acepta un parámetro, <em>question</em> ¿Y si le preguntamos por el flag?</p>
 <pre class="brush: text">
 http://www.nullcon.net//challenge/logically_insane/askmelater.asp?question=flag
 </pre>
-<a title="Selection_005.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_005png_6770165111_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_005png_6770165111_o_opt.png" alt="Selection_005.png" width="500" height="159" /></a></article>
+<a title="Selection_005.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_005png_6770165111_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_005png_6770165111_o_opt.png" alt="Selection_005.png" width="500" height="159" /></a></article>
 <br>
     <div class="flex flex-wrap items-center gap-2">
       <i class="fas fa-tags"></i>

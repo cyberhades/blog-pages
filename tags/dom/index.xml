@@ -32,7 +32,7 @@
 				<link>https://www.cyberhades.com/2009/02/03/jsinq/</link>
 				<pubDate>Tue, 03 Feb 2009 14:00:17 +0000</pubDate>
 				<guid>https://www.cyberhades.com/2009/02/03/jsinq/</guid>
-				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4190 aligncenter&#34; title=&#34;javascript&#34; src=&#34;https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2009/01/javascript.jpg&#34; alt=&#34;javascript&#34; width=&#34;277&#34; height=&#34;80&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.codeplex.com/jsinq&#34; target=&#34;_self&#34;&gt;JSINQ&lt;/a&gt; es una librería de Javascript que nos permite escribir consultas al estilo SQL, contra arrays y listas de nodos DOM.&#xA;También te permite crear elementos HTML desde objetos Javascript (JSON), recibidos asíncronamente (AJAX), por ejemplo. Manipular documentos XML, etc.&lt;/p&gt;</description>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4190 aligncenter&#34; title=&#34;javascript&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/javascript.jpg&#34; alt=&#34;javascript&#34; width=&#34;277&#34; height=&#34;80&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.codeplex.com/jsinq&#34; target=&#34;_self&#34;&gt;JSINQ&lt;/a&gt; es una librería de Javascript que nos permite escribir consultas al estilo SQL, contra arrays y listas de nodos DOM.&#xA;También te permite crear elementos HTML desde objetos Javascript (JSON), recibidos asíncronamente (AJAX), por ejemplo. Manipular documentos XML, etc.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

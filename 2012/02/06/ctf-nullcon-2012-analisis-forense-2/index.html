@@ -160,14 +160,14 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
-<img class="aligncenter" alt="nullcon1.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg" width="314" height="99" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
+<img class="aligncenter" alt="nullcon1.jpg" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg" width="314" height="99" /></a>
 <p>En este reto nos dan un documento word (<a href="http://www.nullcon.net//challenge/data/Passport_Number.doc">Passport_Number.doc</a>) y nos piden que encontremos un número de pasaporte que anda oculto dentro de dicho documento.</p>
 <pre class="brush: bash">tuxotron@tuxotron-laptop:~/temp/nullcon$ file Passport_Number.doc 
 Passport_Number.doc: CDF V2 Document, Little Endian, Os: Windows, Version 6.1, Code page: 1252, Author: Me, Template: Normal.dotm, Last Saved By: Me, Revision Number: 2, Name of Creating Application: Microsoft Office Word, Create Time/Date: Sat Dec 31 18:38:00 2011, Last Saved Time/Date: Sat Dec 31 18:38:00 2011, Number of Pages: 1, Number of Words: 4, Number of Characters: 27, Security: 0</pre>
 <p>El comando <em>file</em> nos dice que es un fichero Microsoft Word. Cuando lo abrimos nos encontramos con esto:</p>
-<a title="passport.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/passportpng_6827197007_o_opt.png">
-<img class="aligncenter" alt="passport.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/passportpng_6827197007_o_opt.png" width="500" height="99" /></a>
+<a title="passport.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/passportpng_6827197007_o_opt.png">
+<img class="aligncenter" alt="passport.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/passportpng_6827197007_o_opt.png" width="500" height="99" /></a>
 <p>¿Texto hexadecimal? Veamos&hellip;</p>
 <pre class="brush: bash">tuxotron@tuxotron-laptop:~/temp/nullcon$ ruby -e 'puts ["446F20796F75207265616C6C79206665656C207468617468652061726368697465637420697320736F2064756D623F"].pack("H*")'
 Do you really feel thathe architect is so dumb?
@@ -197,16 +197,16 @@ MbP?_
 -rwxr-xr-x 1 tuxotron tuxotron  4096 2012-01-17 08:01 WordDocument
 -rwxr-xr-x 1 tuxotron tuxotron 16220 2012-01-17 08:01 Workbook</pre>
 <p>Después de pasarle el comando strings a cada uno de los ficheros, el cual contiene la cadena de texto que parece que nos llevará a nuestron flag es Workbook. ¿Workbook? Eso suena más a excel que a word ¿Y si abrimos el fichero con excel? (para ello tienes que renombrar el fichero a .xls, sino OpenOffice lo abre con Word Processor. Estoy usando la versión 3.2)</p>
-<a title="Desk 1_001.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/desk-1_001png_6827255381_o_opt.png">
-<img class="aligncenter" alt="Desk 1_001.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/desk-1_001png_6827255381_o_opt.png" width="500" height="313" /></a>
+<a title="Desk 1_001.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/desk-1_001png_6827255381_o_opt.png">
+<img class="aligncenter" alt="Desk 1_001.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/desk-1_001png_6827255381_o_opt.png" width="500" height="313" /></a>
 <p>Después de pasar un rato mirando por todas partes. Me di cuenta, si miras en la imagen anterior en la esquina inferior izquierda, que dice que tenemos 3 sheets, pero sólo veo 1. ¿Dónde están las otras dos?</p>
 <p>Si hacemos doble click sobre dicha esquina dónde dice &ldquo;Sheet 1/3&rdquo; vemos está ventana:</p>
-<a title="Navigator_003.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/navigator_003png_6827279819_o_opt.png">
-<img class="aligncenter" alt="Navigator_003.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/navigator_003png_6827279819_o_opt.png" width="380" height="360" /></a>
+<a title="Navigator_003.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/navigator_003png_6827279819_o_opt.png">
+<img class="aligncenter" alt="Navigator_003.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/navigator_003png_6827279819_o_opt.png" width="380" height="360" /></a>
 <p>Vemos que tenemos tres hojas: Nullcon (esta es la que vemos), Nullcon2 y Nullcon3. Las dos últimas están ocultas.</p>
 <p>Después de mirar un rato como poder &ldquo;des-ocultar&rdquo; dichas hojas, la única forma que pude conseguir ver el contenido fue, haciendo click con el botón derecho sobre Nullcon2, Drag Mode -&gt; insert as copy (si usas la versión español, el menú será distinto, pero seguro que lo averiguas :)). Una vez hecho eso, ahora arrastramos dicha hoja a nuestra ventana principal vemos más texto que nos indica que vamos en el buen camino y si arrastramos la Nullcon3, vemos esto:</p>
-<a title="Desk 1_004.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/desk-1_004png_6827310975_o_opt.png">
-<img class="aligncenter" alt="Desk 1_004.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/desk-1_004png_6827310975_o_opt.png" width="500" height="313" /></a>
+<a title="Desk 1_004.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/desk-1_004png_6827310975_o_opt.png">
+<img class="aligncenter" alt="Desk 1_004.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/desk-1_004png_6827310975_o_opt.png" width="500" height="313" /></a>
 <p>Dónde podemos ver nuestro flag (sólo el número):</p>
 <p>Here is your Passport number to the new level <strong>6924289</strong></p>
 </article>

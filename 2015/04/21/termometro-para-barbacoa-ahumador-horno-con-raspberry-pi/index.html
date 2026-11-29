@@ -160,8 +160,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="20150420_215837.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20150420_215837jpg_17011479707_o_opt.jpg">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20150420_215837jpg_17011479707_o_opt.jpg" alt="20150420_215837.jpg" width="500" height="281" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="20150420_215837.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20150420_215837jpg_17011479707_o_opt.jpg">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20150420_215837jpg_17011479707_o_opt.jpg" alt="20150420_215837.jpg" width="500" height="281" /></a>
 <p>Hace un par de fin de semanas que quedé con un amigo para ahumar unas costillas y solomillos. El proceso de ahumar, para mi sorpresa es más laborioso y delicado de lo que pensaba. Una de las claves de dicho proceso es la temperatura.</p>
 <p>El ahumador de este amigo mío, por supuesto tenía un termómetro, pero dejó de funcionar aquel día, así que tuvimos que estimar la potencia del mismo, y así salíó la carne :p</p>
 <p>Una de las conversaciones que tuvimos a lo largo del día fue la de crear un termómetro para el ahumador y que además pudieramos comprobar la temperatura de forma remota. Y de ahí al proyecto de fin de semana y el motivo de esta entrada.</p>
@@ -173,17 +173,17 @@ Después de buscar un rato y echar un vistazo a un proyecto llamado <a href="htt
 <p>Tenemos 2 formas de comunicarnos con el interfaz SPI, por hardware o software. La librería que usaremos para leer el sensor, nos permite usar directamente el SPI del RPi, o emularlo por software. La ventaja principal del uso de SPI por hardware sobre software, es que se más rápido a la hora de comunicarnos con el sensor, que en nuestro caso es irrelevante, ya que no necesitamos leer la temperatura a intervalos muy cortos. Otra ventaja que tenemos al usar el SPI por hardware, es que dejamos libres los pines de propósito general, en caso que conectemos más sensores.</p>
 <p><em>Nota: he probado los dos métodos y funcionan exactamente igual y la diferencia de velocidad es inapreciable, pero me decanté por método hardware por la segunda razón antes mencionada.</em></p>
 <p>Antes de ponernos a cablear, suponemos que tenemos instalado un sistema Raspbian, actualizado y con conexión a internet. Si te decantas por el método hardware además tienes que activar SPI en tu sistema, ya que por defecto viene bloqueado. Esto lo puedes hacer desde la utilidad de configuración raspi-config:</p>
-<a title="raspi-config1.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspi-config1png_17010683747_o_opt.png">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspi-config1png_17010683747_o_opt.png" alt="raspi-config1.png" width="500" height="191" /></a>
-<a title="raspi-config2.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspi-config2png_17218110435_o_opt.png">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspi-config2png_17218110435_o_opt.png" alt="raspi-config2.png" width="500" height="191" /></a>
+<a title="raspi-config1.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspi-config1png_17010683747_o_opt.png">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspi-config1png_17010683747_o_opt.png" alt="raspi-config1.png" width="500" height="191" /></a>
+<a title="raspi-config2.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspi-config2png_17218110435_o_opt.png">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspi-config2png_17218110435_o_opt.png" alt="raspi-config2.png" width="500" height="191" /></a>
 <p>O lo puedes activarlo directamente actualizando el fichero <em>/etc/modprobe.d/raspi-blacklist.conf</em>:</p>
 <p>#blacklist spi-bcm2708 (debes borrar el #)</p>
 <p>blacklist spi-bcm2708</p>
 <p>Lo actives de una forma u otra (recomendado raspi-config), debes reiniciar el RPi.</p>
 <p>Ahora ya tenemos listo nuestro sistema. Lo siguiente será cablear el amplificador a nuestro RPi. Para ello, como mencioné antes, usaré el método por hardware:</p>
-<a title="temperature_pi-hardwarespi-max31855_bb.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/temperature_pi-hardwarespi-max31855_bbpng_17032011359_o_opt.png">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/temperature_pi-hardwarespi-max31855_bbpng_17032011359_o_opt.png" alt="temperature_pi-hardwarespi-max31855_bb.png" width="500" height="350" /></a>
+<a title="temperature_pi-hardwarespi-max31855_bb.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/temperature_pi-hardwarespi-max31855_bbpng_17032011359_o_opt.png">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/temperature_pi-hardwarespi-max31855_bbpng_17032011359_o_opt.png" alt="temperature_pi-hardwarespi-max31855_bb.png" width="500" height="350" /></a>
 <p style="text-align: center;"><em>https://learn.adafruit.com/max31855-thermocouple-python-library/hardware</em></p>
 Conectamos:
 RPi 3.3V a amplificador Vin.
@@ -191,11 +191,11 @@ RPi GND a amplificador GND.
 RPi MISO a amplificador DO.
 RPi CS0 a amplificador CS.
 RPi SCLK a amplificador CLK.
-<a title="20150420_210650.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20150420_210650jpg_17217712291_o_opt.jpg">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20150420_210650jpg_17217712291_o_opt.jpg" alt="20150420_210650.jpg" width="500" height="281" /></a>
+<a title="20150420_210650.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20150420_210650jpg_17217712291_o_opt.jpg">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20150420_210650jpg_17217712291_o_opt.jpg" alt="20150420_210650.jpg" width="500" height="281" /></a>
 <p>Seguidamente conectamos el hilo térmico al amplificador. Aunque se supone que los dos hilos del par térmico son de colores, en mi caso los terminales son de color plata, así que lo conecté y me funcionó a la primera. Si lo conectes y no te da los datos correctos, pues dale la vuelta :).</p>
-<a title="20150420_210726.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20150420_210726jpg_17030510828_o_opt.jpg">
-<img class=" aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/20150420_210726jpg_17030510828_o_opt.jpg" alt="20150420_210726.jpg" width="500" height="281" /></a>
+<a title="20150420_210726.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20150420_210726jpg_17030510828_o_opt.jpg">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20150420_210726jpg_17030510828_o_opt.jpg" alt="20150420_210726.jpg" width="500" height="281" /></a>
 <p>Una vez tenemos conectado los cables, vamos a la parte del software. Para este proyecto yo usé unas librerías escrita en python de Adafruit.</p>
 <p>Los siguientes pasos los puedes seguir desde el propio RPi o conectándote por ssh.</p>
 <p>Primero instalamos varios paquetes que necesitaremos:</p>

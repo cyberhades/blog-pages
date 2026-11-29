@@ -160,7 +160,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p><a title="2013-01-12_23-14-50_804.jpg by CyberHades, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg"><img class="aligncenter" alt="2013-01-12_23-14-50_804.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg" width="500" height="282" /></a></p>
+</div><article class="prose dark:prose-invert max-w-none"><p><a title="2013-01-12_23-14-50_804.jpg by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg"><img class="aligncenter" alt="2013-01-12_23-14-50_804.jpg" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2013-01-12_23-14-50_804jpg_8375639856_o_opt.jpg" width="500" height="282" /></a></p>
 <p>En esta nueva entrada vamos a hablar un poco del GPIO y como podemos interactuar con el hardware de nuestro dispositivo a través del sistema.</p>
 <p>Como ya hemos <a href="http://www.cyberhades.com/2013/01/13/26294/">comentado anteriormente</a>, el sistema elegido por los ingenieros que crearon Raspberry Pi fue Linux. Inicialmente la “distribución por defecto” era simple y llanamente Debian Wheezy. Digo por defecto porque era la recomendada por la fundación Raspberry Pi, no porque viniera con el dispositivo. De hecho el dispositivo, a menos que compres algún tipo de “pack”, viene pelado, es decir, no viene con ningún tipo de cable, carcasa o tarjeta de memoria.</p>
 <p>Poco después de que empezaron a enviar los primeros dispositivos, la comunidad rápidamente creó <strong><a href="http://www.raspbian.org/">Raspbian</a></strong>, una distribución basada en Debian Wheezy, pero optimizada para mejorar el rendimiento de nuestro RPi y es actualmente la distribución recomendada y la que yo tengo instalada actualmente, por lo que el resto de la entrada está basada sobre Raspbian, aunque debería ser aplicable a cualquier distribución Linux.</p>
@@ -230,15 +230,15 @@ Los <strong>ficheros ueven y edge</strong> se usan para el control de <strong>in
 <p><em><strong>A partir de este punto se requiere la conexión física de un par de cables al dispositivo. RPi no proporciona ningún tipo de protección, como por ejemplo Arduino, por lo que nos equivocamos y metemos corriente por el sitio equivicado puedes dañar tu RPi. Por lo tanto ten mucho cuidado y no nos hacemos responsables de cualquie daño causado al dispositivo.</strong></em></p>
 <p>Otro apunte a tener en cuenta. Yo estoy usando un RPi modelo B revisión 1. La revisión 2 varía no sólo en el número de GPIOs, sino en la localización de los mismos. Por ejemplo en la revisión 1 el GPIO 0 es el pin número 3, mientras que este pin se corresponde con el GPIO 2 en la revisión 2.</p>
 <p>Aquí puedes ver el esquema de los pines:</p>
-<p style="text-align: center;"><a title="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-1-e1347664808358png_8390453601_o_opt.png">
-<img class="aligncenter" alt="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-1-e1347664808358png_8390453601_o_opt.png" width="500" height="236" /></a>
+<p style="text-align: center;"><a title="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspberry-pi-gpio-layout-revision-1-e1347664808358png_8390453601_o_opt.png">
+<img class="aligncenter" alt="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspberry-pi-gpio-layout-revision-1-e1347664808358png_8390453601_o_opt.png" width="500" height="236" /></a>
 Revisión 1</p>
-<p style="text-align: center;"><a title="Raspberry-Pi-GPIO-Layout-Revision-2-e1347664831557.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-2-e1347664831557png_8390453871_o_opt.png">
-<img class="aligncenter" alt="Raspberry-Pi-GPIO-Layout-Revision-2-e1347664831557.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/raspberry-pi-gpio-layout-revision-2-e1347664831557png_8390453871_o_opt.png" width="500" height="236" /></a>
+<p style="text-align: center;"><a title="Raspberry-Pi-GPIO-Layout-Revision-2-e1347664831557.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspberry-pi-gpio-layout-revision-2-e1347664831557png_8390453871_o_opt.png">
+<img class="aligncenter" alt="Raspberry-Pi-GPIO-Layout-Revision-2-e1347664831557.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/raspberry-pi-gpio-layout-revision-2-e1347664831557png_8390453871_o_opt.png" width="500" height="236" /></a>
 Revisión 2</p>
 El esquema que voy a seguir es el visto en la siguiente imagen, con la salvedad que el cable amarillo irá al pin número 3, correspondiente a nuestro GPIO 0.
-<p style="text-align: center;"><a title="1led_gpio_bb1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/1led_gpio_bb1jpg_8391542494_o_opt.jpg">
-<img class="aligncenter" alt="1led_gpio_bb1.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/1led_gpio_bb1jpg_8391542494_o_opt.jpg" width="446" height="500" /></a>
+<p style="text-align: center;"><a title="1led_gpio_bb1.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1led_gpio_bb1jpg_8391542494_o_opt.jpg">
+<img class="aligncenter" alt="1led_gpio_bb1.jpg" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1led_gpio_bb1jpg_8391542494_o_opt.jpg" width="446" height="500" /></a>
 https://projects.drogon.net/wp-content/uploads/2012/06/1led_gpio_bb1.jpg</p>
 El material que necesitamos además del RPi:
 <ul>

@@ -155,7 +155,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/forensic_focajpg_7162555786_o_opt.jpg" alt="Forensic FOCA" />
+</div><article class="prose dark:prose-invert max-w-none"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/forensic_focajpg_7162555786_o_opt.jpg" alt="Forensic FOCA" />
 <p>El <a href="http://es.wikipedia.org/wiki/C%C3%B3mputo_forense">análisis forense (cómputo forense)</a>, conocido en ocasiones como una ciencia, ha acaparado la atención de muchos profesionales en los últimos años, por desgraci. Digo por desgracia, porque normalmente cuando requerimos los servicios de un analista informático forense, son por motivos de instrusión en nuestros sistemas.
 Aunque normalmente asociamos el análisis forense como paso posterior a una irrupción ilegítima, esta ciencia también se puede aplicar a otro tipo de casos no criminales.</p>
 <p>Enfocándonos un poco en el tema técnico, porque aquí hay mucha leña legal, diría que una de las actividades más importantes, si no la más importante de un analista forense es la crear una línea de tiempo con todos los eventos sucedidos entre el momento antes de la intrusión y el momento después de la misma. En uno de los libros clásicos <a href="http://www.barnesandnoble.com/w/forensic-discovery-dan-farmer/1100392052?r=1&amp;ean=9780321703255&amp;utm_medium=cpc&amp;utm_campaign=F&amp;utm_source=google&amp;cm_mmca1=299b5402-0f26-3829-132e-00005cbc7e8e&amp;utm_term=+forensic%20+discovery%20+book&amp;imkwid=25634986&amp;cm_mmc=Google-_-F-_-Forensic+Discovery-_-Forensic+Discovery">Forensic Discovery</a> de Dan Farmer y Wietse Venema, definen a esta línea como <em><a href="http://en.wikipedia.org/wiki/MAC_times">MACtimes</a></em>. No tiene nada que ver con McDonald&rsquo;s. El acrónimo viene de los 3 atributos de tiempo: mtime (modificación), atime (último acceso) y ctime (creación - Windows).</p>
@@ -163,11 +163,11 @@ Aunque normalmente asociamos el análisis forense como paso posterior a una irru
 <p>La versión de esta FOCA es la 1.0 Full version. Los pasos de instalación casi como los de cualquier otro programa de Windows es muy sencillo. Aceptar -&gt; Siguiente -&gt; Siguinte -&gt; Terminar. Más o menos :)
 Una vez que tenemos instalada la aplicación tenemos que registrarla y una vez hecho esto ya podemos empezar.</p>
 <p>Lo primero que nos aparece es una ventana para crearnos un proyecto nuevo. Introducimos un nombre, por defecto la fecha es la actual y en notas de proyecto (Project notes) podemos añadir algún texto adicional si queremos.</p>
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2012-05-06-133359png_7004838714_o_opt.png" alt="proyecto" />
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-06-133359png_7004838714_o_opt.png" alt="proyecto" />
 <p>En la siguiente ventana seleccionamos la carpeta dónde se encuentran los ficheros que queremos analizar.</p>
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2012-05-06-133602png_7150928475_o_opt.png" alt="carpeta" />
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-06-133602png_7150928475_o_opt.png" alt="carpeta" />
 <p>Next. Ventena dónde nos aparecen 2 opciones: analizar documentos ofimáticos (offimatic documents) y analizar ficheros imágenes (image files) cuyo formato tenga metadatos.</p>
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2012-05-06-133713png_7150928733_o_opt.png" alt="ficheros" />
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-06-133713png_7150928733_o_opt.png" alt="ficheros" />
 <p>Aquí hacer un pequeño inciso. Según en la <a href="http://www.informatica64.com/forensicfoca/">página web de la Forensic FOCA</a>, ésta es capaz de analizar:</p>
 <ul>
 	<li>Microsoft Office 2007 and later (.docx, .xlsx, .pptx, .ppsx)</li>
@@ -181,7 +181,7 @@ Una vez que tenemos instalada la aplicación tenemos que registrarla y una vez h
 </ul>
 Pero como vemos en la captura de pantalla, en esta versión, los ficheros ofimáticos capaz de analizar son .doc y .docx.
 <p>En la siguiente pantalla nos encontramos con que función hash queremos usar para identificar los ficheros.</p>
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2012-05-06-133828png_7150929281_o_opt.png" alt="hash" />
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-06-133828png_7150929281_o_opt.png" alt="hash" />
 <p>Luego nos pregunta si queremos que haga una búsqueda recursiva.
 Una vez hayamos terminado con el análisis de los ficheros, la FOCA nos mostrará en pantalla todos los ficheros analizados. Desde el árbol de directorio de la izquierda nos agrupa los ficheros por tipo (doc, jpg, etc). También tenemos una opción resume o Summary que nos ofrece cierta información extraída (además de las fechas) de los metadatos como son:</p>
 <ul>
@@ -195,11 +195,11 @@ Una vez hayamos terminado con el análisis de los ficheros, la FOCA nos mostrar�
 	<li>Servidores (Servers)</li>
 </ul>
 Además de dicha información, otra de las opciones que tenemos es la de poder crear un informe con los datos encontrados. Haciendo click con el botón derecho del ratón sobre un grupo o sobre un fichero en particular, podemos exportarlo a HTML o XML.
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2012-05-06-222038png_7150931135_o_opt.png" alt="print doc" />
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-06-222038png_7150931135_o_opt.png" alt="print doc" />
 <p>Aquí tenemos un ejemplo de un informe generado en HTML</p>
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2012-05-06-163427png_7004841312_o_opt.png" alt="html" />
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-06-163427png_7004841312_o_opt.png" alt="html" />
 <p>Para el final he dejado la pantalla más interesante de todas. La que nos muestra la línea de tiempo de la que os hablaba antes. Como podemos ver en la captura de pantalla, la línea de tiempo esta presentada en orden temporal, duh!. Nos muestra el nombre del fichero con fechas de creación, modificación y acceso. En la captura se pueden apreciar nombres repetidos de ficheros, la razón es que algunos ficheros los tenía repetidos en distintas carpetas.</p>
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/screenshot-from-2012-05-06-162211png_7150930135_o_opt.png" alt="timeline" />
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-06-162211png_7150930135_o_opt.png" alt="timeline" />
 <p>Cuando se tiene una línea de tiempo corta no tenemos problemas para manejarla, pero cuando el análisis consta de cientos o miles de ficheros, los filtros que tenemos a la izquierda de la pantalla nos resultarán muy útiles. El poder filtrar en fechas es crucial, ya que como comentaba antes, normalmente un análisis forense se acota por el periodo en el que se produjo la intrusión. Luego también podemos filtrar por usuario, muy conveniente también si sabemos el usuario que se usó para entrar en el sistema y luego también podemos filtrar por nombre de ficheros y extensión, así como el tipo de evento.</p>
 <p>Mi opinión personal es que para ser una versión 1.0 lo que hace lo hace bien y es muy simple de usar. Los informes son bastante mejorables y por supuesto esperamos el análisis de más ficheros, pero seguro que con el tiempo los chicos de <a href="http://www.informatica64.com">Informatica64</a> nos deleitan con muchas más mejoras y funcionalidades.</p>
 <p><strong><em>NOTA: recuerda que si necesitas hacer un análisis forense real y con posibilidades de ir a los juzgados, no toques nada (a menos que estés apto para ello) y hazte con los servicios de profesionales. Si tocas algo, podrías invalidar cualquier prueba encontrada. </em></strong></p>

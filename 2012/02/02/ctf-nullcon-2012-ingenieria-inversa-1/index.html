@@ -155,8 +155,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="nullcon1.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg" alt="nullcon1.jpg" width="314" height="99" /></a>
 <p>Esta prueba consistía pues en lo típico, nos dan un binario y busca el flag. :/</p>
 <p>Voy a intentar explicar lo que hice, pero como no estoy seguro si se va a entender muy bien, ya verás porque lo digo, también he grabado un pequeño vídeo de demostración.</p>
 <p>El binario que nos dan después de ejecutar el prólogo (file y strings :) ), vemos que es un binario de Windows.
@@ -164,8 +164,8 @@ Cuando lo ejecutamos, vemos que abre al menú de inicio, run (ejecutar) y escrib
 <p>Para esta prueba usé <a href="http://immunityinc.com/products-immdbg.shtml">Immunity Debugger</a>. Lo primero que nos damos cuenta es que el ejecutable está empaquetado con UPX, aunque si lo ejecutamos desde el debugger, el programa reacciona de la misma manera, con lo que en principio no tiene ninguna protección anti-debugger.</p>
 <p>Viendo que lo que el binario hace es mandar eventos de teclado, lo primero que hice es poner un breakpoint en la llamada <a href="http://msdn.microsoft.com/en-us/library/windows/desktop/ms646310(v=vs.85).aspx">SendInput</a> (user32). El problema es que no veía que tecla estaba siendo enviada, pero después de depurar un poco vi que era <a href="http://msdn.microsoft.com/en-us/library/windows/desktop/ms646306(v=vs.85).aspx">MapVirtualKey</a> (concretamente la versión ANSI, MapVirtualKeyA) la que creaba la tecla virtual y uno de sus parámetros es el código ASCII de la tecla que queremos enviar.</p>
 <p>Así que una vez puesto el breakpoint en MapVirtualKey e ir resumiendo me aparecía en la pantalla:</p>
-<a title="Selection_004.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_6804304517_o_opt.png">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/selection_004png_6804304517_o_opt.png" alt="Selection_004.png" width="500" height="251" /></a>
+<a title="Selection_004.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_6804304517_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_6804304517_o_opt.png" alt="Selection_004.png" width="500" height="251" /></a>
 <p>Cerraba dicha ventana, pulsaba F9 (continuar) y me aparecía de nuevo, pero con una letra distinta. Después del susto y de pensar un poco, el binario está mandando eventos de teclado, y estos van a la ventana/control que tenga el foco en ese momento. En Immunity Debugger, cuando estás en la ventana principal (primer cuadrante donde están las instrucciones que se ejecutan) y pulsas una tecla se abre la ventana <strong>Assemble At &hellip;</strong> con la tecla que has pulsado.</p>
 <p>Después de ir resumiendo la ejecución, todo tenía sentido, la ventana se abría con la tecla w, m, p, l, a, y, e, r, ., e, x, e, intro, w, e, (espacio), c, o, u, &hellip; WAIT! O sea que abre el wmplayer.exe, pero luego sigue mandando teclas, ¡uy! esto tiene buena pinta.</p>
 <p>De repente se me iluminó la bombilla y me dije, ¿y por qué no nos aprovechamos de la carámbola de la ventanita Assemble At? :D</p>

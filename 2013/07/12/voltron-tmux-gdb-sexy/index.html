@@ -160,13 +160,13 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="paneles3.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/paneles3png_9264414333_o_opt.png">
-<img class="aligncenter" alt="paneles3.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/paneles3png_9264414333_o_opt.png" width="500" height="314" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="paneles3.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/paneles3png_9264414333_o_opt.png">
+<img class="aligncenter" alt="paneles3.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/paneles3png_9264414333_o_opt.png" width="500" height="314" /></a>
 <p>Cuando hablamos de desensamblar un binario en sistemas Linux, BSD o Macs, el depurador de facto es <a href="http://www.gnu.org/software/gdb/">GDB</a> o GNU Debugger. Sí, tenemos otras opciones como <a href="https://www.hex-rays.com/products/ida/index.shtml">IDA Pro</a> o <a href="http://www.hopperapp.com/">Hopper</a>, pero ambas son comerciales, la primera te cuesta un riñón y a menos que te ganes la vida con ello no la veo muy rentable y la segunda, aunque apunta alto y es barata, todavía está un poco inmadura.</p>
 <p>Si usas GDB de vez en cuando, ya conocerás el famoso fichero de configuración (.gdbinit) de <a href="http://reverse.put.as/2011/06/20/gdb-init-v7-4/">reverse.put.as</a>, que hace la interfaz del depurador mucha más amena, pero se echa de menos una interfaz un poco más completa, algo así como <a href="http://www.ollydbg.de/">Ollygdb</a> o <a href="http://debugger.immunityinc.com/">ImmunityDebugger</a>, algo que nos permita ver el código que estamos ejecutando, la pila, los registros, memoria, etc. Todo en a la vez en la misma pantalla.</p>
 <p>Aquí es donde entra en juego <a href="https://github.com/snarez/voltron">Voltron</a>, es un plugin o modulo escrito en Python (GDB provee una interfaz para Python) que nos permite exportar/compartir los datos de distintas vistas de GDB a través de sockets. Por lo que podemos en distintos terminales, ver distintas perspectivas del programa que estamos ejecutando dentro de GDB, como la memoria, la pila o los registros por ejemplo. Pero para agrupar toda esta información dentro de la misma ventana, usaremos <a href="http://tmux.sourceforge.net/">tmux</a> y la funcionalidad de dividir la ventana principal en distintos paneles.</p>
-<a title="paneles.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/panelespng_9264213143_o_opt.png">
-<img class="aligncenter" alt="paneles.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/panelespng_9264213143_o_opt.png" width="500" height="314" /></a>
+<a title="paneles.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/panelespng_9264213143_o_opt.png">
+<img class="aligncenter" alt="paneles.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/panelespng_9264213143_o_opt.png" width="500" height="314" /></a>
 <p>Lo primero que tenemos que hacer es instalar las herramientas que necesitamos. Si usas un sistema basado en Debian (yo actualmente uso Mint 15), puedes instalar GDB y tmux a través de apt-get cualquiera que sea el gestor de paquetes que uses o prefieras.</p>
 <p>Voltron se encuentra en <a href="https://github.com/snarez/voltron.git">github</a>, así que o bien clonas el repositorio o te bajas el zip desde el sitio web. Si vas a clonar el repositorio, también tendrás que instalarte git si no lo tienes ya. Para clonar el repositorio:</p>
 <p><code>git clone 
@@ -206,8 +206,8 @@ For bug reporting instructions, please see:
 ./voltron.py view stack
 ./voltron.py view reg -v</code></p>
 <p>Tal y como vemos en la siguiente imagen:</p>
-<a title="paneles2.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/paneles2png_9267158198_o_opt.png">
-<img class="aligncenter" alt="paneles2.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/paneles2png_9267158198_o_opt.png" width="500" height="314" /></a>
+<a title="paneles2.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/paneles2png_9267158198_o_opt.png">
+<img class="aligncenter" alt="paneles2.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/paneles2png_9267158198_o_opt.png" width="500" height="314" /></a>
 <p>Los paneles se refrescan cada vez que el depurador se para (llega a un breakpoint). Si queremos actualizar los paneles de forma manual en cualquier momento, podemos ejecutar:</p>
 <p><code>voltron update</code> (desde GDB)</p>
 <p>El resultado lo podemos en el encabezado de esta entrada.</p>

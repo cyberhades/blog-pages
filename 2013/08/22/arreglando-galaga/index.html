@@ -165,8 +165,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="Galaga_flyer.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_flyerjpg_9567848396_o_opt.jpg">
-<img class="aligncenter" alt="Galaga_flyer.jpg" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_flyerjpg_9567848396_o_opt.jpg" width="256" height="332" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="Galaga_flyer.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/galaga_flyerjpg_9567848396_o_opt.jpg">
+<img class="aligncenter" alt="Galaga_flyer.jpg" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/galaga_flyerjpg_9567848396_o_opt.jpg" width="256" height="332" /></a>
 <p>Los más viejos del lugar y los aficionados a la informática retro seguro que conocen <a href="http://es.wikipedia.org/wiki/Galaga">Galaga</a>, un videojuego que aunque tuvo mucho éxito, no lo tuvo tanto como su predecesor <a href="http://es.wikipedia.org/wiki/Galaxian">Galaxian</a>. Fue creado por la empresa <a href="http://es.wikipedia.org/wiki/Namco">Namco</a> en 1981.</p>
 <p>Como suele pasar, con prácticamente cualquier tipo de software, Galaga también tuvo sus fallos de programación, que los jugadores más audaces eran capaz de descubrir y aprovecharse de ellos para conseguir llegar hasta el final del juego, aunque en esto caso al igual que en el caso <a href="http://www.cyberhades.com/2010/08/13/llegando-al-extremo-freak-con-la-pantalla-partida-del-pac-man/">pantalla partida del PacMan</a> el final sea un poco impredecible y depende del nivel de dificultad con el que estemos jugando.</p>
 <p>En el caso que nos ocupa, Galaga tenía un fallo que, si dejamos una de las abejas, o si lo prefieres marcianos, concretamente de la columna izquierda viva y esperamos unos 15 minutos, dicha abeja deja de disparar, pero además esto se extiende al resto del juego, es decir, por el resto del juego las abejas ya no disparan por lo que tienes vía libre para llegar tan lejos como quieras o hasta que cuelgues el juego :)</p>
@@ -184,8 +184,8 @@ dir="ltr">
 0D83: 2C INC L ; &hellip; next slot.
 0D84: 10 F7 DJNZ $D7D ; Try all slots</code></p>
 <p>Esta estructura es punto clave y lo siguiente que hace al autor es, con la ayuda de una técnica conocida como <a href="http://en.wikipedia.org/wiki/Instrumentation_%28computer_programming%29">Instrumentación</a>. Esta técnica se usa para interceptar/analizar ciertas partes del código y es muy usada en cosas como cobertura de código, profiling, etc. Básicamente lo que hace el autor es insertar varias instrucciones (realmente sobrescribe la rutina de detección de colisiones) para imprimir en pantalla la estructura anteriormente comentada dónde se guardan los disparos de las abejas.</p>
-<a title="galaga_shotslots.png, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_shotslotspng_9564898455_o_opt.png">
-<img class="aligncenter" alt="galaga_shotslots.png" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_shotslotspng_9564898455_o_opt.png" width="466" height="300" /></a>
+<a title="galaga_shotslots.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/galaga_shotslotspng_9564898455_o_opt.png">
+<img class="aligncenter" alt="galaga_shotslots.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/galaga_shotslotspng_9564898455_o_opt.png" width="466" height="300" /></a>
 <p>Como podemos ver los &ldquo;6&rdquo; indican posición activa y el &ldquo;0&rdquo; indica que dicha posición no esta ocupada. Como vemos en la imagen de la izquierda, vemos dos &ldquo;6&rdquo; y dos disparos.
 Después de jugar un rato y dejar a la abeja inferior derecha viva, vemos como no se ven disparos en la pantalla, pero las ocho posiciones de memoria aparecen como ocupadas (&ldquo;6&rdquo;). A partir de este momento esa estructura nunca se inicializa y por lo tanto en las siguientes pantallas ya no se producen disparos por parte de las abejas, sólo los tuyos.</p>
 <p>La pregunta del millón es ¿Por qué y cómo la estructura se queda en ese estado?</p>

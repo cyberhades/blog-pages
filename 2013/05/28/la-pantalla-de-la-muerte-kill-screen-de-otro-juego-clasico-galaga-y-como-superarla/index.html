@@ -170,7 +170,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><img class="aligncenter" alt="Galaga" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galaga_8866862782_o_opt.png" width="350" height="422" />
+</div><article class="prose dark:prose-invert max-w-none"><img class="aligncenter" alt="Galaga" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/galaga_8866862782_o_opt.png" width="350" height="422" />
 <p style="text-align: center;"><em>Galaga, foto Wikipedia</em></p>
 <p style="text-align: justify;"><strong>La mayoría de juegos clásicos arcade tienen su propia <a href="http://en.wikipedia.org/wiki/Kill_screen"><em>kill screen</em></a></strong>. Normalmente aparece cuando hemos llegado a un nivel 255 y pasamos al 256, dando en casi todos los casos errores del tipo <a href="http://es.wikipedia.org/wiki/Desbordamiento_de_b%C3%BAfer"><em>overflow</em></a> con resultados inesperados y muy curiosos. En <strong>CyberHades</strong> ya hemos hablado de algunas como la del mítico <a href="http://www.cyberhades.com/2010/08/13/llegando-al-extremo-freak-con-la-pantalla-partida-del-pac-man/">Pac-Man</a> y <a href="http://www.cyberhades.com/?s=donkey+kong+kill">Donkey Kong</a>. Pero lo mejor es que hay gente muy geek que no se ha conformado con llegar a estas pantallas y ver qué ocurre, también han encontrado soluciones a nivel de código (la mayoría modificando el emulador MAME) para poder superarlas.</p>
 <p style="text-align: justify;">Hoy vamos a hablaros de otro caso con un juego mítico, <a href="http://es.wikipedia.org/wiki/Galaga">Galaga</a>.</p>
@@ -185,7 +185,7 @@ dir="ltr">
 			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/FZHqlfQnR9I?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
 		</div>
 <p style="text-align: justify;">Pero como buenos geeks, no nos conformamos con saber que existe una<em> kill screen</em> en <em>Galaga</em>, <strong>queremos también saber por qué ocurre</strong>. En el código fuente original del juego existe una<em> subrutina</em> que determina cuantos enemigos tienen que aparecer en función del nivel y la dificultad. Estos datos se almacenan en dos tablas, una con la información  para los niveles <em>normales</em> y otros para los niveles <em>desafío</em>. Y aquí está el error. <strong>Esta subrutina no contempla el valor 0</strong> (¿olvido de los programadores o intencionado?, recordemos que en aquella época las empresas de videojuegos nunca pensaron que los usuarios pudieran llegar a esos niveles) y por lo tanto cuando debería recibir un valor entre 0 y 16, lo que recibe son valores entre 0 y 255 lo que provoca errores en cadena y datos extraños en las tablas que utiliza la <em>subrutina</em>. Las tablas entonces apuntan a otras direcciones de memoria provocando varios <em>bugs</em>. Esta es también la razón por la cual dependiendo del nivel, el <em>bug</em> o <em>glitch</em> varía (este error se parece mucho a la <a href="http://www.cyberhades.com/2010/08/13/llegando-al-extremo-freak-con-la-pantalla-partida-del-pac-man/">pantalla partida de Pac-Man</a>).</p>
-<img class="aligncenter" alt="GalagaErrorPseudoCode" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/galagaerrorpseudocode_8866862490_o_opt.jpg" width="500" height="207" />
+<img class="aligncenter" alt="GalagaErrorPseudoCode" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/galagaerrorpseudocode_8866862490_o_opt.jpg" width="500" height="207" />
 <p style="text-align: justify;">Las soluciones propuestas (el autor de la entrada original nos ofrece dos) las podéis ver su blog:</p>
 <p style="text-align: justify;"><a href="http://donhodges.com/galaga_stage_256_fix.htm">http://donhodges.com/</a></p>
 <p style="text-align: justify;"><strong>Espectacular análisis que no te puedes perder</strong>, así de paso repasas algo de ensamblador ;)</p>
@@ -225,7 +225,7 @@ dir="ltr">
         <a href="/tags/microhistorias/"
            class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
         border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-        Microhistorias
+        MicroHistorias
       </a>
         <a href="/tags/pantalla-de-la-muerte/"
            class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 

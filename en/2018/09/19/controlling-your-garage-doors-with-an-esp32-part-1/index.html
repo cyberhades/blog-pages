@@ -160,7 +160,7 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg" alt="Garage"></p>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg" alt="Garage"></p>
 <center>*Garage*</center>
 <p>Four years ago, I got to wire up a Raspberry Pi to a 2 channel relay and a couple of sensors, and hook it up to my garage door openers. This allowed me to open/close any of the doors, as well as to see if the doors were open or closed. Here is blog post I wrote then explaining all I did: 
 <a href="https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/"
@@ -188,7 +188,7 @@ Because of that and the fact you don&rsquo;t really need much power for driving 
    this development board
 </a>. Also I would like to mention, the boot up time in the micro controller is way better, since there is not operating system.</p>
 <p>The wiring is pretty simple. We need four wires, the power of the relay (VCC) will connect to the 5V output pin in our board, the ground (GND) to one of the GND pins in the board, and then we need to more wires for each channel, in my case I connected the left channel to GPIO 32 and the right one to GPIO 33. Here is the schema:</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/esp32-relay-wiringpng_29856913017_o_opt.png" alt="ESP32-relay-wiring"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/esp32-relay-wiringpng_29856913017_o_opt.png" alt="ESP32-relay-wiring"></p>
 <center>*ESP32-relay wiring*</center>
 <p>To program the micro controller, I used the 
 <a href="https://docs.espressif.com/projects/esp-idf/en/latest/index.html"
@@ -217,13 +217,13 @@ Because of that and the fact you don&rsquo;t really need much power for driving 
 <pre><code>make menuconfig
 </code></pre>
 <p>And you should see something like this:</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/menuconfigpng_44743991742_o_opt.png" alt="menuconfig"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/menuconfigpng_44743991742_o_opt.png" alt="menuconfig"></p>
 <center>*make menuconfig*</center>
 <p>The first thing you want to do here is to configure your Serial communication, device and speed (the development board I am using accepts up to 921600 baud).</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/serialpng_29857260807_o_opt.png" alt="Serial"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/serialpng_29857260807_o_opt.png" alt="Serial"></p>
 <center>*Serial configuration*</center>
 <p>The next you want to configure are the parameters for our project (Garage Door Opener option), in particular you need to provide an SSID and its password, and an MQTT broker, MQTT username and password (in this case, for testing purposes, I&rsquo;m using mqtt://iot.eclipse.org, which doesn&rsquo;t required authentication, so we can leave the the username and password blank).</p>
-<p><img src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/garage-menupng_42982197180_o_opt.png" alt="Garage Door Opener menu option"></p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/garage-menupng_42982197180_o_opt.png" alt="Garage Door Opener menu option"></p>
 <center>*Garage Door Opener menu option*</center>
 <p>Once you have done that if everything is working properly, then your ESP32 will be listening (subscribed) to two topics: <em>/garage/door/left</em> and <em>/garage/door/right</em>. When a message arrives to any of these channels, we&rsquo;ll check the value of such message and if the value is <em>PUSH</em>, then we close the relay for .5 seconds, otherwise we discard the message and do nothing.</p>
 <p>Let&rsquo;s go through some of the important parts of the code.</p>

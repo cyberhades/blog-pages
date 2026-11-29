@@ -150,8 +150,8 @@ dir="ltr">
     
     
   </div>
-</div><article class="prose dark:prose-invert max-w-none"><a title="blog1.jpg, on Flickr" href="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/blog1jpg_8212236178_o_opt.jpg">
-<img class="aligncenter" src="https://cyberhades.ams3.cdn.digitaloceanspaces.com/imagenes/blog1jpg_8212236178_o_opt.jpg" alt="blog1.jpg" width="500" height="103" /></a>
+</div><article class="prose dark:prose-invert max-w-none"><a title="blog1.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blog1jpg_8212236178_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blog1jpg_8212236178_o_opt.jpg" alt="blog1.jpg" width="500" height="103" /></a>
 <p>Con el título que encabezo esta entrada es como se define la herramienta de la que os voy a hablar <a href="https://github.com/apenwarr/sshuttle">sshuttle</a>.</p>
 <p>Sshuttle es un proxy transparente que actúa como una VPN para pobres. Esto es porque Sshuttle no es, ni ofrece las posibilidades de una VPN. Lo que nos permite es enrutar el tráfico TCP y peticiones DNS a través de un túnel usando SSH. Esto nos puede venir muy bien cuando usamos una red pública, por motivos de seguridad. Una forma muy fácil de enrutar nuestro tráfico TCP es usando un proxy SOCKS con un simple comando: sss -Dpuerto servidor_ssh. El problema de este método es que el tráfico DNS, es decir, las peticiones que hacemos para resolver las IPs no van por el túnel y pueden ser fácilmente esnifadas y manipuladas. Además, cuando usamos un proxy SOCKS, tenemos que explícitamente cambiar la configuración de nuestro navegador para que use nuestro proxy. Es un paso más que tenemos que llevar a cabo y si usamos dos navegadores distintos tendríamos que hacer lo mismo en el segundo navegador, es decir, tenemos que configurar todos los programas que queramos que usen dicho proxy.</p>
 <p>Sshuttle nos facilita muchos las cosas en ese aspecto. Una vez que lo tengamos corriendo, todo el tráfico TCP y DNS será redireccionado a través del túnel, sin tener que preocuparnos de ningún tipo de configuración.</p>
