@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Guides on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/guides/</link>
+		<description>Recent content in Guides on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 30 Jan 2014 00:01:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/guides/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Las guías de Github</title>
+				<link>https://www.cyberhades.com/2014/01/30/las-guias-de-github/</link>
+				<pubDate>Thu, 30 Jan 2014 00:01:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/30/las-guias-de-github/</guid>
+				<description>&lt;a title=&#34;c34e140a-892a-11e3-84cf-7a80ecbda7ed.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/c34e140a-892a-11e3-84cf-7a80ecbda7edpng_12212702534_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;c34e140a-892a-11e3-84cf-7a80ecbda7ed.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/c34e140a-892a-11e3-84cf-7a80ecbda7edpng_12212702534_o_opt.png&#34; width=&#34;500&#34; height=&#34;199&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/&#34;&gt;Github&lt;/a&gt; ha anunciado &lt;a href=&#34;http://guides.github.com/&#34;&gt;Github Guides&lt;/a&gt;, una serie de guías que nos ayudan a entender mejor conceptos específicos del ciclo de vida de nuestro proyecto sobre dicha plataforma.&lt;/p&gt;&#xA;&lt;p&gt;En estos momentos hay 4 guías disponibles:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://guides.github.com/overviews/flow/&#34;&gt;Understanding the GitHub Workflow&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://guides.github.com/overviews/desktop/&#34;&gt;Getting your project on GitHub&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://guides.github.com/overviews/issues/&#34;&gt;Mastering Issues&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://guides.github.com/overviews/mastering-markdown/&#34;&gt;Mastering Markdown&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Además de las mismas, también existe un &lt;a href=&#34;http://www.youtube.com/githubguides&#34;&gt;canal de youtube&lt;/a&gt; con varios vídeos donde podemos aprender de una forma más visual.&#xA;&lt;p&gt;Estas guías junto a los &lt;a href=&#34;http://www.cyberhades.com/2013/11/19/cursos-oficiales-de-github/&#34;&gt;cursos oficiales&lt;/a&gt; son un gran recurso no sólo para aprender como user Github, sino Git propiamente dicho.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

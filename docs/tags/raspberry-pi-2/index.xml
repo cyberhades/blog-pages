@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Raspberry Pi 2 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/raspberry-pi-2/</link>
+		<description>Recent content in Raspberry Pi 2 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 25 Apr 2015 13:26:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/raspberry-pi-2/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ubuntu MATE para Raspberry Pi 2</title>
+				<link>https://www.cyberhades.com/2015/04/25/ubuntu-mate-para-raspberry-pi-2/</link>
+				<pubDate>Sat, 25 Apr 2015 13:26:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/04/25/ubuntu-mate-para-raspberry-pi-2/</guid>
+				<description>&lt;a title=&#34;ubuntu-mate-1504-raspberry-pi-2-screenshot.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ubuntu-mate-1504-raspberry-pi-2-screenshotpng_17263766011_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ubuntu-mate-1504-raspberry-pi-2-screenshotpng_17263766011_o_opt.png&#34; alt=&#34;ubuntu-mate-1504-raspberry-pi-2-screenshot.png&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con la versión 2 de Raspberry Pi y sus nuevas características, las posibilidades de uso de este mini ordenador, también crecen.&lt;/p&gt;&#xA;&lt;p&gt;A modo resumen y para refrescarle a alguno la memoria, las principales características de Raspberry Pi 2 son:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;900MHz quad-core ARM Cortex-A7 CPU&lt;/li&gt;&#xA;&#x9;&lt;li&gt;1GB RAM&lt;/li&gt;&#xA;&#x9;&lt;li&gt;4 puertos USB&lt;/li&gt;&#xA;&#x9;&lt;li&gt;40 pins GPIO&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Puerto HDMI&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Puerto Ethernet&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Jack de audio 3.5mm y vídeo compuesto&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Interfaz de cámara (CSI)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Interfaz de pantalla (DSI)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Lector de tarjeta Micro SD&lt;/li&gt;&#xA;&#x9;&lt;li&gt;VideoCore IV 3D&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Con esta nueva versión incluso es capaz de correr una versión especial de &lt;a href=&#34;https://dev.windows.com/en-us/featured/raspberrypi2support&#34;&gt;Windows 10&lt;/a&gt;.&#xA;&lt;p&gt;En el mundo Linux, las posibilidades también crecen por supuesto, y de echo ahora podemos correr distribuciones más modernas y que requieren más potencial hardware.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

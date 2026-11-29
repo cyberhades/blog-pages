@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kaspersky Rescue Disk on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/kaspersky-rescue-disk/</link>
+		<description>Recent content in Kaspersky Rescue Disk on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 25 Jul 2011 15:16:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/kaspersky-rescue-disk/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kaspersky Rescue Disk, herramienta gratuita para reparar Windows y Linux</title>
+				<link>https://www.cyberhades.com/2011/07/25/kaspersky-rescue-disk-herramienta-gratuita-para-reparar-windows-y-linux/</link>
+				<pubDate>Mon, 25 Jul 2011 15:16:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/25/kaspersky-rescue-disk-herramienta-gratuita-para-reparar-windows-y-linux/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Offline-antivirus-tool-Kaspersky-Rescue-Disk-Graphical-User-Interface_thumb by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/offline-antivirus-tool-kaspersky-rescue-disk-graphical-user-interface_thumb_5973610521_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/offline-antivirus-tool-kaspersky-rescue-disk-graphical-user-interface_thumb_5973610521_o_opt.png&#34; alt=&#34;Offline-antivirus-tool-Kaspersky-Rescue-Disk-Graphical-User-Interface_thumb&#34; width=&#34;604&#34; height=&#34;453&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows/Linux&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Con esta utilidad que &lt;a href=&#34;http://support.kaspersky.com/viruses/rescuedisk?level=2&#34;&gt;puedes descargar desde aquí&lt;/a&gt;, &lt;strong&gt;puedes crear un CD ó un pendrive desde el que iniciar y desde allí acceder al sistema que quieres reparar&lt;/strong&gt;. Una vez arranque, tendrás una serie de herramientas desde las cuales puedes acceder a las unidades, modificar ficheros, buscar sectores defectuosos e incluso pasar un antivirus (si arrancas en modo texto, aparecerá nuestro querido &lt;a href=&#34;http://www.midnight-commander.org/&#34;&gt;Midnight Commander&lt;/a&gt;).  Al estar en Linux, i&lt;strong&gt;ncluso puedes abrir una shell&lt;/strong&gt; y desde allí realizar todas las operaciones que necesites de reparación tanto para Windows como para Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

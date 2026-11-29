@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ingernieria on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ingernieria/</link>
+		<description>Recent content in Ingernieria on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 14 Jan 2010 20:41:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ingernieria/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Guía de iniciación a la ingeniería inversa de código bajo Linux</title>
+				<link>https://www.cyberhades.com/2010/01/14/guia-de-iniciacion-a-la-ingenieria-inversa-de-codigo-bajo-linux/</link>
+				<pubDate>Thu, 14 Jan 2010 20:41:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/14/guia-de-iniciacion-a-la-ingenieria-inversa-de-codigo-bajo-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/reverse_engineer.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-10169  aligncenter&#34; title=&#34;reverse_engineer&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/reverse_engineer.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;336&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En el &lt;a href=&#34;http://www.reverse-engineering.net/viewforum.php?f=35&amp;amp;sid=50051198a54522972d8c5e3cdff124ee&#34;&gt;foro dedicado a Linux&lt;/a&gt; de &lt;a href=&#34;http://www.reverse-engineering.net&#34;&gt;reverse-engineering.net&lt;/a&gt; han empezado un &lt;a href=&#34;http://www.reverse-engineering.net/viewtopic.php?f=35&amp;amp;t=7825&amp;amp;sid=50051198a54522972d8c5e3cdff124ee&#34;&gt;hilo&lt;/a&gt; que pretende ser una guía de iniciación a la &lt;a href=&#34;http://es.wikipedia.org/wiki/Ingenier%C3%ADa_inversa&#34;&gt;ingeniería inversa&lt;/a&gt; de código en entornos Linux.&#xA;&lt;p&gt;El contenido de dicho hilo tiene bastante buena información sobre herramientas, tutoriales, cursos, etc.&lt;/p&gt;&#xA;&lt;p&gt;Por ejemplo, no conocía que &lt;a href=&#34;http://www.hex-rays.com/idapro/&#34;&gt;IDA Pro&lt;/a&gt; había sacado una &lt;a href=&#34;http://www.hex-rays.com/idapro/linux/index.htm&#34;&gt;versión para Linux&lt;/a&gt;. Incluso han incluido algunos enlaces para OS X, para aquellos despistados OS X corre sobre un núcleo BSD.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

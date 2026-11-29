@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>John McCarthy on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/john-mccarthy/</link>
+		<description>Recent content in John McCarthy on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 03 Feb 2013 17:00:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/john-mccarthy/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Documentación original del lenguaje Lisp de John McCarthy, publicada 1959</title>
+				<link>https://www.cyberhades.com/2013/02/03/documentacion-original-del-lenguaje-lisp-de-john-mccarthy-publicada-1959/</link>
+				<pubDate>Sun, 03 Feb 2013 17:00:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/03/documentacion-original-del-lenguaje-lisp-de-john-mccarthy-publicada-1959/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-008.pdf&#34;&gt;&lt;img alt=&#34;Lisp&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lisp_8435395097_o_opt.jpg&#34; width=&#34;620&#34; height=&#34;418&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;PDF&lt;/strong&gt; completo con todo el &#34;&lt;em&gt;paper&lt;/em&gt;&#34; original de &lt;a href=&#34;http://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)&#34;&gt;John McCarthy&lt;/a&gt;, padre de la &lt;a href=&#34;http://es.wikipedia.org/wiki/Inteligencia_artificial&#34;&gt;Inteligencia Artificial&lt;/a&gt; (IA), donde habla por primera vez sobre &lt;strong&gt;el lenguaje de programación &lt;a href=&#34;http://en.wikipedia.org/wiki/Lisp_(programming_language)&#34;&gt;Lisp&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todo un documento para guardar y recordar como parte de la historia de la Informática.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-008.pdf&#34;&gt;Enlace &lt;/a&gt;del documento en PDF.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si quieres libros gratuitos y más información sobre&lt;em&gt; Lisp&lt;/em&gt;, visita:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.lispmachine.net/&#34;&gt;http://www.lispmachine.net/&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Adiós al padre la Inteligencia Artificial moderna, John McCarthy</title>
+				<link>https://www.cyberhades.com/2011/10/26/adios-al-padre-la-inteligencia-artificial-moderna-john-mccarthy/</link>
+				<pubDate>Wed, 26 Oct 2011 08:13:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/26/adios-al-padre-la-inteligencia-artificial-moderna-john-mccarthy/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;jmcbw by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/jmcbw_6282012275_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/jmcbw_6282012275_o_opt.jpg&#34; alt=&#34;jmcbw&#34; width=&#34;238&#34; height=&#34;288&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Este mes de Octubre no será fácil de olvidar para los informáticos y los amantes de la tecnología&lt;/strong&gt;. Ahora ha fallecido &lt;a href=&#34;http://es.wikipedia.org/wiki/John_McCarthy&#34;&gt;John McCarthy &lt;/a&gt;(a los 84 años) , &lt;strong&gt;padre del lenguaje &lt;a href=&#34;http://es.wikipedia.org/wiki/Lisp&#34;&gt;LISP&lt;/a&gt;&lt;/strong&gt; (uno de los más antiguos que aún es utilizado)  y &lt;strong&gt;ganador en 1972 del famoso premio Turing. &lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La premisa de McCarthy era hacer la &lt;a href=&#34;http://es.wikipedia.org/wiki/IA&#34;&gt;IA&lt;/a&gt; interactiva y esos algoritmos son lo que ha permitido desarrollar programas como &lt;a href=&#34;http://es.wikipedia.org/wiki/Eliza&#34;&gt;Eliza&lt;/a&gt; ó el más reciente&lt;a href=&#34;http://es.wikipedia.org/wiki/Siri&#34;&gt; Siri&lt;/a&gt;. Una de sus premisas fundamentales era que la IA pudiera pasar el&lt;a href=&#34;http://es.wikipedia.org/wiki/Test_de_turing&#34;&gt; Test de Turing&lt;/a&gt; (lógico viendo su intención de humanizar a las máquinas).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

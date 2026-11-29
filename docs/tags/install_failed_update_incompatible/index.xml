@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>INSTALL_FAILED_UPDATE_INCOMPATIBLE on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/install_failed_update_incompatible/</link>
+		<description>Recent content in INSTALL_FAILED_UPDATE_INCOMPATIBLE on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 24 Feb 2012 22:49:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/install_failed_update_incompatible/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>INSTALL_FAILED_UPDATE_INCOMPATIBLE instalando aplicación en Android</title>
+				<link>https://www.cyberhades.com/2012/02/24/install_failed_update_incompatible-instalando-aplicacion-en-android/</link>
+				<pubDate>Fri, 24 Feb 2012 22:49:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/24/install_failed_update_incompatible-instalando-aplicacion-en-android/</guid>
+				<description>&lt;a title=&#34;111204-14000936-android4icsbootloader-IMG_20111204_130918_large_verge_medium_landscape.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/111204-14000936-android4icsbootloader-img_20111204_130918_large_verge_medium_landscapejpg_6926755397_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/111204-14000936-android4icsbootloader-img_20111204_130918_large_verge_medium_landscapejpg_6926755397_o_opt.jpg&#34; alt=&#34;111204-14000936-android4icsbootloader-IMG_20111204_130918_large_verge_medium_landscape.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&amp;ldquo;rooteando&amp;rdquo; por enésima vez mi Droid X, me encontré con un problema. Quería actualizar me Superuser.apk. Para ello tenemos 2 opciones básicamente:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt;adb install -r Superuser.apk&#xA;adb uninstall Superuser.apk (también probé con -k)&lt;/pre&gt;&#xA;&lt;p&gt;Ninguna de las 2 opciones me funcionaron. Así que procedí a lo bruto. Como ya tenía root en el sistema (aunque no permanente en ese momento) me fui al directorio /system/app y la borre (rm) como un hombre :)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Openrisc on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/openrisc/</link>
+		<description>Recent content in Openrisc on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 27 Jun 2013 20:16:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/openrisc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Emulador OpenRisc 1000 en Javascript ejecutando Linux</title>
+				<link>https://www.cyberhades.com/2013/06/27/emulador-openrisc-1000-en-javascript-ejecutando-linux/</link>
+				<pubDate>Thu, 27 Jun 2013 20:16:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/27/emulador-openrisc-1000-en-javascript-ejecutando-linux/</guid>
+				<description>&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://s-macke.github.io/jor1k/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;OpenRiscEmulator&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/openriscemulator_9152219219_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;312&#34; /&gt;&lt;/a&gt;&#xA;Genial emulador de &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/OpenRISC&#34;&gt;OpenRisc 1000&lt;/a&gt; programado en &lt;strong&gt;Javascript&lt;/strong&gt; que además está ejecutando un &lt;em&gt;Linux&lt;/em&gt; para que podáis ir trasteando con el funcionamiento de esta estupenda iniciativa de crear &lt;em&gt;&amp;ldquo;open hardware&lt;/em&gt;&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En &lt;a class=&#34;vt-p&#34; href=&#34;https://github.com/s-macke/jor1k/wiki/Explore-the-emulator&#34;&gt;este enlace&lt;/a&gt; el autor nos hace una breve visita guiada al funcionamiento del emulador.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;OpenRisc&lt;/strong&gt; es una arquitectura &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Open_source&#34;&gt;Código Abierto&lt;/a&gt; pero de &lt;strong&gt;hardware&lt;/strong&gt; creada por la comunidad &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/OpenCores&#34;&gt;OpenCores&lt;/a&gt; bajo licencia &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License&#34;&gt;LGPL&lt;/a&gt; para crear CPU&#39;s tipo &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/RISC&#34;&gt;Risc&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;https://github.com/s-macke/jor1k/&#34;&gt;Aquí en este enlace&lt;/a&gt; está el código fuente del emulador.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

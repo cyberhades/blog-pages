@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Xkcd on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/xkcd/</link>
+		<description>Recent content in Xkcd on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Apr 2010 22:31:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/xkcd/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nueva interfaz de la tira geek xkcd</title>
+				<link>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</link>
+				<pubDate>Thu, 01 Apr 2010 22:31:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/01/nueva-interfaz-de-la-tira-geek-xkcd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/xkcd.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-13088  aligncenter&#34; title=&#34;xkcd&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/xkcd.jpg&#34; alt=&#34;&#34; width=&#34;503&#34; height=&#34;131&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Impresionante la interfaz que han implementado en la web &lt;a href=&#34;http://xkcd.com/&#34;&gt;xkcd.com&lt;/a&gt;, la famosa tira geek.&#xA;&lt;p&gt;La nueva interfaz pretende emular una shell o línea de comandos a través de la cual podemos navegar por las distintas tiras o por la propia web en general.&lt;/p&gt;&#xA;&lt;p&gt;Ahora mismo dispones de los siguientes comandos:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;next &lt;/strong&gt;: te lleva a la siguiente tira. Si acabas de abrir la página y ejecutas este comando, te devolverá un error diciendo que la imagen no existe. Esto es porque ya estás viendo la última tira y no hay una siguiente.&#xA;&lt;strong&gt;prev &lt;/strong&gt;: visualiza la tira anterior&#xA;&lt;strong&gt;first &lt;/strong&gt;: muestra la primera tira.&#xA;&lt;strong&gt;last &lt;/strong&gt;: muestra la última.&#xA;&lt;strong&gt;display &lt;/strong&gt;: muestra una tira determinada.&#xA;&lt;strong&gt;random &lt;/strong&gt;: muestra una tira aleatoria.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Webcomic de la Spirit, por xkcd</title>
+				<link>https://www.cyberhades.com/2010/01/30/webcomic-de-la-spirit-por-xkcd/</link>
+				<pubDate>Sat, 30 Jan 2010 03:00:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/30/webcomic-de-la-spirit-por-xkcd/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/spirit.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-11746&#34; title=&#34;spirit&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/spirit.jpg&#34; alt=&#34;&#34; width=&#34;513&#34; height=&#34;753&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.boingboing.net/2010/01/29/xkcd-spirit-rover-co.html&#34;&gt;BoingBoing&lt;/a&gt;, enlace original &lt;a href=&#34;http://xkcd.com/695/&#34;&gt;xkcd&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Grafícos de películas, por xkcd</title>
+				<link>https://www.cyberhades.com/2009/11/03/graficos-de-peliculas-por-xkcd/</link>
+				<pubDate>Tue, 03 Nov 2009 08:00:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/03/graficos-de-peliculas-por-xkcd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;http://xkcd.com/657/large/&#34;&gt;&lt;img class=&#34;size-full wp-image-9489 aligncenter&#34; title=&#34;movie_narrative_charts&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/movie_narrative_charts.jpg&#34; alt=&#34;movie_narrative_charts&#34; width=&#34;448&#34; height=&#34;283&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos conocemos las fantásticas historias de humor de &lt;a href=&#34;http://xkcd.com/&#34;&gt;xkcd&lt;/a&gt;. Pues ahora se han currado &lt;strong&gt;cuatro gráficos espectaculares&lt;/strong&gt; donde explican la interacción &lt;strong&gt;de los personajes y la historia&lt;/strong&gt; de las películas &lt;em&gt;&lt;strong&gt;El Señor de los Anillos&lt;/strong&gt;&lt;/em&gt;, &lt;em&gt;&lt;strong&gt;La Guerra de las Galaxias&lt;/strong&gt;&lt;/em&gt;, &lt;em&gt;&lt;strong&gt;Doce Hombres sin Piedad, Jurassic Park &lt;/strong&gt;&lt;/em&gt;y &lt;em&gt;&lt;strong&gt;Primer&lt;/strong&gt;&lt;/em&gt; (sin duda el mejor resúmen).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Haz click sobre el gráfico&lt;/span&gt; para verlo a tamaño completo.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Fantástico, &lt;strong&gt;de un plumazo toda la historia resumida con sentido del humor y todo.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

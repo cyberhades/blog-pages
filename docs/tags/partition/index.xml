@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Partition on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/partition/</link>
+		<description>Recent content in Partition on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 28 Sep 2010 18:13:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/partition/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Reparando una partición NTFS desde Ubuntu</title>
+				<link>https://www.cyberhades.com/2010/09/28/reparando-una-particion-ntfs-desde-ubuntu/</link>
+				<pubDate>Tue, 28 Sep 2010 18:13:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/28/reparando-una-particion-ntfs-desde-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;NTFS-tt93 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ntfs-tt93_5033838826_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ntfs-tt93_5033838826_o_opt.gif&#34; alt=&#34;NTFS-tt93&#34; width=&#34;261&#34; height=&#34;188&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Tienes muchas formas distintas de reparar una partición NTFS corrupta, pero quizás una de las más cómodas y fáciles sea el uso de un Live CD y para ello nada como una buena distribución de Linux. Aunque esta entrada está basada en Ubuntu, es la distribución que uso y la más usada/conocida en el escritorio, los pasos a continuación descritos también los puedes seguir con cualquier otra distribución, lo único que necesitas son las herramientas mencionadas.&#xA;&lt;p&gt;También decir que si tienes el disco duro particionado con dual boot (doble arranque), puedes usar el mismo en vez de la Live CD.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Línea De Comandos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/l%C3%ADnea-de-comandos/</link>
+		<description>Recent content in Línea De Comandos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Feb 2017 12:30:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/l%C3%ADnea-de-comandos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pon a prueba tus conocimientos sobre Bash</title>
+				<link>https://www.cyberhades.com/2017/02/06/pon-a-prueba-tus-conocimientos-sobre-bash/</link>
+				<pubDate>Mon, 06 Feb 2017 12:30:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2017/02/06/pon-a-prueba-tus-conocimientos-sobre-bash/</guid>
+				<description>&lt;a title=&#34;cmdchallenge.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cmdchallengepng_32702689306_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cmdchallengepng_32702689306_o_opt.png&#34; alt=&#34;cmdchallenge.png&#34; width=&#34;500&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Un buen conocimiento sobre la línea de comandos es una habilidad esencial que cualquier profesional de la informática (programadores, administradores de sistema, seguridad, etc) debe desarrollar con soltura.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;https://cmdchallenge.com&#34;&gt;cmdchallenge.com&lt;/a&gt; podemos encontrar, como su nombre indica, varios retos que debemos resolver usando comandos de Bash. Todo lo que necesitas es un navegador con javascript y algo de tiempo. Actualmente contiene 15 retos, pero siempre puedes añadir los tuyos propios. El código fuente del proyecto está disponible en &lt;a href=&#34;https://github.com/jarv/cmdchallenge&#34;&gt;Github&lt;/a&gt;, y allí también tienes las instrucciones necesarias para añadir tus propios retos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Versión TLDR de las páginas man</title>
+				<link>https://www.cyberhades.com/2015/12/28/version-tldr-de-las-paginas-man/</link>
+				<pubDate>Mon, 28 Dec 2015 19:06:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/28/version-tldr-de-las-paginas-man/</guid>
+				<description>&lt;a title=&#34;screenshot.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshotpng_23400191124_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshotpng_23400191124_o_opt.png&#34; alt=&#34;screenshot.png&#34; width=&#34;405&#34; height=&#34;350&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando llega la hora de usar un comando desde la línea de comandos que no uso forma habitual o simplemente necesito usar un comando que me resulta familiar, pero necesito usar alguno de esos parámetros que nunca usé o usé  muy poco, siempre acabo yendo a Google y no la ayuda del comando en sí o de las &lt;a href=&#34;https://es.wikipedia.org/wiki/Man_(Unix)&#34;&gt;páginas &lt;em&gt;man&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El problema con la ayuda de los comandos es que en la mayoría de los casos la información es muy escueta y con las páginas &lt;em&gt;man&lt;/em&gt;, se me hacen demasiada densas y me puedo llevar una media hora encontrar lo que busco, cuando lo que realmente necesito es quizás un pequeño ejemplo del comando.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El arte de la línea de comandos</title>
+				<link>https://www.cyberhades.com/2015/11/25/el-arte-de-la-linea-de-comandos/</link>
+				<pubDate>Wed, 25 Nov 2015 13:11:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/25/el-arte-de-la-linea-de-comandos/</guid>
+				<description>&lt;a title=&#34;780794572796342338.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/780794572796342338png_23272906866_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/780794572796342338png_23272906866_o_opt.png&#34; alt=&#34;780794572796342338.png&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy en día es crítico saber manejarse bien por el terminal, sobre todo si te dedicas a la administración de sistemas, &lt;em&gt;pentesting&lt;/em&gt;, o cualquier otra cosa que requiera el uso remoto de sistemas. Y yo como ya he dicho muchas veces, soy un gran aficionado al uso de la línea de comandos y por eso me gusta publicar este tipo de entradas.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/jlevy/the-art-of-command-line&#34;&gt;The Art of Command Line&lt;/a&gt; o traducido al español &lt;a href=&#34;https://github.com/jlevy/the-art-of-command-line/blob/master/README-es.md&#34;&gt;El Arte del Terminal&lt;/a&gt;, es una página que recolecta información sobre los fundamentos, trucos y comandos de uso común que nos pueden venir muy bien a la hora de sentarnos delante de nuestro terminal. Aunque el texto está enfocado a &lt;a href=&#34;https://www.gnu.org/software/bash/&#34;&gt;Bash&lt;/a&gt; y sistemas Linux (exceptuando un apartado específico para MacOS), los fundamentos y muchos de los comandos y trucos también serían aplicables a otro tipo de terminales.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>thefuck, una aplicación que corrige tu último comando de consola</title>
+				<link>https://www.cyberhades.com/2015/10/15/thefuck-una-aplicacion-que-corrige-tu-ultimo-comando-de-consola/</link>
+				<pubDate>Thu, 15 Oct 2015 02:08:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/10/15/thefuck-una-aplicacion-que-corrige-tu-ultimo-comando-de-consola/</guid>
+				<description>&lt;a title=&#34;shell.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shelljpg_22178610905_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shelljpg_22178610905_o_opt.jpg&#34; alt=&#34;shell.jpg&#34; width=&#34;253&#34; height=&#34;200&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;¿Cuántas veces has intentado instalar una aplicación en tu sistema Linux y has olvidado el comando &lt;em&gt;sudo&lt;/em&gt;? ¿O cuántas veces has escrito de forma equivocada un comando o un argumento del mismo?&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/nvbn/thefuck&#34;&gt;thefuck&lt;/a&gt; es una aplicación que es capaz de corregir tu último comando. Se basa en una serie predefinida de errores, pero además te permite añadir tus propias reglas, en caso que quieras añadir algunas nuevas o modificar las ya existentes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Aprende a usar la línea de comandos lo suficiente para ser peligroso</title>
+				<link>https://www.cyberhades.com/2015/09/21/aprende-a-usar-la-linea-de-comandos-lo-suficiente-para-ser-peligroso/</link>
+				<pubDate>Mon, 21 Sep 2015 03:01:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/09/21/aprende-a-usar-la-linea-de-comandos-lo-suficiente-para-ser-peligroso/</guid>
+				<description>&lt;a title=&#34;lecltbd.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lecltbdpng_21397612409_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lecltbdpng_21397612409_o_opt.png&#34; alt=&#34;lecltbd.png&#34; width=&#34;500&#34; height=&#34;402&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con el título de &lt;a href=&#34;http://www.learnenough.com/command-line&#34;&gt;Learn enough command line to be dangerous&lt;/a&gt;, &lt;a href=&#34;http://www.michaelhartl.com/&#34;&gt;Michael Hartl&lt;/a&gt; (creador de &lt;a href=&#34;http://www.railstutorial.org/&#34;&gt;Ruby On Rails&lt;/a&gt;) está escribiendo un libro sobre una introducción a la línea de comandos de sistemas *nix (Linux, Mac OS, etc).&lt;/p&gt;&#xA;&lt;p&gt;El contenido de lo que lleva escrito por ahora está disponible en el enlace anterior. Éste empieza con la instalación de una máquina virtual (Ubuntu) por si no tienes acceso a un sistema *nix o si estás aprendiendo, por si las moscas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>UNIX/Linux Wargames</title>
+				<link>https://www.cyberhades.com/2013/08/05/unixlinux-wargames/</link>
+				<pubDate>Mon, 05 Aug 2013 03:16:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/05/unixlinux-wargames/</guid>
+				<description>&lt;a title=&#34;logo.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/logopng_9438731599_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;logo.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/logopng_9438731599_o_opt.png&#34; width=&#34;120&#34; height=&#34;129&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En términos de informática y más espicíficamente de la seguridad, un &lt;em&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Wargame_%28hacking%29&#34;&gt;wargame&lt;/a&gt;&lt;/em&gt; es un juego por niveles en el que tienes que explotar cierta vulnerabilidad para ganar acceso al sistema usando técnicas de explotación, ingeniería inversa, inyección de código, etc. Aunque hoy en día, quizás se use más el término &lt;a href=&#34;http://en.wikipedia.org/wiki/Capture_the_flag#Computer_security&#34;&gt;CTF o Capture The Flag&lt;/a&gt; de forma indiferente.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://wargames.unix-heaven.org/&#34;&gt;UNIX/Linux Wargames&lt;/a&gt;, es uno de estos juegos en los que tienes que ir superando niveles o retos, pero con la peculiaridad que no está orientado a la seguridad o explotación de vulnerabilidades, sino, a la familiarización con la línea de comandos de UNIX/Linux (supongo que podríamos incluir los Mac OS también).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Manejando servicios con PowerShell</title>
+				<link>https://www.cyberhades.com/2013/02/02/manejando-servicios-con-powershell/</link>
+				<pubDate>Sat, 02 Feb 2013 14:00:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/02/manejando-servicios-con-powershell/</guid>
+				<description>&lt;img alt=&#34;Manage-Services-with-PowerShell-get-service&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/manage-services-with-powershell-get-service_8436440222_o_opt.png&#34; width=&#34;620&#34; height=&#34;490&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En la web de &lt;a href=&#34;http://4sysops.com&#34;&gt;4SysOps&lt;/a&gt;, han creado una serie de &lt;strong&gt;5 artículos en los cuales nos explican cómo controlar, visualizar y manejar los &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_service&#34;&gt;servicios&lt;/a&gt; de Windows&lt;/strong&gt; desde la consola &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_PowerShell&#34;&gt;PowerShell&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puede que controlar los servicios desde una ventana de comandos como PowerShell te parezca muy complicado, pero en estos artículos nos muestran que no. La mayoría son comandos directos, sin utilizar ningún script (sí que usa&lt;a href=&#34;http://en.wikipedia.org/wiki/Pipeline_(computing)&#34;&gt;&lt;em&gt; pipes&lt;/em&gt;&lt;/a&gt;) , fáciles de entender.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Algunas instrucciones útiles de la línea de comandos en Windows que no se suelen utilizar</title>
+				<link>https://www.cyberhades.com/2012/07/31/algunas-instrucciones-utiles-de-la-linea-de-comandos-en-windows-que-no-se-suelen-utilizar/</link>
+				<pubDate>Tue, 31 Jul 2012 12:15:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/31/algunas-instrucciones-utiles-de-la-linea-de-comandos-en-windows-que-no-se-suelen-utilizar/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/10cmdtools4_7683368792_o_opt.gif&#34; alt=&#34;10cmdtools4&#34; width=&#34;638&#34; height=&#34;217&#34; /&gt;&#xA;&lt;p&gt;Entre &lt;a href=&#34;http://www.howtogeek.com/119386/5-windows-command-prompt-tricks-you-probably-dont-know/&#34;&gt;HowToGeek&lt;/a&gt; y algunos comandos de &lt;a href=&#34;http://www.watchingthenet.com/top-10-windows-command-prompt.html&#34;&gt;WatchingTheNet&lt;/a&gt; hemos recopilado estas &lt;strong&gt;instrucciones (y formas de utilizar) de la línea de comandos bastantes útiles&lt;/strong&gt; (y que realmente no utilizamos frecuentemente):&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;Enviar la salida de un comando al portapapeles:&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;[sourcecode languaje=&amp;ldquo;bash&amp;rdquo;]&#xA;ipconfig | clip&#xA;[/sourcecode]&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Abrir la línea de comandos desde una carpeta:&lt;/span&gt;&lt;/strong&gt;&#xA;Botón derecho sobre la carpeta y desde allí abrir línea de comandos:&#xA;&lt;a title=&#34;image243 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image243_7683368702_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image243_7683368702_o_opt.png&#34; alt=&#34;image243&#34; width=&#34;500&#34; height=&#34;227&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;Historial de comandos ejecutados:&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los mejores comandos de commandlinefu.com</title>
+				<link>https://www.cyberhades.com/2012/06/26/los-mejores-comandos-de-commandlinefu-com/</link>
+				<pubDate>Tue, 26 Jun 2012 23:13:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/26/los-mejores-comandos-de-commandlinefu-com/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.commandlinefu.com/commands/browse/sort-by-votes&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captura-de-pantalla-2012-06-27-a-las-000838_7450720388_o_opt.png&#34; alt=&#34;Captura de pantalla 2012-06-27 a la(s) 00.08.38&#34; width=&#34;610&#34; height=&#34;323&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Mi querido amigo &lt;em&gt;tuxotron&lt;/em&gt; &lt;a href=&#34;http://www.cyberhades.com/2009/02/05/command-line-fu/&#34;&gt;ya nos habló en su día&lt;/a&gt; de esta fantástica web donde &lt;strong&gt;los usuarios van publicando comandos Linux y la gente los vota en función de su utilidad ó espectacularidad.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os perdáis la &lt;strong&gt;clasificación de los más votados&lt;/strong&gt; os prometo que se aprende más echando un vistazo a esta lista que estudiar todo un libro de comandos Linux ;), espectacular:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El tiempo en la línea de comandos, usando la Weather API de Google</title>
+				<link>https://www.cyberhades.com/2012/05/14/el-tiempo-en-la-linea-de-comandos-usando-la-weather-api-de-google/</link>
+				<pubDate>Mon, 14 May 2012 16:31:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/14/el-tiempo-en-la-linea-de-comandos-usando-la-weather-api-de-google/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;TiempoCMD by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tiempocmd_7196575382_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tiempocmd_7196575382_o_opt.jpg&#34; alt=&#34;TiempoCMD&#34; width=&#34;318&#34; height=&#34;340&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://gist.github.com/2689784&#34;&gt;Este programa &lt;/a&gt;escrito en &lt;em&gt;&lt;strong&gt;Python&lt;/strong&gt;&lt;/em&gt; te permite &lt;strong&gt;acceder a la información del tiempo metereológico&lt;/strong&gt; y obtener el resultado desde la misma línea de comandos usando la &lt;strong&gt;Weather &lt;a href=&#34;http://en.wikipedia.org/wiki/Application_programming_interface&#34;&gt;API&lt;/a&gt; de &lt;em&gt;Google&lt;/em&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Para eso sólo tienes que teclear el programa y luego llamarlo de la siguiente manera:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt; ./weather.py London Bucharest &#34;New York&#34;&lt;/pre&gt;&#xA;&lt;p&gt; Obteniendo la &lt;strong&gt;salida por pantalla que encabeza este post&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://gist.github.com/gists/2689784/download&#34;&gt;Aquí&lt;/a&gt; puedes descargar el código fuente de la aplicación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

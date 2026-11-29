@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>New Google on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/new-google/</link>
+		<description>Recent content in New Google on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 12 Aug 2009 01:57:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/new-google/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nueva infraestructura de Google</title>
+				<link>https://www.cyberhades.com/2009/08/12/nueva-infraestructura-de-google/</link>
+				<pubDate>Wed, 12 Aug 2009 01:57:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/12/nueva-infraestructura-de-google/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-7734  aligncenter&#34; title=&#34;newgoogle&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/newgoogle-300x115.jpg&#34; alt=&#34;newgoogle&#34; width=&#34;300&#34; height=&#34;115&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Google está pidiendo, principalmente a desarrolladores e investigadores que prueben su nueva infraestructura de búsqueda. El resultado de las búsquedas en principio es el mismo, pero de este modo, según dicen ellos, les ayudarán a mejorar la velocidad entre otras cosas y también a la realización de bancos de pruebas. La dirección es: &lt;a href=&#34;http://www2.sandbox.google.com/&#34;&gt;&#xA;&lt;a href=&#34;http://www2.sandbox.google.com/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www2.sandbox.google.com/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Yo ya lo he probado, y ¡rápido es!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

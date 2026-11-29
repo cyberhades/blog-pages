@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Binary Ninja on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/binary-ninja/</link>
+		<description>Recent content in Binary Ninja on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 22 Apr 2015 06:11:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/binary-ninja/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Binary Ninja</title>
+				<link>https://www.cyberhades.com/2015/04/22/binary-ninja/</link>
+				<pubDate>Wed, 22 Apr 2015 06:11:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/04/22/binary-ninja/</guid>
+				<description>&lt;a title=&#34;disasm.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/disasmpng_16608467774_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/disasmpng_16608467774_o_opt.png&#34; alt=&#34;disasm.png&#34; width=&#34;500&#34; height=&#34;402&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://binary.ninja&#34;&gt;Binary Ninja&lt;/a&gt; es un conjunto de herramientas enfocada al análisis y descubrimiento de vulnerabilidades en ficheros binarios.&lt;/p&gt;&#xA;&lt;p&gt;Incluye entre otros:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Editor hexadecimal&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Editor de texto&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Desensamblador (con gráfico de flujo)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Terminal integrado&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Compilador de &lt;em&gt;shellcodes&lt;/em&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;La mayor parte del código está escrito en Python, más algúna implementación nativa en C++11. Es multiplataforma y &lt;em&gt;open source&lt;/em&gt; bajo &lt;a href=&#34;https://www.gnu.org/licenses/gpl-2.0.html&#34;&gt;GPLv2&lt;/a&gt;, a excepción de las librerías de desensamblado que tienen &lt;a href=&#34;http://opensource.org/licenses/MIT&#34;&gt;licencia MIT&lt;/a&gt;.&#xA;&lt;p&gt;Actualmente hay disponible una versión prototipo, disponible en &lt;a href=&#34;https://github.com/Vector35/binaryninja-python&#34;&gt;github&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Web Applications on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/web-applications/</link>
+		<description>Recent content in Web Applications on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 12 Jul 2011 05:11:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/web-applications/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OWASP - Vídeo tutoriales sobre seguridad</title>
+				<link>https://www.cyberhades.com/2011/07/12/owasp-video-tutoriales-sobre-seguridad/</link>
+				<pubDate>Tue, 12 Jul 2011 05:11:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/12/owasp-video-tutoriales-sobre-seguridad/</guid>
+				<description>&lt;a title=&#34;owasp.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/owaspjpg_5928949636_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/owaspjpg_5928949636_o_opt.jpg&#34; alt=&#34;owasp.jpg&#34; width=&#34;475&#34; height=&#34;106&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;https://www.owasp.org&#34;&gt;OWASP&lt;/a&gt; (Open Web Application Security Project) está publicando en &lt;a href=&#34;http://www.youtube.com/&#34;&gt;Youtube&lt;/a&gt; una serie de vídeos dónde nos introducen los problemas de seguridad más conocidos, por su alta presencia en el mundo de las aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.youtube.com/user/AppsecTutorialSeries&#34;&gt;Este&lt;/a&gt; es el canal en Youtube al cual te puedes suscribir, si no, no te preocupes que ya iremos os mantendremos informados desde Cyberhades.&lt;/p&gt;&#xA;&lt;p&gt;Actualmente tienen 3 vídeos que os dejo a continuación:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Episodio 1: Introducción a la seguridad de aplicaciones&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Multa on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/multa/</link>
+		<description>Recent content in Multa on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 06 Feb 2009 15:54:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/multa/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Malware en multas de tráfico</title>
+				<link>https://www.cyberhades.com/2009/02/06/malware-en-multas-de-trafico/</link>
+				<pubDate>Fri, 06 Feb 2009 15:54:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/06/malware-en-multas-de-trafico/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4363 aligncenter&#34; title=&#34;parking1rt5&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/parking1rt5.png&#34; alt=&#34;parking1rt5&#34; width=&#34;217&#34; height=&#34;131&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aparece una nueva forma de para la distribución de software malicioso o malware. Este nueva forma se basa básicamente en lo que se conoce como ingeniería social. Según comentan en la web de &lt;a href=&#34;http://isc.sans.org/&#34; target=&#34;_self&#34;&gt;SANS&lt;/a&gt;, en Grand Forks, Dakota del norte, en un parking publico se colocaron sobre algunos coches, lo que pretendía ser una multa por violación de las normas de dicho parking. En la nota, que pretendía ser una multa, decía que para ver las fotos con mas información sobre la supuesta infracción, podías visitar la  pagina web que proporcionaban en dicha nota.&#xA;Si se visitaba esa pagina, te decía que para ver las fotos de tu vehículo, y aquí el engaño, tenias que instalar una barra de búsqueda de fotos, que evidentemente no es una barra de búsqueda ni mucho menos.&#xA;&lt;a href=&#34;http://isc.sans.org/diary.html?storyid=5797&#34; target=&#34;_self&#34;&gt;Aquí &lt;/a&gt;podéis encontrar información mas detallada sobre este caso concreto, como: que se instala en un tu sistema y que es lo que hace.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Zip on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/zip/</link>
+		<description>Recent content in Zip on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 24 Dec 2013 02:42:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/zip/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Posters sobre la estructura interna de varios ficheros binarios</title>
+				<link>https://www.cyberhades.com/2013/12/24/posters-sobre-la-estructura-interna-de-varios-ficheros-binarios/</link>
+				<pubDate>Tue, 24 Dec 2013 02:42:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/24/posters-sobre-la-estructura-interna-de-varios-ficheros-binarios/</guid>
+				<description>&lt;a title=&#34;sTlWJW6.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stlwjw6png_11523620184_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;sTlWJW6.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stlwjw6png_11523620184_o_opt.png&#34; width=&#34;333&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya hemos publicado con anterioridad &lt;a href=&#34;http://www.cyberhades.com/?s=corkami&#34;&gt;alguna entrada&lt;/a&gt; sobre los magníoficos pósters de &lt;a href=&#34;http://code.google.com/p/corkami/&#34;&gt;Corkami&lt;/a&gt;. Esta vez y a modo de regalo de navidad, Ange Albertini (nombre de pila del autor de los mismos) nos regala un pack con 7 pósters:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;PE (Portable Executable, binarios ejecutables de Windows)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;COM (binarios ejecutables de Microsoft creado en 1981&lt;/li&gt;&#xA;&#x9;&lt;li&gt;ELF (binarios ejecutables en sistemas *NIX)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mach-O (binarios de OS X)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Clase Java (ficheros compilados Java)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;PDF&lt;/li&gt;&#xA;&#x9;&lt;li&gt;ZIP&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;El archivo con los 7 póster lo podéis descargar desde &lt;a href=&#34;http://corkami.googlecode.com/files/ChristmasGIFts.zip&#34;&gt;aquí&lt;/a&gt;. Además de los posters, en dicho archivo también podrás encontrar algunos ejemplos de como crear dichos ficheros en ensamblador.&#xA;&lt;p&gt;El archivo está protegido con la contraseña: 123456&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JPEG y ZIP en un sólo fichero</title>
+				<link>https://www.cyberhades.com/2009/10/07/jpeg-y-zip-en-un-solo-fichero/</link>
+				<pubDate>Wed, 07 Oct 2009 03:01:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/07/jpeg-y-zip-en-un-solo-fichero/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8786  aligncenter&#34; title=&#34;esteganografia&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/esteganografia.jpg&#34; alt=&#34;esteganografia&#34; width=&#34;200&#34; height=&#34;174&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esto es un viejo truco que vi el otro día. Supongamos que tenemos un archivo misficheros.zip y un fichero coche.jpg y queremos ocultar el zip en el jpg o el jpg en el zip, sin hacerlo parte del archivo en sí. Ojo, esto no tiene nada que ver con la &lt;a href=&#34;http://es.wikipedia.org/wiki/Esteganograf%C3%ADa&#34;&gt;esteganografía&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Podemos hacer los siguiente:&lt;/p&gt;&#xA;&lt;p&gt;cat misficheros.zip &amp;gt;&amp;gt; coche.jpg&lt;/p&gt;&#xA;&lt;p&gt;Con lo que nos queda un fichero coche.jpg cuyo tamaño ahora es la suma de ambos ficheros. Si ahora haces doble click sobre dicho fichero, verás la foto que corresponda. Y si ahora renombras coche.jpg a coche.zip y haces doble click sobre el mismo, verás la lista de ficheros pertenecientes a misficheros.zip completamente funcional.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

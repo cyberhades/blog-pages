@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mosh on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mosh/</link>
+		<description>Recent content in Mosh on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 10 Apr 2012 13:04:05 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mosh/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Terminal móvil</title>
+				<link>https://www.cyberhades.com/2012/04/10/terminal-movil/</link>
+				<pubDate>Tue, 10 Apr 2012 13:04:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/10/terminal-movil/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/moshpng_7064108495_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/moshpng_7064108495_o_opt.png&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;O &lt;a href=&#34;http://mosh.mit.edu/&#34;&gt;Mobile shell (Mosh)&lt;/a&gt; es el nombre de este proyecto que clama ser una aplicaci&amp;rsquo;on de terminal remoto mejor que SSH. Es un proyecto libre disponible para GNU/Linux, FreeBSD y Mac OS X.&lt;/p&gt;&#xA;&lt;p&gt;De entre sus características y/o mejoras sobre el todopoderoso SSH se encuentran:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Conexión móvil. Esto te permite estar conectado al servidor permanentemente incluso si cambias de red, IP o trabajas con conexiones lentas en la que pierdes conectividad con la red. Más o menos lo que se conseguiría con la pareja de baile SSH-screen.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Con Mosh, puedes poner tu sistema a dormir (sleep), despertarlo y no perder la sesión remota.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Evita el retraso de red y por lo tanto mejora la interactividad usuario/terminal. En SSH cuando trabajamos con una conexión lenta y escribimos algo en el terminal puede tardar incluso varios segundos en aparecer. Esto es porque SSH, antes de aceptar lo que el usuario escribe espera respuesta del servidor.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;No necesitas ningún usuario con privilegios especiales para correr el cliente y/o el servidor.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Usa la misma forma de login que SSH.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Corre dentro de tu terminal y evita los problemas con Unicode ya que sólo implementa/soporta UTF-8.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Control-C funciona siempre. Mosh no llena los buffers de red y por lo tanto la combinación de teclas Control-C siempre funciona. Este es otro problema que tiene SSH.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Mosh esta escrito sobre un protocolo llamado Sincronización de estado (State Synchronization Protocol o SSP). Este protocolo se implementa sobre UDP. Los datagramas son cifrados usando &lt;a href=&#34;http://www.cs.ucdavis.edu/~rogaway/ocb/&#34;&gt;AES-128 en modo OCB&lt;/a&gt;. Mosh corre dos copias de SSP en ambas direcciones cliente-servidor (representa las teclas pulsadas) y servidor-cliente (representa el estado actual de la pantalla).&#xA;&lt;p&gt;Si quieres probarlo, lo puedes bajar desde &lt;a href=&#34;http://mosh.mit.edu/?#getting&#34;&gt;aquí&lt;/a&gt;. En la &lt;a href=&#34;http://mosh.mit.edu&#34;&gt;página oficial&lt;/a&gt; también tenemos una &lt;a href=&#34;http://mosh.mit.edu/?#usage&#34;&gt;introducción de como usarlo&lt;/a&gt;, &lt;a href=&#34;http://mosh.mit.edu/?#techinfo&#34;&gt;información técnica&lt;/a&gt;, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

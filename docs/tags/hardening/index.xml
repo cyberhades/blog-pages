@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hardening on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hardening/</link>
+		<description>Recent content in Hardening on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 13 Jul 2016 03:46:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hardening/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Verifica y fortalece la configuración de tu Mac OS X</title>
+				<link>https://www.cyberhades.com/2016/07/13/verifica-y-fortalece-la-configuracion-de-tu-mac-os-x/</link>
+				<pubDate>Wed, 13 Jul 2016 03:46:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/07/13/verifica-y-fortalece-la-configuracion-de-tu-mac-os-x/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;mac-osx-before-after.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mac-osx-before-afterjpg_28197253451_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mac-osx-before-afterjpg_28197253451_o_opt.jpg&#34; alt=&#34;mac-osx-before-after.jpg&#34; width=&#34;474&#34; height=&#34;500&#34; /&gt;&lt;/a&gt; &lt;em&gt;https://sophosnews.files.wordpress.com/2012/06/mac-osx-before-after.jpg&lt;/em&gt;&lt;/p&gt;&#xA;En el año 2012 Apple acabó reconociendo y editando el contenido de su web de &#34;It doesn&#39;t PC viruses&#34; a &#34;It&#39;s built to be safe&#34;, en reconocimiento a que Mac OS X podría ser atacado e infectado por malware. De hecho, no es que fuera posible, sino que estaba ocurriendo.&#xA;&lt;p&gt;Por ello a día de hoy ya no nos podemos despistar lo más mínimo y tomar un mínimo número de medidas que nos ayuden reforzar la seguridad de nuestro Mac OS X.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fortificación de sistemas Android e iOS</title>
+				<link>https://www.cyberhades.com/2013/12/01/fortificacion-de-sistemas-android-e-ios/</link>
+				<pubDate>Sun, 01 Dec 2013 03:34:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/01/fortificacion-de-sistemas-android-e-ios/</guid>
+				<description>&lt;a title=&#34;images.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_11143493196_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;images.jpeg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_11143493196_o_opt.jpg&#34; width=&#34;318&#34; height=&#34;159&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Desde la &lt;a href=&#34;https://wikis.utexas.edu&#34;&gt;wiki&lt;/a&gt; de la Universidad de Texas, nos brindan con una &lt;a href=&#34;https://wikis.utexas.edu/display/ISO/Handheld+Hardening+Checklists&#34;&gt;lista de recomendaciones&lt;/a&gt; a tener en consideración para asegurar o fortificar sistemas Android y iOS.&lt;/p&gt;&#xA;&lt;p&gt;Ambas listas están basada en las recomendaciones ofrecidas por el &lt;a href=&#34;http://benchmarks.cisecurity.org/downloads/benchmarks/&#34;&gt;Center Internet Security (CIS)&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Las listas se presentan en forma de tablas, donde la primera columna (Step) indica el orden a seguir, la segunda es dónde iremos marcando si hemos ejecutado dicha recomendación, la tercera nos indica el número de referencia asignado por el CIS en caso que éste exista, la siguiente columna UT Note, contiene un enlace a información adicional (esta información es específica al laboratorio de la universidad en sí, pero eso no quiere decir que te sea útil) y por último, las últimas dos columnas Cat I y Cat II/III, de nuevo, esta es una &lt;a href=&#34;http://security.utexas.edu/policies/data_classification.html&#34;&gt;clasificación interna&lt;/a&gt; de la universidad dónde definen la política de clasificación de la información. De cualquier forma, estas dos columnas definen el tipo de información que el sistema contiene y cuanto más delicada sea ésta, más seguridad deberías aplicar al sistema.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía de fortificación y seguridad de servidores web Apache</title>
+				<link>https://www.cyberhades.com/2013/10/20/guia-de-fortificacion-y-seguridad-de-servidores-web-apache/</link>
+				<pubDate>Sun, 20 Oct 2013 17:52:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/20/guia-de-fortificacion-y-seguridad-de-servidores-web-apache/</guid>
+				<description>&lt;a title=&#34;securing_apache.gif, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/securing_apachegif_10384703325_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;securing_apache.gif&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/securing_apachegif_10384703325_o_opt.png&#34; width=&#34;400&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;De acuerdo con &lt;a href=&#34;http://news.netcraft.com/archives/2013/10/02/october-2013-web-server-survey.html&#34;&gt;Netcraft&lt;/a&gt;, a día de hoy Apache sigue siendo el rey en servidores web y por lo tanto el más usado a través de internet.&lt;/p&gt;&#xA;&lt;p&gt;Es por ello, que también sea seguramente el más atacado por la cuota de mercado que ocupa. Por lo que tener un servidor Apache bien configurado es una tarea obligatoria para cualquier administrador.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.chandank.com/webservers/apache/apache-web-server-hardening-security&#34;&gt;Esta guía&lt;/a&gt; recientemente publicada nos ayuda con esta tarea. Trata desde el filtrado de información, hasta la configuración de los ficheros logs, pasando por la autorización, seguridad en aplicaciones web, configuración de SSL y Mod Security.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía para asegurar tu blog - WordPress</title>
+				<link>https://www.cyberhades.com/2011/01/22/guia-para-asegurar-tu-blog-wordpress/</link>
+				<pubDate>Sat, 22 Jan 2011 19:06:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/22/guia-para-asegurar-tu-blog-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;wp3-logo.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wp3-logopng_5378547846_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wp3-logopng_5378547846_o_opt.png&#34; alt=&#34;wp3-logo.png&#34; width=&#34;301&#34; height=&#34;52&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Creo que &lt;a href=&#34;http://wordpress.org/&#34;&gt;WordPress&lt;/a&gt; no necesita presentación alguna, entre otras cosas por ser el software más usado en la blogosfera. Por este motivo, quizás sea también uno de los objetivos principales de los chicos malos... y de los buenos también o black, white, gray, yellow... hat... you name it.&#xA;&lt;p&gt;Dicho esto, después de que instalemos nuestro blog y lo configuremos, etc. Es muy importante que también tomemos una serie de medidas de seguridad mínimas, para protegernos de ataques maliciosos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gnuwin on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gnuwin/</link>
+		<description>Recent content in Gnuwin on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 12 Apr 2009 22:00:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gnuwin/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>GnuWin32</title>
+				<link>https://www.cyberhades.com/2009/04/12/gnuwin32/</link>
+				<pubDate>Sun, 12 Apr 2009 22:00:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/12/gnuwin32/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5737 aligncenter&#34; title=&#34;gnusmall&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/gnusmall.png&#34; alt=&#34;gnusmall&#34; width=&#34;145&#34; height=&#34;140&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos usuarios de MS Windows que de alguna manera echen de menos los comandos básico de los sistemas *NIX, en &lt;a href=&#34;http://sourceforge.net/&#34; target=&#34;_self&#34;&gt;sourceforge&lt;/a&gt; tenéis un proyecto llamado &lt;a href=&#34;http://gnuwin32.sourceforge.net/&#34; target=&#34;_self&#34;&gt;GnuWin&lt;/a&gt; donde podréis encontrar dichos comandos en su versión para Windows 95 / ME  / 98 / 2000 / NT / XP / 2003 / Vista / 2008.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

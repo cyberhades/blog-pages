@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Engineer on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/engineer/</link>
+		<description>Recent content in Engineer on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 26 Mar 2012 03:10:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/engineer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Skype 5.5 versión sin ofuscar publicada</title>
+				<link>https://www.cyberhades.com/2012/03/26/skype-5-5-version-sin-ofuscar-publicada/</link>
+				<pubDate>Mon, 26 Mar 2012 03:10:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/26/skype-5-5-version-sin-ofuscar-publicada/</guid>
+				<description>&lt;a title=&#34;skype_logo_online.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/skype_logo_onlinepng_6870088570_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/skype_logo_onlinepng_6870088570_o_opt.png&#34; alt=&#34;skype_logo_online.png&#34; width=&#34;500&#34; height=&#34;221&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En la web &lt;a href=&#34;http://skype-open-source.blogspot.com/&#34;&gt;&#xA;&lt;a href=&#34;http://skype-open-source.blogspot.com/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://skype-open-source.blogspot.com/&#xA;&lt;/a&gt;&lt;/a&gt; han pulicado una &lt;a href=&#34;https://github.com/downloads/skypeopensource/skypeopensource/skype55.zip&#34;&gt;versión no ofuscada&lt;/a&gt; de la versión 5.5 de Skype, junto con una base de datos IDA Pro (require una versión superior a la versión gratuita 5.0) con el desensamblado del binario.&lt;/p&gt;&#xA;&lt;p&gt;Esto es una gran noticia, ya que implica que otras aplicaciones podrían proveer integración con el mismo. Aunque para cuando esto ocurra, Microsoft probablemente ya tenga alguna forma de bloquear el acceso a la red Skype desde cualquier aplicación que no sea la oficial.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Ingeniería inversa 1</title>
+				<link>https://www.cyberhades.com/2012/02/02/ctf-nullcon-2012-ingenieria-inversa-1/</link>
+				<pubDate>Thu, 02 Feb 2012 03:36:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/02/ctf-nullcon-2012-ingenieria-inversa-1/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esta prueba consistía pues en lo típico, nos dan un binario y busca el flag. :/&lt;/p&gt;&#xA;&lt;p&gt;Voy a intentar explicar lo que hice, pero como no estoy seguro si se va a entender muy bien, ya verás porque lo digo, también he grabado un pequeño vídeo de demostración.&lt;/p&gt;&#xA;&lt;p&gt;El binario que nos dan después de ejecutar el prólogo (file y strings :) ), vemos que es un binario de Windows.&#xA;Cuando lo ejecutamos, vemos que abre al menú de inicio, run (ejecutar) y escribe: wmplayer.exe y lo ejecuta, es decir, que también manda la tecla intro (enter).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ingeniería inversa de tarjetas de satélite</title>
+				<link>https://www.cyberhades.com/2011/02/01/ingenieria-inversa-de-tarjetas-de-satelite/</link>
+				<pubDate>Tue, 01 Feb 2011 15:51:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/01/ingenieria-inversa-de-tarjetas-de-satelite/</guid>
+				<description>&lt;iframe title=&#34;YouTube video player&#34; class=&#34;youtube-player&#34; type=&#34;text/html&#34; width=&#34;480&#34; height=&#34;390&#34; src=&#34;http://www.youtube.com/embed/tnY7UVyaFiQ?rel=0&#34; frameborder=&#34;0&#34; allowFullScreen&gt;&lt;/iframe&gt;</description>
+			</item>
+			<item>
+				<title>Chuleta de ingeniería inversa para x86/Win32 </title>
+				<link>https://www.cyberhades.com/2009/11/25/chuleta-de-ingenieria-inversa-para-x86win32/</link>
+				<pubDate>Wed, 25 Nov 2009 19:14:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/25/chuleta-de-ingenieria-inversa-para-x86win32/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10169  aligncenter&#34; title=&#34;reverse_engineer&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/reverse_engineer.jpg&#34; alt=&#34;reverse_engineer&#34; width=&#34;448&#34; height=&#34;336&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pues como por aquí nos encantan las chuletas, desde &lt;a href=&#34;http://www.rnicrosoft.net/docs/X86_Win32_Reverse_Engineering_Cheat_Sheet.pdf&#34;&gt;aquí&lt;/a&gt; (formato PDF) os podéis descargar una para los que nos gusta jugar de vez en cuando con algún &lt;a href=&#34;http://en.wikipedia.org/wiki/Crackme&#34;&gt;crackme&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

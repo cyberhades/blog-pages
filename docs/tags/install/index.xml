@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Install on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/install/</link>
+		<description>Recent content in Install on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Feb 2013 00:11:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/install/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Instalando Metasploit en tu iPhone/iPad</title>
+				<link>https://www.cyberhades.com/2013/02/15/instalando-metasploit-en-tu-iphoneipad/</link>
+				<pubDate>Fri, 15 Feb 2013 00:11:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/15/instalando-metasploit-en-tu-iphoneipad/</guid>
+				<description>&lt;a title=&#34;IMG_0016.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0016png_8474945916_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;IMG_0016.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0016png_8474945916_o_opt.png&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Este método instala la versión estable de &lt;a href=&#34;http://www.metasploit.com/&#34;&gt;metasploit&lt;/a&gt; desde el repositorio de subversión oficial. El único requerimiento, aparte de tener suficiente espacio libre en tu terminal, es también tenerlo &lt;em&gt;jailbroken&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Lo primero es iniciar una sesión ssh e instalar wget y el cliente de subversion:&lt;/p&gt;&#xA;&lt;p&gt;[code]apt-get install wget subversion[/code]&lt;/p&gt;&#xA;&lt;p&gt;Luego nos movemos al directorio /tmp y descargamos varias dependencias de metasploit:&lt;/p&gt;&#xA;&lt;p&gt;[code]&#xA;cd /tmp&#xA;wget &#xA;&lt;a href=&#34;http://www.cyitsec.net/downloads/iconv_1.14-1_iphoneos-arm.deb&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cyitsec.net/downloads/iconv_1.14-1_iphoneos-arm.deb&#xA;&lt;/a&gt;&#xA;wget &#xA;&lt;a href=&#34;http://www.cyitsec.net/downloads/zlib_1.2.3-1_iphoneos-arm.deb&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cyitsec.net/downloads/zlib_1.2.3-1_iphoneos-arm.deb&#xA;&lt;/a&gt;&#xA;wget &#xA;&lt;a href=&#34;http://www.cyitsec.net/downloads/ruby_1.9.2-p180-1-1_iphoneos-arm.deb&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cyitsec.net/downloads/ruby_1.9.2-p180-1-1_iphoneos-arm.deb&#xA;&lt;/a&gt;&#xA;[/code]&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>INSTALL_FAILED_UPDATE_INCOMPATIBLE instalando aplicación en Android</title>
+				<link>https://www.cyberhades.com/2012/02/24/install_failed_update_incompatible-instalando-aplicacion-en-android/</link>
+				<pubDate>Fri, 24 Feb 2012 22:49:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/24/install_failed_update_incompatible-instalando-aplicacion-en-android/</guid>
+				<description>&lt;a title=&#34;111204-14000936-android4icsbootloader-IMG_20111204_130918_large_verge_medium_landscape.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/111204-14000936-android4icsbootloader-img_20111204_130918_large_verge_medium_landscapejpg_6926755397_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/111204-14000936-android4icsbootloader-img_20111204_130918_large_verge_medium_landscapejpg_6926755397_o_opt.jpg&#34; alt=&#34;111204-14000936-android4icsbootloader-IMG_20111204_130918_large_verge_medium_landscape.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&amp;ldquo;rooteando&amp;rdquo; por enésima vez mi Droid X, me encontré con un problema. Quería actualizar me Superuser.apk. Para ello tenemos 2 opciones básicamente:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt;adb install -r Superuser.apk&#xA;adb uninstall Superuser.apk (también probé con -k)&lt;/pre&gt;&#xA;&lt;p&gt;Ninguna de las 2 opciones me funcionaron. Así que procedí a lo bruto. Como ya tenía root en el sistema (aunque no permanente en ese momento) me fui al directorio /system/app y la borre (rm) como un hombre :)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Instala las utilidades de la BackTrack en Ubuntu</title>
+				<link>https://www.cyberhades.com/2011/01/18/instala-las-utilidades-de-la-backtrack-en-ubuntu/</link>
+				<pubDate>Tue, 18 Jan 2011 17:43:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/18/instala-las-utilidades-de-la-backtrack-en-ubuntu/</guid>
+				<description>&lt;p&gt;Si usas linux en el día a día, concretamente Ubuntu y eres de los que le gusta trastear con el tema de seguridad o simplemente te dedicas a ello, &lt;a href=&#34;http://downloads.sourceforge.net/project/backtrackubuntu/menu%20.zip?r=http%3A%2F%2Fsourceforge.net%2Fprojects%2Fbacktrackubuntu%2F&amp;amp;ts=1295368842&amp;amp;use_mirror=cdnetworks-us-2&#34;&gt;este script&lt;/a&gt; te va a resultar muy útil. Ya que a través del mismo puedes instalar todas las utilidades de la Backtrack en tu sistema, incluido el menú. Así que ya no tienes que tener una Backtrack a mano si ya usas Ubuntu.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Instalando Subversion en CentOS</title>
+				<link>https://www.cyberhades.com/2010/07/24/instalando-subversion-en-centos/</link>
+				<pubDate>Sat, 24 Jul 2010 18:32:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/24/instalando-subversion-en-centos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/subversion_4823784111_o_opt.png&#34; alt=&#34;&#34; width=&#34;384&#34; height=&#34;332&#34; /&gt;&lt;/p&gt;&#xA;Aunque el título parezca un poco simple, el instalar &lt;a href=&#34;http://subversion.tigris.org/&#34;&gt;Subversion&lt;/a&gt; en &lt;a href=&#34;http://www.centos.org/&#34;&gt;CentOS&lt;/a&gt; tiene su truquillo si lo que quieres es instalar la última versión de éste.&#xA;&lt;p&gt;Uno de los puntos &amp;ldquo;fuertes&amp;rdquo; de CentOS y normalmente de cualquier servidor, es que son muy estables, pero esto tiene su punto negativo, y es que para ello nunca usan las últimas versiones del software, sino usan versiones antiguas, pero al mismo tiempo muy probadas y por consiguiente muy estables también. El usar una versión antigua de software no es nada malo, siempre y cuando esa versión todavía tenga soporte y está parcheada con los últimos parches.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Instala todas las versiones de Internet Explorer a la vez</title>
+				<link>https://www.cyberhades.com/2010/02/13/instala-todas-las-versiones-de-internet-explorer-a-la-vez/</link>
+				<pubDate>Sat, 13 Feb 2010 05:33:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/13/instala-todas-las-versiones-de-internet-explorer-a-la-vez/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-12052&#34; title=&#34;iecollection_setup_02_components&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/iecollection_setup_02_components.png&#34; alt=&#34;&#34; width=&#34;503&#34; height=&#34;483&#34; /&gt;&#xA;&lt;p&gt;El Internet Explorer collection es un &lt;a href=&#34;http://codecpack.nl/iecollection1605.exe&#34;&gt;paquete de instalación&lt;/a&gt; que contiene las siguientes versiones de Internet Explorer:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 1.0 (4.40.308)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 1.5 (0.1.0.10)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 2.01 (2.01.046)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 3.0 (3.0.1152)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 3.01 (3.01.2723)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 3.03 (3.03.2925)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 4.01 (4.72.3110.0)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 5.01 (5.00.3314.2100)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 5.5 (5.51.4807.2300)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 6.0 (6.00.2800.1106)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 6.0 (6.00.2900.2180)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 7.0 (7.00.5730.13)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Internet Explorer 8.0 (8.00.6001.18702)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;De modo que podríamos instalar y usar todas las versiones listadas anteriormente de este navegador. Eso sí algunas versiones no son compatilbles con todas las versiones de Windows. Puedes consultar la siguiente tabla dónde puedes ver la compatibilidad de versiones entre el navegador y Windows. También incluyen la barra desarrollo, la cual es compatible con la versión 5 o superior.&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/version_compatibility.png&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-12053&#34; title=&#34;version_compatibility&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/version_compatibility.png&#34; alt=&#34;&#34; width=&#34;505&#34; height=&#34;265&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Instalación de Google Go en Ubuntu</title>
+				<link>https://www.cyberhades.com/2009/11/24/instalacion-de-google-go-en-ubuntu/</link>
+				<pubDate>Tue, 24 Nov 2009 01:54:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/24/instalacion-de-google-go-en-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10099  aligncenter&#34; title=&#34;go-logo-black&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/go-logo-black.jpg&#34; alt=&#34;go-logo-black&#34; width=&#34;220&#34; height=&#34;77&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El nuevo lenguaje de programación de Google, &lt;a href=&#34;http://golang.org/&#34;&gt;Go&lt;/a&gt;, no creo que necesite presentación. Así que vamos al grano.&lt;/p&gt;&#xA;&lt;p&gt;El script que a continuación os dejo, es el que he usado en mi Ubuntu 9.10, Karmic Koala 64 bits.&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;#!/bin/bash&#xA;ARCH=amd64&#xA;sudo apt-get install bison make gcc libc6-dev ed mercurial&#xA;{&#xA;cat ~/.bashrc; cat &amp;lt;&amp;lt;EOF&#xA;export GOROOT=$HOME/opt/go&#xA;export GOARCH=$ARCH&#xA;export GOOS=linux&#xA;export GOBIN=$HOME/opt/go/bin&#xA;export PATH=$PATH:$GOBIN&#xA;EOF&#xA;}  &amp;gt; ~/temp.bashrc&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

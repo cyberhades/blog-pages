@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Interconexión on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/interconexi%C3%B3n/</link>
+		<description>Recent content in Interconexión on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 18 Oct 2012 12:09:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/interconexi%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El misterioso caso del dispositivo desconocido fabricado por Google</title>
+				<link>https://www.cyberhades.com/2012/10/18/el-misterioso-caso-del-dispositivo-desconocido-fabricado-por-google/</link>
+				<pubDate>Thu, 18 Oct 2012 12:09:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/18/el-misterioso-caso-del-dispositivo-desconocido-fabricado-por-google/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pluto4_8099557852_o_opt.png&#34; alt=&#34;pluto4&#34; width=&#34;640&#34; height=&#34;215&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Imagenes: &lt;a href=&#34;networking-forum.com&#34;&gt;networking-forum.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En concreto, es un &lt;em&gt;switch&lt;/em&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Conmutador_(dispositivo_de_red)&#34;&gt;commutador red&lt;/a&gt;) y se llama &lt;em&gt;Pluto Switch&lt;/em&gt;. &lt;strong&gt;Apareció en una oficina de un pueblo de Iowa&lt;/strong&gt; y lo encontró un técnico (desconocido, no se sabe quién era, sólo que eran dos personas y parece que pertecen a la empresa &lt;a href=&#34;http://en.wikipedia.org/wiki/Menards&#34;&gt;Menard’s&lt;/a&gt;) que al no reconocer el tipo de puertos (no son los típicos puertos Ethernet o de fibra), preguntó en un foro para ver si alguien le podía dar más información.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TuneGlue, o cómo visualizar la conexión entre diferentes grupos de música</title>
+				<link>https://www.cyberhades.com/2010/02/20/tuneglue-o-como-visualizar-la-conexion-entre-diferentes-grupos-de-musica/</link>
+				<pubDate>Sat, 20 Feb 2010 15:35:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/20/tuneglue-o-como-visualizar-la-conexion-entre-diferentes-grupos-de-musica/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/redmogwai.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-12233&#34; title=&#34;redmogwai&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/redmogwai.jpg&#34; alt=&#34;&#34; width=&#34;438&#34; height=&#34;359&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Si te gusta descubrir música nueva (y nuevos grupos)&lt;/strong&gt; ahora puedes hacerlo de una forma un poco diferente con &lt;a href=&#34;http://audiomap.tuneglue.net/&#34;&gt;TuneGlue&lt;/a&gt;. Esta aplicación te &lt;span style=&#34;text-decoration: underline;&#34;&gt;permite explorar las relaciones entre artistas y bandas en una red basada en conexiones entre ellos&lt;/span&gt;. Empiezas creando la red buscando a un artista, luego haces click en el primer nodo, puedes realizar varias opciones pero la más importante es la de expandir el nodo. Al expandirlo, añades nuevos nodos  a la red creando las conexiones entre nuevos artistas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

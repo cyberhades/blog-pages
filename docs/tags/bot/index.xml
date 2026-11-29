@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bot on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bot/</link>
+		<description>Recent content in Bot on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 05 Sep 2013 15:38:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bot/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Programando un bot para twitter en Python</title>
+				<link>https://www.cyberhades.com/2013/09/05/programando-un-bot-para-twitter-en-python/</link>
+				<pubDate>Thu, 05 Sep 2013 15:38:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/09/05/programando-un-bot-para-twitter-en-python/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;twitterBot&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/twitterbot_9680795110_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;244&#34; /&gt;&#xA;&lt;p&gt;Antes de nada &lt;strong&gt;aclarar que  este &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Bot&#34;&gt;&lt;em&gt;bot&lt;/em&gt;&lt;/a&gt; no es un seguidor automático para &lt;em&gt;twitter&lt;/em&gt;&lt;/strong&gt;, ya que posiblemente no duraría mucho y la cuenta sería baneada de inmediato (aunque el autor lo tiene en mente). Lo que realmente hace este programa es analizar los tweets de tu cuenta buscando alguna palabra concreta (que defines el código) y cuando coincida marcar ese&lt;em&gt; tweet&lt;/em&gt; como favorito.&lt;/p&gt;&#xA;&lt;p&gt;¿Qué ventaja tiene esto?, pues muy sencillo, &lt;strong&gt;conseguir seguidores&lt;/strong&gt;, ya que cuando haces favorito un&lt;em&gt; tweet&lt;/em&gt;, el autor se suele interesar, visita los tuyos y la mayoría de las veces acaba subscribiéndose a tu cuenta.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SC2 AI, el bot que podría ganar a un humano al StarCraft 2</title>
+				<link>https://www.cyberhades.com/2011/11/02/sc2-ai-el-bot-que-podria-ganar-a-un-humano-al-starcraft-2/</link>
+				<pubDate>Wed, 02 Nov 2011 14:03:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/02/sc2-ai-el-bot-que-podria-ganar-a-un-humano-al-starcraft-2/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/FBZT2ukipkc?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues sí amigos, &lt;strong&gt;puede que la supremacía humana se ha terminado en otro juego más&lt;/strong&gt;, ahora el último ha sido &lt;a href=&#34;http://us.battle.net/sc2/es/&#34;&gt;StarCraft 2&lt;/a&gt;. &lt;em&gt;SC2 AI&lt;/em&gt; es un nuevo jugador (&lt;a href=&#34;http://es.wikipedia.org/wiki/Bot&#34;&gt;bot&lt;/a&gt;)&lt;span style=&#34;text-decoration: underline;&#34;&gt; no humano&lt;/span&gt; que está diseñado para pelear codo a codo en el juego de &lt;strong&gt;Blizzard&lt;/strong&gt;. Además funciona a la vieja escuela, igual que un humano, podemos decir que &lt;strong&gt;también ve perfectamente la pantalla y decide en función  a la información que recibe&lt;/strong&gt;. Utiliza las &lt;a href=&#34;http://es.wikipedia.org/wiki/Interfaz_de_programaci%C3%B3n_de_aplicaciones&#34;&gt;APIs&lt;/a&gt; (luego verás como) del juego y &lt;strong&gt;toma capturas de pantalla&lt;/strong&gt; (a gran velocidad)  y reacciona en función a lo que está viendo. Tiene información sobre los recursos que le queda y sabe si tiene suficiente para construir una unidad o un edificio.&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Command and Control in the Cloud</title>
+				<link>https://www.cyberhades.com/2009/11/12/command-and-control-in-the-cloud/</link>
+				<pubDate>Thu, 12 Nov 2009 10:55:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/12/command-and-control-in-the-cloud/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9703  aligncenter&#34; title=&#34;malware&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34; alt=&#34;malware&#34; width=&#34;272&#34; height=&#34;223&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si hace algún tiempo ya hablamos en &lt;a href=&#34;http://www.cyberhades.com/2009/09/27/command-and-control/&#34;&gt;Cyberhades&lt;/a&gt; sobre como los bots usaban las redes sociales, ahora nos hacemos eco de como éstos hacen uso de los nuevos sistemas de &lt;a href=&#34;http://es.wikipedia.org/wiki/Computaci%C3%B3n_en_nube&#34;&gt;computación en la nube&lt;/a&gt;. El malware ha sido encontrado concretamente en un &lt;a href=&#34;http://appspot.com/&#34;&gt;Google AppEngine&lt;/a&gt;.&#xA;El malware es un ejecutable comprimido con UPX. Es un pequeño motor HTTP que atiende a peticiones (comandos) del tipo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;&#xA;&lt;a href=&#34;http://xiaoiboxip.appspot.com/XXXX?hostname=&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://xiaoiboxip.appspot.com/XXXX?hostname=&#xA;&lt;/a&gt;&#xA;&amp;amp;&amp;amp;systemcpoy=&#xA;&amp;amp;&amp;amp;userName=&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cuando un bot recibe la orden de inutilizar Windows</title>
+				<link>https://www.cyberhades.com/2009/04/19/cuando-un-bot-recibe-la-orden-de-inutilizar-windows/</link>
+				<pubDate>Sun, 19 Apr 2009 03:30:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/19/cuando-un-bot-recibe-la-orden-de-inutilizar-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/programming.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5835  aligncenter&#34; title=&#34;bsod&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/bsod.jpg&#34; alt=&#34;bsod&#34; width=&#34;440&#34; height=&#34;283&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Fantástico artículo (en inglés que hemos traducido aquí) de los chicos de &lt;a href=&#34;http://blog.s21sec.com/&#34;&gt;s21Sec&lt;/a&gt; donde han analizado los siguientes troyanos, &lt;em&gt;&lt;strong&gt;InfoStealer, Zeus/Zbot&lt;/strong&gt;&lt;/em&gt; y &lt;em&gt;&lt;strong&gt;Nethell/Ambler&lt;/strong&gt;&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Cuáles son los motivos para que un bot inutilice el sistema operativo y deje el equipo fuera de conexión?. Pues por ejemplo para desaparecer y no dejar rastro haciendo más complicado un análisis posterior. Otro motivo, sobre todo para los troyanos que intentan robar cuentas de banco, sería dejar el equipo de la víctima inutilzado para ganar tiempo y de este modo hacer las transferencias o las operaciones que necesiten mientras la víctima está desconectada de Internet.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

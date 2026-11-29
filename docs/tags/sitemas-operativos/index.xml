@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sitemas Operativos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sitemas-operativos/</link>
+		<description>Recent content in Sitemas Operativos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 09 May 2014 01:45:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sitemas-operativos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Crea tu propio sistema operativo en C&#43;&#43;</title>
+				<link>https://www.cyberhades.com/2014/05/09/crea-tu-propio-sistema-operativo-en-c/</link>
+				<pubDate>Fri, 09 May 2014 01:45:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/05/09/crea-tu-propio-sistema-operativo-en-c/</guid>
+				<description>&lt;a title=&#34;preview.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/previewpng_13954552299_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/previewpng_13954552299_o_opt.png&#34; alt=&#34;preview.png&#34; width=&#34;500&#34; height=&#34;390&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si te interesa cómo funcionan los sistemas operativos, nada como escribir el tuyo propio para realmente conocer sus pilares.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://samypesse.github.io/How-to-Make-a-Computer-Operating-System/&#34;&gt;How to Make a Computer Operating System&lt;/a&gt; es un proyecto en proceso, en el que capítulo a capítulo nos explican como crear nuestro propio sistema operativo desde cero, usando C++.&#xA;El objetivo es crear un sistema operativo muy simple basado en UNIX.&lt;/p&gt;&#xA;&lt;p&gt;Actualmente hay 8 de los 19 capítulos que en estos momentos están planeados:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

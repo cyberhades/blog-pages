@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tim Berners-Lee on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tim-berners-lee/</link>
+		<description>Recent content in Tim Berners-Lee on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 31 Aug 2009 00:04:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tim-berners-lee/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El primer servidor Web y la primera página Web de la Historia</title>
+				<link>https://www.cyberhades.com/2009/08/31/el-primer-servidor-web-y-la-primera-pagina-web-de-la-historia/</link>
+				<pubDate>Mon, 31 Aug 2009 00:04:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/31/el-primer-servidor-web-y-la-primera-pagina-web-de-la-historia/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8077 aligncenter&#34; title=&#34;primeraWEB&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/primeraWEB.jpg&#34; alt=&#34;primeraWEB&#34; width=&#34;448&#34; height=&#34;237&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Creada en el &lt;a href=&#34;http://es.wikipedia.org/wiki/Organizaci%C3%B3n_Europea_para_la_Investigaci%C3%B3n_Nuclear&#34;&gt;CERN&lt;/a&gt; por &lt;a href=&#34;http://en.wikipedia.org/wiki/Tim_Berners-Lee&#34;&gt;Tim Berners-Lee&lt;/a&gt;, el primer ordenador usado para funcionar como &lt;strong&gt;servidor Web&lt;/strong&gt; fue un &lt;a href=&#34;http://en.wikipedia.org/wiki/NeXT_Computer&#34;&gt;NeXT Computer &lt;/a&gt;y la &lt;strong&gt;primera web&lt;/strong&gt; fue:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html&#34;&gt;Copia de la primera web de la Historia: The World Wide Web&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Más sobre el primer servidor:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://info.cern.ch/&#34;&gt;El primer servidor Web de la Historia (enlace del CERN)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; &lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

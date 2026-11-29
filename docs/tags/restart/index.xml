@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Restart on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/restart/</link>
+		<description>Recent content in Restart on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 05 Jun 2009 12:41:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/restart/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ksplice</title>
+				<link>https://www.cyberhades.com/2009/06/05/ksplice/</link>
+				<pubDate>Fri, 05 Jun 2009 12:41:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/06/05/ksplice/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6678 aligncenter&#34; title=&#34;ksplice&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/06/ksplice.png&#34; alt=&#34;ksplice&#34; width=&#34;161&#34; height=&#34;51&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ksplice es un proyecto desarrollado por un grupo de alumnos del MIT. Este proyecto tiene como objetivo el evitar el molesto reinicio de tu sistema después de instalar algún parche crítico. En Linux, especialmente cuando instalamos un nuevo kernel. Además como nota curiosa, este proyecto ha sido galardonado con el MIT $100k Business Plan Contest.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ksplice.com/&#34;&gt;Página oficial del proyecto&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

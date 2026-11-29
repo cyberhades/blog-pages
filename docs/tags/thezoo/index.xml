@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Thezoo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/thezoo/</link>
+		<description>Recent content in Thezoo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 15 Feb 2016 18:09:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/thezoo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Repositorio público con malware real</title>
+				<link>https://www.cyberhades.com/2016/02/15/repositorio-publico-con-malware-real/</link>
+				<pubDate>Mon, 15 Feb 2016 18:09:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/02/15/repositorio-publico-con-malware-real/</guid>
+				<description>&lt;a title=&#34;malware-analysis-category1-1024x682.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/malware-analysis-category1-1024x682jpg_24954587581_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/malware-analysis-category1-1024x682jpg_24954587581_o_opt.jpg&#34; alt=&#34;malware-analysis-category1-1024x682.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://ytisf.github.io/theZoo/&#34;&gt;theZoo, también conocido como Malware DB&lt;/a&gt;, es una base de datos / repositorio con ejemplos de malware real. Entre estos, también puedes acceder a su código fuente. El objetivo de esta base de datos es la poner a disposición del público de una forma fácil, software malicioso para su estudio. Normalmente acceder a ejemplares de malware real no se fácil.&lt;/p&gt;&#xA;&lt;p&gt;Dicho proyecto se encuentra alojado en &lt;a href=&#34;https://github.com/ytisf/theZoo&#34;&gt;Github&lt;/a&gt;, éste contiene un directorio llamado &lt;a href=&#34;https://github.com/ytisf/theZoo/tree/master/malwares&#34;&gt;malwares&lt;/a&gt; que a su vez contiene dos subdirectorios: &lt;a href=&#34;https://github.com/ytisf/theZoo/tree/master/malwares/Binaries&#34;&gt;Binaries&lt;/a&gt; y &lt;a href=&#34;https://github.com/ytisf/theZoo/tree/master/malwares/Source&#34;&gt;Source&lt;/a&gt;. Dentro de Binaries tenéis los ejemplos que se incluyen en este proyecto. Estos están organizados en directorios igualmente y dentro de cada uno tenéis un fichero (.pass) que contiene el password (&lt;em&gt;infected&lt;/em&gt;) para descomprimir el fichero .zip en el mismo directorio, que contiene el malware real. Ojo, que &lt;strong&gt;¡ES MALWARE REAL!&lt;/strong&gt; El resto de ficheros no son más que el hash (md5 y sha256) del fichero malicioso para comprobar su integridad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

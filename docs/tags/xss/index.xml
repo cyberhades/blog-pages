@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Xss on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/xss/</link>
+		<description>Recent content in Xss on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 May 2014 12:32:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/xss/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>XSS game, Google nos invita a jugar</title>
+				<link>https://www.cyberhades.com/2014/05/29/xss-game-google-nos-invita-a-jugar/</link>
+				<pubDate>Thu, 29 May 2014 12:32:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/05/29/xss-game-google-nos-invita-a-jugar/</guid>
+				<description>&lt;a title=&#34;XSS.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xsspng_14296824674_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xsspng_14296824674_o_opt.png&#34; alt=&#34;XSS.png&#34; width=&#34;500&#34; height=&#34;210&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://xss-game.appspot.com/&#34;&gt;XSS game&lt;/a&gt; es una web creada por Google en la que nos invitan a jugar. Según Google, las vulnerabilidades &lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;XSS o Cross Site Scripting&lt;/a&gt; son las más comunes y peligrosas en aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;Google nos ofrece esta plataforma de aprendizaje de forma totalmente gratuita. En estos momentos dispones de 6 niveles. XSS game está orientado más a los desarrolladores que al profesional de la seguridad, sobre todo para concienciar a estos del peligro de este tipo de errores.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>XSS y MySQL FILE</title>
+				<link>https://www.cyberhades.com/2014/01/30/xss-y-mysql-file/</link>
+				<pubDate>Thu, 30 Jan 2014 01:05:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/30/xss-y-mysql-file/</guid>
+				<description>&lt;a title=&#34;xss_and_mysql_file.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xss_and_mysql_filepng_12212951945_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;xss_and_mysql_file.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xss_and_mysql_filepng_12212951945_o_opt.png&#34; width=&#34;311&#34; height=&#34;218&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pentesterlab.com/exercises/xss_and_mysql_file/&#34;&gt;XSS and MySQL FILE&lt;/a&gt; es el título de un nuevo laboratorio que &lt;a href=&#34;https://pentesterlab.com/&#34;&gt;PentesterLab&lt;/a&gt; ha creado. En esta ocasión el objetivo es aprender como robar las cookies de otro usuario (Administrador) usando técnicas de Cross Site Scripting (XSS).&lt;/p&gt;&#xA;&lt;p&gt;Es un laboratorio para principiantes y todo lo que necesitas son conocimientos básicos sobre HTTP y PHP, además de un software de virtualización para poder correr la máquina virtual que te puedes descargar desde &lt;a href=&#34;http://files.pentesterlab.com/xss_and_mysql_file/xss_and_mysql_file.iso&#34;&gt;aquí en su versión de 64bits&lt;/a&gt; o desde &lt;a href=&#34;http://files.pentesterlab.com/xss_and_mysql_file/xss_and_mysql_file_i386.iso&#34;&gt;aquí si prefieres la versión de 32bits&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>16 retos de Cross-site Scripting (XSS)</title>
+				<link>https://www.cyberhades.com/2013/10/13/16-retos-de-cross-site-scripting-xss/</link>
+				<pubDate>Sun, 13 Oct 2013 13:42:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/13/16-retos-de-cross-site-scripting-xss/</guid>
+				<description>&lt;a title=&#34;Selection_006.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10244925874_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_006.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10244925874_o_opt.png&#34; width=&#34;500&#34; height=&#34;253&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Encontrar vulnerabilidades &lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;XSS o Cross-site Scripting&lt;/a&gt; es una tarea esencial para un auditor de seguridad de aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;Con &lt;a href=&#34;http://escape.alf.nu/&#34;&gt;escape.alf.nu&lt;/a&gt; nunca ha sido más fácil aprender a saltarnos filtros de escape en aplicaciones web. Y digo nunca ha sido más fácil, porque la interfaz de este sitio nos muestra el código javascript que tenemos que atacar, un campo de texto donde escribimos nuestra inyección y en tiempo real, a medida que vamos escribiendo, nos va mostrando en otro campo de texto lo que el servidor recibe y la interpretación o ejecución del mismo. Esto nos ayuda muchísimo a la hora de conseguir una inyección exitosa, porque nos permite corregir rápidamente nuestra entrada y por lo tanto creo que es una idea genial para aprender y/o mejorar nuestros ataques XSS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lista de ataques Cross Site Scripting</title>
+				<link>https://www.cyberhades.com/2012/04/26/lista-de-ataques-cross-site-scripting/</link>
+				<pubDate>Thu, 26 Apr 2012 04:23:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/26/lista-de-ataques-cross-site-scripting/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xsspng_6968548810_o_opt.png&#34; alt=&#34;xss&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;Cross Site Scripting o XSS&lt;/a&gt; es una de las vulnerabilidades más devaluadas por parte de desarrolladores y administradores de sistemas. Quizás sea porque la típica prueba de concepto sea mostrar un mensajito en la pantalla (alert), pero herramientas como &lt;a href=&#34;http://www.bindshell.net/tools/beef.html&#34;&gt;BeEF&lt;/a&gt; convierten este tipo de vulnarabilidades en muy peligrosas. De hecho en el &lt;a href=&#34;https://www.owasp.org/index.php/Top_10_2010-Main&#34;&gt;Top 10 de vulnerabilidades del OWASP&lt;/a&gt;, ésta se encuentra en el número dos de la lista.&lt;/p&gt;&#xA;&lt;p&gt;Quizás la web más conocida sobre ejemplos de ataques XSS sea la de &lt;a href=&#34;http://ha.ckers.org/xss.html&#34;&gt;ha.ckers&lt;/a&gt;, pero en esta entrada quería compartir &lt;a href=&#34;http://www.vulnerability-lab.com/resources/documents/531.txt&#34;&gt;esta otra lista&lt;/a&gt; de la web de &lt;a href=&#34;http://www.vulnerability-lab.com/&#34;&gt;vulnerability-lab.com&lt;/a&gt;, la cual, quizás, contenga más ejemplos que mencionada anteriormente.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>XSS en Skype para iOS</title>
+				<link>https://www.cyberhades.com/2011/09/20/xss-en-skype-para-ios/</link>
+				<pubDate>Tue, 20 Sep 2011 04:57:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/20/xss-en-skype-para-ios/</guid>
+				<description>&lt;a title=&#34;IMG_0207.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0207png_6164942776_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0207png_6164942776_o_opt.png&#34; alt=&#34;IMG_0207.png&#34; width=&#34;333&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Pues eso, Skype 3.0.1 y versiones anteriores para iOS (iPhone y iPod touch) contiene un fallo de seguridad (XSS) a la hora de mostrar el nombre de tus contactos. Es decir, que no filtra el nombre de tus contactos, por lo tanto si uno de tus contactos fue bautizado como &amp;lt;script&amp;gt;&amp;hellip; o &amp;lt;iframe&amp;gt;&amp;hellip; tienes un problema :)&lt;/p&gt;&#xA;&lt;p&gt;En el vídeo de a continuación podemos ver una demostración del fallo, en el que se roba la base de datos de los contactos del usuario afectado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>hackxor hacker game</title>
+				<link>https://www.cyberhades.com/2011/04/05/hackxor-hacker-game/</link>
+				<pubDate>Tue, 05 Apr 2011 07:27:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/05/hackxor-hacker-game/</guid>
+				<description>&lt;a title=&#34;xss-attacks.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xss-attacksjpg_5590523549_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xss-attacksjpg_5590523549_o_opt.jpg&#34; alt=&#34;xss-attacks.jpg&#34; width=&#34;500&#34; height=&#34;367&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;hackxor.sourceforge.ne&#34;&gt;hackxor&lt;/a&gt; es una aplicación web programada de forma intencionada con una serie de fallos de seguridad con la que puedes jugar. Contiene fallos del tipo: XSS, CSRF, SQLi, ReDoS, DOR, inyección de comandos, etc.&lt;/p&gt;&#xA;&lt;p&gt;Puedes jugar de forma online a los 2 primeros niveles, pero como dicha aplicación se aloja en SourceForge piden que uses el sentido común y no uses herramientas de fuerza bruta o escaners automáticos, así como sólo jugar con http://hackxor.sourceforge.net/* y no con otros subdominios.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cross-site scripting (XSS) y la Agencia Tributaria (Rubén Santamarta)</title>
+				<link>https://www.cyberhades.com/2010/08/05/cross-site-scripting-xss-y-la-agencia-tributaria-ruben-santamarta/</link>
+				<pubDate>Thu, 05 Aug 2010 05:15:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/05/cross-site-scripting-xss-y-la-agencia-tributaria-ruben-santamarta/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;RubenSantamarta by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubensantamarta_4835230547_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubensantamarta_4835230547_o_opt.jpg&#34; alt=&#34;RubenSantamarta&#34; width=&#34;400&#34; height=&#34;311&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;El gran &lt;a href=&#34;http://es.linkedin.com/in/rubensantamarta&#34;&gt;Rubén Santamarta &lt;/a&gt;ya lleva tiempo avisando de este fallo (incluso él mismo avisó a la Agencia Tributaria, sin que le hicieran mucho caso) allí por donde va con sus charlas magistrales sobre &lt;span style=&#34;text-decoration: underline;&#34;&gt;seguridad informática&lt;/span&gt; e &lt;a href=&#34;http://es.wikipedia.org/wiki/Ingenier%C3%ADa_inversa&#34;&gt;ingeniería inversa &lt;/a&gt;(temas que domina a la perfección). Tuvimos la suerte de verlo dos veces este verano, en la &lt;a href=&#34;http://www.cyberhades.com/?s=Campus+party+2010&#34;&gt;Campus Party &lt;/a&gt;y en el &lt;a href=&#34;http://www.cyberhades.com/2010/05/31/iii-curso-de-verano-de-seguridad-informatica-con-la-uem/&#34;&gt;Curso de Verano de Seguridad Informática en Valencia&lt;/a&gt;, y ambas lo comentó (sin dar detalles).&#xA;&lt;p&gt;Pues al final ha&lt;a href=&#34;http://blog.48bits.com/2010/08/03/weaponized-xss-el-caso-de-la-agencia-tributaria/&#34;&gt; publicado en el blog 48bits &lt;/a&gt;&lt;strong&gt;toda la información sobre este &lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;fallo XSS&lt;/a&gt;&lt;/strong&gt;, a ver si ahora nuestra Agencia Tributaria toma algunas medidas de seguridad.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Seguridad Web ¿eres parte del problema?</title>
+				<link>https://www.cyberhades.com/2010/01/16/seguridad-web-%c2%bferes-parte-del-problema/</link>
+				<pubDate>Sat, 16 Jan 2010 07:00:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/16/seguridad-web-%c2%bferes-parte-del-problema/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/vulnerable.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11355 aligncenter&#34; title=&#34;vulnerable&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/vulnerable.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;255&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La empresa &lt;strong&gt;&lt;a href=&#34;http://www.cenzic.com/&#34;&gt;Cenzic&lt;/a&gt;&lt;/strong&gt; ha elaborado un completo informe detallando las amenazas y los números relacionados con la seguridad Web en 2009. Puedes descargar todo el documento en PDF desde &lt;a href=&#34;http://www.cenzic.com/downloads/Cenzic_AppSecTrends_Q1-Q2-2009.pdf&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Voy a intentar hacer un pequeño resúmen con lo más interesante de este fantástico artículo de &lt;a href=&#34;http://www.smashingmagazine.com&#34;&gt;Smashing Magazine&lt;/a&gt;. Voy a mantener en inglés el nombre de los ataques para evitar confusiones, ya que es su terminología habitual.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Lo primero es saber que significa &lt;strong&gt;URI&lt;/strong&gt;: &lt;a href=&#34;http://es.wikipedia.org/wiki/Uniform_Resource_Identifier&#34;&gt;Uniform Resource Identifier&lt;/a&gt;. Es la forma en la que introduces la ruta de un fichero en una URL en tu navegador, por ejemplo: &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DVWA</title>
+				<link>https://www.cyberhades.com/2009/05/27/dvwa/</link>
+				<pubDate>Wed, 27 May 2009 22:33:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/27/dvwa/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-1335&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34; alt=&#34;hack&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&#xA;&lt;p&gt;DVWA o Damn Vulnerable Web Application es una aplicación web con ciertas vulnerabilidades creadas a propósito. Es una aplicación ideal para enseñar técnicas de penetración o incluso para nuestra práctica personal.&#xA;Entre otras, estas son algunas de las vulnerabilidades que puedes encontrar:&lt;/p&gt;&#xA;&lt;p&gt;SQL Injection&#xA;XSS (Cross Site Scripting)&#xA;LFI (Local File Inclusion)&#xA;RFI (Remote File Inclusion)&#xA;Command Execution&#xA;Upload Script&#xA;Login Brute Force&lt;/p&gt;&#xA;&lt;p&gt;Muy importante, no instales esta aplicación en tu hosting o algún otro host público a menos que sepas lo que estás haciendo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

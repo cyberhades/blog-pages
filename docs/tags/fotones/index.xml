@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fotones on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fotones/</link>
+		<description>Recent content in Fotones on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 22 Oct 2010 15:45:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fotones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Guía para eliminar errores de sombras con LightScape 3.2</title>
+				<link>https://www.cyberhades.com/2010/10/22/guia-para-eliminar-errores-de-sombras-con-lightscape-3-2/</link>
+				<pubDate>Fri, 22 Oct 2010 15:45:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/22/guia-para-eliminar-errores-de-sombras-con-lightscape-3-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_5056981631_o_opt.jpg&#34; alt=&#34;lightscape&#34; width=&#34;350&#34; height=&#34;212&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Algunos diseñadores, Gerardo Lucas, Noxxot, Rocío... me han preguntado a través de &lt;a href=&#34;http://www.cyberhades.com/2009/08/12/lightscape-3-2-porque-para-muchos-de-nosotros-sigue-siendo-el-mejor/&#34; target=&#34;_blank&#34;&gt;un post&lt;/a&gt; de este blog soluciones a los problemas que genera Lightscape con algunas caras y con booleanas o &lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;elementos de formación avanzada como Primitivas Extendidas y Solevados&lt;/strong&gt;&lt;/span&gt; usados para arquitectura o ingeniería de piezas. Lo primero que tengo que decir es que a pesar de haber estado un año y medio trabajando-estudiando esta herramienta de la mano de Autodesk los problemas que esta posee son exasperantes ya que cuando aparece un error de radiosidad se suele atajar recurriendo a la imaginación, al engaño y al efecto óptico :-) Estas técnicas son fruto del ensayo-error en mi trabajo y de las clases con mis alumnos. No son perfectas ya que no existe manual alguno de este tema pero si alguien sabe algún truco más estaré encantado de publicarlo o rectificarlo. Intentaré utilizar un lenguaje sencillo alejándome de los tecnicismo que en estos casos no suelen ayudar en nada.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

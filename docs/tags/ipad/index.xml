@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IPad on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ipad/</link>
+		<description>Recent content in IPad on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 08 Nov 2013 13:00:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ipad/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Desarrollo de aplicaciones en iOS 7 por la universidad de Stanford</title>
+				<link>https://www.cyberhades.com/2013/11/08/desarrollo-de-aplicaciones-en-ios-7-por-la-universidad-de-stanford/</link>
+				<pubDate>Fri, 08 Nov 2013 13:00:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/08/desarrollo-de-aplicaciones-en-ios-7-por-la-universidad-de-stanford/</guid>
+				<description>&lt;a title=&#34;d2_160.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/d2_160png_10740595555_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;d2_160.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/d2_160png_10740595555_o_opt.png&#34; width=&#34;168&#34; height=&#34;214&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La Universidad de Stanford ya nos regalaba un &lt;a href=&#34;http://www.cyberhades.com/2013/03/22/desarrollo-de-aplicaciones-para-iphone-e-ipad-por-la-universidad-de-stanford/&#34;&gt;curso sobre iOS 6&lt;/a&gt; totalmente gratuito y ahora han puesto a disposición otro curso, pero &lt;a href=&#34;https://itunes.apple.com/us/course/developing-ios-7-apps-for/id733644550&#34;&gt;basado en iOS 7&lt;/a&gt;. Éste no es un curso completo, sino más bien una actualización del anterior. Por lo que si quieres iniciarte en la creación de aplicaciones para iPhone y iPad, deberías hacer ambos cursos.&lt;/p&gt;&#xA;&lt;p&gt;En el curso sobre iOS 7, las clases son las siguientes:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ataques por fuerza bruta en iOS con Teensy</title>
+				<link>https://www.cyberhades.com/2013/06/10/ataques-por-fuerza-bruta-en-ios-con-teensy/</link>
+				<pubDate>Mon, 10 Jun 2013 04:02:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/10/ataques-por-fuerza-bruta-en-ios-con-teensy/</guid>
+				<description>&lt;a title=&#34;DSC02750.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dsc02750jpg_9003320198_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;DSC02750.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dsc02750jpg_9003320198_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;343&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.pjrc.com/teensy/&#34;&gt;Teensy&lt;/a&gt; es un dispositivo USB programable, que entre otras cosas se puede usar para emular un teclado.&lt;/p&gt;&#xA;&lt;p&gt;Con un dispositivo Teensy 3.0, han conseguido poder hacer un ataque por fuerza bruta a la pantalla de restricción en iOS, concretamente en un iPad (parece ser que no se puede conectar un teclado externo a un iPhone). En dicha pantalla de restricción, cuando introduces el código PIN incorrectamente varias veces, el sistema inhabilita el teclado virtual, 1 minuto, 5 minutos, 15 minutos, etc por cada intento fallido, pero el problema o más bien vulnerabilidad surge cuando la entrada se hace por un teclado externo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Desarrollo de aplicaciones para iPhone e iPad por la universidad de Stanford</title>
+				<link>https://www.cyberhades.com/2013/03/22/desarrollo-de-aplicaciones-para-iphone-e-ipad-por-la-universidad-de-stanford/</link>
+				<pubDate>Fri, 22 Mar 2013 23:41:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/22/desarrollo-de-aplicaciones-para-iphone-e-ipad-por-la-universidad-de-stanford/</guid>
+				<description>&lt;a title=&#34;stanford-itunes.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stanford-itunesjpg_8580406743_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;stanford-itunes.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stanford-itunesjpg_8580406743_o_opt.jpg&#34; width=&#34;263&#34; height=&#34;211&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La prestigiosa Universidad de Stanford ha puesto a disposición del que lo desee su curso de Desarrollo de aplicaciones para iPhone e iPad que impartió el pasado mes de enero.&lt;/p&gt;&#xA;&lt;p&gt;El curso está disponible de forma gratuita a través de &lt;a href=&#34;https://itunes.apple.com/us/course/1.-class-logistics-overview/id593208016?i=130277457&amp;amp;mt=2&#34;&gt;iTunes&lt;/a&gt;. El temario de la clase es bastante extenso y contiene el siguiente curriculum:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Class Logistics, Overview of iOS&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Xcode 4&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Objective-C&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Foundation, Attributed Strings&lt;/li&gt;&#xA;&#x9;&lt;li&gt;View Controller Lifecycle and Multiple MVCs&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Views and Gestures&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Collection View and Protocols&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Autolayout and Navigation&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Scroll View and Table View&lt;/li&gt;&#xA;&#x9;&lt;li&gt;iPad and Blocks&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Multithreading and Persistence&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Core Data&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Core Data Continued&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Photomania Demo&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Core Location and MapKit&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Segues and Text Fields&lt;/li&gt;&#xA;&#x9;&lt;li&gt;View Animation, NSTimer, Alerts and Action Sheets&lt;/li&gt;&#xA;&#x9;&lt;li&gt;UIImagePickerController, Core Motion, and Localization&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Si te interesa no lo dejes para más tarde porque creo que sólo estará disponible hasta el 28 de este mes de marzo.</description>
+			</item>
+			<item>
+				<title>Instalando Metasploit en tu iPhone/iPad</title>
+				<link>https://www.cyberhades.com/2013/02/15/instalando-metasploit-en-tu-iphoneipad/</link>
+				<pubDate>Fri, 15 Feb 2013 00:11:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/15/instalando-metasploit-en-tu-iphoneipad/</guid>
+				<description>&lt;a title=&#34;IMG_0016.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0016png_8474945916_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;IMG_0016.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_0016png_8474945916_o_opt.png&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Este método instala la versión estable de &lt;a href=&#34;http://www.metasploit.com/&#34;&gt;metasploit&lt;/a&gt; desde el repositorio de subversión oficial. El único requerimiento, aparte de tener suficiente espacio libre en tu terminal, es también tenerlo &lt;em&gt;jailbroken&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Lo primero es iniciar una sesión ssh e instalar wget y el cliente de subversion:&lt;/p&gt;&#xA;&lt;p&gt;[code]apt-get install wget subversion[/code]&lt;/p&gt;&#xA;&lt;p&gt;Luego nos movemos al directorio /tmp y descargamos varias dependencias de metasploit:&lt;/p&gt;&#xA;&lt;p&gt;[code]&#xA;cd /tmp&#xA;wget &#xA;&lt;a href=&#34;http://www.cyitsec.net/downloads/iconv_1.14-1_iphoneos-arm.deb&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cyitsec.net/downloads/iconv_1.14-1_iphoneos-arm.deb&#xA;&lt;/a&gt;&#xA;wget &#xA;&lt;a href=&#34;http://www.cyitsec.net/downloads/zlib_1.2.3-1_iphoneos-arm.deb&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cyitsec.net/downloads/zlib_1.2.3-1_iphoneos-arm.deb&#xA;&lt;/a&gt;&#xA;wget &#xA;&lt;a href=&#34;http://www.cyitsec.net/downloads/ruby_1.9.2-p180-1-1_iphoneos-arm.deb&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.cyitsec.net/downloads/ruby_1.9.2-p180-1-1_iphoneos-arm.deb&#xA;&lt;/a&gt;&#xA;[/code]&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Qué lleva Steve Wozniak en la mochila cuando viaja?</title>
+				<link>https://www.cyberhades.com/2012/07/18/que-lleva-steve-wozniak-en-la-mochila-cuando-viaja/</link>
+				<pubDate>Wed, 18 Jul 2012 03:13:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/18/que-lleva-steve-wozniak-en-la-mochila-cuando-viaja/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;original.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/originaljpg_7594419904_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/originaljpg_7594419904_o_opt.jpg&#34; alt=&#34;original.jpg&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;original.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/originaljpg_7594419904_o_opt.jpg&#34;&gt;&lt;em&gt;Haz click aquí para verla más grande&lt;/em&gt;&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;Según &lt;a href=&#34;http://gizmodo.com/5926598/the-amazing-contents-of-steve-wozniaks-travel-backpack&#34;&gt;Gizmodo&lt;/a&gt;, en la foto de esta entrada podemos ver todos los bártulos con los que &lt;a href=&#34;http://es.wikipedia.org/wiki/Stephen_Wozniak&#34;&gt;Steve Wozniak&lt;/a&gt; viaja. La lista completa la podéis ver en entrada orriginal.&#xA;&lt;p&gt;Me pregunto si tendrá sitio para el champú y calsoncillos limpios :p&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Así se fabrica un iPad (Vídeo)</title>
+				<link>https://www.cyberhades.com/2012/04/12/asi-se-fabrica-un-ipad-video/</link>
+				<pubDate>Thu, 12 Apr 2012 16:03:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/12/asi-se-fabrica-un-ipad-video/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/5cL60TYY8oQ?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Visto en &lt;a href=&#34;http://kotaku.com/5901214/watch-foxconn-workers-make-an-ipad&#34;&gt;Kotaku&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;Los grandes artistas copian, los genios roban&#34;, la frase favorita de Steve Jobs (aunque era de Picasso)</title>
+				<link>https://www.cyberhades.com/2012/04/01/apple-tambien-copia-video-de-1994-tablet-newspaper-uhm-me-suena-a-algo/</link>
+				<pubDate>Sun, 01 Apr 2012 15:30:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/01/apple-tambien-copia-video-de-1994-tablet-newspaper-uhm-me-suena-a-algo/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/JBEtPQDQNcI?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Hoy hace &lt;a href=&#34;http://es.wikipedia.org/wiki/Apple&#34;&gt;36 años que se fundó Apple&lt;/a&gt;.&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este &lt;strong&gt;vídeo de 1994 &lt;/strong&gt;(no es una broma de Abril)&lt;strong&gt; muestra un tablet con características muy reconocibles&lt;/strong&gt; en este tipo de productos de todas las marcas, incluido el magnífico &lt;em&gt;iPad de Apple&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Blanco y en botella ...&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Caliéntate el café con tu iPad</title>
+				<link>https://www.cyberhades.com/2012/03/26/calientate-el-cafe-con-tu-ipad/</link>
+				<pubDate>Mon, 26 Mar 2012 17:34:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/26/calientate-el-cafe-con-tu-ipad/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hotpadjpg_6871945840_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hotpadjpg_6871945840_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya prácticamente nada me sorprende sobre las aplicaciones que podemos encontrar para dispositivos móviles.&#xA;La razón de esta entrada es esta aplicación llamada &lt;a href=&#34;http://primarycoffee.com/hotpad/&#34;&gt;hotpad&lt;/a&gt;. Lo que hace esta aplicación usar la cpu del iPad al 100% para que se ponga calentito :) y así poner sobre la pantalla del mismo nuestra taza de café para que se caliente o se mantenga caliente. De la misma forma podríamos calentar cualquier otra cosa.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Voy a llamarlo... mini Yo</title>
+				<link>https://www.cyberhades.com/2012/02/19/deberia-llamarlo-mini-yo/</link>
+				<pubDate>Sun, 19 Feb 2012 21:12:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/19/deberia-llamarlo-mini-yo/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;imini-me by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imini-me_6904760285_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imini-me_6904760285_o_opt.jpg&#34; alt=&#34;imini-me&#34; width=&#34;600&#34; height=&#34;418&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://cubiclebot.com/&#34;&gt;Cubiclebot.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Mini curso gratuito sobre desarrollo de aplicaciones para iPad</title>
+				<link>https://www.cyberhades.com/2012/02/03/mini-curso-gratuito-sobre-desarrollo-de-aplicaciones-para-ipad/</link>
+				<pubDate>Fri, 03 Feb 2012 04:35:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/03/mini-curso-gratuito-sobre-desarrollo-de-aplicaciones-para-ipad/</guid>
+				<description>&lt;a title=&#34;img_ipad-mobile-apps.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_ipad-mobile-appsjpg_6810037303_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img_ipad-mobile-appsjpg_6810037303_o_opt.jpg&#34; alt=&#34;img_ipad-mobile-apps.jpg&#34; width=&#34;391&#34; height=&#34;399&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Desde la Universidad de Carnegie Mellon, podemos acceder a un curso audiovisual totalmente gratuito sobre una &lt;a href=&#34;http://www.cmu.edu/homepage/computing/2012/winter/ipad-course.shtml&#34;&gt;introducción al desarrollo de aplicaciones para iPad&lt;/a&gt; y está formado por tres clases.&lt;/p&gt;&#xA;&lt;p&gt;El curso está alojado en &lt;a href=&#34;http://itunes.apple.com/&#34;&gt;iTunes&lt;/a&gt; y este es el &lt;a href=&#34;http://itunes.apple.com/us/course/id499050344&#34;&gt;índice&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Lecture 1: Introduction&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Lecture 2: Objective-C&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Lecture 3: InfoViz with Maps / MVC &amp;amp; Interface Builder&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;span style=&#34;font-size: small;&#34;&gt;&lt;span style=&#34;line-height: normal;&#34;&gt;&#xA;&lt;/span&gt;&lt;/span&gt;</description>
+			</item>
+	</channel>
+</rss>

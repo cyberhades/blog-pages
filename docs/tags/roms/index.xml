@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Roms on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/roms/</link>
+		<description>Recent content in Roms on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 31 Dec 2013 05:45:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/roms/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ROMs MAME</title>
+				<link>https://www.cyberhades.com/2013/12/31/roms-mame/</link>
+				<pubDate>Tue, 31 Dec 2013 05:45:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/31/roms-mame/</guid>
+				<description>&lt;a title=&#34;mame.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mamepng_11661243646_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;mame.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mamepng_11661243646_o_opt.png&#34; width=&#34;500&#34; height=&#34;102&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los que añoramos los vídeo juegos de las máquinas recreativas de antaño, de vez cuando desempolvamos nuestro querido &lt;a href=&#34;http://mamedev.org/&#34;&gt;MAME&lt;/a&gt; (Multiple Arcade Machine Emulator) y nos echamos una partida a esos juegos que tantas monedas de cinco duros se llevaron de nuestro bolsillo.&lt;/p&gt;&#xA;&lt;p&gt;El problema de MAME, aunque el emulador en sí es totalmente gratuito, no lo son las ROMs (juegos), pero curiosamente en la magnífica web &lt;a href=&#34;https://archive.org/&#34;&gt;archive.org&lt;/a&gt; han subido a la sección destinada a &lt;a href=&#34;https://archive.org/details/messmame&#34;&gt;MAME y MESS&lt;/a&gt; un &lt;a href=&#34;https://archive.org/details/MAME_0.151_ROMs&#34;&gt;archivo&lt;/a&gt; de nada más y nada menos que de 42.8GB llenos de juegos para dicho emulador.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

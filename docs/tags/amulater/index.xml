@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Amulater on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/amulater/</link>
+		<description>Recent content in Amulater on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 26 Jul 2010 18:31:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/amulater/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Emulador de Game Boy escrito en Javascript</title>
+				<link>https://www.cyberhades.com/2010/07/26/emulador-de-game-boy-escrito-en-javascript/</link>
+				<pubDate>Mon, 26 Jul 2010 18:31:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/26/emulador-de-game-boy-escrito-en-javascript/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gameboy_4831480676_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;200&#34; height=&#34;240&#34; /&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://github.com/Two9A/jsGB&#34;&gt;jsGB&lt;/a&gt; es un emulador de Game Boy escrito en Javascript y usando el nuevo estándar HTML5. El proyecto aún no está terminado ni mucho menos, está una fase muy beta. Por ejemplo ahora mismo no dispone de sonido, las ROMs estás cargadas desde el mismo código, es decir, no puedes cargar cualquier ROM, etc.&#xA;&lt;p&gt;Y te preguntarás, que para escribo sobre este emulador. Pues prácticamente por los artículos que uno de los desarrolladores está escribiendo sobre como funciona el emulador en sí. Si alguna vez te ha interesado este tema de la emulación, esta es una gran oportunidad para aprender bastante. No sé con que frecuencia sacará los artículos, pero el primero ya lo puedes leer &lt;a href=&#34;http://imrannazar.com/GameBoy-Emulation-in-JavaScript:-The-CPU&#34;&gt;aquí&lt;/a&gt; (La CPU). Y como ya he comentado el emulador está en una fase muy temprana, así que será más fácil de seguir los posts.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rsync on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rsync/</link>
+		<description>Recent content in Rsync on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 13 Feb 2014 08:07:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rsync/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Guía avanzada para sincronizar datos con rsync</title>
+				<link>https://www.cyberhades.com/2014/02/13/guia-avanzada-para-sincronizar-datos-con-rsync-y-snapshots/</link>
+				<pubDate>Thu, 13 Feb 2014 08:07:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/02/13/guia-avanzada-para-sincronizar-datos-con-rsync-y-snapshots/</guid>
+				<description>&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com/175008/the-non-beginners-guide-to-syncing-data-with-rsync/&#34;&gt;&lt;img alt=&#34;1-rsyncheader&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1-rsyncheader_12487753164_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;246&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El protocolo &lt;em&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Rsync&#34;&gt;rsync&lt;/a&gt; &lt;/em&gt;es en apariencia, sencillo de utilizar. En cambio si profundizamos en sus características avanzadas veremos que &lt;strong&gt;es una herramienta realmente potente para hacer copias de seguridad, sincronizar información e incluso para hacer copias incrementales con &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Copia_instant%C3%A1nea_de_volumen&#34;&gt;&lt;em&gt;snapshots&lt;/em&gt;&lt;/a&gt;&lt;/strong&gt;. Si no conoces &lt;em&gt;rsync&lt;/em&gt;, te recomendamos que antes leas este artículo, &lt;strong&gt;también de &lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com&#34;&gt;HowToGeek&lt;/a&gt;&lt;/strong&gt;, donde hacen una introducción al protocolo: &lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com/135533/how-to-use-rsync-to-backup-your-data-on-linux/&#34;&gt;how to use rsync to backup your data on Linux&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En cambio &lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com/175008/the-non-beginners-guide-to-syncing-data-with-rsync/&#34;&gt;este otro artículo es más avanzado&lt;/a&gt; y además &lt;strong&gt;está orientado para usuarios de &lt;em&gt;Linux&lt;/em&gt; como de &lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;. De hecho al principio del mismo se explica cómo instalar todo el entorno necesario para ejecutar &lt;em&gt;rsync&lt;/em&gt; en &lt;em&gt;Windows.&lt;/em&gt; Luego se explican los comandos necesarios para realizar &lt;em&gt;backups&lt;/em&gt; y sincronización de archivos, terminando con los &lt;em&gt;snapshots &lt;/em&gt;(quizás la característica más interesante de &lt;em&gt;rsync&lt;/em&gt;). Si accidentalmente borras un fichero o un virus los corrompe, si ejecutas &lt;em&gt;rsync&lt;/em&gt; para backup tus copias de seguridad se sobreecribirán con estos ficheros corruptos. Para evitarlo podemos utilizar la característica de los &lt;em&gt;snapshots&lt;/em&gt; (instantánea del sistema) de &lt;em&gt;rsync&lt;/em&gt;, que sencillamente consiste en que los ficheros modificados se copian en ficheros/carpetas distintos/as cada vez que se ejecuta el &lt;em&gt;script&lt;/em&gt; de &lt;em&gt;backup&lt;/em&gt;. Esto provocaría problemas de consumo de tiempo así como de espacio pero los &lt;em&gt;snapshots&lt;/em&gt; utilizan una característica llamada &#34;&lt;em&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Enlace_duro&#34;&gt;hardlink&lt;/a&gt;&lt;/em&gt;&#34; que evita estos problemas (en el artículo te explica este término con ejemplos).&lt;span style=&#34;line-height: 1.5em;&#34;&gt;&#xA;&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

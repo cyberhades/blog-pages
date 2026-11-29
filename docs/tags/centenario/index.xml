@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Centenario on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/centenario/</link>
+		<description>Recent content in Centenario on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 10 Jul 2012 03:49:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/centenario/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Máquina de Turing hecha con LEGO Mindstorms NXT</title>
+				<link>https://www.cyberhades.com/2012/07/10/maquina-de-turing-hecha-con-lego-mindstorms-nxt/</link>
+				<pubDate>Tue, 10 Jul 2012 03:49:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/10/maquina-de-turing-hecha-con-lego-mindstorms-nxt/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/globaljpg_7540249558_o_opt.jpg&#34; alt=&#34;turinglego&#34; /&gt;&#xA;&lt;p&gt;Con motivo del centenario de &lt;a href=&#34;http://es.wikipedia.org/wiki/Alan_Turing&#34;&gt;Alan Turing&lt;/a&gt;, el cual no necesita presentación, son muchos los eventos y homenajes que se han dedicado a la figura del gran genio. Uno de los detalles que más me ha gustado de los que he visto es esta &lt;a href=&#34;http://www.legoturingmachine.org/&#34;&gt;réplica&lt;/a&gt; de la &lt;a href=&#34;http://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing&#34;&gt;Máquina de Turing&lt;/a&gt; hecha con Legos Mindstorms NXT.&lt;/p&gt;&#xA;&lt;p&gt;Podéis ver los detalles la misma en la enlace de arriba y además también está disponible el software de la misma en &lt;a href=&#34;https://github.com/DavyLandman/TuringLEGO&#34;&gt;github&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>2012, el año de Alan Turing</title>
+				<link>https://www.cyberhades.com/2012/01/02/2012-el-ano-de-alan-turing/</link>
+				<pubDate>Mon, 02 Jan 2012 00:00:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/02/2012-el-ano-de-alan-turing/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ATY.logo5.jpg by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/atylogo5jpg_6615539031_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/atylogo5jpg_6615539031_o_opt.jpg&#34; alt=&#34;ATY.logo5.jpg&#34; width=&#34;527&#34; height=&#34;416&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Este año se celebra el centenario del nacimiento del genio &lt;a href=&#34;http://es.wikipedia.org/wiki/Alan_Turing&#34;&gt;Alan Turing&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Puedes ver todos los eventos que están programados alrededor del mundo &lt;a href=&#34;http://www.turingcentenary.eu/&#34;&gt;aquí.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya sabéis nuestra pasión por este&lt;strong&gt; héroe y genio moderno&lt;/strong&gt;, estaremos atentos y lo celebraremos por todo lo alto, &lt;strong&gt;él se lo merece.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

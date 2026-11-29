@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Xerox on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/xerox/</link>
+		<description>Recent content in Xerox on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 02 Nov 2010 18:00:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/xerox/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MicroHistorias: El primer juego 3D y multijugador de la historia fue programado en 1974</title>
+				<link>https://www.cyberhades.com/2010/11/02/microhistorias-el-primer-juego-3d-y-multijugador-de-la-historia-fue-programado-en-1974/</link>
+				<pubDate>Tue, 02 Nov 2010 18:00:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/02/microhistorias-el-primer-juego-3d-y-multijugador-de-la-historia-fue-programado-en-1974/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;maze-war by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/maze-war_5139501273_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/maze-war_5139501273_o_opt.png&#34; alt=&#34;maze-war&#34; width=&#34;277&#34; height=&#34;426&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Pues sí, de 1974,&lt;strong&gt; cuando apenas había ordenadores&lt;/strong&gt; y el&lt;a href=&#34;http://en.wikipedia.org/wiki/Pong&#34;&gt; Pong &lt;/a&gt;era el juego revolucionario, en el laboratorio &lt;strong&gt;Ames Research Center de la NASA&lt;/strong&gt; en California,&lt;strong&gt; ya programaron este juego multijugador y además en 3D&lt;/strong&gt;. Fue creado en ordenadores &lt;a href=&#34;http://en.wikipedia.org/wiki/Imlac_PDS-1&#34;&gt;PDS-1 de Imlac &lt;/a&gt;para probar  la nueva tecnología de red &#34;&lt;a href=&#34;http://es.wikipedia.org/wiki/Ethernet&#34;&gt;ethernet&lt;/a&gt;&#34; de&lt;a href=&#34;http://es.wikipedia.org/wiki/Xerox&#34;&gt; Xerox&lt;/a&gt;.  Luego también se realizaron modificaciones y versiones para otros ordenadores en los laboratorios de Xerox en Palo Alto (por ejemplo para Star, 6085 y más tarde para PC y Mac, incluso una para&lt;a href=&#34;http://es.wikipedia.org/wiki/NeXT&#34;&gt; NeXT&lt;/a&gt;).&#xA;&lt;p&gt;Se llamaba &amp;ldquo;&lt;a href=&#34;http://es.wikipedia.org/wiki/Maze_War&#34;&gt;Maze War&lt;/a&gt;&amp;rdquo; y no se puede atribuir a nadie en concreto (por lo tanto es también el primer juego opensource) ya que &lt;strong&gt;el código estaba a disposición de todos y cada uno lo modificaba como quería&lt;/strong&gt; (por supuesto, también  para hacer trampas). Los &amp;ldquo;&lt;a href=&#34;http://es.wikipedia.org/wiki/Avatar_(sociedad_virtual)&#34;&gt;avatares&amp;rdquo;&lt;/a&gt; estaban representados por bolas con forma de ojos con el nombre del jugador encima del gráfico. Al principio era un juego para un sólo jugador, pero era un poco aburrido, así que se les ocurrió usar la nueva tecnología de red ethernet para crear un entorno multijugador.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

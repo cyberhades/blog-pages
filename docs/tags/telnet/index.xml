@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Telnet on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/telnet/</link>
+		<description>Recent content in Telnet on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 14 Sep 2010 16:26:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/telnet/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Listado de BBS activas</title>
+				<link>https://www.cyberhades.com/2010/09/14/listado-de-bbs-activas/</link>
+				<pubDate>Tue, 14 Sep 2010 16:26:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/14/listado-de-bbs-activas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;BBS_Fidonet by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bbs_fidonet_4989795535_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bbs_fidonet_4989795535_o_opt.png&#34; alt=&#34;BBS_Fidonet&#34; width=&#34;500&#34; height=&#34;325&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Llámame antiguo o vieja escuela, pero es un gustazo usar las interfaces en modo texto de estas BBS. Funcionan perfectamente, sencillas y rápidas.&#xA;&lt;p&gt;Si echáis de menos la sensación esa de curiosear por una BBS, &lt;a href=&#34;http://www.synchro.net/sbbslist.html&#34;&gt;aquí&lt;/a&gt; tenéis un listado bastante amplia de muchas BBS que todavía siguen activas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Administrador de conexiones remotas multiprotocolo</title>
+				<link>https://www.cyberhades.com/2010/02/18/administrador-de-conexiones-remotas-multiprotocolo/</link>
+				<pubDate>Thu, 18 Feb 2010 21:40:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/18/administrador-de-conexiones-remotas-multiprotocolo/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12210  aligncenter&#34; title=&#34;mremoteng&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/mremoteng.png&#34; alt=&#34;&#34; width=&#34;490&#34; height=&#34;322&#34; /&gt;&lt;/p&gt;&#xA;&lt;em&gt;Windows&lt;/em&gt;&#xA;&lt;p&gt;Eso es básicamente &lt;a href=&#34;http://www.mremoteng.org/home&#34;&gt;mRemoteNG&lt;/a&gt;, una utilidad que nos permite conectarnos remotamente a diferentes sistemas. Además de ser multiprotocolo, también tiene soporte de pestañas, con lo cual es ideal para administradores de sistemas. Puedes tener una conexión SSH al servidor A en una pestaña, mientras que en otra pestaña puedes tener una conexión VNC con el servidor B.&lt;/p&gt;&#xA;&lt;p&gt;Actualmente, mRemoteNG soporta los siguientes protocolos:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;RDP (Remote Desktop/Terminal Server)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;VNC (Virtual Network  Computing)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;ICA (Citrix Independent Computing Architecture)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;SSH (Secure Shell)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Telnet (TELecommunication NETwork)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;HTTP/HTTPS (Hypertext Transfer Protocol)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;rlogin&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Raw Socket Connections&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Y además todo esto, es software de código abierto y gratuito, aunque siempre puedes &lt;a href=&#34;http://www.mremoteng.org/donate&#34;&gt;donar&lt;/a&gt;.&#xA;&lt;p&gt;Dispones de una &lt;a href=&#34;http://downloads.mremoteng.org/mRemoteNG-Portable-1.63.zip&#34;&gt;versión portable&lt;/a&gt; también.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

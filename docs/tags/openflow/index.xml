@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Openflow on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/openflow/</link>
+		<description>Recent content in Openflow on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 18 Oct 2012 12:09:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/openflow/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El misterioso caso del dispositivo desconocido fabricado por Google</title>
+				<link>https://www.cyberhades.com/2012/10/18/el-misterioso-caso-del-dispositivo-desconocido-fabricado-por-google/</link>
+				<pubDate>Thu, 18 Oct 2012 12:09:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/18/el-misterioso-caso-del-dispositivo-desconocido-fabricado-por-google/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pluto4_8099557852_o_opt.png&#34; alt=&#34;pluto4&#34; width=&#34;640&#34; height=&#34;215&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Imagenes: &lt;a href=&#34;networking-forum.com&#34;&gt;networking-forum.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En concreto, es un &lt;em&gt;switch&lt;/em&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Conmutador_(dispositivo_de_red)&#34;&gt;commutador red&lt;/a&gt;) y se llama &lt;em&gt;Pluto Switch&lt;/em&gt;. &lt;strong&gt;Apareció en una oficina de un pueblo de Iowa&lt;/strong&gt; y lo encontró un técnico (desconocido, no se sabe quién era, sólo que eran dos personas y parece que pertecen a la empresa &lt;a href=&#34;http://en.wikipedia.org/wiki/Menards&#34;&gt;Menard’s&lt;/a&gt;) que al no reconocer el tipo de puertos (no son los típicos puertos Ethernet o de fibra), preguntó en un foro para ver si alguien le podía dar más información.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

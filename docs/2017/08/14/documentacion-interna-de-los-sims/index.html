@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Documentación Interna De Los Sims | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Documentación Interna De Los Sims</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>2 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2017-08-14T09:55:41-04:00">14 de agosto de 2017</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/videojuegos/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Videojuegos
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/the-simspng_36427562461_o_opt.png" alt="Los Sims"></p>
+<center>*Los Sims*</center>
+<p>
+<a href="https://es.wikipedia.org/wiki/Los_Sims_%28saga%29"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Los Sims
+</a> es una serie de vídeojuegos de simulación social. Inicialmente fue desarrollado por una empresa llamada 
+<a href="https://es.wikipedia.org/wiki/Maxis"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Maxis
+</a> (subsidaria de EA) y publicado por 
+<a href="https://es.wikipedia.org/wiki/Electronic_Arts"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   EA
+</a> (Eletronic Arts).
+El primero de la serie fue lanzado en el año 2000. Desde entonces, Los Sims batió todo tipo de records de venta y se convirtió en uno los vídeojuegos más influenciales de la época.</p>
+<p>
+<a href="https://en.wikipedia.org/wiki/Don_Hopkins"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Don Hopkins
+</a>, quién después de pasar por Sun Microsystems, fue uno de los componentes que participaron en el desarrollo de dicho vídeojuego, tiene recopilado en su 
+<a href="http://www.donhopkins.com/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   sitio web personal
+</a> un gran número de 
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   documentos internos
+</a> (y en su día confidenciales) sobre el desarrollo de Los Sims. Como nota curiosa, Don Hopkins fue quién acuño el término <strong>copyleft</strong> e inspiró a 
+<a href="https://es.wikipedia.org/wiki/Richard_Stallman"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Richard Stallman
+</a> a usarlo.</p>
+<p>De entre dichos documentos, podemos encontrar información sobre diseño del sistema para desarrolladores, herramientas, teoría sobre animaciones, estructura interna de los ficheros, guiones, mapas, máquina virtual, etc. Todo un tesoro histórico.</p>
+<p>Aquí tenéis la lista completa:</p>
+<ul>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/3DPeopleQuestion.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   3DPeopleQuestion.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/AnimationClassBreakdown.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   AnimationClassBreakdown.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/AnimationDocumentation.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   AnimationDocumentation.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ArtDepartmentPostMortum.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ArtDepartmentPostMortum.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/BrainstormProblemListForArtTeam.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   BrainstormProblemListForArtTeam.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch00-TableOfContents.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch00-TableOfContents.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch01-Goals.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch01-Goals.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch02-World.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch02-World.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch03-Objects.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch03-Objects.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch04-People.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch04-People.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch05-PetsAndPests.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch05-PetsAndPests.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch06-Simulator.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch06-Simulator.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch08-Framework.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch08-Framework.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch09-Architecture.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch09-Architecture.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch10-Graphics.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch10-Graphics.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch11-Movement.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch11-Movement.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch12-CharacterAnim.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch12-CharacterAnim.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch13-Sound.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch13-Sound.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch14-Resources.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch14-Resources.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch16-Tools.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch16-Tools.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch17-TDSB.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch17-TDSB.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch18-ContentDevelopment.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch18-ContentDevelopment.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch19-SoftwareDevelopment.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch19-SoftwareDevelopment.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch20-Documentation.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch20-Documentation.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch21-Happy.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch21-Happy.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Ch22-ContainedInteractions.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ch22-ContainedInteractions.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/CharacterRenderingDevelopmentPlan.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   CharacterRenderingDevelopmentPlan.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ComprehensiveArtAssessment.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ComprehensiveArtAssessment.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ContentCreationRules.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ContentCreationRules.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/CuckooClock.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   CuckooClock.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/EdithDocumentationOverview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   EdithDocumentationOverview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/EdithPrimitives.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   EdithPrimitives.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/FailureTrees.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   FailureTrees.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/FigureNG.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   FigureNG.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/FloatCompression.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   FloatCompression.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/GuineaPigCage.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   GuineaPigCage.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/HappyFriendsHome-2-10-96.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   HappyFriendsHome-2-10-96.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/HitSoundRevivew.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   HitSoundRevivew.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/HitSystemDesign.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   HitSystemDesign.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/HowToPursueHappiness.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   HowToPursueHappiness.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/JeffersonCharacterMotives.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   JeffersonCharacterMotives.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/JeffersonDemoTutorial.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   JeffersonDemoTutorial.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/JeffersonDevelopmentMilestones.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   JeffersonDevelopmentMilestones.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/JeffersonGameDescription.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   JeffersonGameDescription.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/JeffersonSpectrumOfChallenge.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   JeffersonSpectrumOfChallenge.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/JeffersonTools.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   JeffersonTools.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/MasterIDAndSubIndexOverview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   MasterIDAndSubIndexOverview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/MaxisSimRules.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   MaxisSimRules.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/MooseHead.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   MooseHead.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/NotesFromMaxisNewPencilPostmortem.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   NotesFromMaxisNewPencilPostmortem.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ObjectFileFormat.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ObjectFileFormat.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ObjectIFFFileFormat.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ObjectIFFFileFormat.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ObjectList.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ObjectList.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ObjectMakingProcedure.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ObjectMakingProcedure.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ProgrammingObjectsInTheSimsV3.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ProgrammingObjectsInTheSimsV3.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ProgrammingSimsDialogs.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ProgrammingSimsDialogs.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ProposalForExtendingTheSimsFranchise.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ProposalForExtendingTheSimsFranchise.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/QuickReferenceGuideForTheBewSimsSpriteExporter.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   QuickReferenceGuideForTheBewSimsSpriteExporter.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ResourceEXE.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ResourceEXE.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/ResourceFileOverview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ResourceFileOverview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SimTransmogrifierDesign.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SimTransmogrifierDesign.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SimTransmogrifierTODO.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SimTransmogrifierTODO.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SimsBoxXSpecAndDesign.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SimsBoxXSpecAndDesign.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SimsContentLibraryNotes.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SimsContentLibraryNotes.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SimsFileFormat.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SimsFileFormat.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SimsScripts.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SimsScripts.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SlotMachine.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SlotMachine.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SpriteGeneration.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SpriteGeneration.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SpriteRotations.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SpriteRotations.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Storytelling.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Storytelling.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Strategy.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Strategy.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/SuitConventions.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SuitConventions.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TDRObjects.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TDRObjects.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TDSB.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TDSB.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TDSBInfo.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TDSBInfo.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TDSEditToDo.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TDSEditToDo.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TechnicalEmail.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TechnicalEmail.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSimsDesignDocumentDraft3-DonsReview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSimsDesignDocumentDraft3-DonsReview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSimsDesignDocumentDraft5-8-31-98-DonsReview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSimsDesignDocumentDraft5-8-31-98-DonsReview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSimsDesignDocumentDraft5-DonsReview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSimsDesignDocumentDraft5-DonsReview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSimsDesignDocumentDraft7-DonsReview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSimsDesignDocumentDraft7-DonsReview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSimsPieMenus.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSimsPieMenus.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSimsProjectCompletion-18-12-98.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSimsProjectCompletion-18-12-98.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSimsQuickStartGuide.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSimsQuickStartGuide.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheSoulOfTheSims.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheSoulOfTheSims.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TheStateOfTheArtAndGoingForwardToE3.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TheStateOfTheArtAndGoingForwardToE3.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/Tools%20Proposal%20Updated.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Tools Proposal Updated.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/TransmogriferRenovationPlan.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   TransmogriferRenovationPlan.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/VM.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   VM.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/VMDesign.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   VMDesign.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/VirtualMachine.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   VirtualMachine.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/VitaboyOverview.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   VitaboyOverview.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/WallLights.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   WallLights.pdf
+</a></li>
+<li>
+<a href="http://donhopkins.com/home/TheSimsDesignDocuments/XAnimatorDesign.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   XAnimatorDesign.pdf
+</a></li>
+</ul>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/los-sims/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Los Sims
+      </a>
+        <a href="/tags/documentos/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Documentos
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

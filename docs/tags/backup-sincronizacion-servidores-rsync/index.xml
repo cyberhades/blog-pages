@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Backup Sincronizacion Servidores Rsync on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/backup-sincronizacion-servidores-rsync/</link>
+		<description>Recent content in Backup Sincronizacion Servidores Rsync on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 30 Sep 2008 14:31:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/backup-sincronizacion-servidores-rsync/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Backup y sincronización de tus servidores.</title>
+				<link>https://www.cyberhades.com/2008/09/30/backup-y-sincronizacion-de-tus-servidores/</link>
+				<pubDate>Tue, 30 Sep 2008 14:31:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/09/30/backup-y-sincronizacion-de-tus-servidores/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/disco-duro.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-1650 alignleft&#34; title=&#34;disco-duro&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/disco-duro-300x300.jpg&#34; alt=&#34;&#34; width=&#34;144&#34; height=&#34;144&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya he probado muchas de las alternativas que hay para realizar backups en casa o empresas sin la utilización de cintas, y he decidido quedarme con &lt;a href=&#34;http://es.wikipedia.org/wiki/Rsync&#34; target=&#34;_blank&#34;&gt;rsync&lt;/a&gt;. Me ha sorprendido la rapidez y facilidad con la que se configura, su rendimiento y optimización en las transmisiones (es la mejor opcíón que conozco para hacer backups a través de WAN) y además su posibilidad de utilizarlo tanto en Windows como Linux, o lo mejor de todo, organizar una orgía de maquinas con ambos sistemas operativos replicando sus datos entre si. Podeis ver más en &lt;a href=&#34;http://rsync.samba.org/&#34; target=&#34;_blank&#34;&gt;&#xA;&lt;a href=&#34;http://rsync.samba.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://rsync.samba.org/&#xA;&lt;/a&gt;&lt;/a&gt;, yo en concreto he usado DeltaCopy y FreeNas para las pruebas y he quedado más que satisfecho. Otra aplicacion similar para este tipo de tareas es &lt;a href=&#34;http://www.educ.umu.se/~cobian/cobianbackup.htm&#34; target=&#34;_blank&#34;&gt;CobianBackup&lt;/a&gt; (alucinante la cantidad de opciones que tiene y lo bien que funciona).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

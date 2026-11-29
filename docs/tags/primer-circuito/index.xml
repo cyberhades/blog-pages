@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Primer Circuito on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/primer-circuito/</link>
+		<description>Recent content in Primer Circuito on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 13 Jun 2011 22:22:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/primer-circuito/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ya tenemos el primer circuito integrado de grafeno</title>
+				<link>https://www.cyberhades.com/2011/06/13/ya-tenemos-el-primer-circuito-integrado-de-grafeno/</link>
+				<pubDate>Mon, 13 Jun 2011 22:22:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/13/ya-tenemos-el-primer-circuito-integrado-de-grafeno/</guid>
+				<description>&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a title=&#34;FETGrafeno by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fetgrafeno_5830214806_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fetgrafeno_5830214806_o_opt.jpg&#34; alt=&#34;FETGrafeno&#34; width=&#34;453&#34; height=&#34;306&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y como no, tenía que ser &lt;a href=&#34;http://es.wikipedia.org/wiki/IBM&#34;&gt;IBM&lt;/a&gt; la primera en fabricarlo. Exactamente, el circuito integrado es un&lt;strong&gt; transistor FET &lt;/strong&gt;(&lt;a href=&#34;http://es.wikipedia.org/wiki/Transistor_de_efecto_campo&#34;&gt;Transistor de Efecto de Campo)&lt;/a&gt;. Ventajas, una es por ejemplo que este transistor podría trabajar a velocidades de &lt;a href=&#34;http://es.wikipedia.org/wiki/Hercio&#34;&gt;terahercios&lt;/a&gt; (10^12 Hercios). Otra gran ventaja (aparte de la ya famosa &lt;strong&gt;&lt;em&gt;superconductividad&lt;/em&gt;&lt;/strong&gt; que les caracteriza) es la temperatura, ya que los circuitos fabricados con &lt;a href=&#34;http://es.wikipedia.org/wiki/Grafeno&#34;&gt;grafeno&lt;/a&gt; se calientan mucho menos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Aún quedan algunos años hasta que los circuitos de grafeno sustituyan a los de silicio actuales, que por cierto, &lt;strong&gt;llegarán a su límite de integración a finales de esta década&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

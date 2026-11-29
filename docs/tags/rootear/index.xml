@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rootear on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rootear/</link>
+		<description>Recent content in Rootear on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 17 Oct 2010 11:20:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rootear/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Rooting the DroidX</title>
+				<link>https://www.cyberhades.com/2010/10/17/droidx-rooted/</link>
+				<pubDate>Sun, 17 Oct 2010 11:20:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/17/droidx-rooted/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;superuser by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/superuser_5087233635_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/superuser_5087233635_o_opt.png&#34; alt=&#34;superuser&#34; width=&#34;281&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Este es el proceso que yo he seguido para &#34;rootear&#34; mi &lt;a href=&#34;http://www.motorola.com/Consumers/US-EN/Consumer-Product-and-Services/Mobile-Phones/Motorola-DROID-X-US-EN&#34;&gt;Motorola DroidX&lt;/a&gt; con la &lt;a href=&#34;http://developer.android.com/sdk/android-2.2.html&#34;&gt;versión 2.2 de Android Froyo&lt;/a&gt;. Según parece este mismo proceso es igualmente válido para &#34;rootear&#34; el Droid2.&#xA;Lo primero que debes hacer es activar en el terminal el modo debug (Settings -&amp;gt; Applications -&amp;gt; Development -&amp;gt; USB debugging) y por supuesto tener instalado las SDK de Android correctamente configuradas. Luego sigue estos pasos:&#xA;&lt;p&gt;1.- Conecta tu terminal a tu ordenador.&#xA;2.- Pon el teléfono en PC mode.&#xA;3.- Bájate este &lt;a href=&#34;http://www.megaupload.com/?d=XY4TFFOK&#34;&gt;fichero&lt;/a&gt;.&#xA;4.- Extrae el contenido del fichero que te acabas de bajar. (Ej. ~/droid2root)&#xA;5.- Abre un terminal.&#xA;6.- cd /donde-tengas-las-sdk/tools&#xA;7.- adb devices - Para asegurarnos el sistema reconoce tu terminal.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

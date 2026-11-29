@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Colobot on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/colobot/</link>
+		<description>Recent content in Colobot on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 08 Apr 2011 10:00:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/colobot/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Programming Games Wiki, todos los juegos basados en programación</title>
+				<link>https://www.cyberhades.com/2011/04/08/programming-games-wiki-todos-los-juegos-basados-en-programacion/</link>
+				<pubDate>Fri, 08 Apr 2011 10:00:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/08/programming-games-wiki-todos-los-juegos-basados-en-programacion/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Robocode by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/robocode_5599305940_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/robocode_5599305940_o_opt.jpg&#34; alt=&#34;Robocode&#34; width=&#34;453&#34; height=&#34;249&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos conocéis el clásico y magnífico juego &lt;a href=&#34;http://www.cyberhades.com/2007/12/30/core-wars/&#34;&gt;CoreWars&lt;/a&gt;, un juego donde varios programas luchan por controlar la memoria (terreno de juego), bueno &lt;strong&gt;pues no es el único&lt;/strong&gt;. He encontrado &lt;strong&gt;&lt;a href=&#34;http://programminggames.org/AllPages.aspx&#34;&gt;esta Wiki &lt;/a&gt;&lt;/strong&gt;donde puedes encontrar por orden alfabético muchos juegos basados en la programación. Algunos tienes interfaces sencillas como el ya mencionado &lt;em&gt;CoreWar&lt;/em&gt; y otros ya utilizan 3D como&lt;a href=&#34;http://programminggames.org/AI-Wars-The-Insect-Mind.ashx&#34;&gt; A.I.Wars &lt;/a&gt;(donde programas a un insecto en 3D para que luchar contra otros en un terreno, &lt;a href=&#34;http://tacticalneuronics.com/content/Tutorials/ncc1701_AI.htm&#34;&gt;aquí&lt;/a&gt; tienes un ejemplo de código) y &lt;a href=&#34;http://programminggames.org/Ceebot.ashx&#34;&gt;Ceebot&lt;/a&gt; (donde programas robots en 3D con el lenguaje C-Bot). Otros son más curiosos como el &lt;a href=&#34;http://galaxyhack.sourceforge.net/&#34;&gt;GalaxyHack&lt;/a&gt;, donde tienes que &lt;strong&gt;crear una flota de naves espaciales&lt;/strong&gt;, programar un script y lanzarlas a luchar contra otras. Uno que también tiene buena pinta es el &lt;a href=&#34;http://www.ceebot.com/colobot&#34;&gt;CoLoBo&lt;/a&gt;t, donde tienes que &lt;strong&gt;programar un robot para que haga expediciones en un planeta para colonizarlo&lt;/strong&gt;. No quiero olvidarme de &lt;a href=&#34;http://robocode.sourceforge.net/&#34;&gt;Robocode&lt;/a&gt;, donde crearás tanques para luchar contra otros pero &lt;span style=&#34;text-decoration: underline;&#34;&gt;usando el lenguaje Java ó .NET.&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

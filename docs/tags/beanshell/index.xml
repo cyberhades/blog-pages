@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>BeanShell on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/beanshell/</link>
+		<description>Recent content in BeanShell on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 11 Aug 2009 02:55:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/beanshell/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Android Scripting Environment</title>
+				<link>https://www.cyberhades.com/2009/08/11/android-scripting-environment/</link>
+				<pubDate>Tue, 11 Aug 2009 02:55:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/11/android-scripting-environment/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151  aligncenter&#34; title=&#34;android&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Android Scripting Environment (AES) trae lenguajes de script a tu Android. Con la posibilidad de editar y ejecutar ficheros scripts directamente en tu dispositivo. Aparte de eso, también pone a disposición de tu lenguaje interactivo muchas de las librearías del sistema tales como: enviar mensajes de texto, hacer llamadas, localizador, lector de códigos de barra, etc.&#xA;Los scripts se pueden ejecutar desde un terminal, como servicios o desde &lt;a href=&#34;http://www.androidlocale.com/&#34;&gt;Locale&lt;/a&gt;. Actualmente los lenguajes soportados son: &lt;a href=&#34;http://www.python.org/&#34;&gt;Python&lt;/a&gt;, &lt;a href=&#34;http://www.lua.org/&#34;&gt;Lua&lt;/a&gt; y &lt;a href=&#34;http://www.beanshell.org/&#34;&gt;BeanShell&lt;/a&gt;. Y en un futuro parece ser que también soportará Ruby y JavaScript.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

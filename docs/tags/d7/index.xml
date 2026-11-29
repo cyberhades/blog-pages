@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>D7 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/d7/</link>
+		<description>Recent content in D7 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 28 Sep 2011 20:36:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/d7/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tuneando Windows con D7</title>
+				<link>https://www.cyberhades.com/2011/09/28/tuneando-windows-con-d7/</link>
+				<pubDate>Wed, 28 Sep 2011 20:36:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/28/tuneando-windows-con-d7/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/d7_6192914756_o_opt.pngsizes/o/in/photostream/&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/d7_6192914756_o_opt.png&#34; alt=&#34;d7&#34; width=&#34;620&#34; height=&#34;508&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt; Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;https://sites.google.com/a/obxcompguy.com/foolish-it/d7&#34;&gt;D7&lt;/a&gt; es una aplicación gratuita  para entornos Windows (XP, Vista y Windows 7) que te permite hacer tareas de mantenimiento, tunear (tweak) , eliminar malware, hacer copias de los profiles de los usuarios, etc. &lt;strong&gt;Ojo, no es una herramienta para principiantes&lt;/strong&gt;. Con ella podemos modificar y alterar funciones de Windows que podrían ser fatales para el sistema sino se conocen bien. Por otro lado &lt;strong&gt;es tremendamente potente&lt;/strong&gt;, con multitud de opciones (echa un vistazo a la imagen que encabeza este post, verás algunas de ellas).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

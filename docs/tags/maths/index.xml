@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Maths on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/maths/</link>
+		<description>Recent content in Maths on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Oct 2012 11:37:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/maths/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Matemáticas y programación</title>
+				<link>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</link>
+				<pubDate>Sun, 07 Oct 2012 11:37:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cavernas_8062273155_o_opt.jpg&#34; alt=&#34;Cavernas&#34; width=&#34;526&#34; height=&#34;527&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Creación de una &#34;cueva&#34; usando un algoritmo explicado en el artículo llamado: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;Excelente blog llamado:&#xA;&lt;p id=&#34;site-title&#34;&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Math ∩ Programming&#34; href=&#34;http://jeremykun.wordpress.com/&#34; rel=&#34;home&#34;&gt;Math ∩ Programming&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En él puedes encontrar artículos donde explican primero &lt;strong&gt;conceptos y algoritmos matemáticos y luego  su respectiva implementación en un lenguaje de programación&lt;/strong&gt;.&lt;/p&gt;&#xA;Desde &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/09/16/trees-a-primer/&#34;&gt;árboles de decisión&lt;/a&gt; pasando teoría sobre el &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/PageRank&#34;&gt;Page Rank&lt;/a&gt; de Google y también con artículos curiosos como este llamado &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/03/15/learning-programming-zombies/&#34;&gt;Learning Programming-Finger Painting and Killing Zombies&lt;/a&gt;.&#xA;&lt;p&gt;Pero el que más me ha gustado es: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;. En él se explica cómo realizar cuevas para mazmorras de juegos de aventuras usando&lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2011/06/29/conways-game-of-life/&#34;&gt; autómatas celulares&lt;/a&gt;. Genial.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: La historia de las matemáticas - Hacia el infinito y más allá</title>
+				<link>https://www.cyberhades.com/2011/09/09/er-docu-der-finde-la-historia-de-las-matematicas-hacia-el-infinito-y-mas-alla/</link>
+				<pubDate>Fri, 09 Sep 2011 10:41:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/09/er-docu-der-finde-la-historia-de-las-matematicas-hacia-el-infinito-y-mas-alla/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.megavideo.com/v/WOTF35HA792a2e634e9943c6eb652f0dcd5b8be6&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.megavideo.com/v/WOTF35HA792a2e634e9943c6eb652f0dcd5b8be6&#34; type=&#34;application/x-shockwave-flash&#34; allowfullscreen=&#34;true&#34; width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: La historia de las matemáticas - Las fronteras del espacio</title>
+				<link>https://www.cyberhades.com/2011/09/02/er-docu-der-finde-la-historia-de-las-matematicas-las-fronteras-del-espacio/</link>
+				<pubDate>Fri, 02 Sep 2011 10:36:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/02/er-docu-der-finde-la-historia-de-las-matematicas-las-fronteras-del-espacio/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.megavideo.com/v/PQYO55Z779f8b9c1d3d2af0ac5846c78b5e8cf39&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.megavideo.com/v/PQYO55Z779f8b9c1d3d2af0ac5846c78b5e8cf39&#34; type=&#34;application/x-shockwave-flash&#34; allowfullscreen=&#34;true&#34; width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: La historia de las matemáticas - El genio del este</title>
+				<link>https://www.cyberhades.com/2011/08/26/er-docu-der-finde-la-historia-de-las-matematicas-el-genio-del-este/</link>
+				<pubDate>Fri, 26 Aug 2011 10:33:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/26/er-docu-der-finde-la-historia-de-las-matematicas-el-genio-del-este/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.megavideo.com/v/R9VD9EFIf581c54d720d35e77a6886995f114ace&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.megavideo.com/v/R9VD9EFIf581c54d720d35e77a6886995f114ace&#34; type=&#34;application/x-shockwave-flash&#34; allowfullscreen=&#34;true&#34; width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: La historia de las matemáticas - El lenguaje del universo</title>
+				<link>https://www.cyberhades.com/2011/08/19/er-docu-der-finde-la-historia-de-las-matematicas-el-lenguaje-del-universo/</link>
+				<pubDate>Fri, 19 Aug 2011 13:22:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/19/er-docu-der-finde-la-historia-de-las-matematicas-el-lenguaje-del-universo/</guid>
+				<description>&lt;p&gt;&lt;object width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.megavideo.com/v/LC2IHQVI29dff68665a0bd56b35becd8e83b4984&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.megavideo.com/v/LC2IHQVI29dff68665a0bd56b35becd8e83b4984&#34; type=&#34;application/x-shockwave-flash&#34; allowfullscreen=&#34;true&#34; width=&#34;600&#34; height=&#34;369&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Captchas para los más listos de la clase</title>
+				<link>https://www.cyberhades.com/2011/03/08/captchas-para-los-mas-listos-de-la-clase/</link>
+				<pubDate>Tue, 08 Mar 2011 11:45:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/08/captchas-para-los-mas-listos-de-la-clase/</guid>
+				<description>&lt;p&gt;Muy curioso &lt;a href=&#34;http://latimesblogs.latimes.com/technology/2011/03/web-security-against-hackers-and-spammers-advanced-math-captcha.html&#34;&gt;este artículo&lt;/a&gt; del LA Times, donde la gente de &lt;a href=&#34;http://www.irb.hr/en/geninfo/&#34; target=&#34;_self&#34;&gt;Ruđer Bošković Institute&lt;/a&gt; (Croacia) hace uso de las matemáticas para asegurarse que el registro en su servicio &lt;a href=&#34;http://random.irb.hr/signup.php&#34; target=&#34;_self&#34;&gt;Quantum Random Bit Generator&lt;/a&gt; es hecho por una persona y no una máquina, robot, etc. Lo que conocemos como &lt;a href=&#34;http://es.wikipedia.org/wiki/Captcha&#34;&gt;Captcha&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Este el ejemplo que podemos ver en el artículo original:&lt;/p&gt;&#xA;&lt;a title=&#34;6a00d8341c630a53ef014e5fa2fa26970c-pi, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/6a00d8341c630a53ef014e5fa2fa26970c-pi_5508237634_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/6a00d8341c630a53ef014e5fa2fa26970c-pi_5508237634_o_opt.jpg&#34; alt=&#34;6a00d8341c630a53ef014e5fa2fa26970c-pi&#34; width=&#34;424&#34; height=&#34;247&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;O este es el que me salió a mi:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a title=&#34;captcha_maths.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captcha_mathspng_5507643697_o_opt.png&#34;&gt; &lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captcha_mathspng_5507643697_o_opt.png&#34; alt=&#34;captcha_maths.png&#34; width=&#34;455&#34; height=&#34;238&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

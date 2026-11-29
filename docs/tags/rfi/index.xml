@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rfi on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rfi/</link>
+		<description>Recent content in Rfi on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 16 Jan 2010 07:00:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rfi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Seguridad Web ¿eres parte del problema?</title>
+				<link>https://www.cyberhades.com/2010/01/16/seguridad-web-%c2%bferes-parte-del-problema/</link>
+				<pubDate>Sat, 16 Jan 2010 07:00:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/16/seguridad-web-%c2%bferes-parte-del-problema/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/vulnerable.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11355 aligncenter&#34; title=&#34;vulnerable&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/vulnerable.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;255&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La empresa &lt;strong&gt;&lt;a href=&#34;http://www.cenzic.com/&#34;&gt;Cenzic&lt;/a&gt;&lt;/strong&gt; ha elaborado un completo informe detallando las amenazas y los números relacionados con la seguridad Web en 2009. Puedes descargar todo el documento en PDF desde &lt;a href=&#34;http://www.cenzic.com/downloads/Cenzic_AppSecTrends_Q1-Q2-2009.pdf&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Voy a intentar hacer un pequeño resúmen con lo más interesante de este fantástico artículo de &lt;a href=&#34;http://www.smashingmagazine.com&#34;&gt;Smashing Magazine&lt;/a&gt;. Voy a mantener en inglés el nombre de los ataques para evitar confusiones, ya que es su terminología habitual.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Lo primero es saber que significa &lt;strong&gt;URI&lt;/strong&gt;: &lt;a href=&#34;http://es.wikipedia.org/wiki/Uniform_Resource_Identifier&#34;&gt;Uniform Resource Identifier&lt;/a&gt;. Es la forma en la que introduces la ruta de un fichero en una URL en tu navegador, por ejemplo: &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DVWA</title>
+				<link>https://www.cyberhades.com/2009/05/27/dvwa/</link>
+				<pubDate>Wed, 27 May 2009 22:33:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/27/dvwa/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-1335&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34; alt=&#34;hack&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&#xA;&lt;p&gt;DVWA o Damn Vulnerable Web Application es una aplicación web con ciertas vulnerabilidades creadas a propósito. Es una aplicación ideal para enseñar técnicas de penetración o incluso para nuestra práctica personal.&#xA;Entre otras, estas son algunas de las vulnerabilidades que puedes encontrar:&lt;/p&gt;&#xA;&lt;p&gt;SQL Injection&#xA;XSS (Cross Site Scripting)&#xA;LFI (Local File Inclusion)&#xA;RFI (Remote File Inclusion)&#xA;Command Execution&#xA;Upload Script&#xA;Login Brute Force&lt;/p&gt;&#xA;&lt;p&gt;Muy importante, no instales esta aplicación en tu hosting o algún otro host público a menos que sepas lo que estás haciendo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

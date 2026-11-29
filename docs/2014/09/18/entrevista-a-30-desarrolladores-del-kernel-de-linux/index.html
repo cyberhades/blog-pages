@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Entrevista a 30 desarrolladores del kernel de Linux | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Entrevista a 30 desarrolladores del kernel de Linux</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>3 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2014-09-18T03:00:33&#43;00:00">18 de septiembre de 2014</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/programaci%C3%B3n/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Programación
+    </a>
+    
+    <a href="/categories/linux/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Linux
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><a title="linuxfoundation.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linuxfoundationjpg_15250540706_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linuxfoundationjpg_15250540706_o_opt.jpg" alt="linuxfoundation.jpg" width="500" height="365" /></a>
+<p>En <a href="http://www.linux.com">Linux.com</a> tienen una buena recopilación de <a href="http://www.linux.com/news/special-feature/linux-developers">entrevistas hechas a 30 desarrolladores del núcleo de Linux</a>.
+A todos ellos se le hacen las mismas preguntas:</p>
+<ul>
+	<li>What's your name? <em>¿Cómo te llamas?</em></li>
+	<li>What role do you play in the community and/or what subsystem(s) do you work on? <em>¿Cual es tu papel en la comunidad y en que subsistema/s trabajas?</em></li>
+	<li>Where do you get your paycheck? <em>¿Quién te paga?</em></li>
+	<li>What part of the world do you live in? Why there? <em>¿En qué parte del mundo vives? ¿Por qué?</em></li>
+	<li>What are your favorite productivity tools for software development? What do you run on your desktop? <em>¿Cuales son tus herramientas de productividad favoritas en el desarrollo de software? ¿Qué aplicaciones usas en tu escritorio?</em></li>
+	<li>How did you get involved in Linux kernel development? <em>¿Cómo te involucraste en el desarrollo del núcleo de Linux?</em></li>
+	<li>What keeps you interested in it? <em>¿Qué mantiene tu interés en el mismo?</em></li>
+	<li>What's the most amused you've ever been by the collaborative development process (flame war, silly code submission, amazing accomplishment)? <em>¿Qué es lo que más te a sorprendido en el proceso de desarrollo colaborativo (discusiones, envío de código estúpido, logros impresionantes)?</em></li>
+	<li>What's your advice for developers who want to get involved? <em>¿Qué le aconsejarías a los desarrolladores que quieren involucrarse?</em></li>
+	<li>What do you listen to when you code? <em>¿Qué escuchas cuando programas?</em></li>
+	<li>What mailing list or IRC channel will people find you hanging out at? What conference(s)? <em>¿En qué listas de correo o canales de IRC te podrían encontrar la gente? ¿Qué conferencia/s?</em></li>
+</ul>
+Más o menos cómo la sección que tenemos aquí <a href="http://www.cyberhades.com/category/y-tu-de-que-vas/">¿Y tú de qué vas?</a> ;) En la por cierto muy pronto publicaremos una nueva entrevista.
+<p>Los 30 entrevistados (por <a href="http://www.linux.com/community/forums/person/714">Jennifer Cloer</a>) son los siguientes:</p>
+<ul>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/692065-30-linux-kernel-developers-in-30-weeks-paul-mckenney">Paul McKenney</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/690132-30-linux-kernel-developers-in-30-weeks-frederic-weisbecker">Frédéric Weisbecker</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/687760-30-linux-kernel-developers-in-30-weeks-herbert-xu">Herbert Xu</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/681876-30-linux-kernel-developers-in-30-weeks-chris-mason">Chris Mason</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/678568-30-linux-kernel-developers-in-30-weeks-james-bottomley">James Bottomley</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/675462-30-linux-kernel-developers-in-30-weeks-john-stultz">John Stultz</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/671986-30-linux-kernel-developers-in-30-weeks-jonathan-corbet">Jonathan Corbet</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/668945-30-linux-kernel-developers-in-30-weeks-glauber-costa">Glauber Costa</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/661550-30-linux-kernel-developers-in-30-weeks-stephen-hemminger">Stephen Hemminger</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/658135-30-linux-kernel-developers-in-30-weeks-steven-rostedt">Steven Rostedt</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/654773-30-linux-kernel-developers-in-30-weeks-h-peter-anvin">H. Peter Anvin</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/650969-30-linux-kernel-developers-in-30-weeks-chuck-lever">Chuck Lever</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/647152-30-linux-kernel-developers-in-30-weeks-jii-kosina">Jiří Kosina</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/643896-30-linux-kernel-developers-in-30-weeks-laurent-pinchart">Laurent Pinchart</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/639937-30-linux-kernel-developers-in-30-weeks-jiri-slaby">Jiri Slaby</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/636068-30-linux-kernel-developers-in-30-weeks-mauro-carvalho-chehab">Mauro Carvalho Chehab</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/632197-30-linux-kernel-developers-in-30-weeks-ben-hutchings">Ben Hutchings</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/628861-30-linux-kernel-developers-in-30-weeks-julia-lawall">Julia Lawall</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/625096-30-linux-kernel-developers-in-30-weeks-martin-petersen">Martin Petersen</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/621467-30-linux-kernel-developers-in-30-weeks-johannes-berg">Johannes Berg</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/617588-30-linux-kernel-developers-in-30-weeks-john-linville">John Linville</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/614376-30-linux-kernel-developers-in-30-weeks-arnd-bergmann">Arnd Bergmann</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/611198-30-linux-kernel-developers-in-30-weeks-alan-cox">Alan Cox</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/608231-30-linux-kernel-developers-in-30-weeks-paul-mundt">Paul Mundt</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/603963-30-linux-kernel-developers-in-30-weeks-dave-jones">Dave Jones</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/600241-30-linux-kernel-developers-in-30-weeks-greg-kroah-hartman">Greg Kroah-Hartman</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/597138-30-linux-kernel-developers-in-30-weeks-jean-delvare">Jean Delvare</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/593966-30-linux-kernel-developers-in-30-weeks-sarah-sharp">Sarah Sharp</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/591039-30-linux-kernel-developers-in-30-weeks-thomas-gleixner">Thomas Gleixner</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/587846-30-linux-kernel-developers-in-30-weeks-linus-torvalds">Linus Torvalds</a></li>
+</ul>
+Las entrevistas son muy amena y muy curiosas y también podemos que empresas hay detrás subvencionado el desarrollo de Linux.
+<p>Han empezado una nueva serie de entrevistas, pero estas vez enforcada al escritorio de trabajo. En estos momentos solo tienen a cuatro entrevistados:</p>
+<ul>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/765975-30-linux-kernel-developer-work-spaces-in-30-weeks-jes-sorensen">Jes Sorensen</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/722958-30-linux-kernel-developer-workspaces-in-30-weeks-shuah-khan">Shuah Khan</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/722040-30-linux-kernel-developer-workspaces-in-30-weeks-steve-rostedt">Steve Rostedt</a></li>
+	<li><a href="http://www.linux.com/news/special-feature/linux-developers/717573-30-linux-kernel-developer-workspaces-in-30-weeks-greg-kroah-hartman">Greg Kroah-Hartman</a></li>
+</ul>
+En esta nueva serie las preguntas usadas son:
+<ul>
+	<li>What do you like most about your work space? <em>¿Qué es lo que más te gusta de tu espacio de trabajo?</em></li>
+	<li>What do you like least? <em>¿Qué es lo que menos te gusta?</em></li>
+	<li>What's the oddest work space you've ever used? <em>¿Cual es el espacio de trabaja más raro que hayas usado?</em></li>
+</ul></article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/entrevistas/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Entrevistas
+      </a>
+        <a href="/tags/desarrollaodres/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Desarrollaodres
+      </a>
+        <a href="/tags/kernel/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Kernel
+      </a>
+        <a href="/tags/nucleo/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Nucleo
+      </a>
+        <a href="/tags/linux/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Linux
+      </a>
+        <a href="/tags/programadores/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Programadores
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

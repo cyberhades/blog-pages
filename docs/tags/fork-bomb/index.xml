@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fork Bomb on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fork-bomb/</link>
+		<description>Recent content in Fork Bomb on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 29 Aug 2008 12:13:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fork-bomb/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Comandos Linux peligrosos, bombas fork y otros</title>
+				<link>https://www.cyberhades.com/2008/08/29/comandos-linux-peligrosos-bombas-fork-y-otros/</link>
+				<pubDate>Fri, 29 Aug 2008 12:13:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/08/29/comandos-linux-peligrosos-bombas-fork-y-otros/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/08/forkbomb_1_original.png&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-1173&#34; title=&#34;forkbomb_1_original&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/08/forkbomb_1_original-300x166.png&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;166&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Excelente artículo donde nos muestran los comandos Linux más peligrosos que debes de usar con mucha precaución:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.arsgeek.com/2008/08/28/things-you-should-never-ever-type-in-linux-ever/&#34;&gt;&#xA;&lt;a href=&#34;http://www.arsgeek.com/2008/08/28/things-you-should-never-ever-type-in-linux-ever/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.arsgeek.com/2008/08/28/things-you-should-never-ever-type-in-linux-ever/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Un ejemplo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;&lt;span style=&#34;color: #c0c0c0;&#34;&gt;rm -rf /&lt;/span&gt;&lt;/strong&gt;  - Borra todos los ficheros de un directorio, TODOS.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #c0c0c0;&#34;&gt;&lt;strong&gt;rm -rf .&lt;/strong&gt; &lt;/span&gt;- Borra todo el directorio&lt;/p&gt;&#xA;&lt;p&gt;&lt;span&gt;&lt;strong&gt;&lt;span style=&#34;color: #c0c0c0;&#34;&gt;rm -rf *&lt;/span&gt;&lt;/strong&gt; - &lt;span&gt;Borra todos los ficheros visibles (no ocultos) de un directorio&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;&lt;span style=&#34;color: #c0c0c0;&#34;&gt;rm -rf .*&lt;/span&gt;&lt;/strong&gt; - Borra todos los ficheros ocultos que empiezan con un &amp;lsquo;.&amp;rsquo;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

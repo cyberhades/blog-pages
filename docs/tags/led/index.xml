@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>LED on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/led/</link>
+		<description>Recent content in LED on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 12 Jul 2011 03:33:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/led/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bata televisión de 60&#34;</title>
+				<link>https://www.cyberhades.com/2011/07/12/bata-television-de-60/</link>
+				<pubDate>Tue, 12 Jul 2011 03:33:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/12/bata-television-de-60/</guid>
+				<description>&lt;a title=&#34;video-coat-1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/video-coat-1jpg_5928638718_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/video-coat-1jpg_5928638718_o_opt.jpg&#34; alt=&#34;video-coat-1.jpg&#34; width=&#34;294&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Has leído bien, esto que ves es una bata de laboratorio con una televisión LED integrada. Tiene una resolución de 160x140 pixeles, con un tamaño de  0.3&amp;quot; (7.62mm) por pixel o punto, formando así una televisión de 60&amp;quot; de tamaño.&lt;/p&gt;&#xA;&lt;p&gt;Aquí tienes un vídeo de demostración:&lt;/p&gt;&#xA;&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/jtSm8Oom2n4?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Ahora a ver quien los tiene bien puestos para salir a la calle con la batita y un peli guarra :D&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Pong con Arduino en una matriz de LED</title>
+				<link>https://www.cyberhades.com/2010/02/22/pong-con-arduino-en-una-matriz-de-led/</link>
+				<pubDate>Mon, 22 Feb 2010 16:24:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/22/pong-con-arduino-en-una-matriz-de-led/</guid>
+				<description>&lt;p&gt; &lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;431&#34; height=&#34;304&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/hLkp5PraMIw&amp;amp;rel=0&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;431&#34; height=&#34;304&#34; src=&#34;http://www.youtube.com/v/hLkp5PraMIw&amp;amp;rel=0&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;El autor usa un &lt;a href=&#34;http://es.wikipedia.org/wiki/MIDI&#34;&gt;puerto de comunicaciones MIDI &lt;/a&gt;conectada a una matriz de LED de 32x32, todo controlado por un &lt;a href=&#34;http://www.cyberhades.com/?s=arduino&#34;&gt;Arduino&lt;/a&gt;. Luego usa una &lt;strong&gt;mesa de mezclas&lt;/strong&gt; con los potenciómetros motorizados, que le dá un toque más espectacular al juego clásico del &lt;a href=&#34;http://es.wikipedia.org/wiki/Pong&#34;&gt;Pong&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Web del autor y proyecto:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://retrointerfacing.com/?p=334&#34;&gt;retrointerfacing&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Jugando a Super Mario Bros en una pantalla de 8x8</title>
+				<link>https://www.cyberhades.com/2009/12/13/jugando-a-super-mario-bros-en-una-pantalla-de-8x8/</link>
+				<pubDate>Sun, 13 Dec 2009 14:00:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/13/jugando-a-super-mario-bros-en-una-pantalla-de-8x8/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;489&#34; height=&#34;346&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/cB6vSHDDdhI&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;489&#34; height=&#34;346&#34; src=&#34;http://www.youtube.com/v/cB6vSHDDdhI&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Has leido bien, &lt;strong&gt;una pantalla de LEDs de 8x8 y un pic&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Hay que tener un poco de imaginación pero si lo miras un rato, al final se parece y todo.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hackaday.com/2009/12/08/ledboy-super-pixel-brothers/&#34;&gt;HackADay&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lámparas LED&#39;s para transmitir información a móviles</title>
+				<link>https://www.cyberhades.com/2009/11/25/lamparas-leds-para-transmitir-informacion-a-moviles/</link>
+				<pubDate>Wed, 25 Nov 2009 14:50:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/25/lamparas-leds-para-transmitir-informacion-a-moviles/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10156 alignnone&#34; title=&#34;led&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/led.png&#34; alt=&#34;led&#34; width=&#34;500&#34; height=&#34;334&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Toshiba y NEC,&lt;/strong&gt; sus creadores, ya hablan de que serán los futuros sustitutos de los &lt;strong&gt;Códigos QR. &lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt; &lt;/strong&gt;&#34;El sujeto debe posicionarse a unos 5 metros (o mayor distancia si el anuncio lo necesita) del &lt;span&gt;LED&lt;/span&gt; emisor, apuntar con un teléfono con la capacidad de recibir su luz, y de esta forma establecer comunicación y recibir la información.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El &lt;span&gt;LED&lt;/span&gt; es capaz de &lt;strong&gt;parpadear  4 millones de veces por segundo&lt;/strong&gt;, y que es posible modificar en tiempo de ejecución esta frecuencia para cambiar el contenido que se está emitiendo a los lectores.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Sustituyendo el asfalto por paneles solares, Solar Roadways</title>
+				<link>https://www.cyberhades.com/2009/09/26/sustituyendo-el-asfalto-por-paneles-solares-solar-roadways/</link>
+				<pubDate>Sat, 26 Sep 2009 01:45:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/26/sustituyendo-el-asfalto-por-paneles-solares-solar-roadways/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8580 aligncenter&#34; title=&#34;SolarRoadway-300x225&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/SolarRoadway-300x225.gif&#34; alt=&#34;SolarRoadway-300x225&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues sí, he leido en &lt;a href=&#34;http://www.smorgasbord.net/are-solar-roadways-in-the-future/&#34;&gt;Smorgasbord.net&lt;/a&gt; que hay una compañía llamada &#34;&lt;a href=&#34;http://solarroadways.com/index.html&#34;&gt;Solar Roadway&lt;/a&gt;&#34; que está proponiendo s&lt;span style=&#34;text-decoration: underline;&#34;&gt;ustituir todo el asfalto de las carreteras y cambiarlos por paneles solares&lt;/span&gt; un poco especiales.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si se llevara a cabo, &lt;strong&gt;EEUU&lt;/strong&gt; &lt;span style=&#34;text-decoration: underline;&#34;&gt;tendrá tres veces más energía gratis disponible&lt;/span&gt;, eso sí, lo de gratis es relativo ya que &lt;strong&gt;cada panel solar cuesta 7.000$&lt;/strong&gt; y sólo tiene &lt;strong&gt;30,5 x 30,5 cm&lt;/strong&gt;. Pero de todas formas la idea es bastante interesante, ya que se obtendría energía limpia y barata (cuando se abaraten los costes de fabricación de dichos paneles).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

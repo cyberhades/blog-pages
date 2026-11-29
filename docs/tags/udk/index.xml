@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>UDK on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/udk/</link>
+		<description>Recent content in UDK on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 08 Nov 2009 18:17:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/udk/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>UDK: Unreal Development Kit, disponible y gratuito</title>
+				<link>https://www.cyberhades.com/2009/11/08/udk-unreal-development-kit-disponible-y-gratuito/</link>
+				<pubDate>Sun, 08 Nov 2009 18:17:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/08/udk-unreal-development-kit-disponible-y-gratuito/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;474&#34; height=&#34;332&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/YNNhZrE1KN8&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;474&#34; height=&#34;332&#34; src=&#34;http://www.youtube.com/v/YNNhZrE1KN8&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Has querido siempre hacer un juego como el fantástico &lt;a href=&#34;http://es.wikipedia.org/wiki/Gears_of_War&#34;&gt;Gears of War &lt;/a&gt;o &lt;a href=&#34;http://es.wikipedia.org/wiki/Unreal_Tournament&#34;&gt;Unreal Tournament&lt;/a&gt;?, pues ya no tienes excusa. &lt;a href=&#34;http://www.epicgames.com/&#34;&gt;Epic&lt;/a&gt; ha puesto a disposición de manera &lt;strong&gt;gratuita&lt;/strong&gt; (eso sí, no comercial) de su kit de desarrollo de juegos &lt;a href=&#34;http://udk.com/features.html&#34;&gt;UDK&lt;/a&gt;. Esto quiere decir que tienes el potencial del motor del &lt;a href=&#34;http://www.unrealtournament.com/&#34;&gt;Unreal 3&lt;/a&gt; para crear escenas, juegos o lo que quieras.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; &lt;img class=&#34;size-full wp-image-9608    alignnone&#34; title=&#34;udk&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/udk.jpg&#34; alt=&#34;udk&#34; width=&#34;448&#34; height=&#34;252&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Este kit contiene todo lo que necesitas para crear juegos, visualizaciones avanzadas o simulaciones en 3D&lt;/strong&gt;. Tiene un completo entorno de edición desde el cual controlas todas las funciones del kit. Además tiene un poderoso &lt;span style=&#34;text-decoration: underline;&#34;&gt;lenguaje script&lt;/span&gt; (UnrealScript) de alto nivel para construir todo lo que quieras. Por otro lado incluye toda la &lt;span style=&#34;text-decoration: underline;&#34;&gt;física del mundo real, dinámica de fluidos, cuerpos&lt;/span&gt;, etc ... Terreno, vegetación, nieve también están incluidos en el kit de desarrollo. Y para colmo, incluye también &lt;span style=&#34;text-decoration: underline;&#34;&gt;conectividad LAN&lt;/span&gt; para juegos en red.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

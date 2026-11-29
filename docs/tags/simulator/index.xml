@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Simulator on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/simulator/</link>
+		<description>Recent content in Simulator on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 23 Aug 2011 22:42:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/simulator/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Editor de ensamblador MIPS con simulador incluido</title>
+				<link>https://www.cyberhades.com/2011/08/23/editor-de-ensamblador-mips-con-simulador-incluido/</link>
+				<pubDate>Tue, 23 Aug 2011 22:42:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/23/editor-de-ensamblador-mips-con-simulador-incluido/</guid>
+				<description>&lt;a title=&#34;mars.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/marsjpg_6074493772_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/marsjpg_6074493772_o_opt.jpg&#34; alt=&#34;mars.jpg&#34; width=&#34;500&#34; height=&#34;301&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/&#34;&gt;MARS&lt;/a&gt; (MIPS Assembler and Runtime Simulator) es un &lt;a href=&#34;http://es.wikipedia.org/wiki/Entorno_de_desarrollo_integrado&#34;&gt;IDE&lt;/a&gt; (entorno de desarrollo integrado) que soporta el lenguaje ensamblador &lt;a href=&#34;http://es.wikipedia.org/wiki/MIPS_(procesador)&#34;&gt;MIPS&lt;/a&gt; y además integra un simulador de ejecución a la vez.&lt;/p&gt;&#xA;&lt;p&gt;Es un proyecto orientado a la enseñanza. Está escrito en Java y requiere por lo menos la versión 1.5 de éste. Algunas de las características son:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Depuración paso a paso&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Permite editar múltiples ficheros (pestañas)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Uso de breakpoints&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mostrar los valores en hexadecimal o decimal&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Línea de comandos para evaluación rápida de los programas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Control de velocidad de ejecución&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Registros de coma flotante&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Para ver las características por cada versión liberada: &lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/features_3_0.htm&#34;&gt;aquí&lt;/a&gt;.&#xA;&lt;p&gt;Lo puedes descargar desde &lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/download.htm&#34;&gt;esta página&lt;/a&gt;. Y &lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/tutorial.htm&#34;&gt;aquí&lt;/a&gt; tienes algo de documentación y algunos ejemplos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Simulador Enigma</title>
+				<link>https://www.cyberhades.com/2011/04/20/simulador-enigma/</link>
+				<pubDate>Wed, 20 Apr 2011 11:29:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/20/simulador-enigma/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ENIGMA cipher machine collection by brewbooks, on Flickr&#34; href=&#34;http://www.flickr.com/photos/brewbooks/3315685906/&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;http://farm4.static.flickr.com/3605/3315685906_c9b1f445d8.jpg&#34; alt=&#34;ENIGMA cipher machine collection&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;En &lt;a href=&#34;http://enigmaco.de/enigma/enigma.html&#34;&gt;este enlace&lt;/a&gt; podéis encontrar un simulador de una &lt;a href=&#34;http://es.wikipedia.org/wiki/Enigma_(m%C3%A1quina)&#34;&gt;máquina enigma&lt;/a&gt; (sigue este enlace si quieres saber más sobre esta máquina) de tres rotores escrito en flash.&lt;/p&gt;&#xA;&lt;p&gt;Además si sientes curiosidad por saber que tiene que ver esta máquina con los Caballeros del Zodiaco, echa un vistazo a &lt;a href=&#34;http://www.elladodelmal.com/2011/04/da-vinci-myth-code-mensajes-ocultos-en.html&#34;&gt;esta entrada de elladodelmal&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

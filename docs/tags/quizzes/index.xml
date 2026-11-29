@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Quizzes on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/quizzes/</link>
+		<description>Recent content in Quizzes on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 28 Nov 2013 11:57:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/quizzes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Cuánto sabes de C&#43;&#43;11?</title>
+				<link>https://www.cyberhades.com/2013/11/28/cuanto-sabes-de-c11/</link>
+				<pubDate>Thu, 28 Nov 2013 11:57:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/28/cuanto-sabes-de-c11/</guid>
+				<description>&lt;a title=&#34;quiz_fond.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/quiz_fondjpg_11099161863_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;quiz_fond.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/quiz_fondjpg_11099161863_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Pues eso, ¿Cuánto sabes de &lt;a href=&#34;http://es.wikipedia.org/wiki/C%2B%2B11&#34;&gt;C++11&lt;/a&gt;? Si quieres poner a prueba tus conocimientos, en &lt;a href=&#34;http://cppquiz.org&#34;&gt;cppquiz.org&lt;/a&gt; tienes un buen número de preguntas o &lt;em&gt;quizzes&lt;/em&gt; que te pondrán a prueba.&lt;/p&gt;&#xA;&lt;p&gt;Las preguntas se presentan como pequeños fragmentos de código, en los que tienes averiguar cual es la salida de los mismos o si hay algún tipo de error. Idealmente debes responder de memoria, es decir, sin copiar, compilar y ejecutar el código en tu sistema. Esto te dará una buena idea de la solidez de tus conocimientos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

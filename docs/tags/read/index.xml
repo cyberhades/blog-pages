@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Read on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/read/</link>
+		<description>Recent content in Read on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Jul 2013 04:47:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/read/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lectura de RFCs desde la línea de comandos</title>
+				<link>https://www.cyberhades.com/2013/07/22/lectura-de-rfcs-desde-la-linea-de-comandos/</link>
+				<pubDate>Mon, 22 Jul 2013 04:47:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/22/lectura-de-rfcs-desde-la-linea-de-comandos/</guid>
+				<description>&lt;a title=&#34;rfc868time-protocol.gif, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rfc868time-protocolgif_9338374473_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;rfc868time-protocol.gif&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rfc868time-protocolgif_9338374473_o_opt.gif&#34; width=&#34;395&#34; height=&#34;171&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los &lt;a href=&#34;http://es.wikipedia.org/wiki/Request_for_Comments&#34;&gt;RFC&lt;/a&gt; (Request For Comments) o petición de comentarios, son unos documentos sobre internet y los distintos protocolos que la conectan. Es la &amp;ldquo;documentación oficial&amp;rdquo; de los protocolos estándar en los que está construida la red de redes.&lt;/p&gt;&#xA;&lt;p&gt;Si alguna vez has querido o quieres crear tu propio servidor &lt;a href=&#34;http://www.ietf.org/rfc/rfc959.txt&#34;&gt;FTP&lt;/a&gt;, &lt;a href=&#34;http://tools.ietf.org/rfc/rfc821.txt&#34;&gt;SMTP&lt;/a&gt;, &lt;a href=&#34;http://tools.ietf.org/rfc/rfc1725.txt&#34;&gt;POP&lt;/a&gt;, &lt;a href=&#34;http://www.ietf.org/rfc/rfc1035.txt&#34;&gt;DNS&lt;/a&gt;, etc. Los RFCs son tu punto principal de referencia, ya que para que tu servidor cumpla con los estándares definidos en dichos documentos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Escucha el kernel de Linux</title>
+				<link>https://www.cyberhades.com/2010/11/30/escucha-el-kernel-de-linux/</link>
+				<pubDate>Tue, 30 Nov 2010 05:08:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/30/escucha-el-kernel-de-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;linux_fm by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linux_fm_5219483671_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linux_fm_5219483671_o_opt.jpg&#34; alt=&#34;linux_fm&#34; width=&#34;500&#34; height=&#34;81&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.linux.fm/&#34;&gt;Linux.fm&lt;/a&gt; es una web que aleatoriamente selecciona un módulo de la versión actual del kernel de Linux y usando &lt;a href=&#34;http://espeak.sourceforge.net/&#34;&gt;eSpeak&lt;/a&gt;, un sintetizador de voz de código abierto, lee el código fuente del fichero o módulo seleccionado.&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://idle.slashdot.org/story/10/11/28/163218/Linux-Radio?from=rss&#34;&gt;Slashdot&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Disfruta la lectura de tus noticias favoritas</title>
+				<link>https://www.cyberhades.com/2010/03/05/disfruta-la-lectura-de-tus-noticias-favoritas/</link>
+				<pubDate>Fri, 05 Mar 2010 01:46:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/05/disfruta-la-lectura-de-tus-noticias-favoritas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12538  aligncenter&#34; title=&#34;easy-to-read&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/easy-to-read.jpg&#34; alt=&#34;&#34; width=&#34;354&#34; height=&#34;330&#34; /&gt;&lt;/p&gt;&#xA;Eso es lo que nos permite este servicio llamado &lt;a href=&#34;http://lab.arc90.com/experiments/readability/&#34;&gt;Readability&lt;/a&gt;. Este servicio es super sencillo de usar y cambia la experiencia de la lectura en la web de forma astronómica, especialmente esas páginas cuya distribución y organización dejan mucho que desear y cuya lectura se hace casi imposible.&#xA;&lt;p&gt;La forma de usar este servicio es muy sencilla. Sólo tenéis que visitar su &lt;a href=&#34;http://lab.arc90.com/experiments/readability/&#34;&gt;página&lt;/a&gt;, seleccionar el estilo de lectura (ebook, periódico, novela, etc), el tamaño de la letra y el tipo de margen. Luego arrastras el botón que dice &amp;ldquo;Readability&amp;rdquo; a tu barra de marcadores (bookmarks). Una vez hecho sólo tienes que visitar tu &lt;a href=&#34;http://www.cyberhades.com/&#34;&gt;blog favorito&lt;/a&gt;, seleccionar la entrada que quieras leer y hacer click sobre el marcador (bookmarklet) que acabamos de crear.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Leyendo códigos de barra</title>
+				<link>https://www.cyberhades.com/2009/11/27/10182/</link>
+				<pubDate>Fri, 27 Nov 2009 17:06:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/27/10182/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-10184  aligncenter&#34; title=&#34;cyberhasdes_codigo_barras&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/cyberhasdes_codigo_barras-300x47.png&#34; alt=&#34;cyberhasdes_codigo_barras&#34; width=&#34;300&#34; height=&#34;47&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como mucho de ustedes sabrán, códigos de barras hay de varios tipos. Tenemos los lineales y los bi-dimensionales. Dentro de estas dos categorías tenemos varios tipos: EAN, Code 128, Code 39, etc. En la &lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_de_barras&#34;&gt;wikipedia&lt;/a&gt; tenéis más información sobre cada tipo.&lt;/p&gt;&#xA;&lt;p&gt;En esta entrada voy a intentar explicar como leer un código de barras del tipo Code 39 con tus propios ojos.&lt;/p&gt;&#xA;&lt;p&gt;El tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Code_39&#34;&gt;Code 39&lt;/a&gt; pertenece a la categoría lineal. De esos con barritas blancas y negras. Para simplificar nuestro ejemplo, trabajaremos sólo con números, aunque estos códigos también soportan caracteres alfanuméricos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

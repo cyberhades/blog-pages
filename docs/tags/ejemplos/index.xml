@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ejemplos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ejemplos/</link>
+		<description>Recent content in Ejemplos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 10 Jan 2015 18:56:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ejemplos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Herramientas de seguridad para Android</title>
+				<link>https://www.cyberhades.com/2015/01/10/herramientas-de-seguridad-para-android/</link>
+				<pubDate>Sat, 10 Jan 2015 18:56:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/01/10/herramientas-de-seguridad-para-android/</guid>
+				<description>&lt;a title=&#34;android-malware.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android-malwarejpg_15627241823_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android-malwarejpg_15627241823_o_opt.jpg&#34; alt=&#34;android-malware.jpg&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Como todos ya sabemos el mercado móvil está dominado por dispositivos que corren Android. Esto lo hace objetivo prioritario para los creadores de malware. Prácticamente la misma historia por la que Windows es el más atacado, no por que sea menos seguro que el resto, sino porque es el que más cuota de mercado abarca.&lt;/p&gt;&#xA;&lt;p&gt;Por lo tanto no es de estrañar que los investigadores sobre seguridad también se vuelquen en él.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Complementa las man pages con ejemplos</title>
+				<link>https://www.cyberhades.com/2014/01/29/complementa-las-man-pages-con-ejemplos/</link>
+				<pubDate>Wed, 29 Jan 2014 07:00:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/29/complementa-las-man-pages-con-ejemplos/</guid>
+				<description>&lt;a title=&#34;bropages.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bropagespng_12198812223_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;bropages.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bropagespng_12198812223_o_opt.png&#34; width=&#34;500&#34; height=&#34;245&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La expresión: una imagen vale más que mil palabras, la podríamos trasponer en muchas ocasiones a: un ejemplo vale más que 1000 líneas de documentación.&lt;/p&gt;&#xA;&lt;p&gt;Y es que cuando necesitamos ejecutar algún comando y no nos acordamos de la sintaxis o los parámetros del mismo todo lo que queremos ver es un ejemplo que nos refresque un poco la memoria y no leernos la documentación del comando en sí o la ayuda, que en muchos casos es extensa y poco comprensible.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Matemáticas y programación</title>
+				<link>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</link>
+				<pubDate>Sun, 07 Oct 2012 11:37:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cavernas_8062273155_o_opt.jpg&#34; alt=&#34;Cavernas&#34; width=&#34;526&#34; height=&#34;527&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Creación de una &#34;cueva&#34; usando un algoritmo explicado en el artículo llamado: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;Excelente blog llamado:&#xA;&lt;p id=&#34;site-title&#34;&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Math ∩ Programming&#34; href=&#34;http://jeremykun.wordpress.com/&#34; rel=&#34;home&#34;&gt;Math ∩ Programming&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En él puedes encontrar artículos donde explican primero &lt;strong&gt;conceptos y algoritmos matemáticos y luego  su respectiva implementación en un lenguaje de programación&lt;/strong&gt;.&lt;/p&gt;&#xA;Desde &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/09/16/trees-a-primer/&#34;&gt;árboles de decisión&lt;/a&gt; pasando teoría sobre el &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/PageRank&#34;&gt;Page Rank&lt;/a&gt; de Google y también con artículos curiosos como este llamado &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/03/15/learning-programming-zombies/&#34;&gt;Learning Programming-Finger Painting and Killing Zombies&lt;/a&gt;.&#xA;&lt;p&gt;Pero el que más me ha gustado es: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;. En él se explica cómo realizar cuevas para mazmorras de juegos de aventuras usando&lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2011/06/29/conways-game-of-life/&#34;&gt; autómatas celulares&lt;/a&gt;. Genial.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los mejores comandos de commandlinefu.com</title>
+				<link>https://www.cyberhades.com/2012/06/26/los-mejores-comandos-de-commandlinefu-com/</link>
+				<pubDate>Tue, 26 Jun 2012 23:13:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/26/los-mejores-comandos-de-commandlinefu-com/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.commandlinefu.com/commands/browse/sort-by-votes&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captura-de-pantalla-2012-06-27-a-las-000838_7450720388_o_opt.png&#34; alt=&#34;Captura de pantalla 2012-06-27 a la(s) 00.08.38&#34; width=&#34;610&#34; height=&#34;323&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Mi querido amigo &lt;em&gt;tuxotron&lt;/em&gt; &lt;a href=&#34;http://www.cyberhades.com/2009/02/05/command-line-fu/&#34;&gt;ya nos habló en su día&lt;/a&gt; de esta fantástica web donde &lt;strong&gt;los usuarios van publicando comandos Linux y la gente los vota en función de su utilidad ó espectacularidad.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os perdáis la &lt;strong&gt;clasificación de los más votados&lt;/strong&gt; os prometo que se aprende más echando un vistazo a esta lista que estudiar todo un libro de comandos Linux ;), espectacular:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>HTML Examples, ejemplos de código HTML </title>
+				<link>https://www.cyberhades.com/2012/03/24/html-examples-ejemplos-de-codigo-html/</link>
+				<pubDate>Sat, 24 Mar 2012 14:56:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/24/html-examples-ejemplos-de-codigo-html/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/266px-html_svg_7010941959_o_opt.png&#34; alt=&#34;266px-HTML_svg&#34; width=&#34;266&#34; height=&#34;310&#34; /&gt;&#xA;(Imagen &lt;a href=&#34;http://commons.wikimedia.org/wiki/File:HTML.svg&#34;&gt;Wikipedia&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;A estas alturas ya todos conocéis en más o menos profundidad el &lt;a href=&#34;http://es.wikipedia.org/wiki/HTML&#34;&gt;lenguaje de marcado HTML&lt;/a&gt; (base de todas las páginas web de Internet), pero nunca viene mal tener a mano una web donde nos muestren &lt;strong&gt;ejemplos de código fuente más frecuentes&lt;/strong&gt; (como enlaces, imágenes, formateo de texto, etc)&lt;strong&gt; y el resultado de su ejecución&lt;/strong&gt;.&lt;/p&gt;&#xA;En la web de &lt;a href=&#34;http://www.w3schools.com/&#34;&gt;w3schools.com&lt;/a&gt;, puedes encontrar este genial enlace llamado &lt;a href=&#34;http://www.w3schools.com/html/html_examples.asp&#34;&gt;HTML Examples&lt;/a&gt;, en el cual puedes ver una gran variedad de ejemplos que pasamos a listar:&#xA;&lt;p&gt;Haz click abajo para ver el listado completo de ejemplos que nos ofrecen:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Diseño de escritorios y oficinas para geeks</title>
+				<link>https://www.cyberhades.com/2010/01/04/diseno-de-escritorios-y-oficinas-para-geeks/</link>
+				<pubDate>Mon, 04 Jan 2010 10:03:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/04/diseno-de-escritorios-y-oficinas-para-geeks/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/escritorios.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11092 aligncenter&#34; title=&#34;escritorios&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/escritorios.jpg&#34; alt=&#34;&#34; width=&#34;423&#34; height=&#34;336&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si quieres &lt;strong&gt;renovar tu espacio de trabajo en casa o en la oficina&lt;/strong&gt;, en &lt;a href=&#34;http://lifehacker.com/&#34;&gt;LifeHacker&lt;/a&gt; han creado una cuenta en &lt;a href=&#34;http://www.flickr.com&#34;&gt;Flickr&lt;/a&gt; donde &lt;span style=&#34;text-decoration: underline;&#34;&gt;sus lectores van subiendo fotos de sus despacho, escritorios, muebles, etc&lt;/span&gt; ... todo orientado a un buen diseño para el programador, diseñador, jugador, etc ...&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Hay muchos ejemplos que merece la pena ver sobre todo para sacar algunas ideas para casa.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Toda la galería en:&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.flickr.com/groups/lifehacker-workspace-showandtell/&#34;&gt;Lifehacker Workspace Show and Tell&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title>10 Técnicas impresionantes y ejemplos de animación con jQuery</title>
+				<link>https://www.cyberhades.com/2009/11/03/10-tecnicas-impresionantes-y-ejemplos-de-animacion-con-jquery/</link>
+				<pubDate>Tue, 03 Nov 2009 12:10:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/03/10-tecnicas-impresionantes-y-ejemplos-de-animacion-con-jquery/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;http://themeforest.s3.amazonaws.com/116_parallax/tutorial-source-files/tut-index.html&#34;&gt;&lt;img class=&#34;size-full wp-image-9494 aligncenter&#34; title=&#34;scrolling_background&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/scrolling_background.jpg&#34; alt=&#34;scrolling_background&#34; width=&#34;428&#34; height=&#34;172&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si programas páginas web, conoceras seguro &lt;a href=&#34;http://es.wikipedia.org/wiki/JQuery&#34;&gt;jQuery&lt;/a&gt;. Esta &lt;strong&gt;impresionante biblioteca de Javascript&lt;/strong&gt; te permite crear, entre otras muchas cosas, &lt;span style=&#34;text-decoration: underline;&#34;&gt;alucinantes animaciones para tus páginas&lt;/span&gt;. Todo lo que necesitas es aprender a manejar su &lt;a href=&#34;http://api.jquery.com/&#34;&gt;API&lt;/a&gt; que es bastante intuitiva, y con un poco de creatividad podrás crear efectos como estos:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.gayadesign.com/diy/puffing-smoke-effect-in-jquery/&#34;&gt;&lt;strong&gt;Efectos de humo&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://www.gayadesign.com/scripts/smokeeffect/&#34;&gt;Ejemplo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://buildinternet.com/2009/08/crafting-an-animated-postcard-with-jquery/&#34;&gt;&lt;strong&gt;Tarjetas animadas&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://buildinternet.com/live/postcard/&#34;&gt;Ejemplo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.adrianpelletier.com/2009/05/31/create-a-realistic-hover-effect-with-jquery-ui/&#34;&gt;&lt;strong&gt;Efectos de flotación de objetos, reflejos y sombras&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://adrianpelletier.com/sandbox/jquery_hover_nav/&#34;&gt;Ejemplo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://youlove.us/blog/the-youloveus-scrolling-background-effect-explained&#34;&gt;&lt;strong&gt;Efectos de scroll para el fondo&lt;/strong&gt;&lt;/a&gt;. &lt;a href=&#34;http://youlove.us/&#34;&gt;Ejemplo.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

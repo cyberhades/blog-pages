@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cenigma on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cenigma/</link>
+		<description>Recent content in Cenigma on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 Jul 2014 13:03:56 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cenigma/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Conversor de códigos de operación a instrucciones ensamblador online</title>
+				<link>https://www.cyberhades.com/2014/07/30/conversor-de-codigos-de-operacion-a-instrucciones-ensamblador-online/</link>
+				<pubDate>Wed, 30 Jul 2014 13:03:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/30/conversor-de-codigos-de-operacion-a-instrucciones-ensamblador-online/</guid>
+				<description>&lt;a title=&#34;cenigma.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cenigmapng_14598829310_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cenigmapng_14598829310_o_opt.png&#34; alt=&#34;cenigma.png&#34; width=&#34;500&#34; height=&#34;252&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hemos visto en otras ocasiones &lt;a href=&#34;http://www.cyberhades.com/2013/01/17/desensamblador-online/&#34;&gt;desensambladores&lt;/a&gt; y &lt;a href=&#34;http://www.cyberhades.com/?s=ensamblador&#34;&gt;ensambladores&lt;/a&gt; online que no permiten tanto escribir nuestro código como el subir un fichero binario y obtener el resultado. En este caso la herramienta de la que os hablo, por ahora, sólo nos permite escribir código en hexadecimal (opcodes - &lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_de_operaci%C3%B3n&#34;&gt;códigos de operación&lt;/a&gt;), y ésta la convierte a las instrucciones ensamblador a las que dichos códigos corresponden.&lt;/p&gt;&#xA;&lt;p&gt;La herramienta se llama &lt;a href=&#34;http://www.cenigma.org/index.html&#34;&gt;CEnigma&lt;/a&gt; y usa el framework de desensamblado quizás más moderno, &lt;a href=&#34;http://www.capstone-engine.org/&#34;&gt;Capstone&lt;/a&gt;. Gracias a ello, CEnigma es capaz de convertir nuestra entrada a 8 arquitecturas distintas: Arm, Arm64 (Armv8), Mips, PowerPC, Sparc, SystemZ, XCore &amp;amp; Intel, con distintos modos dependiendo de la arquitectura elegida.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

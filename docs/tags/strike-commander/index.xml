@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Strike Commander on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/strike-commander/</link>
+		<description>Recent content in Strike Commander on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 23 Jan 2014 18:07:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/strike-commander/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ingeniería inversa de Strike Commander</title>
+				<link>https://www.cyberhades.com/2014/01/23/ingenieria-inversa-de-strike-commander/</link>
+				<pubDate>Thu, 23 Jan 2014 18:07:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/23/ingenieria-inversa-de-strike-commander/</guid>
+				<description>&lt;a title=&#34;1060292546-00.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1060292546-00jpg_12104942076_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;1060292546-00.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1060292546-00jpg_12104942076_o_opt.jpg&#34; width=&#34;395&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El sitio web the Fabien Sanglard ya es bien conocida por nosotros y han sido &lt;a href=&#34;http://www.cyberhades.com/?s=fabien&#34;&gt;varias las entradas&lt;/a&gt; que hemos publicado haciendo referencia a éste.&lt;/p&gt;&#xA;&lt;p&gt;Ayer mismo empezó una &lt;a href=&#34;http://fabiensanglard.net/reverse_engineering_strike_commander/index.php&#34;&gt;nueva serie&lt;/a&gt; (no terminada aún) sobre los detalles técnicos de la estructura interna de otro gran juego de los 90: &lt;a href=&#34;http://en.wikipedia.org/wiki/Strike_Commander&#34;&gt;Strike Commander&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;A modo de anécdota, parece ser que después de que Origin System fuera adquirida en septiembre de 1992 por Electronic Arts, uno de los desarrolladores que se incorporó al equipo, en su primer día de trabajo borró el directorio de red donde se encontraba todo el código fuente del mismo y todo el equipo de IT se pasó 72 horas recuperando el código fuente de las máquinas del resto de programadores, según podemos ver en el siguiente vídeo donde se entrevistan a dos miembros del equipo que desarrolló dicho juego:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Malicious Code on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/malicious-code/</link>
+		<description>Recent content in Malicious Code on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 Apr 2011 10:33:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/malicious-code/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The truth about Malware and Linux (Kaspersky Lab)</title>
+				<link>https://www.cyberhades.com/2011/04/10/the-truth-about-malware-and-linux-kaspersky-lab/</link>
+				<pubDate>Sun, 10 Apr 2011 10:33:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/10/the-truth-about-malware-and-linux-kaspersky-lab/</guid>
+				<description>&lt;iframe title=&#34;YouTube video player&#34; width=&#34;450&#34; height=&#34;390&#34; src=&#34;http://www.youtube.com/embed/DCpKwLqbWLo&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;p&gt;(Recuerda activar los subtítulos usando &amp;ldquo;cc&amp;rdquo; en el video)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Análisis de Malware en 5 pasos</title>
+				<link>https://www.cyberhades.com/2010/01/19/analisis-de-malware-en-5-pasos/</link>
+				<pubDate>Tue, 19 Jan 2010 21:19:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/19/analisis-de-malware-en-5-pasos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-9703  aligncenter&#34; title=&#34;malware&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34; alt=&#34;&#34; width=&#34;272&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Muy de vez en cuando me da por juguetear con este tipo de cosas y dice el refrán, el que juega con fuego se acaba quemando, así para no quemarnos, vamos a ver como poder analizar Malware de forma segura en 5 sencillos pasos.&#xA;&lt;p&gt;&lt;strong&gt;Paso 1.- Prepara tu laboratorio de análisis, ya sea físico o virtual. &lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hoy en con el avance en la virtualización de sistemas, prácticamente no necesitamos un laboratorio físico. Las ventajas de los sistemas virtuales son muy claras sobre la de los físicos. Menos maquinaria, menos calor en la habitación, menos broncas de mami o papi: niño este mes hemos pagado un ojo de la cara de luz, como la próxima factura sea igual o peor, te corto todos los cables&amp;hellip;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

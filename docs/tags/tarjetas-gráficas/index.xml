@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tarjetas Gráficas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tarjetas-gr%C3%A1ficas/</link>
+		<description>Recent content in Tarjetas Gráficas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 Apr 2010 00:34:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tarjetas-gr%C3%A1ficas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>La tarjeta gráfica más rápida del mundo</title>
+				<link>https://www.cyberhades.com/2010/04/29/la-tarjeta-grafica-mas-rapida-del-mundo/</link>
+				<pubDate>Thu, 29 Apr 2010 00:34:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/29/la-tarjeta-grafica-mas-rapida-del-mundo/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-13514&#34; title=&#34;sapphire59704gb&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/sapphire59704gb.jpg&#34; alt=&#34;&#34; width=&#34;480&#34; height=&#34;498&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Nos estamos refiriendo a la ATI Radeon 5970 4G SAPHIRE TOXIC Edition. Sus cifras impresionan:  &lt;strong&gt;900 Mhz para core y 4800 Mhz para 4 Gb de memoria GDDR5&lt;/strong&gt; O_o . De forma especial, la refrigeración corre a cargo de Arctic Cooling. El precio: ~ 700 $&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://hothardware.com/News/Sapphire-Releases-the-Fastest-Videocard-on-the-Planet/&#34; target=&#34;_blank&#34;&gt;hothardware.com&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Siete PCI-Express en tu placa base</title>
+				<link>https://www.cyberhades.com/2010/04/18/siete-pci-express-en-tu-placa-base/</link>
+				<pubDate>Sun, 18 Apr 2010 23:26:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/18/siete-pci-express-en-tu-placa-base/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-13393&#34; title=&#34;gigabyte_ga-x58a-ud9&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/gigabyte_ga-x58a-ud9.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;385&#34; /&gt;&#xA;&lt;p&gt;Es muy probable que esta monstruosidad (&lt;em&gt;filtrada y no oficial&lt;/em&gt;) sea la &lt;strong&gt;Gigabyte GA-X58A-UD9&lt;/strong&gt;, que incluirá el &lt;strong&gt;chipset Intel  X58&lt;/strong&gt; y el socket LGA1366 para i7. Existe poca información más y tampoco es muy de fiar.&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Atención a la disipación, wow. Más gráficas, más SSD PCI-E, más, más, más&amp;hellip; &lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Más info en&lt;a href=&#34;http://www.crunchgear.com/2010/04/14/leaked-gigabyte-motherboard-has-seven-pci-e-x16-slots/&#34; target=&#34;_blank&#34;&gt; crunchgear.com&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ampliando un superordenador con tarjetas gráficas (GPU)</title>
+				<link>https://www.cyberhades.com/2008/12/14/ampliando-un-superordenador-con-tarjetas-graficas-gpu/</link>
+				<pubDate>Sun, 14 Dec 2008 08:00:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/14/ampliando-un-superordenador-con-tarjetas-graficas-gpu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;img class=&#34;size-medium wp-image-3107  aligncenter&#34; title=&#34;gpu&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/gpu-300x288.jpg&#34; alt=&#34;gpu&#34; width=&#34;300&#34; height=&#34;288&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Las &lt;a href=&#34;http://es.wikipedia.org/wiki/Graphics_Processing_Unit&#34;&gt;GPU&lt;/a&gt; de las tarjetas gráficas están diseñadas especificamentes para cálculo de gráficos. Esto implica que son óptimas para operaciones de coma flotante que son las predominantes en gráficos 3D. También la &lt;a href=&#34;http://es.wikipedia.org/wiki/GPGPU&#34;&gt;arquitectura de una GPU&lt;/a&gt; es diferente a una &lt;a href=&#34;http://es.wikipedia.org/wiki/Unidad_Central_de_Procesamiento&#34;&gt;CPU&lt;/a&gt;, pero existe un modelo de programación para las GPU que intenta adaptar el diseño de las mismas para que puedan calcular otro tipos de algoritmos. Este modelo se programación se llama &lt;a href=&#34;http://es.wikipedia.org/wiki/GPGPU&#34;&gt;GPGPU&lt;/a&gt;. ¿Porqué se usan? pues básicamente por el precio. Una tarjeta gráfica es mucho más barata que comprarte una CPU completa y además se comportan mucho mejor a la hora de realizar cálculos en paralelo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

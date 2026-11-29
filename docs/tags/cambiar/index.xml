@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cambiar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cambiar/</link>
+		<description>Recent content in Cambiar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 20 Sep 2011 03:31:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cambiar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OS X Lion permite cambiar la contraseña de un usuario sin preguntar por la actual</title>
+				<link>https://www.cyberhades.com/2011/09/20/os-x-lion-permite-cambiar-la-contrasena-de-un-usuario-sin-preguntar-por-la-actual/</link>
+				<pubDate>Tue, 20 Sep 2011 03:31:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/20/os-x-lion-permite-cambiar-la-contrasena-de-un-usuario-sin-preguntar-por-la-actual/</guid>
+				<description>&lt;a title=&#34;Lion-Mad-e1311277683324.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lion-mad-e1311277683324jpg_6164845264_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lion-mad-e1311277683324jpg_6164845264_o_opt.jpg&#34; alt=&#34;Lion-Mad-e1311277683324.jpg&#34; width=&#34;500&#34; height=&#34;374&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En caso de que el título sea un poco confuso, según podemos leer en &lt;a href=&#34;http://www.defenceindepth.net/2011/09/cracking-os-x-lion-passwords.html&#34;&gt;esta entrada&lt;/a&gt; de Patrick Dunstan, la última versión del sistema operativo de Apple, OS X Lion, permite el cambio de la contraseña de un usuario sin preguntar por la contraseña actual, sino directamente preguntándote por la contraseña nueva.&lt;/p&gt;&#xA;&lt;p&gt;Esto se puede conseguir a través de Directory Services. Ejecutando:&lt;/p&gt;&#xA;&lt;p&gt;$ dscl localhost -passwd /Search/Users/usuario&lt;/p&gt;&#xA;&lt;p&gt;Dónde usuario es el nombre del usuario que esté logueado. Por lo tanto para poder llevar a cabo esto, necesitas acceder al sistema de forma local y que además haya un usuario logueado en el sistema. Además sólo puedes cambiar la contraseña de dicho usuario, a menos que dicho usuario ser root.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Manteniendo los iconos en su sitio, &#34;IconRestorer&#34;</title>
+				<link>https://www.cyberhades.com/2011/05/14/manteniendo-los-iconos-en-su-sitio-iconrestorer/</link>
+				<pubDate>Sat, 14 May 2011 05:34:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/14/manteniendo-los-iconos-en-su-sitio-iconrestorer/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;iconrestorer by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/iconrestorer_5716752856_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/iconrestorer_5716752856_o_opt.jpg&#34; alt=&#34;iconrestorer&#34; width=&#34;500&#34; height=&#34;177&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Cuando ya empezamos a tener muchos iconos en la pantalla (sobre todo si tienes  dos monitores), a veces pueden cambiar de posición por muchas y variadas razones. Una de ellas es al conectar por &lt;a href=&#34;http://es.wikipedia.org/wiki/Remote_Desktop_Protocol&#34;&gt;RDP&lt;/a&gt; (control remoto), si la resolución del equipo que conecta no es la misma que el equipo al que conectamos, a este último se le desconfigurarán todos los iconos de pantalla.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como evitar el Blue Screen of Death para siempre...</title>
+				<link>https://www.cyberhades.com/2010/12/15/como-evitar-el-blue-screen-of-death-para-siempre/</link>
+				<pubDate>Wed, 15 Dec 2010 16:59:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/15/como-evitar-el-blue-screen-of-death-para-siempre/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;7462.image_5F00_thumb47_5F00_thumb_5F00_5577CEF9 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/7462image_5f00_thumb47_5f00_thumb_5f00_5577cef9_5263259683_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/7462image_5f00_thumb47_5f00_thumb_5f00_5577cef9_5263259683_o_opt.png&#34; alt=&#34;7462.image_5F00_thumb47_5F00_thumb_5F00_5577CEF9&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;... y convertirlo en el Red Screen of Death, o green, white, etc... :-p&#xA;Ok, después del chiste malo al que &lt;a href=&#34;http://twitter.com/#!/chemaalonso&#34;&gt;alguno&lt;/a&gt; no le hará ninguna gracia, vamos a ponernos serio.&#xA;&lt;p&gt;&lt;a href=&#34;http://blogs.technet.com/members/markrussinovich/&#34;&gt;Mark Russinovich&lt;/a&gt; ha escrito un &lt;a href=&#34;http://blogs.technet.com/b/markrussinovich/archive/2010/12/14/3374820.aspx&#34;&gt;artículo&lt;/a&gt; donde araña las entrañas de Windows y nos explica como podemos cambiar el color del famoso BSOD.&lt;/p&gt;&#xA;&lt;p&gt;El artículo es muy interesante de leer y muy educativo a su vez. Échale un vistazo si quieres conocer los detalles técnicos y saber que API del kernel de Windows se encarga de esta tarea.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo hacer que GIMP se parezca al Photoshop</title>
+				<link>https://www.cyberhades.com/2009/04/06/como-hacer-que-gimp-se-parezca-al-photoshop/</link>
+				<pubDate>Mon, 06 Apr 2009 16:00:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/06/como-hacer-que-gimp-se-parezca-al-photoshop/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5582  aligncenter&#34; title=&#34;gimp&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/gimp-300x225.jpg&#34; alt=&#34;gimp&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows, Mac y Linux&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.gimp.org/&#34;&gt;GIMP&lt;/a&gt; es una herramienta gratuita de retoque fotográfico fantástica, pero si eres usuario de Photoshop puedes adaptar los menús usando esta aplicación gratuita GIMPShop. &lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.gimpshop.com/index.shtml&#34;&gt;GIMPShop&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Y para adaptarlo todavía más, la web de &lt;a href=&#34;http://www.smashingmagazine.com&#34;&gt;SmashingMagazine&lt;/a&gt; tiene un artículo para todavía perfeccionarlo más aún:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.smashingmagazine.com/2009/04/03/8-handy-tweaks-to-make-gimp-replace-photoshop/&#34;&gt;8 Handy Tweaks to make gimp replace photoshop&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/5198012/tweak-gimp-to-be-more-like-photoshop&#34;&gt;LifeHacker&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

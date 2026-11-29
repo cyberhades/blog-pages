@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>GNU/Linux on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gnu/linux/</link>
+		<description>Recent content in GNU/Linux on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Nov 2008 03:56:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gnu/linux/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Richard M. Stallman retira su apoyo al proyecto OLPC</title>
+				<link>https://www.cyberhades.com/2008/11/10/richard-m-stallman-retira-su-apoyo-al-proyecto-olpc/</link>
+				<pubDate>Mon, 10 Nov 2008 03:56:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/10/richard-m-stallman-retira-su-apoyo-al-proyecto-olpc/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/dibujo1.jpg&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-2519&#34; title=&#34;dibujo1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/dibujo1-300x84.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;84&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;R.M. Stallman ha retirado su apoyo al proyecto One Laptop Per Child (OLPC). Según puede leerse en este artículo publicado en &lt;a href=&#34;http://www.bostonreview.net/BR33.6/stallman.php&#34; target=&#34;_blank&#34;&gt;Boston Review&lt;/a&gt; parece ser que al final el proyecto se ha vendido a Microsoft. Con lo cual en vez de tratarse de un proyecto con el que conseguir conocimientos, libertad y autonomía finalmente se ha convertido en un proyecto para captar futuros consumidores de productos Microsoft.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

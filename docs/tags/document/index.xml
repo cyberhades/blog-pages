@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Document on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/document/</link>
+		<description>Recent content in Document on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 28 Mar 2012 12:29:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/document/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El PDF (Infografía)</title>
+				<link>https://www.cyberhades.com/2012/03/28/el-pdf-infografia/</link>
+				<pubDate>Wed, 28 Mar 2012 12:29:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/28/el-pdf-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;TheWorldsDigitalDoc_big.png by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/theworldsdigitaldoc_bigpng_7023606481_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/theworldsdigitaldoc_bigpng_7023606481_o_opt.png&#34; alt=&#34;TheWorldsDigitalDoc_big.png&#34; width=&#34;600&#34; height=&#34;2330&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.makeuseof.com/tag/infographic-pdf-worlds-digital-document/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Análisis detallado de iKee.b</title>
+				<link>https://www.cyberhades.com/2009/12/19/analisis-detallado-de-ikee/</link>
+				<pubDate>Sat, 19 Dec 2009 15:53:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/19/analisis-detallado-de-ikee/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10114  aligncenter&#34; title=&#34;virusbarrier-ibotnet-alert&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/virusbarrier-ibotnet-alert.jpg&#34; alt=&#34;virusbarrier-ibotnet-alert&#34; width=&#34;500&#34; height=&#34;190&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.cyberhades.com/2009/11/24/nuevo-gusano-para-iphone-y-van-dos/&#34;&gt;iKee.b&lt;/a&gt; es el nombre con el que se bautizó al cliente de una &lt;a href=&#34;http://es.wikipedia.org/wiki/Botnet&#34;&gt;botnet&lt;/a&gt; para iPhone allá por finales del mes de Noviembre. La finalidad del este &lt;a href=&#34;http://es.wikipedia.org/wiki/Malware&#34;&gt;malware&lt;/a&gt;, era la de robar los SMS del teléfono donde se alojaba y se coordinaba con un servidor en Lituania. En &lt;a href=&#34;http://www.csl.sri.com/&#34;&gt;sri.com&lt;/a&gt; nos deleitan con un detallado análisis del funcionamiento y la lógica del mismo, así como sus ficheros de configuración. iKee.b parece ser, hasta la fecha, el &lt;a href=&#34;http://es.wikipedia.org/wiki/Malware&#34;&gt;malware&lt;/a&gt; más sofisticado para terminales móviles, aunque no llega todavía a la ingeniería de las &lt;a href=&#34;http://es.wikipedia.org/wiki/Botnet&#34;&gt;botnets&lt;/a&gt; que podemos encontrar hoy en día para PCs.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

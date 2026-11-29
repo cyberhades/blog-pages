@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Streaming on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/streaming/</link>
+		<description>Recent content in Streaming on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 27 Apr 2015 16:22:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/streaming/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Infraestructura de Streaming detrás del mundial FIFA 2014</title>
+				<link>https://www.cyberhades.com/2015/04/27/infraestructura-de-streaming-detras-del-mundial-fifa-2014/</link>
+				<pubDate>Mon, 27 Apr 2015 16:22:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/04/27/infraestructura-de-streaming-detras-del-mundial-fifa-2014/</guid>
+				<description>&lt;a title=&#34;live_stream_nginx.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/live_stream_nginxpng_16670009123_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/live_stream_nginxpng_16670009123_o_opt.png&#34; alt=&#34;live_stream_nginx.png&#34; width=&#34;477&#34; height=&#34;213&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El mundial de fútbol es quizás el evento deportivo con más trascendencia del mundo, diría que incluso por encima de las olimpiadas. Y en los tiempos que corren, en el que casi todo se mueve a través de internet y telecomunicaciones, puedes imaginarte el tráfico generado por el servicio de srteaming detrás de un evento como este.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://leandromoreira.com.br/2015/04/26/fifa-2014-world-cup-live-stream-architecture/&#34;&gt;esta entrada&lt;/a&gt; de Leandro Moreira, nos explica de forma muy resumida algunos de los problemas con los que tuvieron que lidiar, la tecnología que usaron, etc. Además han liberado algunos de los componentes que fueron factor clave para el éxito de dicha arquitectura.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Herramientas para crear tu propia red local desde Internet usando VPN</title>
+				<link>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</link>
+				<pubDate>Thu, 04 Nov 2010 13:42:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;xbox-router2 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xbox-router2_5145793448_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xbox-router2_5145793448_o_opt.jpg&#34; alt=&#34;xbox-router2&#34; width=&#34;433&#34; height=&#34;291&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Foto vista en &lt;a href=&#34;http://www.vidaextra.com/xbox-360/crea-tu-propio-adaptador-wireless-para-xbox360-y-olvidate-de-cables&#34;&gt;VidaExtra&lt;/a&gt;)&lt;/p&gt;&#xA;Llevamos tiempo NOP y yo pensando la forma óptima de jugar desde Internet pero en modo red local con nuestras Xbox (sin tener que usar el Xbox Live). Lo tenemos claro, sólo hay que crear una &lt;a href=&#34;http://es.wikipedia.org/wiki/Red_privada_virtual&#34;&gt;VPN&lt;/a&gt; y montar nuestra propia red. Por supuesto &lt;strong&gt;no sólo vale para Xbox&lt;/strong&gt;, también podrías jugar desde cualquier plataforma que tenga opción de jugar por red local. Pero además, &lt;strong&gt;no sólo es para jugar&lt;/strong&gt;, podrías &lt;span style=&#34;text-decoration: underline;&#34;&gt;compartir archivos&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;hacer streaming de video ó musica&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;imprimir&lt;/span&gt; en cualquier impresora conectada en la red, etc  ...&#xA;&lt;p&gt;&lt;strong&gt;Hay dos formas&lt;/strong&gt;, puedes &lt;strong&gt;configurar los routers&lt;/strong&gt; (ya pondremos una entrada próximamente) para crear la VPN (es la mejor opción, pero es más compleja y además depende también del hardware) y la otra es &lt;strong&gt;usar una de estas tres herramientas&lt;/strong&gt; (hay más, hemos seleccionado estas tres por su sencillez de instalación y gestión) instaladas en un PC con Linux o Windows (sólo para el servidor, luego &lt;span style=&#34;text-decoration: underline;&#34;&gt;no importa la plataforma que conectes a la red tanto de ordenadores como de consolas ó incluso reproductores multimedia&lt;/span&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>mplayer, Couldn&#39;t resolve name for AF_INET6</title>
+				<link>https://www.cyberhades.com/2010/02/16/mplayer-couldnt-resolve-name-for-af_inet6/</link>
+				<pubDate>Tue, 16 Feb 2010 17:07:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/16/mplayer-couldnt-resolve-name-for-af_inet6/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/mplayer.png&#34;&gt;&lt;img class=&#34;size-full wp-image-7639  aligncenter&#34; title=&#34;mplayer&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/mplayer.png&#34; alt=&#34;&#34; width=&#34;234&#34; height=&#34;166&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Hoy intenté &lt;a href=&#34;http://www.cyberhades.com/2009/08/06/grabando-streaming-de-video/&#34;&gt;grabar un vídeo desde internet mientras hacía streaming&lt;/a&gt;, pero me encontré con que mplayer me devolvía el siguiente error:&#xA;&lt;p&gt;Resolving ondemand.byhearing.com for AF_INET6&amp;hellip;&#xA;Couldn&amp;rsquo;t resolve name for AF_INET6: &amp;hellip;.&lt;/p&gt;&#xA;&lt;p&gt;Pues para revolver este problema, sólo tienes que hacer lo siguiente:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;nano .mplayer/config (usa tu editor favorito)&lt;/pre&gt;&#xA;&lt;p&gt;Y añadir la siguiente línea:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:text&#34;&gt;prefer-ipv4 = yes&lt;/pre&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://mydebian.blogdns.org/?p=149&#34;&gt;Visto aquí&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Grabando streaming de video</title>
+				<link>https://www.cyberhades.com/2009/08/06/grabando-streaming-de-video/</link>
+				<pubDate>Thu, 06 Aug 2009 10:57:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/06/grabando-streaming-de-video/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7639  aligncenter&#34; title=&#34;mplayer&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/mplayer.png&#34; alt=&#34;mplayer&#34; width=&#34;234&#34; height=&#34;166&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;A modo de recordatorio, el otro día necesité, más bien quise, grabar unos de los partidos de fútbol de &lt;a href=&#34;http://www.lasexta.com&#34;&gt;la Sexta&lt;/a&gt;, así que eché mano del magnifico mplayer.Mplayer no es sólo una herramienta para ver vídeos o escuchar música, sino que también provee de una infinidad de opciones, entre otras la conversión de formatos de vídeo o la grabación del streaming que estemos descargando en un momento dado.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

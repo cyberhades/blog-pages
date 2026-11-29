@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Docker on Cyberhades</title>
+		<link>https://www.cyberhades.com/en/tags/docker/</link>
+		<description>Recent content in Docker on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 May 2020 02:23:28 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/en/tags/docker/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Creating expired X.509 certificates</title>
+				<link>https://www.cyberhades.com/en/2020/05/10/creating-expired-x.509-certificates/</link>
+				<pubDate>Sun, 10 May 2020 02:23:28 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/2020/05/10/creating-expired-x.509-certificates/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/expired-cert.png&#34; alt=&#34;Expired Certificate&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Last week as I was preparing a the material for a workshop about TLS for developers, for one of the exercises, I needed to create an expired certificate.&lt;/p&gt;&#xA;&lt;p&gt;To do that I thought that when creating my certificate (self signed) all I had to do was to pass a negative number when specifying the numbers of days for the certificate validity.&lt;/p&gt;&#xA;&lt;p&gt;So there I went and run the following command:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Size matters, but it is not all about the size</title>
+				<link>https://www.cyberhades.com/en/2018/09/09/size-matters-but-it-is-not-all-about-the-size/</link>
+				<pubDate>Sun, 09 Sep 2018 21:31:12 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/2018/09/09/size-matters-but-it-is-not-all-about-the-size/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerpng_42356444750_o_opt.png&#34; alt=&#34;Docker&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Docker*&lt;/center&gt;&#xA;&lt;p&gt;If you are familiar with Docker, and have been using Docker for some time, you will probably already know or have read, that it is important and a good practice to reduce as much as you can the size of your images.&#xA;Crafting your &lt;em&gt;Dockerfile&lt;/em&gt; carefully to reduce the number of layers, using a minimalist base image to create small images, etc.&lt;/p&gt;&#xA;&lt;p&gt;Sure, this is very important in order to save some space on disk. It will also reduce the network traffic, since at some point you will upload your image to some registry, to later download to a particular node or nodes. And sure, the startup time of your container could drastically be affected by bigger images, not because it really takes more time to spin up the container of a bigger image, but because if the image is not cached locally, it will need to be downloaded.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

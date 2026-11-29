@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Design on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/design/</link>
+		<description>Recent content in Design on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Mar 2011 10:23:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/design/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Patrones de diseño de aplicaciones Android</title>
+				<link>https://www.cyberhades.com/2011/03/19/patrones-de-diseno-de-aplicaciones-android/</link>
+				<pubDate>Sat, 19 Mar 2011 10:23:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/19/patrones-de-diseno-de-aplicaciones-android/</guid>
+				<description>&lt;a title=&#34;android_patterns.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_patternsjpg_5538006368_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_patternsjpg_5538006368_o_opt.jpg&#34; alt=&#34;android_patterns.jpg&#34; width=&#34;320&#34; height=&#34;86&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Lo que se conoce como un &lt;a href=&#34;http://es.wikipedia.org/wiki/Patr%C3%B3n_de_dise%C3%B1o&#34;&gt;patrón de diseño&lt;/a&gt; es una forma de resolver un problema ampliamente conocido.&lt;/p&gt;&#xA;&lt;p&gt;La ventaja de usar patrones de diseño, es que si lo implementamos correctamente, nos aseguramos que va a funcionar y esto no es magia, sino que antes que tú muchos otros programadores se han enfrentado al mismo problema. Por lo tanto seguir dichos patrones suele ser beneficial. Nota: muchas veces vemos patrones donde no los hay!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Diseño de patrones en Javascript y jQuery</title>
+				<link>https://www.cyberhades.com/2010/11/17/diseno-de-patrones-en-javascript-y-jquery/</link>
+				<pubDate>Wed, 17 Nov 2010 04:18:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/17/diseno-de-patrones-en-javascript-y-jquery/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;js_jquery by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/js_jquery_5182287975_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/js_jquery_5182287975_o_opt.jpg&#34; alt=&#34;js_jquery&#34; width=&#34;354&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Este mes vamos a llenar nuestra librería, al menos en la sección de programación :-)&#xA;&lt;p&gt;Esta vez es un libro sobre el &lt;a href=&#34;http://es.wikipedia.org/wiki/Patr%C3%B3n_de_dise%C3%B1o&#34;&gt;diseño de patrones&lt;/a&gt; de en Javascript y &lt;a href=&#34;http://jquery.com/&#34;&gt;jQuery&lt;/a&gt;. Una de las mezclas más explosivas en aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;Su descarga es gratuita. Lo podéis leer online en formato &lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/&#34;&gt;HTML&lt;/a&gt; o &lt;a href=&#34;http://addyosmani.com/blog/wp-content/plugins/downloads-manager/upload/essentialjsdesignpatternsbook.zip&#34;&gt;PDF&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Este es el índice del mismo:&lt;/p&gt;&#xA;&lt;div id=&#34;contents-list&#34;&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#whatisapattern&#34;&gt;What is a Pattern?&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#patternity&#34;&gt;&#39;Pattern&#39;-ity Testing, Proto-Patterns &amp;amp; The Rule Of Three&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#designpatternstructure&#34;&gt;The Structure Of A Design Pattern&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#writingdesignpatterns&#34;&gt;Writing Design Patterns&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#antipatterns&#34;&gt;Anti-Patterns&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#categoriesofdesignpatterns&#34;&gt;Categories Of Design Pattern&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#designpatternsjquery&#34;&gt;Design Patterns in jQuery &lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Lazy Initialization&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Composite Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Wrapper Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Facade Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Observer Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Iterator Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Strategy Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Proxy Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Builder Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Prototype Patern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Flyweight Pattern&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#designpatternsjavascript&#34;&gt;Design Patterns in JavaScript &lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Creational Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Constructor Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Singleton Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Module Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Revealing Module Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Prototype Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;DRY Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Facade Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Factory Pattern&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Decorator Pattern&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#conclusions&#34;&gt;Conclusions&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#references&#34;&gt;References&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Técnicas de diseño gráfico de Disney</title>
+				<link>https://www.cyberhades.com/2010/05/06/tecnicas-de-diseno-grafico-de-disney/</link>
+				<pubDate>Thu, 06 May 2010 09:03:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/06/tecnicas-de-diseno-grafico-de-disney/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/disneyanimation.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-13660  aligncenter&#34; title=&#34;disneyanimation&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/disneyanimation.jpg&#34; alt=&#34;&#34; width=&#34;519&#34; height=&#34;189&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;La compañía Walt Disney, que no necesita ningún tipo de introducción, ha puesto para &lt;a href=&#34;http://www.disneyanimation.com/library/list.html&#34;&gt;libre descarga&lt;/a&gt; una serie de documentos explicativos sobre algunas técnicas de diseño gráfico usada en sus producciones.&#xA;&lt;p&gt;Si eres diseñador estás de suerte sin duda alguna.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Apple toma nota...</title>
+				<link>https://www.cyberhades.com/2010/04/14/apple-toma-nota/</link>
+				<pubDate>Wed, 14 Apr 2010 08:00:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/14/apple-toma-nota/</guid>
+				<description>&lt;p&gt;Aquí os dejo un vídeo de un diseño de portátil futurista, Rolltop.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;485&#34; height=&#34;339&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/7H0K1k54t6A&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;485&#34; height=&#34;339&#34; src=&#34;http://www.youtube.com/v/7H0K1k54t6A&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

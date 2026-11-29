@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cyberlab on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cyberlab/</link>
+		<description>Recent content in Cyberlab on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 24 Feb 2013 19:42:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cyberlab/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nueva sección CyberHades: Cyberlab</title>
+				<link>https://www.cyberhades.com/2013/02/24/nueva-seccion-cyberhades-cyberlab/</link>
+				<pubDate>Sun, 24 Feb 2013 19:42:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/24/nueva-seccion-cyberhades-cyberlab/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.cyberhades.com/category/cyberlab/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;cyberlab&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cyberlab_8503501127_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-align: justify;&#34;&gt;Hemos creado una &lt;strong&gt;nueva sección&lt;/strong&gt; llamada &lt;em&gt;Cyberlab&lt;/em&gt; donde iremos agrupando nuestras experiencias con varios de los aparatitos/hardware/hacking que tenemos entre &lt;em&gt;tuxotron&lt;/em&gt; y yo (&lt;a href=&#34;http://en.wikipedia.org/wiki/Raspberry_Pi&#34;&gt;Raspberry Pi&lt;/a&gt;, &lt;a href=&#34;http://mindstorms.lego.com/en-us/Default.aspx&#34;&gt;LEGO Mindstorm&lt;/a&gt; y el lenguaje &lt;a href=&#34;http://lejos.sourceforge.net/&#34;&gt;leJOS&lt;/a&gt;, &lt;em&gt;retos hacking&lt;/em&gt;, etc), &lt;strong&gt;en formato de prácticas de laboratorio&lt;/strong&gt;. De momento ya tenemos &lt;a href=&#34;http://www.cyberhades.com/2013/01/18/raspberry-pi-interactuando-con-gpio-desde-la-linea-de-comandos/&#34;&gt;las primeras prueba de tuxotron con el Raspberry Pi&lt;/a&gt;.&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No os prometemos una regularidad en la publicación pero os aseguramos que todo lo que hagamos con nuestro hardware actual y futuro así como otros proyectos prácticos  los iremos catalogando en esta sección.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Transparente on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/transparente/</link>
+		<description>Recent content in Transparente on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 23 Nov 2012 22:06:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/transparente/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>VPN para pobres</title>
+				<link>https://www.cyberhades.com/2012/11/23/vpn-para-pobres/</link>
+				<pubDate>Fri, 23 Nov 2012 22:06:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/11/23/vpn-para-pobres/</guid>
+				<description>&lt;a title=&#34;blog1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blog1jpg_8212236178_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blog1jpg_8212236178_o_opt.jpg&#34; alt=&#34;blog1.jpg&#34; width=&#34;500&#34; height=&#34;103&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con el título que encabezo esta entrada es como se define la herramienta de la que os voy a hablar &lt;a href=&#34;https://github.com/apenwarr/sshuttle&#34;&gt;sshuttle&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Sshuttle es un proxy transparente que actúa como una VPN para pobres. Esto es porque Sshuttle no es, ni ofrece las posibilidades de una VPN. Lo que nos permite es enrutar el tráfico TCP y peticiones DNS a través de un túnel usando SSH. Esto nos puede venir muy bien cuando usamos una red pública, por motivos de seguridad. Una forma muy fácil de enrutar nuestro tráfico TCP es usando un proxy SOCKS con un simple comando: sss -Dpuerto servidor_ssh. El problema de este método es que el tráfico DNS, es decir, las peticiones que hacemos para resolver las IPs no van por el túnel y pueden ser fácilmente esnifadas y manipuladas. Además, cuando usamos un proxy SOCKS, tenemos que explícitamente cambiar la configuración de nuestro navegador para que use nuestro proxy. Es un paso más que tenemos que llevar a cabo y si usamos dos navegadores distintos tendríamos que hacer lo mismo en el segundo navegador, es decir, tenemos que configurar todos los programas que queramos que usen dicho proxy.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El teclado y ratón más futuristas, pronto disponibles</title>
+				<link>https://www.cyberhades.com/2011/12/01/el-teclado-y-raton-mas-futuristas-pronto-disponbile/</link>
+				<pubDate>Thu, 01 Dec 2011 05:18:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/01/el-teclado-y-raton-mas-futuristas-pronto-disponbile/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/keyboard_6433113097_o_opt.jpg&#34; title=&#34;Keyboard by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/keyboard_6433113097_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;386&#34; alt=&#34;Keyboard&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para poder realizar este producto necesitaban una aportación de 50.000$. Pues &lt;strong&gt;ya llevan 67.017$ así que pronto lo veremos en circulación&lt;/strong&gt;. Hechos con cristal y base de metal, están diseñados usando tecnología actual (una cámara) y además no tienen partes móviles.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imag010_6433112747_o_opt.jpg&#34; title=&#34;imag010 by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imag010_6433112747_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;253&#34; alt=&#34;imag010&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mouse_6433112655_o_opt.jpg&#34; title=&#34;Mouse by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mouse_6433112655_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;337&#34; alt=&#34;Mouse&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Además el software es Open Source, lo que abre grandes posibilidades a la hora de ampliar el funcionamiento  de los dispositivos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Portátil con pantalla transparente</title>
+				<link>https://www.cyberhades.com/2010/01/10/portatil-de-con-pantalla-transparente/</link>
+				<pubDate>Sun, 10 Jan 2010 10:14:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/10/portatil-de-con-pantalla-transparente/</guid>
+				<description>&lt;p&gt;Samsung ha presentado en el Consumer Electronics Show un prototipo de portátil de 14&amp;quot; con pantalla transparente. Me pregunto como de cómodo será programar con una pantalla como esa, tienes que acabar mareado.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object id=&#34;viddler&#34; classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;437&#34; height=&#34;370&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;flashvars&#34; value=&#34;fake=1&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.viddler.com/player/3febfd8b/&#34; /&gt;&lt;param name=&#34;name&#34; value=&#34;viddler&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed id=&#34;viddler&#34; type=&#34;application/x-shockwave-flash&#34; width=&#34;437&#34; height=&#34;370&#34; src=&#34;http://www.viddler.com/player/3febfd8b/&#34; name=&#34;viddler&#34; flashvars=&#34;fake=1&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

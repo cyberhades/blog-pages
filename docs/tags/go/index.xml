@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Go on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/go/</link>
+		<description>Recent content in Go on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 09 Apr 2016 19:28:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/go/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Little Go Book en español</title>
+				<link>https://www.cyberhades.com/2016/04/09/the-little-go-book-en-espanol/</link>
+				<pubDate>Sat, 09 Apr 2016 19:28:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/04/09/the-little-go-book-en-espanol/</guid>
+				<description>&lt;a title=&#34;little_go.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/little_gopng_26304827926_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/little_gopng_26304827926_o_opt.png&#34; alt=&#34;little_go.png&#34; width=&#34;436&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://openmymind.net/The-Little-Go-Book/&#34;&gt;The Little Go Book&lt;/a&gt; es un proyecto que nació hace un par de años, el cual nos introduce al &lt;a href=&#34;https://golang.org/&#34;&gt;lenguaje de programación Go&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El libro en sí lo puedes bajar en varios formatos: &lt;a href=&#34;http://openmymind.net/assets/go/go.pdf&#34;&gt;PDF&lt;/a&gt;, &lt;a href=&#34;http://openmymind.net/assets/go/go.epub&#34;&gt;epub&lt;/a&gt; o &lt;a href=&#34;http://openmymind.net/assets/go/go.mobi&#34;&gt;mobi&lt;/a&gt;. El proyecto está alojado en &lt;a href=&#34;https://github.com/karlseguin/the-little-go-book&#34;&gt;Github&lt;/a&gt; y hace un par meses que se creó en Github también, con una &lt;a href=&#34;https://github.com/raulexposito/the-little-go-book/tree/master/es&#34;&gt;traducción al español del mismo&lt;/a&gt;. Este versión la puedes descargar en formato &lt;a href=&#34;https://github.com/raulexposito/the-little-go-book/raw/master/es/go.pdf&#34;&gt;PDF&lt;/a&gt; o acceder al &lt;a href=&#34;https://github.com/raulexposito/the-little-go-book/blob/master/es/go.md&#34;&gt;fichero markdown&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Learning Go, libro gratuito en formato Kindle y PDF</title>
+				<link>https://www.cyberhades.com/2011/08/29/learning-go-libro-gratuito-en-formato-kindle-y-pdf/</link>
+				<pubDate>Mon, 29 Aug 2011 18:23:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/29/learning-go-libro-gratuito-en-formato-kindle-y-pdf/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://golang.org/&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bumper480x270_6093532664_o_opt.png&#34; alt=&#34;bumper480x270&#34; width=&#34;480&#34; height=&#34;270&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Go_(lenguaje_de_programaci%C3%B3n)&#34;&gt;Go&lt;/a&gt; es un lenguaje de programación creado por Google &lt;/strong&gt;(&lt;a href=&#34;http://golang.org/&#34;&gt;aquí&lt;/a&gt; link al sitio oficial). Es relativamente nuevo y puedes encontrar mucha información por Internet, pero &lt;a href=&#34;http://www.miek.nl/blog/archives/2011/08/28/learning_go_for_e-readers/index.html&#34;&gt;en este enlace&lt;/a&gt; hemos visto que &lt;a href=&#34;http://www.miek.nl/about/&#34;&gt;Miek Gieben&lt;/a&gt; (autor de los libros) ha puesto para su &lt;strong&gt;libre descarga&lt;/strong&gt; un &lt;strong&gt;libro sobre Go&lt;/strong&gt; en dos formatos, &lt;a href=&#34;http://miek.nl/files/go/20110828-go.pdf&#34;&gt;PDF&lt;/a&gt; y &lt;a href=&#34;http://miek.nl/files/go/20110828-go-kindle.pdf&#34;&gt;Kindle&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Sólo podemos agradecer desde nuestro blog esta iniciativa del autor.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya no tienes excusas para por lo menos, saber de qué va este &lt;em&gt;Go&lt;/em&gt; de &lt;strong&gt;Google&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Domingo por la mañana, otra canción ... Jónsi esta vez en solitario</title>
+				<link>https://www.cyberhades.com/2010/02/14/domingo-por-la-manana-otra-cancion-jonsi-esta-vez-en-solitario/</link>
+				<pubDate>Sun, 14 Feb 2010 11:37:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/14/domingo-por-la-manana-otra-cancion-jonsi-esta-vez-en-solitario/</guid>
+				<description>&lt;p&gt; &lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;491&#34; height=&#34;310&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=9289064&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=0&amp;amp;show_portrait=0&amp;amp;color=ffffff&amp;amp;fullscreen=1&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;491&#34; height=&#34;310&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=9289064&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=0&amp;amp;show_portrait=0&amp;amp;color=ffffff&amp;amp;fullscreen=1&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/9289064&#34;&gt;Jónsi - Go Do&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/jonsi&#34;&gt;Jónsi&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Ni con&lt;a href=&#34;http://www.sigur-ros.co.uk/&#34;&gt; Sigur Rós &lt;/a&gt;ni con&lt;a href=&#34;http://jonsiandalex.com/&#34;&gt; Alex&lt;/a&gt;, esta vez &lt;a href=&#34;http://es.wikipedia.org/wiki/J%C3%B3n_%C3%9E%C3%B3r_Birgisson&#34;&gt;Jónsi&lt;/a&gt;, el cantante de Sigur Rós empieza su andadura en solitario con un &lt;a href=&#34;http://jonsi.com/go&#34;&gt;nuevo disco llamado &amp;ldquo;go&amp;rdquo;, &lt;/a&gt;que &lt;strong&gt;saldrá el 5 de Abril&lt;/strong&gt; de este año a la venta.&lt;/p&gt;&#xA;&lt;p&gt;La canción se llama &amp;ldquo;&lt;strong&gt;go do&lt;/strong&gt;&amp;rdquo;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Instalación de Google Go en Ubuntu</title>
+				<link>https://www.cyberhades.com/2009/11/24/instalacion-de-google-go-en-ubuntu/</link>
+				<pubDate>Tue, 24 Nov 2009 01:54:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/24/instalacion-de-google-go-en-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10099  aligncenter&#34; title=&#34;go-logo-black&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/go-logo-black.jpg&#34; alt=&#34;go-logo-black&#34; width=&#34;220&#34; height=&#34;77&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El nuevo lenguaje de programación de Google, &lt;a href=&#34;http://golang.org/&#34;&gt;Go&lt;/a&gt;, no creo que necesite presentación. Así que vamos al grano.&lt;/p&gt;&#xA;&lt;p&gt;El script que a continuación os dejo, es el que he usado en mi Ubuntu 9.10, Karmic Koala 64 bits.&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;#!/bin/bash&#xA;ARCH=amd64&#xA;sudo apt-get install bison make gcc libc6-dev ed mercurial&#xA;{&#xA;cat ~/.bashrc; cat &amp;lt;&amp;lt;EOF&#xA;export GOROOT=$HOME/opt/go&#xA;export GOARCH=$ARCH&#xA;export GOOS=linux&#xA;export GOBIN=$HOME/opt/go/bin&#xA;export PATH=$PATH:$GOBIN&#xA;EOF&#xA;}  &amp;gt; ~/temp.bashrc&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

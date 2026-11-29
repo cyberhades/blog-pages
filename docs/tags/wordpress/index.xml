@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Wordpress on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wordpress/</link>
+		<description>Recent content in Wordpress on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 15 Mar 2017 18:00:30 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wordpress/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Infraestructura del nuevo blog</title>
+				<link>https://www.cyberhades.com/2017/03/15/infraestructura-nuevo-blog/</link>
+				<pubDate>Wed, 15 Mar 2017 18:00:30 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/15/infraestructura-nuevo-blog/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pipelinepng_33465648915_o_opt.png&#34; alt=&#34;Pipeline&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como publicamos &#xA;&lt;a href=&#34;https://www.cyberhades.com/2017/03/14/nuevo-cambio-de-look-y-plataforma/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   ayer&#xA;&lt;/a&gt;, no sólo hemos cambiado la imagen del blog, sino practicamante toda la infraestructura del mismo.&lt;/p&gt;&#xA;&lt;p&gt;Hace bastante tiempo que tenía en la cabeza la idea de mover el blog de Wordpress a un sitio estático por las razones que ya comentamos.&lt;/p&gt;&#xA;&lt;p&gt;El primer intento de migración fue usando &#xA;&lt;a href=&#34;https://jekyllrb.com/news/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Jekyll&#xA;&lt;/a&gt; (la versión 3 acababa de salir), quizás el generador de sitiios web estático más popular. Éste tiene gran soporte y la plataforma esta muy bien, pero el problema es que tardaba en generar el blog unos 45 minutos. Todo esto corriendo en un sistema con Ubuntu Linux, 16Gb de RAM, SSD y un procesador Intel i7 quad core.&#xA;Luego probamos &#xA;&lt;a href=&#34;http://octopress.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Octopress&#xA;&lt;/a&gt;, con prácticamente el mismo resultado. Ambas plataformas están escritas en Ruby. También probé otra, que no recuerdo el nombre, que estaba escrita en Python, a parte de no mejorar el rendimiento, no era tan versátil como Jekyll. Aquí el problema estaba claro, el languaje de programación. No es secreto alguno, que los lenguajes interpreatados son mucho más lentos que los compilados.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nuevo cambio de look y nueva plataforma</title>
+				<link>https://www.cyberhades.com/2017/03/14/nuevo-cambio-de-look-y-plataforma/</link>
+				<pubDate>Tue, 14 Mar 2017 18:39:41 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/14/nuevo-cambio-de-look-y-plataforma/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/logofinals_8717831607_o_opt.jpg&#34;&gt;&#xA;&lt;p&gt;Una vez más, hemos decidido que no sólo era hora de actualizar el diseño del blog, sino también de plataforma.&#xA;Desde los comienzos del blog, hace ya casi diez años, Wordpress ha sido la plataforma elegida. Wordpress, en nuestro caso, siempre ha hecho su trabajo de forma decente. La administración del mismo es muy sencilla, es flexible y hoy en día es la plataforma más usada en la blogosfera, e incluso corporaciones. Todo esto es posible a una gran comunidad de usuarios que se dedica a crear de plugins, temas, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Incidente en Cyberhades</title>
+				<link>https://www.cyberhades.com/2013/07/27/incidente-en-cyberhades/</link>
+				<pubDate>Sat, 27 Jul 2013 05:27:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/27/incidente-en-cyberhades/</guid>
+				<description>&lt;a title=&#34;cyberhades.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cyberhadesjpeg_9375785526_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;cyberhades.jpeg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cyberhadesjpeg_9375785526_o_opt.jpg&#34; width=&#34;320&#34; height=&#34;122&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El pasado día 22 por la noche, hora costa este norteamericana, recibimos un correo de uno de los lectores (gracias Diego) del advirtiéndonos que el blog (cyberhades) aparecía, según Google, clasificado como un sitio web potencialmente peligroso porque podría contener software malicioso, también conocido como malware. Efectivamente cuando accedí al blog esto es lo que me aparecía:&lt;/p&gt;&#xA;&lt;a title=&#34;firefox_malware.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox_malwarepng_9372701437_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;firefox_malware.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox_malwarepng_9372701437_o_opt.png&#34; width=&#34;500&#34; height=&#34;273&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Captura de pantalla con Firefox&lt;/em&gt;&lt;/p&gt;&#xA;Si accedía con Google Chrome encontraba con la siguiente pantalla:&#xA;&lt;a title=&#34;chrome_malware.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/chrome_malwarepng_9375485128_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;chrome_malware.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/chrome_malwarepng_9375485128_o_opt.png&#34; width=&#34;500&#34; height=&#34;384&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Lo intenté desde IE7 desde un Windows XP SP3 que tengo virtualizado, pero este no me daba ningún tipo de aviso.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vim, Markdown y Wordpress</title>
+				<link>https://www.cyberhades.com/2012/05/11/vim-markdown-y-wordpress/</link>
+				<pubDate>Fri, 11 May 2012 04:13:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/11/vim-markdown-y-wordpress/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2012-05-10-231212png_7174416208_o_opt.png&#34; alt=&#34;vimpress&#34; /&gt;&#xA;&lt;p&gt;A principios de año, como cada año, son muchos los que nos proponemos hacer algo nuevo, distinto, perder peso, leer ciertos libros, etc. A principios de este año me topé con &lt;a href=&#34;http://matt.might.net/articles/programmers-resolutions/&#34;&gt;esta lista&lt;/a&gt; que me gustó bastante. Aunque hay varios puntos en la misma que estoy intentando seguir, lo que comentaré en esta entrada encajaría en el punto 3: Embrace the uncomfortable, lo que viene a decir es que no te acomodes, haz algo que te incomode, cambie la rutina. De entre los ejemplos que nos dan, tenemos: cambia de &lt;a href=&#34;http://www.gnu.org/software/emacs/&#34;&gt;emacs&lt;/a&gt; a &lt;a href=&#34;http://www.vim.org/&#34;&gt;vim&lt;/a&gt; o viceversa.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía para asegurar tu blog - WordPress</title>
+				<link>https://www.cyberhades.com/2011/01/22/guia-para-asegurar-tu-blog-wordpress/</link>
+				<pubDate>Sat, 22 Jan 2011 19:06:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/22/guia-para-asegurar-tu-blog-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;wp3-logo.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wp3-logopng_5378547846_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wp3-logopng_5378547846_o_opt.png&#34; alt=&#34;wp3-logo.png&#34; width=&#34;301&#34; height=&#34;52&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Creo que &lt;a href=&#34;http://wordpress.org/&#34;&gt;WordPress&lt;/a&gt; no necesita presentación alguna, entre otras cosas por ser el software más usado en la blogosfera. Por este motivo, quizás sea también uno de los objetivos principales de los chicos malos... y de los buenos también o black, white, gray, yellow... hat... you name it.&#xA;&lt;p&gt;Dicho esto, después de que instalemos nuestro blog y lo configuremos, etc. Es muy importante que también tomemos una serie de medidas de seguridad mínimas, para protegernos de ataques maliciosos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Wordpress desde la línea de comandos</title>
+				<link>https://www.cyberhades.com/2010/03/05/wordpress-desde-la-linea-de-comandos/</link>
+				<pubDate>Fri, 05 Mar 2010 01:32:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/05/wordpress-desde-la-linea-de-comandos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/wpcli011a.png&#34;&gt;&lt;img class=&#34;size-full wp-image-12531  aligncenter&#34; title=&#34;wpcli011a&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/wpcli011a.png&#34; alt=&#34;&#34; width=&#34;506&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;wpCLI es un plugin para Wordpress que nos habilita una consola virtual desde la que podemos manajer nuestro blog. Es un proyecto muy nuevo y por lo tanto con mucho camino por delante.&#xA;&lt;p&gt;La idea es muy buena. Disponer de una consola virtual para poder administrar las tareas del administrador de un blog es genial, sobre todo, no sólo porque nos puede facilitar muchos las cosas a la hora de poder automatizar alguna tarea, sino que además nos permite ejecutar operaciones de forma muy rápida. Para ejemplo un botón, este plugin por ejemplo nos ofrece la posibilidad de borrar todos los comentarios que provengan desde cierta IP.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Wordpress para Android</title>
+				<link>https://www.cyberhades.com/2010/02/04/wordpress-para-android/</link>
+				<pubDate>Thu, 04 Feb 2010 04:31:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/04/wordpress-para-android/</guid>
+				<description>&lt;p&gt;&lt;img style=&#34;display:block;margin-right:auto;margin-left:auto;&#34; alt=&#34;image&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/wpid-wordpress3.jpg&#34; /&gt;&lt;br /&gt;&lt;br /&gt;Ya hay version oficial de Wordpress para Android. Entre sus caracteristicas podria destacar:&lt;br /&gt;* Creacion de mas de una cuenta/blog.&lt;br /&gt;* Administracion de comentarios. Desde el cual podremos moderar los mismos. &lt;br /&gt;* Por supuesto tambien disponemos del manejo de entradas, donde podemos crear y/o editar nuevos posts, asi como grabar un borrador para continuar mas tarde.&lt;br /&gt;* Tambien podemos administrar las paginas del blog.&lt;br /&gt;&lt;br /&gt;Mi opinion personal es que es una primera version, por lo que todavia esta muy verde. Las entradas tienes que escribirlas en HTML. Aunque dispones de los botones de negrita, italica, enlace y cita, pero si quieres hacer puntos y aparte o parrafos, tienes que escribir las etiquetas correspondientes.&lt;br /&gt;&lt;br /&gt;PD: esta entrada la estoy escribiendo desde wordpress para Android. Mi terminal tiene teclado US, por lo tanto no dispongo de las tildes y demas y ya es un poco tarde y toca dormir. Asi que pido disculpas por el texto. Tambien decir que publicar en el blog desde el terminal es una pesadilla, pero para una cosa rapida y urgente siempre te puede venir bien. Para lo que si le veo el uso es para moderar los comentarios, que aunque no lo he dicho antes, podemos configurar la aplicacion para que compruebe si hay comentarios nuevos cada X tiempo y notificarnoslo.&lt;br /&gt;Y por ultimo decir que para instalar Wordpress en tu terminal lo puedes hacer comodamente desde el Android market.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Autopost para Wordpress</title>
+				<link>https://www.cyberhades.com/2010/01/05/autopost-para-wordpress/</link>
+				<pubDate>Tue, 05 Jan 2010 13:55:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/05/autopost-para-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/wordpress.png&#34;&gt;&lt;img class=&#34;size-full wp-image-11120  aligncenter&#34; title=&#34;wordpress&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/wordpress.png&#34; alt=&#34;&#34; width=&#34;420&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://autopost.u4t.in/?page_id=2&#34;&gt;autopost.u4t.in&lt;/a&gt; es un servicio de autopost para Wordpress. Este servicio lo que te permite es crear entradas automáticas en tu blog (wordpress) a partir de un feed RSS.&#xA;&lt;p&gt;Lo primero que tienes que hacer es &lt;a href=&#34;http://autopost.u4t.in/&#34;&gt;activar xmlrpc&lt;/a&gt; en tu blog y luego desde &lt;a href=&#34;http://autopost.u4t.in/?page_id=9&#34;&gt;aquí&lt;/a&gt; puedes meter los datos del feed y los datos de tu blog. De esta forma el servicio publicará automáticamente en tu blog las entradas extraídas del RSS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>WPTouch y WP-UserOnline de Wordpress</title>
+				<link>https://www.cyberhades.com/2009/11/25/wptouch-y-wp-useronline-de-wordpress/</link>
+				<pubDate>Wed, 25 Nov 2009 14:30:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/25/wptouch-y-wp-useronline-de-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10150 alignnone&#34; title=&#34;wptouch-admin&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/wptouch-admin.jpg&#34; alt=&#34;wptouch-admin&#34; width=&#34;450&#34; height=&#34;422&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;WPTouch&lt;/strong&gt; es un plugin con temas que facilitan la visualización de un blog de Wordpress desde móviles, algo que realizará de manera automática cuando detecte la llegada de un visitante desde un &lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;strong&gt;iPhone, iPod Touch o móviles basados en &lt;/strong&gt;&lt;strong&gt;Android&lt;/strong&gt;&lt;/span&gt;. Crea una versión “light” donde los contenidos JavaScript son eliminados, y donde el texto es ordenado y se le da un formato más uniforme. Tiene muchas opciones de diseño (logo, estructura) y da soporte nativo para Social Bookmarking, con enlaces a Delicious, Twitter, Digg, Technorati y otros. Sólo hay que ingresarlo en los plugins del blog, &#34;Agregar nuevo&#34; y que lo busque.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Agujero de Seguridad en WordPress</title>
+				<link>https://www.cyberhades.com/2009/08/12/agujero-de-seguridad-en-wordpress/</link>
+				<pubDate>Wed, 12 Aug 2009 22:37:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/12/agujero-de-seguridad-en-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack-300x198.jpg&#34; alt=&#34;hack&#34; width=&#34;300&#34; height=&#34;198&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Acaba de salir una nueva versión de Wordpress, la 2.8.4 y gran culpa la tiene el fallo de seguridad que se publicó ayer, el cual permitía resetear la contraseña del primer usuario que aparece en la base de datos, el cual suele ser &amp;ldquo;admin&amp;rdquo;.&#xA;&lt;a href=&#34;http://wordpress.org/development/2009/08/2-8-4-security-release/&#34;&gt;Aquí&lt;/a&gt; tenéis el anuncio oficial de Wordpress, en el que se recomienda encarecidamente la actualización a la última versión.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

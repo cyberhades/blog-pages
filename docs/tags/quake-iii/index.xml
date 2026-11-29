@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Quake Iii on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/quake-iii/</link>
+		<description>Recent content in Quake Iii on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 01 Mar 2014 03:57:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/quake-iii/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Broadcom publica el código fuente de la GPU de Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2014/03/01/broadcom-publica-el-codigo-fuente-de-la-gpu-de-raspberry-pi/</link>
+				<pubDate>Sat, 01 Mar 2014 03:57:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/03/01/broadcom-publica-el-codigo-fuente-de-la-gpu-de-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;q3.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/q3png_12846353913_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;q3.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/q3png_12846353913_o_opt.png&#34; width=&#34;500&#34; height=&#34;275&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Vaya regalazo de cumpleaños de Broadcom. Tal día como hoy, dos años atrás se ponían a la venta 100.000 unidades de Raspberry Pies. Hoy Broadcom ha liberado el código fuente del subsistema gráfico &lt;a href=&#34;http://www.broadcom.com/products/Cellular/3G-Baseband-Processors/BCM21553&#34;&gt;BCM21553&lt;/a&gt;, usado por el procesador &lt;a href=&#34;http://www.broadcom.com/products/BCM2835&#34;&gt;BCM2835&lt;/a&gt;, el cual es el encargado del procesamiento gráfico de Raspberry Pi.&lt;/p&gt;&#xA;&lt;p&gt;El código fuente se encuentra disponible desde &lt;a href=&#34;http://www.broadcom.com/docs/support/videocore/Brcm_Android_ICS_Graphics_Stack.tar.gz&#34;&gt;este enlace&lt;/a&gt; y la documentación desde &lt;a href=&#34;http://www.broadcom.com/docs/support/videocore/VideoCoreIV-AG100-R.pdf&#34;&gt;este otro&lt;/a&gt; (PDF).&lt;/p&gt;&#xA;&lt;p&gt;Con motivo de dicho evento, la fundación Rasperry Pi ha &lt;a href=&#34;http://www.raspberrypi.org/archives/6299&#34;&gt;anunciado&lt;/a&gt; que premiará con 10.000 dólares al primero que corra &lt;a href=&#34;https://github.com/raspberrypi/quake3&#34;&gt;Quake III&lt;/a&gt; a una velocidad decente de juego. &lt;a href=&#34;http://www.raspberrypi.org/competition-rules&#34;&gt;Aquí&lt;/a&gt; puede encontrar más información al respecto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

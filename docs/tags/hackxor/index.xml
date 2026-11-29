@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hackxor on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hackxor/</link>
+		<description>Recent content in Hackxor on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 05 Apr 2011 07:27:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hackxor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>hackxor hacker game</title>
+				<link>https://www.cyberhades.com/2011/04/05/hackxor-hacker-game/</link>
+				<pubDate>Tue, 05 Apr 2011 07:27:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/05/hackxor-hacker-game/</guid>
+				<description>&lt;a title=&#34;xss-attacks.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xss-attacksjpg_5590523549_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xss-attacksjpg_5590523549_o_opt.jpg&#34; alt=&#34;xss-attacks.jpg&#34; width=&#34;500&#34; height=&#34;367&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;hackxor.sourceforge.ne&#34;&gt;hackxor&lt;/a&gt; es una aplicación web programada de forma intencionada con una serie de fallos de seguridad con la que puedes jugar. Contiene fallos del tipo: XSS, CSRF, SQLi, ReDoS, DOR, inyección de comandos, etc.&lt;/p&gt;&#xA;&lt;p&gt;Puedes jugar de forma online a los 2 primeros niveles, pero como dicha aplicación se aloja en SourceForge piden que uses el sentido común y no uses herramientas de fuerza bruta o escaners automáticos, así como sólo jugar con http://hackxor.sourceforge.net/* y no con otros subdominios.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Usando on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/usando/</link>
+		<description>Recent content in Usando on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 02 Oct 2009 06:14:27 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/usando/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ver a través de las paredes usando redes wifi</title>
+				<link>https://www.cyberhades.com/2009/10/02/ver-a-traves-de-las-paredes-usando-redes-wifi/</link>
+				<pubDate>Fri, 02 Oct 2009 06:14:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/02/ver-a-traves-de-las-paredes-usando-redes-wifi/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8706 aligncenter&#34; title=&#34;Seeing through walls&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/Seeing-through-walls.png&#34; alt=&#34;Seeing through walls&#34; width=&#34;365&#34; height=&#34;272&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Investigadores de la&lt;em&gt; Universidad de Utath&lt;/em&gt; han conseguido &lt;a href=&#34;http://www.technologyreview.com/blog/arxiv/24193/&#34;&gt;detectar movimiento en una habitación basado en las variaciones de las señales WiFi&lt;/a&gt;. Con una &lt;strong&gt;precisión de un metro&lt;/strong&gt;, han usado &lt;strong&gt;34 nodos&lt;/strong&gt; WiFi para llegar a este nivel de sensibilidad.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Se basa en que la fuerza de la señal de cualquier punto de la red es la suma de todas las rutas de las ondas de radio que pueden llegar hasta el receptor. &lt;strong&gt;Cualquier cambio en el volúmen espacial&lt;/strong&gt; a través de estas señales, por ejemplo una persona que se mueve, &lt;strong&gt;hace que la señal varíe en su fuerza&lt;/strong&gt;. Analizando todas las señales que llegan al receptor podemos incluso tener una &lt;span style=&#34;text-decoration: underline;&#34;&gt;imágen del movimiento&lt;/span&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

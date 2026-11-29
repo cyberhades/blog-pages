@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Puertas Logicas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/puertas-logicas/</link>
+		<description>Recent content in Puertas Logicas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 04 May 2009 13:49:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/puertas-logicas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Simulador de circuitos con puertas logicas</title>
+				<link>https://www.cyberhades.com/2009/05/04/simulador-de-circuitos-con-puertas-logicas/</link>
+				<pubDate>Mon, 04 May 2009 13:49:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/04/simulador-de-circuitos-con-puertas-logicas/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/logicly-sim.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/logicly-sim-300x153.png&#34; alt=&#34;logicly-sim&#34; title=&#34;logicly-sim&#34; width=&#34;300&#34; height=&#34;153&#34; class=&#34;aligncenter size-medium wp-image-6115&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://joshblog.net/projects/logic-gate-simulator/Logicly.html&#34;&gt;Simulador Web &lt;/a&gt;que nos permite ver de una forma clara las diferentes &lt;a href=&#34;http://es.wikipedia.org/wiki/AND&#34;&gt;puertas lógicas&lt;/a&gt; que existen, y como funcionan.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.microsiervos.com/archivo/internet/simulador-circuitos-puertas-logicas.html&#34;&gt;Microsiervos&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

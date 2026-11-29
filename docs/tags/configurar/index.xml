@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Configurar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/configurar/</link>
+		<description>Recent content in Configurar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 May 2012 23:04:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/configurar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Guía de configuración del mando Sixaxis PS3 para usarlo en Android</title>
+				<link>https://www.cyberhades.com/2012/05/03/guia-de-configuracion-del-mando-sixaxis-ps3-para-usarlo-en-android/</link>
+				<pubDate>Thu, 03 May 2012 23:04:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/03/guia-de-configuracion-del-mando-sixaxis-ps3-para-usarlo-en-android/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/8KtNQsdJ9l8?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-align: justify;&#34;&gt;No tenía ni idea que esto se pudiera hacer, si tienes un mando &lt;/span&gt;&lt;a style=&#34;text-align: justify;&#34; href=&#34;http://en.wikipedia.org/wiki/Sixaxis&#34;&gt;Sixaxis de la PS3&lt;/a&gt;&lt;span style=&#34;text-align: justify;&#34;&gt;  existe &lt;/span&gt;&lt;strong style=&#34;text-align: justify;&#34;&gt;una herramienta que te permite conectarlo a cualquier dispositivo &lt;em&gt;Android&lt;/em&gt; por medio de &lt;em&gt;Bluetooth&lt;/em&gt;.&lt;/strong&gt;&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La aplicación se llama &lt;a href=&#34;https://play.google.com/store/apps/details?id=com.dancingpixelstudios.sixaxiscontroller&amp;amp;hl=es&#34;&gt;Sixaxis Controller&lt;/a&gt; (cuesta 1,23€)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes ver un completo manual en castellano para configurarlo &lt;a href=&#34;http://www.android.es/guia-de-configuracion-avanzada-de-sixaxis-controller.html#axzz1tpq2fFpe&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Herramientas para crear tu propia red local desde Internet usando VPN</title>
+				<link>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</link>
+				<pubDate>Thu, 04 Nov 2010 13:42:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;xbox-router2 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xbox-router2_5145793448_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xbox-router2_5145793448_o_opt.jpg&#34; alt=&#34;xbox-router2&#34; width=&#34;433&#34; height=&#34;291&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Foto vista en &lt;a href=&#34;http://www.vidaextra.com/xbox-360/crea-tu-propio-adaptador-wireless-para-xbox360-y-olvidate-de-cables&#34;&gt;VidaExtra&lt;/a&gt;)&lt;/p&gt;&#xA;Llevamos tiempo NOP y yo pensando la forma óptima de jugar desde Internet pero en modo red local con nuestras Xbox (sin tener que usar el Xbox Live). Lo tenemos claro, sólo hay que crear una &lt;a href=&#34;http://es.wikipedia.org/wiki/Red_privada_virtual&#34;&gt;VPN&lt;/a&gt; y montar nuestra propia red. Por supuesto &lt;strong&gt;no sólo vale para Xbox&lt;/strong&gt;, también podrías jugar desde cualquier plataforma que tenga opción de jugar por red local. Pero además, &lt;strong&gt;no sólo es para jugar&lt;/strong&gt;, podrías &lt;span style=&#34;text-decoration: underline;&#34;&gt;compartir archivos&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;hacer streaming de video ó musica&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;imprimir&lt;/span&gt; en cualquier impresora conectada en la red, etc  ...&#xA;&lt;p&gt;&lt;strong&gt;Hay dos formas&lt;/strong&gt;, puedes &lt;strong&gt;configurar los routers&lt;/strong&gt; (ya pondremos una entrada próximamente) para crear la VPN (es la mejor opción, pero es más compleja y además depende también del hardware) y la otra es &lt;strong&gt;usar una de estas tres herramientas&lt;/strong&gt; (hay más, hemos seleccionado estas tres por su sencillez de instalación y gestión) instaladas en un PC con Linux o Windows (sólo para el servidor, luego &lt;span style=&#34;text-decoration: underline;&#34;&gt;no importa la plataforma que conectes a la red tanto de ordenadores como de consolas ó incluso reproductores multimedia&lt;/span&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo configurar y optimizar el acceso sin cables por toda la casa</title>
+				<link>https://www.cyberhades.com/2010/10/06/como-configurar-y-optimizar-el-acceso-sin-cables-por-toda-la-casa/</link>
+				<pubDate>Wed, 06 Oct 2010 07:38:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/06/como-configurar-y-optimizar-el-acceso-sin-cables-por-toda-la-casa/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/10/wi-fi-home.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-15968 aligncenter&#34; title=&#34;wi-fi-home&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/10/wi-fi-home-300x224.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;224&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Espectacular &lt;a href=&#34;http://lifehacker.com/5654600/how-to-go-completely-wireless-in-your-home&#34;&gt;artículo de LifeHacker &lt;/a&gt;donde nos explican &lt;strong&gt;diferentes casos y formas de configurar nuestra WiFi para que llegue a todos los rincones de nuestra casa&lt;/strong&gt;. Pero la cosa no queda aquí, también &lt;strong&gt;nos explican cómo mejorar la señal de nuestro teléfono móvil&lt;/strong&gt; y soluciones para imprimir, escanear y almacenar todo vía &#34;wireless&#34;.&#xA;&lt;p&gt;El tutorial se divide en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Expanding Your Wireless Network&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Better Cellular Wireless&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Wireless Audio and Video for Your Home Theater&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como calibrar tu televisor de LCD</title>
+				<link>https://www.cyberhades.com/2009/04/13/como-calibrar-tu-televisor-de-lcd/</link>
+				<pubDate>Mon, 13 Apr 2009 02:00:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/13/como-calibrar-tu-televisor-de-lcd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5725  aligncenter&#34; title=&#34;color4test&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/color4test-300x168.jpg&#34; alt=&#34;color4test&#34; width=&#34;300&#34; height=&#34;168&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Excelente tutorial que debes leer si tienes una televisión de &lt;a href=&#34;http://es.wikipedia.org/wiki/LCD&#34;&gt;LCD&lt;/a&gt;, desde los brillos hasta la ubicación te ayudarán a optimizar al máximo tu televisor.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.muycomputer.com/FrontOffice/ZonaPractica/Especiales/especialDet/_wE9ERk2XxDCKYqa82FCQwcaz59JEgLFIrVqXvxbatz-jMh3QK5pkH9SHALHBTKaD&#34;&gt;Este es el enlace&lt;/a&gt; con el tutorial.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.muycomputer.com&#34;&gt;MuyComputer&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Temas para Gmail</title>
+				<link>https://www.cyberhades.com/2009/03/07/temas-para-gmail/</link>
+				<pubDate>Sat, 07 Mar 2009 10:53:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/07/temas-para-gmail/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4928  aligncenter&#34; title=&#34;gmailtemas1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/gmailtemas1.jpg&#34; alt=&#34;gmailtemas1&#34; width=&#34;448&#34; height=&#34;334&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Intentando no marearme gestionando todos los mensajes de mi cuenta de &lt;a href=&#34;http://es.wikipedia.org/wiki/Gmail&#34;&gt;Gmail&lt;/a&gt;, no sabía que había temas también para cambiar el aspecto del mismo (sí sí seguro que ya lo sabíais, pero yo nunca me había fijado). Desde cambiar simplemente la combinación de los colores a otros con imágenes (algo similar al &lt;a href=&#34;http://es.wikipedia.org/wiki/IGoogle&#34;&gt;iGoogle&lt;/a&gt;).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para verlos es fácil: &lt;strong&gt;Configuración&lt;/strong&gt; -&amp;gt; &lt;strong&gt;Temas&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Te recomiendo probar uno que se llama &#34;&lt;em&gt;Planetas&lt;/em&gt;&#34;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Web Application on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/web-application/</link>
+		<description>Recent content in Web Application on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 16 Jul 2013 02:58:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/web-application/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Web for pentester II, curso sobre penetración en aplicaciones web</title>
+				<link>https://www.cyberhades.com/2013/07/16/web-for-pentester-ii-curso-sobre-penetracion-en-aplicaciones-web/</link>
+				<pubDate>Tue, 16 Jul 2013 02:58:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/16/web-for-pentester-ii-curso-sobre-penetracion-en-aplicaciones-web/</guid>
+				<description>&lt;a title=&#34;web_for_pentester_II.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/web_for_pentester_iipng_9297933786_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;web_for_pentester_II.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/web_for_pentester_iipng_9297933786_o_opt.png&#34; width=&#34;420&#34; height=&#34;274&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los chicos de &lt;a href=&#34;https://pentesterlab.com&#34;&gt;PentesterLab.com&lt;/a&gt; han vuelto con un nuevo curso sobre penetración en aplicaciones web: &lt;a href=&#34;https://pentesterlab.com/web_for_pentester_II.htm&#34;&gt;Web for pentester II&lt;/a&gt;. En éste tocan la base de datos MongoDB, una de esas bases de datos denominadas NoSQL y que están tan de moda actualmente. También tratan con problemas de autenticación, más inyección de SQL, Captchas, autorización, aleatoriedad y asignaciones masivas.&lt;/p&gt;&#xA;&lt;p&gt;Como de costumbre, el curso está basado en una máquina virtual (&lt;a href=&#34;https://pentesterlab.com/web_for_pentester_II/web_for_pentester_II_i386.iso&#34;&gt;32&lt;/a&gt; o &lt;a href=&#34;https://pentesterlab.com/web_for_pentester_II/web_for_pentester_II.iso&#34;&gt;64&lt;/a&gt; bits - &lt;a href=&#34;https://s3.amazonaws.com/pentesterlab/web_for_pentester_II.iso&#34;&gt;mirror a la iso de 64 bits&lt;/a&gt;) y un &lt;a href=&#34;https://pentesterlab.com/web_for_pentester_II/web_for_pentester_II.pdf&#34;&gt;PDF&lt;/a&gt; que sirve de guía.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evaluación de seguridad en aplicaciones web</title>
+				<link>https://www.cyberhades.com/2009/10/09/evalucion-de-seguridad-en-aplicaciones-web/</link>
+				<pubDate>Fri, 09 Oct 2009 10:56:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/09/evalucion-de-seguridad-en-aplicaciones-web/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8821  aligncenter&#34; title=&#34;webappsec&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/webappsec.jpg&#34; alt=&#34;webappsec&#34; width=&#34;400&#34; height=&#34;99&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El consorcio de seguridad de aplicaciones web (&lt;a href=&#34;http://www.webappsec.org/&#34;&gt;Web Application Security Consortium&lt;/a&gt;) acaba hacer público, la primera versión del poyecto titulado: &lt;a href=&#34;http://projects.webappsec.org/Web-Application-Security-Scanner-Evaluation-Criteria&#34;&gt;Web Application Security Scanner Evaluation Criteria&lt;/a&gt; (Criterio de evaluación de escaners de seguridad de aplicaciones web). Este documento ha sido elaborado gracias a la experiencia aportado por un gran número de voluntarios. El objetivo de este proyecto, es proveer una guía a seguir a la hora de evaluar una aplicación web desde el punto de vista de la seguridad.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DVWA</title>
+				<link>https://www.cyberhades.com/2009/05/27/dvwa/</link>
+				<pubDate>Wed, 27 May 2009 22:33:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/27/dvwa/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-1335&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34; alt=&#34;hack&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&#xA;&lt;p&gt;DVWA o Damn Vulnerable Web Application es una aplicación web con ciertas vulnerabilidades creadas a propósito. Es una aplicación ideal para enseñar técnicas de penetración o incluso para nuestra práctica personal.&#xA;Entre otras, estas son algunas de las vulnerabilidades que puedes encontrar:&lt;/p&gt;&#xA;&lt;p&gt;SQL Injection&#xA;XSS (Cross Site Scripting)&#xA;LFI (Local File Inclusion)&#xA;RFI (Remote File Inclusion)&#xA;Command Execution&#xA;Upload Script&#xA;Login Brute Force&lt;/p&gt;&#xA;&lt;p&gt;Muy importante, no instales esta aplicación en tu hosting o algún otro host público a menos que sepas lo que estás haciendo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

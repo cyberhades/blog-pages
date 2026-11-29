@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lenguajes De Programación on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lenguajes-de-programaci%C3%B3n/</link>
+		<description>Recent content in Lenguajes De Programación on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 08 Nov 2015 04:36:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lenguajes-de-programaci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Documentación organizada para desarrolladores</title>
+				<link>https://www.cyberhades.com/2015/11/08/documentacion-organizada-para-desarrolladores/</link>
+				<pubDate>Sun, 08 Nov 2015 04:36:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/08/documentacion-organizada-para-desarrolladores/</guid>
+				<description>&lt;a title=&#34;devdocs.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/devdocspng_22239592234_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/devdocspng_22239592234_o_opt.png&#34; alt=&#34;devdocs.png&#34; width=&#34;500&#34; height=&#34;247&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La cantidad de tecnología con la que un desarrollador tiene que lidiar hoy en día es agobiante. El tener a mano la documentación necesaria en cualquier momento, conectado a internet o no, es esencial, sobre todo en el segundo de los casos.&lt;/p&gt;&#xA;&lt;p&gt;Son muchos los lenguajes, frameworks, etc que proveen de una API con acceso a la documentación del mismo (o de terceros), de forma que permite a los propios desarrolladores, crear herramientas o funcionalidades que hagan uso de dichas APIs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los fantásticos videos educativos de codeschool</title>
+				<link>https://www.cyberhades.com/2011/08/29/los-fantasticos-videos-educativos-de-codeschool/</link>
+				<pubDate>Mon, 29 Aug 2011 19:26:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/29/los-fantasticos-videos-educativos-de-codeschool/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/xHu7qI1gDPA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://codeschool.org/&#34;&gt;Codeschool&lt;/a&gt; es la web de un proyecto que básicamente su misión es&lt;strong&gt; hacer que aprendas lo más rápido y menos doloroso posible a programar&lt;/strong&gt;. Está dividido en unidades cada una con un video que contiene preguntas, ejercicios y notas.&lt;/p&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Voy a listar los vídeos que más nos han gustado &lt;a href=&#34;http://www.youtube.com/user/briantwill&#34;&gt;en su canal de YouTube&lt;/a&gt; porque son realmente espectaculares (recuerda que puedes activar los subtítulos en cada uno de ellos):&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Cuántos lenguajes de programación conoces basado en la sintaxis del típico &#39;Hello world&#39;?</title>
+				<link>https://www.cyberhades.com/2010/04/03/%c2%bfcuantos-lenguajes-de-programacion-conoces-basado-en-la-sintaxis-del-tipico-hello-world/</link>
+				<pubDate>Sat, 03 Apr 2010 08:15:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/03/%c2%bfcuantos-lenguajes-de-programacion-conoces-basado-en-la-sintaxis-del-tipico-hello-world/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/sporcle.png&#34;&gt;&lt;img class=&#34;size-full wp-image-13109  aligncenter&#34; title=&#34;sporcle&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/sporcle.png&#34; alt=&#34;&#34; width=&#34;507&#34; height=&#34;188&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En &lt;a href=&#34;http://www.sporcle.com/games/psychofish25/hello_world_syntax&#34;&gt;este enlace&lt;/a&gt; tienes 22 &#39;Hello world&#39; sentencias escritas en 22 lenguajes de programación distintos. Una vez hagas click en el botón &#39;Ready? Click to start&#39; tienes 5 minutos para escribir los lenguajes que identifiques.&#xA;&lt;p&gt;Una vez hayas terminado, puedes ver unas estadísticas de aciertos. En el momento de escribir esta entrada el lenguaje mas conocido es C y el menos AppleScript.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hello World! en diferentes lenguajes de programación</title>
+				<link>https://www.cyberhades.com/2009/12/29/hello-world-en-diferentes-lenguajes-de-programacion/</link>
+				<pubDate>Tue, 29 Dec 2009 12:22:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/29/hello-world-en-diferentes-lenguajes-de-programacion/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/hello_world.png&#34;&gt;&lt;img class=&#34;size-full wp-image-10933 aligncenter&#34; title=&#34;hello_world&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/hello_world.png&#34; alt=&#34;&#34; width=&#34;298&#34; height=&#34;226&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Hola_mundo&#34;&gt;Hello World! ó ¡Hola Mundo!&lt;/a&gt; es por tradición, &lt;strong&gt;el primer programa que escribes&lt;/strong&gt; cuando empiezas en un nuevo lenguaje de programación. Es bastante interesante ver este código ya que es lo mínimo que puedes escribir en el lenguaje que estes usando y hacerte una idea inicial de la &lt;strong&gt;sintaxis y estructura&lt;/strong&gt; del código.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puede ser tan sencillo como este en &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/BASIC&#34;&gt;BASIC&lt;/a&gt;&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;span style=&#34;color: #333399;&#34;&gt;&lt;strong&gt;PRINT &#34;Hello World&#34;&lt;/strong&gt;&lt;/span&gt;&lt;/pre&gt;&#xA;&lt;p&gt;O este un poco más complicado en Ensamblador &lt;strong&gt;8088 con &lt;a href=&#34;http://es.wikipedia.org/wiki/MASM&#34;&gt;masm&lt;/a&gt;&lt;/strong&gt;:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El lenguaje de programación Piet</title>
+				<link>https://www.cyberhades.com/2009/03/05/el-lenguaje-de-programacion-piet/</link>
+				<pubDate>Thu, 05 Mar 2009 20:00:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/05/el-lenguaje-de-programacion-piet/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4873  aligncenter&#34; title=&#34;piet_hello_big&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/piet_hello_big.png&#34; alt=&#34;piet_hello_big&#34; width=&#34;150&#34; height=&#34;145&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pensaba que &lt;a href=&#34;http://www.cyberhades.com/2009/01/11/los-10-lenguajes-de-programacion-mas-raros-de-la-historia/&#34;&gt;ya había visto todo &lt;/a&gt;lo posible en lenguajes de programación y me encuentro en nuestra querida &lt;a href=&#34;www.microsiervos.com&#34;&gt;Microsiervos&lt;/a&gt; este fantástico artículo sobre el lenguaje de programación &amp;ldquo;&lt;a href=&#34;http://www.dangermouse.net/esoteric/piet.html&#34;&gt;Piet&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.microsiervos.com/archivo/ordenadores/piet-lenguaje-programacion.html&#34;&gt;Microsiervos&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Resumiendo, es un lenguaje de programación basado en colores. La imágen del post muestra el código para el famoso &amp;ldquo;Hello World!&amp;rdquo;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Recopilación de IDEs, más de 70 </title>
+				<link>https://www.cyberhades.com/2009/01/21/recopilacion-de-ides-mas-de-70/</link>
+				<pubDate>Wed, 21 Jan 2009 18:00:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/21/recopilacion-de-ides-mas-de-70/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-4045  aligncenter&#34; title=&#34;zend&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/zend-300x210.jpg&#34; alt=&#34;zend&#34; width=&#34;300&#34; height=&#34;210&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;He visto en la página:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://nuevosprogramadores.com/2008/12/recopilacion-de-mas-de-70-ides/&#34;&gt;Nuevos programadores&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Un listado de &lt;a href=&#34;http://es.wikipedia.org/wiki/Ambiente_integrado_de_desarrollo&#34;&gt;IDEs&lt;/a&gt; (Entorno de Desarrollo Integrado) que es realmente impresionante, más de 70 para los lenguajes de programación:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;C/C++, &lt;/strong&gt;&lt;strong&gt;Java, &lt;/strong&gt;&lt;strong&gt;.NET , &lt;/strong&gt;&lt;strong&gt;PERL, &lt;/strong&gt;&lt;strong&gt;PHP y &lt;/strong&gt;&lt;strong&gt;Ruby&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Los encontraras tanto gratuitos como comerciales, pero merece la pena echar un vistazo y descargarnos alguno para probarlo.&lt;/p&gt;&#xA;&lt;p&gt;El enlace con todos:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://mashable.com/2007/11/17/ide-toolbox/&#34;&gt;&#xA;&lt;a href=&#34;http://mashable.com/2007/11/17/ide-toolbox/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://mashable.com/2007/11/17/ide-toolbox/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los 10 lenguajes de programación más raros de la historia</title>
+				<link>https://www.cyberhades.com/2009/01/11/los-10-lenguajes-de-programacion-mas-raros-de-la-historia/</link>
+				<pubDate>Sun, 11 Jan 2009 03:00:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/11/los-10-lenguajes-de-programacion-mas-raros-de-la-historia/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-3776  aligncenter&#34; title=&#34;1020lenguajes20raros2022&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/1020lenguajes20raros2022-300x214.jpg&#34; alt=&#34;1020lenguajes20raros2022&#34; width=&#34;300&#34; height=&#34;214&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Interesante, divertido y curioso artículo leido en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.muycomputer.com/FrontOffice/ZonaPractica/Especiales/especialDet/_wE9ERk2XxDCVxSDebaOblqdZNmsTsgxPr7L2S57pLT-abhcgY8O0QDgccAvNZ1kk&#34;&gt;MuyComputer&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Podrás ver 10 lenguajes de programación con unas características realmente increibles pero poco prácticas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ampliación De Memoria on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ampliaci%C3%B3n-de-memoria/</link>
+		<description>Recent content in Ampliación De Memoria on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Jun 2010 04:41:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ampliaci%C3%B3n-de-memoria/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ampliación de memoria para la Dingoo A320</title>
+				<link>https://www.cyberhades.com/2010/06/11/ampliacion-de-memoria-para-la-dingoo-a320/</link>
+				<pubDate>Fri, 11 Jun 2010 04:41:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/11/ampliacion-de-memoria-para-la-dingoo-a320/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/dingooram64MB1.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-14202&#34; title=&#34;dingooram64MB&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/dingooram64MB1.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;243&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;NOP y yo, &lt;a href=&#34;http://www.cyberhades.com/2010/05/19/dingoo-a320/&#34;&gt;ya sabéis que tenemos una Dingoo&lt;/a&gt;, y la verdad es que estamos muy contentos con ella. Sobre todo jugando a los juegos del&lt;a href=&#34;http://es.wikipedia.org/wiki/Multiple_Arcade_Machine_Emulator&#34;&gt; MAME&lt;/a&gt;, donde funciona casi mejor que en el mismo ordenador.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En HackADay, nos muestran un extenso y muy explicado tutorial para cambiar la memoria del A320, que son 32MB, a 64MB. Los chips se pueden encontrar en &lt;a href=&#34;http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&amp;amp;name=W9825G6EH-6-ND&#34;&gt;Digikey&lt;/a&gt; por &lt;strong&gt;12,50$&lt;/strong&gt; cada uno.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

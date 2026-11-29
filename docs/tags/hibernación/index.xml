@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hibernación on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hibernaci%C3%B3n/</link>
+		<description>Recent content in Hibernación on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 07 Feb 2011 09:00:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hibernaci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MoonSols Windows Memory Toolkit, herramienta para analizar la memoria</title>
+				<link>https://www.cyberhades.com/2011/02/07/moonsols-windows-memory-toolkit-herramienta-para-analizar-la-memoria/</link>
+				<pubDate>Mon, 07 Feb 2011 09:00:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/07/moonsols-windows-memory-toolkit-herramienta-para-analizar-la-memoria/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2011/02/win32dd.jpg&#34;&gt;&lt;img class=&#34;alignleft size-full wp-image-17990&#34; title=&#34;win32dd&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2011/02/win32dd.jpg&#34; alt=&#34;&#34; width=&#34;480&#34; height=&#34;348&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://moonsols.com/blog/2-blog/9-moonsols-windows-memory-toolkit&#34;&gt;MoonSols&lt;/a&gt; es un &lt;strong&gt;kit de herramientas para analizar la memoria RAM del ordenador para Windows&lt;/strong&gt;. Está diseñado para comprobar el fichero de hibernación de Windows (en todas sus versiones), volcados de memoria provocados por errores y otros volcados de memoria asociados por ejemplo a programas de virtualización como &lt;strong&gt;VMWare&lt;/strong&gt;.  &lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;MoonSols&lt;/strong&gt; hace posible convertir todos los volcados de memoria (&lt;a href=&#34;http://en.wikipedia.org/wiki/Core_dump&#34;&gt;crashdumps&lt;/a&gt;) para poder ser analizados con &lt;a href=&#34;http://www.microsoft.com/whdc/devtools/debugging/default.mspxhttp://www.microsoft.com/whdc/devtools/debugging/default.mspx&#34;&gt;Windows Debugger (WinDbg).&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Buenas noches Spirit ...</title>
+				<link>https://www.cyberhades.com/2010/04/04/buenas-noches-spirit/</link>
+				<pubDate>Sun, 04 Apr 2010 12:00:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/04/buenas-noches-spirit/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/Spirit-Sol-1869-_Ken-Kremer-580x253.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-none aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/spirityopportunity.jpg&#34; alt=&#34;spirityopportunity.jpg&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;strong&gt;Spirit ha entrado el día 1 de Abril en su modo hibernación&lt;/strong&gt; para intentar superar el duro invierno marciano, tal y como indican desde la &lt;a href=&#34;http://www.jpl.nasa.gov/&#34;&gt;NASA JPL&lt;/a&gt;. Exactamente en la&lt;strong&gt; fecha Sol 2218&lt;/strong&gt;, vía UHF y desde su ubicación en el cráter Gusev, Spirit ha dejado de emitir cualquier señal desde la superficie del Planeta Rojo ...&#xA;&lt;p&gt;Nos vemos en verano (marciano) Spirit.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.universetoday.com/2010/04/02/silent-spirit-long-winter-ahead/&#34;&gt;UniverseToday&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

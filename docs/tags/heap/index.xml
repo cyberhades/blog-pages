@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Heap on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/heap/</link>
+		<description>Recent content in Heap on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 29 May 2017 13:26:20 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/heap/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Explotación de la memoria dinámica</title>
+				<link>https://www.cyberhades.com/2017/05/29/explotacion-de-la-memoria-dinamica/</link>
+				<pubDate>Mon, 29 May 2017 13:26:20 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/05/29/explotacion-de-la-memoria-dinamica/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/glibc_exploit-640x343jpg_34808511972_o_opt.jpg&#34; alt=&#34;Heap Exploitation&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Heap Exploitation*&lt;/center&gt;&#xA;&lt;p&gt;De manra muy simple, la memoria dinámica es aquella que se maneja en tiempo de ejecución. A esta sección de la memoria se le conoce como &lt;em&gt;Heap&lt;/em&gt;.&#xA;Al igual que la pila (&lt;em&gt;Stack&lt;/em&gt;), el &lt;em&gt;Heap&lt;/em&gt; también puede ser abusado para ganar control sobre la ejecución de un proceso, y a esto se le conoce como &lt;em&gt;Heap Exploitation&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;La forma de explotar el &lt;em&gt;Heap&lt;/em&gt; es muy distinta a la de explotar la pila, y algo más complicada. Además, con las protecciones ofrecidas por los sistemas operativos modernos para proteger la ejecución de código en el segmento de memoria destinado a la pila, la explotación del &lt;em&gt;Heap&lt;/em&gt; es prácticamente nuestra única técnica de explotación de la memoria.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

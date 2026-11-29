@@ -1,0 +1,2281 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Presentaciones Usenix 2018 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Presentaciones Usenix 2018</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>8 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2018-08-19T10:13:39-04:00">19 de agosto de 2018</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/conferencia/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Conferencia
+    </a>
+    
+    <a href="/categories/hacking/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hacking
+    </a>
+    
+    <a href="/categories/seguridad/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Seguridad
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/usenix-2018png_30268935348_o_opt.png" alt="USENIX 2018"></p>
+<center>*USENIX 2018*</center>
+<p>La 27 edición de la conferencia sobre seguridad 
+<a href="https://www.usenix.org/conference/usenixsecurity18"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   USENIX 2018
+</a> se acaba de celebrar en Baltimore, MD esta pasada semana. Lo que característica a esta conferencia es que es una conferencia sobre seguridad desde ámbito académico.</p>
+<p>El número de 
+<a href="https://www.usenix.org/conference/usenixsecurity18/technical-sessions"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   presentaciones
+</a> es bastante amplio y ya podemos acceder tanto a la investigación académica, así, como las diapositivas de la mayoría de dichas presentaciones:</p>
+<ul>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/mickens"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Why Do Keynote Speakers Keep Suggesting That Improving Security Is Possible? <strong>Keynote</strong>
+</a>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/ajGX7odA87k?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+</p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/james-mickens-harvard-university"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   James Mickens, Harvard University
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/scaife"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Fear the Reaper: Characterization and Fast Detection of Card Skimmers
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-scaife.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Scaife PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/soltan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   BlackIoT: IoT Botnet of High Wattage Devices Can Disrupt the Power Grid
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-soltan.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Soltan PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/kumar"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Skill Squatting Attacks on Amazon Alexa
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-kumar.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Kumar PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/yuan-xuejing"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   CommanderSong: A Systematic Approach for Practical Adversarial Voice Recognition
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-yuan.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Yuan PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/clements"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ACES: Automatic Compartments for Embedded Systems
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-clements.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Clements PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/frassetto"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   IMIX: In-Process Memory Isolation EXtension
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-frassetto.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Frassetto PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/eckert"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   HeapHopper: Bringing Bounded Model Checking to Heap Implementation Security
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-eckert.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Eckert PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/silvestro"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Guarder: A Tunable Secure Allocator
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-silvestro.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Silvestro PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/vastel"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Fp-Scanner: The Privacy Implications of Browser Fingerprint Inconsistencies
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-vastel.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Vastel PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/franken"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Who Left Open the Cookie Jar? A Comprehensive Evaluation of Third-Party Cookie Policies
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-franken.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Franken PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_franken.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/barradas"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Effective Detection of Multimedia Protocol Tunneling using Machine Learning
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-barradas.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Barradas PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_barradas.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/vandersloot"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Quack: Scalable Remote Measurement of Application-Layer Censorship
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-vandersloot.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   VanderSloot PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/lyastani"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Better managed than memorized? Studying the Impact of Managers on Password Strength and Reuse
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-lyastani.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Lyastani PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_bugiel.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/gao-xianyi"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Forgetting of Passwords: Ecological Theory and Data
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-gao.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Gao PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/becker"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Rewards and Costs of Stronger Passwords in a University: Linking Password Lifetime to Strength
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-becker.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Becker PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/he"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Rethinking Access Control and Authentication for the Home Internet of Things (IoT)
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-he.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   He PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_he.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/tian"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   ATtention Spanned: Comprehensive Vulnerability Analysis of AT Commands Within the Android Ecosystem
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-tian.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Tian PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/talebi"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Charm: Facilitating Dynamic Analysis of Device Drivers of Mobile Systems
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-talebi.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Talebi PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/corteggiani"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Inception: System-Wide Security Testing of Real-World Embedded Systems Software
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-corteggiani.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Corteggiani PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_corteggiani.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/feng"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Acquisitional Rule-based Engine for Discovering Internet-of-Thing Devices
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-feng.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Feng PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/presentation/anderson"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Privacy for Tigers
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/ross-anderson-cambridge-university"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ross Anderson, Cambridge University
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/dodson"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Cybersecurity: Is It about Business or Technology?
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/donna-dodson-chief-cybersecurity-advisor-national"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Donna Dodson, Chief Cybersecurity Advisor, National Institute of Standards and Technology
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/davis"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   A Sense of Time for JavaScript and Node.js: First-Class Timeouts as a Cure for Event Handler Poisoning
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-davis.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Davis PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/staicu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Freezing the Web: A Study of ReDoS Vulnerabilities in JavaScript-based Web Servers
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-staicu.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Staicu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/alhuzali"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   NAVEX: Precise and Scalable Exploit Generation for Dynamic Web Applications
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-alhuzali.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Alhuzali PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_alhuzali.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/meng"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Rampart: Protecting Web Applications from CPU-Exhaustion Denial-of-Service Attacks
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-meng.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Meng PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/winter"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   How Do Tor Users Interact With Onion Services?
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-winter.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Winter PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/barton"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Towards Predicting Efficient and Anonymous Tor Circuits
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-barton.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Barton PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/tyagi"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   BurnBox: Self-Revocable Encryption in a World Of Compelled Access
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-tyagi.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Tyagi PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/kappos"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   An Empirical Analysis of Anonymity in Zcash
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-kappos.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Kappos PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/kocher"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Rethinking Architectures and Abstraction for a World Where Security Improvements Matter More than Performance Gains
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/paul-kocher"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Paul Kocher 
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/lam"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Solving the Next Billion-People Privacy Problem
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/monica-lam-stanford-university"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Monica Lam, Stanford University
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/cabanas"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Unveiling and Quantifying Facebook Exploitation of Sensitive Personal Data for Advertising Purposes
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-cabanas.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Cabanas PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_cabanas.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/hassan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Analysis of Privacy Protections in Fitness Tracking Social Networks -or- You can run, but can you hide?
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-hassan_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Hassan PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/jia-jinyuan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   AttriGuard: A Practical Defense Against Attribute Inference Attacks via Adversarial Machine Learning
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-jia.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Jia PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_jia.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/harkous"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Polisis: Automated Analysis and Presentation of Privacy Policies Using Deep Learning
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-harkous.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Harkous PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/poddebniak"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Efail: Breaking S/MIME and OpenPGP Email Encryption using Exfiltration Channels
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-poddebniak.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Poddebniak PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/felsch"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Dangers of Key Reuse: Practical Attacks on IPsec IKE
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-felsch.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Felsch PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_felsch.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/alam"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   One&amp;Done: A Single-Decryption EM-Based Attack on OpenSSL’s Constant-Time Blinded RSA
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-alam.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Alam PDF
+</a></li>
+<li>
+<a href="https://www.usenix.org/sites/default/files/conference/protected-files/security18_slides_prvulovic.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   View the slides
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/weiser"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   DATA – Differential Address Trace Analysis: Finding Address-based Side-Channels in Binaries
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-weiser.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Weiser PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/xu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Analogy Cyber Security—From 0101 to Mixed Signals
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/wenyuan-xu-zhejiang-university"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Wenyuan Xu, Zhejiang University
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/balasubramaniyan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Chipmunk or Pepe? Using Acoustical Analysis to Detect Voice-Channel Fraud at Scale
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/vijay-balasubramaniyan-ceo-and-founder-pindrop"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Vijay Balasubramaniyan, CEO and Founder, Pindrop
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/stevens"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Battle for New York: A Case Study of Applied Digital Threat Modeling at the Enterprise Level
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-stevens.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Stevens PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/gao-peng"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SAQL: A Stream-based Query System for Real-Time Abnormal System Behavior Detection
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-gao_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Gao PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/frankie"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Practical Accountability of Secret Processes
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-frankle.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Frankle PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/wu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   DIZK: A Distributed Zero Knowledge Proof System
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-wu.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Wu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/meier"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   NetHide: Secure and Practical Network Topology Obfuscation
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-meier.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Meier PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/liu-zhiheng"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Towards a Secure Zero-rating Framework with Three Parties
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-liu.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Liu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/pailoor"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   MoonShine: Optimizing OS Fuzzer Seed Selection with Trace Distillation
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-pailoor.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Pailoor PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/yun"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   QSYM : A Practical Concolic Execution Engine Tailored for Hybrid Fuzzing
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-yun.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Yun PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/heelan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Automatic Heap Layout Manipulation for Exploitation
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-heelan.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Heelan PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/wu-wei"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   FUZE: Towards Facilitating Exploit Generation for Kernel Use-After-Free Vulnerabilities
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-wu_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Wu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/oneill"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Secure Socket API: TLS as an Operating System Service
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-o_neill.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   O&rsquo;Neill PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/bock"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Return Of Bleichenbacher’s Oracle Threat (ROBOT)
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-bock.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Bock PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/birge-lee"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Bamboozling Certificate Authorities with BGP
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-birge-lee.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Birge-Lee PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/kim"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Broken Shield: Measuring Revocation Effectiveness in the Windows Code-Signing PKI
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-kim.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Kim PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/quach"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Debloating Software through Piece-Wise Compilation and Loading
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-quach.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Quach PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/zhang-hang"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Precise and Accurate Patch Presence Test for Binaries
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-zhang.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Zhang PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/xiao"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   From Patching Delays to Infection Symptoms: Using Risk Profiles for an Early Discovery of Vulnerabilities Exploited in the Wild
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-xiao.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Xiao PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/mu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Understanding the Reproducibility of Crowd-reported Security Vulnerabilities
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-mu.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Mu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/van-schaik"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Malicious Management Unit: Why Stopping Cache Attacks in Software is Harder Than You Think
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-van_schaik.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Van Schaik PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/gras"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Translation Leak-aside Buffer: Defeating Cache Side-channel Protections with TLB Attacks
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-gras.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Gras PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/lipp"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Meltdown: Reading Kernel Memory from User Space
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-lipp.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Lipp PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/bulck"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Foreshadow: Extracting the Keys to the Intel SGX Kingdom with Transient Out-of-Order Execution
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-van_bulck.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Van Bulck PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/van-wegberg"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Plug and Prey? Measuring the Commoditization of Cybercrime via Online Anonymous Markets
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-van_wegberg.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   van Wegberg PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/yuan-kan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Reading Thieves&rsquo; Cant: Automatically Identifying and Understanding Dark Jargons from Cybercrime Marketplaces
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-yuan_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Yuan PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/rezaeirad"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Schrödinger’s RAT: Profiling the Stakeholders in the Remote Access Trojan Ecosystem
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-rezaeirad.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Rezaeirad PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/zhang-kennedy"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The aftermath of a crypto-ransomware attack at a large academic institution
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-zhang-kennedy.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Zhang-Kennedy PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/panel"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   From Spam to Speech: Policing the Next Generation of &ldquo;Unwanted Traffic&rdquo;
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/elazari-bar"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Law and Economics of Bug Bounties
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/amit-elazari-bar-doctoral-candidate-berkeley-law"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Amit  Elazari Bar On, Doctoral Candidate, Berkeley Law, Center for Long-Term Cybersecurity Grantee 
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/chen-jianjun"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   We Still Don’t Have Secure Cross-Domain Requests: an Empirical Study of CORS
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-chen.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Chen PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/hu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   End-to-End Measurements of Email Spoofing Attacks
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-hu.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Hu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/liu-baojun"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Who Is Answering My Queries: Understanding and Characterizing Interception of the DNS Resolution Path
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-liu_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Liu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/hao"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   End-Users Get Maneuvered: Empirical Analysis of Redirection Hijacking in Content Delivery Networks
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-hao.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Hao PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/chapman"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   SAD THUG: Structural Anomaly Detection for Transmissions of High-value Information Using Graphics
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-chapman.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Chapman PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/schuppen"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   FANCI : Feature-based Automated NXDomain Classification and Intelligence
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-schuppen.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Scguppen PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/zhang-xiaohan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   An Empirical Study of Web Resource Manipulation in Real-world Mobile Applications
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-zhang_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Zhang PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/webster"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Fast and Service-preserving Recovery from Malware Infections Using CRIU
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-webster.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Webster PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/landau"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Second Crypto War—What&rsquo;s Different Now
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/susan-landau-bridge-professor-cyber-security-and"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Susan Landau, Bridge Professor of Cyber Security and Policy, Tufts University
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/schwartz"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Medical Device Cybersecurity through the FDA Lens
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/speaker-or-organizer/suzanne-b-schwartz-us-food-and-drug-administration"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Suzanne B. Schwartz, US Food and Drug Administration
+</a></p>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/biondo"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Guard&rsquo;s Dilemma: Efficient Code-Reuse Attacks Against Intel SGX
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-biondo.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Biondo PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/han"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   A Bad Dream: Subverting Trusted Platform Module While You Are Sleeping
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-han.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Han PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/wong"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Tackling runtime-based obfuscation in Android with TIRO
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-wong.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Wong PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/bonett"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Discovering Flaws in Security-Focused Static Analysis Tools for Android using Systematic Mutation
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-bonett.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Bonett PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/wang-bolun"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   With Great Training Comes Great Vulnerability: Practical Attacks against Transfer Learning
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-wang.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Wang PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/suciu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   When Does Machine Learning FAIL? Generalized Transferability for Evasion and Poisoning Attacks
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-suciu.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Suciu
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/krupp"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   teEther: Gnawing at Ethereum to Automatically Exploit Smart Contracts
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-krupp.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Krupp PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/breindenbach"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Enter the Hydra: Towards Principled Bug Bounties and Exploit-Resistant Smart Contracts
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-breidenbach.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Breidenbach PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/kalodner"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Arbitrum: Scalable, private smart contracts
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-kalodner.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Kalodner PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/zhou"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Erays: Reverse Engineering Ethereum&rsquo;s Opaque Smart Contracts
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-zhou.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Zhou PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/matetic"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   DelegaTEE: Brokered Delegation Using Trusted Execution Environments
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-matetic.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Matetic PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/lai"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Simple Password-Hardened Encryption Services
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-lai.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Lai PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/sun"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Security Namespace: Making Linux Security Frameworks Available to Containers
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-sun.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Sun PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/dong"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Shielding Software From Privileged Side-Channel Attacks
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-dong.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Dong PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/yang"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Vetting Single Sign-On SDK Implementations via Symbolic Reasoning
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-yang.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Yang PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/ghasemisharif"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   O Single Sign-Off, Where Art Thou? An Empirical Analysis of Single Sign-On Account Hijacking and Session Management on the Web
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-ghasemisharif_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ghasemisharif PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/calzavara"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   WPSE: Fortifying Web Protocols via Browser-Side Security Monitoring
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-calzavara.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Calzavara PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/bui"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Man-in-the-Machine: Exploiting Ill-Secured Communication Inside the Computer
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-bui.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Bui PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/zeng"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   All Your GPS Are Belong To Us: Towards Stealthy Manipulation of Road Navigation Systems
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-zeng.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Zeng PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/tu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Injected and Delivered: Fabricating Implicit Control over Actuation Systems by Spoofing Inertial Sensors
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-tu.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Tu PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/chothia"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Modelling and Analysis of a Hierarchy of Distance Bounding Attacks
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-chothia.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Chothia PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/chen-weiteng"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Off-Path TCP Exploit: How Wireless Routers Can Jeopardize Your Secrets
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-chen_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Chen PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/wang-shiqi"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Formal Security Analysis of Neural Networks using Symbolic Intervals
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-wang_0.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Wang PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/adi"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Turning Your Weakness Into a Strength: Watermarking Deep Neural Networks by Backdooring
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-adi.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Adi PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/shetty"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   A4NT: Author Attribute Anonymity by Adversarial Training of Neural Machine Translation
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-shetty.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Shetty PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   GAZELLE: A Low Latency Framework for Secure Neural Network Inference
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-juvekar.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Juvekar PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/pan"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   FlowCog: Context-aware Semantics Extraction and Analysis of Information Flow Leaks in Android Apps
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-pan.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Pan PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/celik"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Sensitive Information Tracking in Commodity IoT
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-celik.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Celik PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/jia-yang"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Enabling Refinable Cross-Host Attack Investigation with Efficient Data Flow Tagging and Tracking
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-ji.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Ji PDF
+</a></li>
+</ul>
+</li>
+<li>
+<p>
+<a href="https://www.usenix.org/conference/usenixsecurity18/presentation/hossain"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Dependence-Preserving Data Compaction for Scalable Forensic Analysis
+</a></p>
+<ul>
+<li>
+<a href="https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-hossain.pdf"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Hossain PDF
+</a></li>
+</ul>
+</li>
+</ul>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/usenix/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Usenix
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

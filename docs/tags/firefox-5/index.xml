@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Firefox 5 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/firefox-5/</link>
+		<description>Recent content in Firefox 5 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 21 Jun 2011 18:34:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/firefox-5/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Firefox 5 </title>
+				<link>https://www.cyberhades.com/2011/06/21/firefox-5/</link>
+				<pubDate>Tue, 21 Jun 2011 18:34:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/21/firefox-5/</guid>
+				<description>&lt;a title=&#34;firefox5.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox5jpg_5856727229_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox5jpg_5856727229_o_opt.jpg&#34; alt=&#34;firefox5.jpg&#34; width=&#34;350&#34; height=&#34;316&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;3 meses después de que la fundación Mozilla liberar Firefox 4, ha liberado esta nueva quinta versión.&lt;/p&gt;&#xA;&lt;p&gt;En ésta podremos encontrar muchas mejoras tanto en temas de rendimiento como de estabilidad y seguridad.&lt;/p&gt;&#xA;&lt;p&gt;Entre muchas de sus novedades podemos encontrar:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Implementación de &lt;strong&gt;&lt;a href=&#34;https://developer.mozilla.org/en/CSS/CSS_animations&#34;&gt;animaciones con CSS3&lt;/a&gt;&lt;/strong&gt; con la que los programadores podrán crear aplicaciones mucho más ricas en lo que multimedia se refiere&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cambios en la API de programación&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Nuevos atributos y métodos&lt;/strong&gt; asociados a etiquetas &lt;strong&gt;HTML&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Soporte de &lt;strong&gt;UTF-7 y UTF-32&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;WebGL&lt;/strong&gt; evita la carga de texturas desde otros dominios que no sea el original&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muchas &lt;strong&gt;mejoras en el Canvas&lt;/strong&gt;, así como en el &lt;strong&gt;DOM&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;No manda&lt;/strong&gt; en la cabecera el campo &lt;strong&gt;Keep-Alive&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Pool de conexiones&lt;/strong&gt; para reusar conexiones previas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mejora en el tratamiento del campo &lt;strong&gt;Content-Disposition&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mejoras en la &lt;strong&gt;&lt;a href=&#34;https://developer.mozilla.org/en/Using_the_Web_Console#The_console_object&#34;&gt;consola web&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;a href=&#34;http://hacks.mozilla.org/2011/06/firefox5/&#34;&gt;Entrada&lt;/a&gt; oficial del anuncio, dónde podréis encontrar más información.</description>
+			</item>
+	</channel>
+</rss>

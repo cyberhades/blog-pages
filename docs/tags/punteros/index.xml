@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Punteros on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/punteros/</link>
+		<description>Recent content in Punteros on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 26 Aug 2013 21:56:49 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/punteros/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Disponible el código fuente de la mítica demo &#34;Second Reality&#34; de Future Crew &#43; análisis del mismo</title>
+				<link>https://www.cyberhades.com/2013/08/26/disponible-el-codigo-fuente-de-la-mitica-demo-second-reality-de-future-crew-analisis-del-mismo/</link>
+				<pubDate>Mon, 26 Aug 2013 21:56:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/26/disponible-el-codigo-fuente-de-la-mitica-demo-second-reality-de-future-crew-analisis-del-mismo/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;Antes de empezar, vamos a deleitarnos otra vez con &lt;strong&gt;la mejor demostración gráfica de todos los tiempos&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;httpv://youtu.be/rFv7mHTf0nA&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Second_Reality&#34;&gt;Second Reality &lt;/a&gt;fue una &#34;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Demoscene&#34;&gt;&lt;em&gt;demo&lt;/em&gt;&lt;/a&gt;&#34; programada por &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Future_Crew&#34;&gt;Future Crew&lt;/a&gt; para la &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Assembly_demo_party&#34;&gt;demoparty &lt;/a&gt;&lt;strong&gt;Assembly 93&lt;/strong&gt;. Después de ganarla pasó a la posteridad por su gran calidad en la programación de efectos gráficos (no falta ni uno) y de la música.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues los chicos de &lt;em&gt;Future Crew&lt;/em&gt; &lt;strong&gt;han celebrado su 20 aniversario&lt;/strong&gt; de la forma que más nos gusta a los &lt;em&gt;geek&lt;/em&gt; como nosotros, &lt;strong&gt;publicando el código fuente original de la demo que puedes descargar &lt;a class=&#34;vt-p&#34; href=&#34;https://github.com/mtuomi/SecondReality&#34;&gt;aquí&lt;/a&gt; &lt;/strong&gt;(el código se publicó el 30 de Julio de este mismo año.). Aunque ya tiene algún tiempo (1993), es interesante analizar la forma en la cual crearon esos fantásticos efectos y aprender de ellos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Cuánto sabes de programar en C?, unas cuantas preguntas para probarlo</title>
+				<link>https://www.cyberhades.com/2012/02/26/cuanto-sabes-de-programar-en-c-unas-cuantas-preguntas-para-probarlo/</link>
+				<pubDate>Sun, 26 Feb 2012 21:45:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/26/cuanto-sabes-de-programar-en-c-unas-cuantas-preguntas-para-probarlo/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://stevenkobes.com/ctest.html&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/testc_6932667013_o_opt.jpg&#34; alt=&#34;testc&#34; width=&#34;358&#34; height=&#34;403&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Aquí tienes&lt;strong&gt; 16 preguntas nada fáciles de contestar para probar el nivel que tienes en programación &lt;a href=&#34;http://es.wikipedia.org/wiki/C_(lenguaje_de_programaci%C3%B3n)&#34;&gt;C&lt;/a&gt;&lt;/strong&gt;. Estas preguntas aparecieron originalmente en un artículo en &lt;a href=&#34;http://www.programmersheaven.com/articles/pathak/article2.htm&#34;&gt;ProgrammersHeaven &lt;/a&gt;escrito por &lt;em&gt;Ashok K. Pathak&lt;/em&gt;. Prueban el nivel de conocimiento de C a nivel general (&lt;a href=&#34;http://es.wikipedia.org/wiki/Puntero_(inform%C3%A1tica)&#34;&gt;punteros&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Recursividad&#34;&gt;recursividad&lt;/a&gt;, etc) pero incluye también otras características un poco raras para probarte (además de algunas trampas en el código para hacerlo menos legible).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Cuántas has respondido correctamente?&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todo el test (con preguntas y respuestas) &lt;a href=&#34;http://stevenkobes.com/ctest.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

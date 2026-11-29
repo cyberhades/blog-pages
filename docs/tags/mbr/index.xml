@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MBR on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mbr/</link>
+		<description>Recent content in MBR on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 08 Dec 2008 23:03:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mbr/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>HD Hacker, aplicación para hacer backup de sectores de tu disco duro</title>
+				<link>https://www.cyberhades.com/2008/12/08/hd-hacker-aplicacion-para-hacer-backup-de-sectores-de-tu-disco-duro/</link>
+				<pubDate>Mon, 08 Dec 2008 23:03:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/08/hd-hacker-aplicacion-para-hacer-backup-de-sectores-de-tu-disco-duro/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/hdhacker.gif&#34;&gt;&lt;img class=&#34;size-full wp-image-3002  aligncenter&#34; title=&#34;hdhacker&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/hdhacker.gif&#34; alt=&#34;&#34; width=&#34;274&#34; height=&#34;287&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Una aplicación un poco especial, ya que además de hacer copias de seguridad de los típicos sectores de arranque, también lo puede hacer los sectores que especifiques. Una buena utilidad ya que el primer paso para hacer una copia de tu sistema es tener un backup del sector de arranque o &lt;a href=&#34;http://es.wikipedia.org/wiki/Master_Boot_Record&#34;&gt;master boot record&lt;/a&gt;, si no quieres tener que volver a particionar todas tus unidades.&lt;/p&gt;&#xA;&lt;p&gt;Puedes descargarla desde aquí:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

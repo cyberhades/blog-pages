@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Persistente on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/persistente/</link>
+		<description>Recent content in Persistente on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 11 Oct 2011 04:58:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/persistente/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Emulador de PC escrito en Javascript</title>
+				<link>https://www.cyberhades.com/2011/10/11/emulador-de-pc-escrito-en-javascript/</link>
+				<pubDate>Tue, 11 Oct 2011 04:58:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/11/emulador-de-pc-escrito-en-javascript/</guid>
+				<description>&lt;a title=&#34;Selection_001.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6232591557_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6232591557_o_opt.png&#34; alt=&#34;Selection_001.png&#34; width=&#34;500&#34; height=&#34;273&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hace unos meses &lt;a href=&#34;http://bellard.org/&#34;&gt;Fabrice Bellard&lt;/a&gt; nos deleitó, una vez más, con un &lt;a href=&#34;http://bellard.org/jslinux/tech.html&#34;&gt;emulador de PC escrito en javascript&lt;/a&gt;. El emulador emulaba, valga la redundancia los siguientes componentes:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;CPU compatible 32 bit x86&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Controlador de interrupciones programable 8259&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Temporizador de interrupciones programable 8254&lt;/li&gt;&#xA;&#x9;&lt;li&gt;16450 UART&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Reloj de tiempo real&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;div&gt;Como demostración, el autor compiló un núcleo de Linux 2.6.20 y lo usó para poner en funcionamiento dicho emulador. &lt;a href=&#34;http://bellard.org/jslinux/&#34;&gt;Aquí&lt;/a&gt; podéis ver el emulador en acción. Impresionante como puedes ver, pero el sistema es volátil, es decir, que cuando salgas del mismo lo que hayas hecho se pierde.&lt;/div&gt;&#xA;&lt;a href=&#34;http://blog.kevinvandervlist.nl/&#34;&gt;Kevin van der Vlist&lt;/a&gt; le ha dado un vuelta de tuerca a este emulador y basándose en el mismo, ha añadido soporte de persistencia. Añadiendo al kernel un dispositivo de bloques y aprovechando la nueva API de almacenamiento local que nos ofrece HTML5, a través del emulador expone dicho dispositivo de datos al kernel de Linux emulando los mismos puertos de E/S (I/O) usados por la disquetera, es decir, lo que grabemos dentro del Linux se almacena en el almacenamiento local de nuestro navegador.&#xA;&lt;p&gt;Además esta nueva versión arranca la, actualmente, última versión de Linux 3.0.4.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

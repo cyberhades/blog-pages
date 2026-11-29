@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Windows Security Essentials on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/windows-security-essentials/</link>
+		<description>Recent content in Windows Security Essentials on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 20 Dec 2010 07:30:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/windows-security-essentials/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Microsoft Security Essentials 2.0</title>
+				<link>https://www.cyberhades.com/2010/12/20/microsoft-security-essentials-2-0/</link>
+				<pubDate>Mon, 20 Dec 2010 07:30:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/20/microsoft-security-essentials-2-0/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;Microsoft-Security-Essentials by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-security-essentials_4923526459_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-security-essentials_4923526459_o_opt.jpg&#34; alt=&#34;Microsoft-Security-Essentials&#34; width=&#34;165&#34; height=&#34;199&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Ya está disponible la n&lt;strong&gt;ueva versión de uno (o quizás el mejor) antivirus gratuito para Windows&lt;/strong&gt;. La nueva versión ha rediseñado su motor de búsqueda &lt;a href=&#34;http://es.wikipedia.org/wiki/Heur%C3%ADstica&#34;&gt;heurística&lt;/a&gt;, añade integración con el &lt;strong&gt;Firewall de Windows&lt;/strong&gt; (puedes modificarlo desde el antivirus) así como un &lt;strong&gt;analizador de tráfico de red&lt;/strong&gt; (sólo para Vista y Windows 7). También se integra con Internet Explorer para una mejor protección de ataques vía web (por ejemplo, scripts).&#xA;&lt;p&gt;MSE &lt;strong&gt;es gratuito para uso personal y grátis para uso en negocios hasta 10 ordenadores (para más, necesitarás la suite de Forefront).&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microsoft Security Essentials, calificado como uno de los mejores antivirus</title>
+				<link>https://www.cyberhades.com/2010/08/24/microsoft-security-essentials-calificado-como-uno-de-los-mejores-antivirus/</link>
+				<pubDate>Tue, 24 Aug 2010 18:27:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/24/microsoft-security-essentials-calificado-como-uno-de-los-mejores-antivirus/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;Microsoft-Security-Essentials by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-security-essentials_4923526459_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-security-essentials_4923526459_o_opt.jpg&#34; alt=&#34;Microsoft-Security-Essentials&#34; width=&#34;231&#34; height=&#34;268&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;a href=&#34;http://www.cyberhades.com/2010/03/12/microsoft-security-essentials-la-solucion-antimalware-gratuita-de-microsoft/&#34;&gt;Ya lo comentamos &lt;/a&gt;hace tiempo en&lt;strong&gt; CyberHades&lt;/strong&gt;, nos gustaba este antivirus y ahora nos han dado la razón al obtener la calificación más alta en&lt;a href=&#34;http://www.av-comparatives.org/&#34;&gt; AV Comparatives&lt;/a&gt;. Ha llegado a superar a Avira y a AVG, pero además está al mismo nivel que otros de pago como el Norton, Karspesky, BitDefender, F-Secure y eScan.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.av-comparatives.org/images/stories/test/removal/avc_removal_2009.pdf&#34;&gt;Aquí tienes el PDF &lt;/a&gt;con los resultados.&lt;/p&gt;&#xA;&lt;p&gt;Puedes descargar el antivirus desde &lt;a href=&#34;http://www.microsoft.com/security_essentials/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

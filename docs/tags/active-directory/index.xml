@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Active Directory on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/active-directory/</link>
+		<description>Recent content in Active Directory on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 20 Jan 2009 19:14:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/active-directory/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Active Directory y Linux juntos, gracias a Samba 4</title>
+				<link>https://www.cyberhades.com/2009/01/20/active-directory-y-linux-juntos-gracias-a-samba-4/</link>
+				<pubDate>Tue, 20 Jan 2009 19:14:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/20/active-directory-y-linux-juntos-gracias-a-samba-4/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;img class=&#34;size-medium wp-image-4017  aligncenter&#34; title=&#34;actived&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/actived-300x190.gif&#34; alt=&#34;actived&#34; width=&#34;300&#34; height=&#34;190&#34; /&gt;&#xA;Al parecer &lt;a href=&#34;http://wiki.samba.org/index.php/Samba4&#34;&gt;Samba 4&lt;/a&gt; está consiguiendo algo que sería la piedra de Rosetta de la integración de sistemas Linux y Windows, un &lt;a href=&#34;http://es.wikipedia.org/wiki/Active_Directory&#34;&gt;Active Directory &lt;/a&gt;(AD) compatible con Windows, desde Linux.  Y ojo, no estamos hablado de un &lt;a href=&#34;http://es.wikipedia.org/wiki/LDAP&#34;&gt;LDAP&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Kerberos&#34;&gt;Kerberos&lt;/a&gt;, sino de un AD compatible hasta el punto de serlo incluso en dominios con NT 4.&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Como lenguaje script para la administración se ha optado por &lt;a href=&#34;http://es.wikipedia.org/wiki/Python&#34;&gt;Python&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y lo más extraño, Microsoft les ha dado a los desarrolladores de Samba 4 los esquemas del funcionamiento del AD ... pero aún queda mucho camino por recorrer, como por ejemplo, el soporte e integración &lt;a href=&#34;http://es.wikipedia.org/wiki/Exchange&#34;&gt;Exchange&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

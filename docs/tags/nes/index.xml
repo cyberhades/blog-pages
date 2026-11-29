@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>NES on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nes/</link>
+		<description>Recent content in NES on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 13 Jan 2016 12:36:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Programación de videojuegos para NES</title>
+				<link>https://www.cyberhades.com/2016/01/13/programacion-de-videojuegos-para-nes/</link>
+				<pubDate>Wed, 13 Jan 2016 12:36:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/01/13/programacion-de-videojuegos-para-nes/</guid>
+				<description>&lt;a title=&#34;nes_programming.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nes_programmingjpg_24057817290_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nes_programmingjpg_24057817290_o_opt.jpg&#34; alt=&#34;nes_programming.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://es.wikipedia.org/wiki/Nintendo_Entertainment_System&#34;&gt;Nintendo Entertainment System&lt;/a&gt; (NES) es una consola de videojuegos de 8-bits de Nintendo que fue lanzada a mediados de los 80s y se considera la más exitosa de su época.&lt;/p&gt;&#xA;&lt;p&gt;En Cyberhades nos encanta la &lt;em&gt;retroinformática&lt;/em&gt; como ya sabéis y como hemos dicho muchas veces nada mejor que aprender jugando. Si a ti también te gusta la &lt;em&gt;retroinformática&lt;/em&gt;, loa videojuegos y la programación, aquí tienes otra oportunidad de pasar un buen rato.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Desarrollo de juegos para NES</title>
+				<link>https://www.cyberhades.com/2015/11/11/desarrollo-de-juegos-para-nes/</link>
+				<pubDate>Wed, 11 Nov 2015 04:24:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/11/desarrollo-de-juegos-para-nes/</guid>
+				<description>&lt;a title=&#34;nes_game_development.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nes_game_developmentpng_22745611080_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nes_game_developmentpng_22745611080_o_opt.png&#34; alt=&#34;nes_game_development.png&#34; width=&#34;500&#34; height=&#34;495&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los sistemas de 8-bits siempre me han llamado la atención, entre otras cosas porque resultan muy fácil de entender en comparación con arquitecturas actuales y porque, no sé, tienen su encanto.&lt;/p&gt;&#xA;&lt;p&gt;Como ya he dicho muchas veces, no hay nada mejor que aprender jugando, o en este caso creando un juego. Este es el material de un curso sobre el desarrollo de juegos para la consola de vídeo juegos más exitosa de su época (mediados - finales de los 80s), la &lt;a href=&#34;https://es.wikipedia.org/wiki/Nintendo_Entertainment_System&#34;&gt;NES de Nintendo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Introducción al ensamblador del 6502</title>
+				<link>https://www.cyberhades.com/2012/07/09/introduccion-al-ensamblador-del-6502/</link>
+				<pubDate>Mon, 09 Jul 2012 04:32:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/09/introduccion-al-ensamblador-del-6502/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microchess6502flipjpg_7532817584_o_opt.jpg&#34; alt=&#34;asm6502&#34; /&gt;&#xA;Los que sigáis el blog desde hace algún tiempo ya sabréis que nos gusta la programación retro, es decir, programación de tecnología antigua y obsoleta que ya no se usa, pero que en su día fueron joyas.&#xA;&lt;p&gt;El motivo de esta entrada es la de hablaros sobre &lt;a href=&#34;http://skilldrick.github.com/easy6502/index.html&#34;&gt;este tutorial&lt;/a&gt; de introducción al lenguaje ensamblador del microprocesador &lt;a href=&#34;http://es.wikipedia.org/wiki/MOS_6502&#34;&gt;MOS 6502&lt;/a&gt;, chip que incluía sistemas como el &lt;strong&gt;Atari 2600, Commodore 64 o la consola NES&lt;/strong&gt; entre otros.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nintendo NES pendrive (humor)</title>
+				<link>https://www.cyberhades.com/2012/02/20/nintendo-nes-pendrive-humor/</link>
+				<pubDate>Mon, 20 Feb 2012 19:41:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/20/nintendo-nes-pendrive-humor/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/sKWJb-_An_o?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Visto en&lt;a href=&#34;http://www.instructables.com/id/NES-flash-drive-and-USB-port/&#34;&gt; Instructables.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como se hizo Super Mario 3</title>
+				<link>https://www.cyberhades.com/2011/12/22/como-se-hizo-super-mario-3/</link>
+				<pubDate>Thu, 22 Dec 2011 09:04:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/22/como-se-hizo-super-mario-3/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Nintendo by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nintendo_6553026861_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nintendo_6553026861_o_opt.jpg&#34; alt=&#34;Nintendo&#34; width=&#34;620&#34; height=&#34;432&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Es un libro en japonés (viene en inglés traducido también) sobre la&lt;strong&gt; fabricación del cartucho, distribución y la programación del juego clásico &lt;a href=&#34;http://es.wikipedia.org/wiki/Super_Mario_3&#34;&gt;Super Mario 3&lt;/a&gt;&lt;/strong&gt;. Incluye detalles y fotos curiosas. Especialmente verás a un &lt;a href=&#34;http://es.wikipedia.org/wiki/Shigeru_Miyamoto&#34;&gt;Miyamoto&lt;/a&gt; joven, las placas de circuito originales, bocetos, los ordenadores, etc.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Como curiosidad, Super Mario 3 se programó usando &lt;a href=&#34;http://en.wikipedia.org/wiki/HP_64000&#34;&gt;HP 64000&lt;/a&gt;, un mainframe de la época.&lt;/p&gt;&#xA;&lt;a title=&#34;64100A-40 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/64100a-40_6553024021_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/64100a-40_6553024021_o_opt.jpg&#34; alt=&#34;64100A-40&#34; width=&#34;500&#34; height=&#34;446&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una buena forma de ver todo el proceso de programación, fabricación y distribución de un juego de Nintendo en 1989.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Emulador NES escrito en C&#43;&#43;11</title>
+				<link>https://www.cyberhades.com/2011/12/12/emulador-nes-escrito-en-c11/</link>
+				<pubDate>Mon, 12 Dec 2011 05:11:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/12/emulador-nes-escrito-en-c11/</guid>
+				<description>&lt;a title=&#34;3403155381_946027fdbd.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/3403155381_946027fdbdjpg_6497062545_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/3403155381_946027fdbdjpg_6497062545_o_opt.jpg&#34; alt=&#34;3403155381_946027fdbd.jpg&#34; width=&#34;446&#34; height=&#34;323&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En un total de unas 940 líneas de código escrito en &lt;a href=&#34;http://es.wikipedia.org/wiki/C%2B%2B11&#34;&gt;C++11&lt;/a&gt;, está escrito este emulador de NES que podemos ver en 2 vídeos, además de acceder a su &lt;a href=&#34;http://bisqwit.iki.fi/jutut/kuvat/programming_examples/nesemu1/&#34;&gt;código fuente&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En el primer vídeo de 15 minutos de duración vemos como se escribe el emulador. Su autor Joel Yliluoma, grabó la sesión mientras que escribía dicho emulador.&lt;/p&gt;&#xA;&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/y71lli8MS8s?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;En este segundo vídeo, vemos como se compila y ejecuta dicho el emulador.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reutilizando los cartuchos de la NES</title>
+				<link>https://www.cyberhades.com/2011/04/23/reutilizando-los-cartuchos-de-la-nes/</link>
+				<pubDate>Sat, 23 Apr 2011 16:00:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/23/reutilizando-los-cartuchos-de-la-nes/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;NESArt by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nesart_5634456314_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nesart_5634456314_o_opt.jpg&#34; alt=&#34;NESArt&#34; width=&#34;386&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Espectaculares &lt;strong&gt;diseños de personajes creados con cartuchos de la NES&lt;/strong&gt;, no te los pierdas, visita este&lt;a href=&#34;http://squidkidsink.blogspot.com/2010/11/valley-dweller-dave-martis-zombie-warz.html&#34;&gt; enlace&lt;/a&gt; (aunque la web está lleno de ellos).&lt;/p&gt;&#xA;&lt;p&gt;Visto en&lt;a href=&#34;http://squidkidsink.blogspot.com/2010/11/valley-dweller-dave-martis-zombie-warz.html&#34;&gt; Squidkidsink&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Haciendo 4 Marios a la vez</title>
+				<link>https://www.cyberhades.com/2011/04/05/haciendo-4-marios-a-la-vez/</link>
+				<pubDate>Tue, 05 Apr 2011 17:17:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/05/haciendo-4-marios-a-la-vez/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=L_AerCVhoTM[/youtube]&lt;/p&gt;&#xA;&lt;p&gt;Esto fue posible a una técnica llamada &lt;a href=&#34;http://en.wikipedia.org/wiki/Tool-assisted_speedrun&#34;&gt;tool-assisted speedrun&lt;/a&gt; (TAS). Esto es en muy resumidas palabras ralentizar la velocidad de los frames  y así poder jugar &amp;ldquo;a cámara lenta&amp;rdquo;, normalmente usando un emulador.&lt;/p&gt;&#xA;&lt;p&gt;Esto me recuerda a mi Action Replay cuando lo ponía a cámara lenta para lanzar los penalties en los juegos de fútbol :p&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.wired.com/gamelife/2011/04/super-mario-quadrun/&#34;&gt;Wired&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Mata la nostalgia desde tu navegador</title>
+				<link>https://www.cyberhades.com/2011/01/10/mata-la-nostalgia-desde-tu-navegador/</link>
+				<pubDate>Mon, 10 Jan 2011 06:03:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/10/mata-la-nostalgia-desde-tu-navegador/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;playr by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/playr_5341739308_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/playr_5341739308_o_opt.jpg&#34; alt=&#34;playr&#34; width=&#34;268&#34; height=&#34;102&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;¿Nostalgia de los mejores clásicos? Mátala desde tu navegador.&#xA;&lt;p&gt;En la web de &lt;a href=&#34;http://www.playr.org/&#34;&gt;playr.org&lt;/a&gt; puedes jugar a muchos de los mejores juegos de antaño sin necesidad de dejar tu navegador. Gameboy, NES, SNES, etc. Sin necesidad de instalar nada en tu ordenador, bueno, un navegador, pero apuesto a que ya tienes instalado uno :-p&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Se encuentra un prototipo del Zelda original</title>
+				<link>https://www.cyberhades.com/2011/01/04/se-encuentra-un-prototipo-del-zelda-original/</link>
+				<pubDate>Tue, 04 Jan 2011 08:23:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/04/se-encuentra-un-prototipo-del-zelda-original/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Prototype-Zelda-600x341 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/prototype-zelda-600x341_5323191280_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/prototype-zelda-600x341_5323191280_o_opt.jpg&#34; alt=&#34;Prototype-Zelda-600x341&#34; width=&#34;500&#34; height=&#34;284&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;En concreto &amp;ldquo;&lt;a href=&#34;http://es.wikipedia.org/wiki/The_Legend_of_Zelda&#34;&gt;The Legend of Zelda&lt;/a&gt;&amp;rdquo; para &lt;a href=&#34;http://es.wikipedia.org/wiki/Nintendo_Entertainment_System&#34;&gt;NES&lt;/a&gt;. Contiene algunas variantes respecto al juego final, por ejemplo tiene enemigos más fáciles, diferentes mapas de las mazmorras, diferente música, sprites distintos, etc.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://tcrf.net/Proto:The_Legend_of_Zelda&#34;&gt;Aquí&lt;/a&gt; tienes una lista de estas diferencias y más información.&lt;/p&gt;&#xA;&lt;p&gt;Este es el disco de &lt;a href=&#34;http://es.wikipedia.org/wiki/Famicom_Disk_System&#34;&gt;Famicom System Disk &lt;/a&gt;donde estaba este prototipo:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;Zelda-Prototype-Back by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/zelda-prototype-back_5322586395_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/zelda-prototype-back_5322586395_o_opt.jpg&#34; alt=&#34;Zelda-Prototype-Back&#34; width=&#34;248&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;No me imagino el precio de este disco en ebay ;)&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.ripten.com/2010/12/30/the-legend-of-zelda-prototype-found-justin6464/&#34;&gt;Ripten&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>X32 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/x32/</link>
+		<description>Recent content in X32 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Jul 2014 15:54:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/x32/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Debugger x32/x64 para Windows</title>
+				<link>https://www.cyberhades.com/2014/07/25/debugger-x32x64-para-windows/</link>
+				<pubDate>Fri, 25 Jul 2014 15:54:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/25/debugger-x32x64-para-windows/</guid>
+				<description>&lt;a title=&#34;slide1.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/slide1png_14555355909_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/slide1png_14555355909_o_opt.png&#34; alt=&#34;slide1.png&#34; width=&#34;500&#34; height=&#34;298&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://x64dbg.com/&#34;&gt;x64_dbg&lt;/a&gt; es un depurador o debugger para arquitecturas Intel de 32 y 64 bits para sistemas Windows. La interfaz es muy parecida a la del archiconocido &lt;a href=&#34;http://www.ollydbg.de/&#34;&gt;OllyDbg&lt;/a&gt;, por lo que si estás familiarizado con éste, te resultará muy fácil usar x64_dbg.&#xA;También provee de varias características que podemos encontrar en IDA Pro, buque insignia en este campo.&lt;/p&gt;&#xA;&lt;p&gt;En resumidas cuentas, las características que x64_dbg nos ofrece en este momento son:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

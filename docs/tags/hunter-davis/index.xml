@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hunter Davis on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hunter-davis/</link>
+		<description>Recent content in Hunter Davis on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 18 Apr 2012 03:59:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hunter-davis/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Publica el código fuente de todos sus proyectos</title>
+				<link>https://www.cyberhades.com/2012/04/18/publica-el-codigo-fuente-de-todos-sus-proyectos/</link>
+				<pubDate>Wed, 18 Apr 2012 03:59:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/18/publica-el-codigo-fuente-de-todos-sus-proyectos/</guid>
+				<description>&lt;a title=&#34;open-sourcing-everything.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/open-sourcing-everythingpng_6943204750_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/open-sourcing-everythingpng_6943204750_o_opt.png&#34; alt=&#34;open-sourcing-everything.png&#34; width=&#34;470&#34; height=&#34;230&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Este es el caso de &lt;a href=&#34;http://www.hunterdavis.com/&#34;&gt;Hunter Davis&lt;/a&gt;, un desarrollador que &lt;a href=&#34;http://www.hunterdavis.com/2012/04/11/i-released-70-open-source-projects-today/&#34;&gt;ha decidido compartir el código fuente&lt;/a&gt; de todos sus proyectos, entre ellos sus más de 70 aplicaciones para Android.&lt;/p&gt;&#xA;&lt;p&gt;Todo este material está disponible en su &lt;a href=&#34;https://github.com/huntergdavis&#34;&gt;cuenta de Github&lt;/a&gt;. A la que cualquiera puede acceder. ¿Te has preguntado alguna vez que pinta tiene una aplicación para Android? Ahora tienes donde elegir.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hackaday.com/2012/04/12/open-sourcing-everything-theres-an-app-for-that/&#34;&gt;Hack a day&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

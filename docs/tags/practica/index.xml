@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Practica on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/practica/</link>
+		<description>Recent content in Practica on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 10 Dec 2016 18:52:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/practica/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Padding Oracle Lab</title>
+				<link>https://www.cyberhades.com/2016/12/10/padding-oracle-lab/</link>
+				<pubDate>Sat, 10 Dec 2016 18:52:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/12/10/padding-oracle-lab/</guid>
+				<description>&lt;a title=&#34;padding_oracle.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/padding_oraclepng_31439067691_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/padding_oraclepng_31439067691_o_opt.png&#34; alt=&#34;padding_oracle.png&#34; width=&#34;384&#34; height=&#34;216&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pentesterlab.com&#34;&gt;PentesterLab&lt;/a&gt; ha vuelto a crear un nuevo curso/laboratorio de prácticas: &lt;a href=&#34;https://pentesterlab.com/exercises/padding_oracle&#34;&gt;Padding Oracle&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Este laboratorio trata de aprovechar una vulnerabilidad en el sistema de autentificación de una web creada en PHP. La idea es aprovecharse la debilidad presentada a través de la fuga de información y la explotación de la misma.&lt;/p&gt;&#xA;&lt;p&gt;Como de costumbre, dicha práctica está disponible en forma de fichero &lt;a href=&#34;https://pentesterlab.com/exercises/padding_oracle/iso&#34;&gt;ISO&lt;/a&gt;. También puedes acceder a la misma al &lt;a href=&#34;https://pentesterlab.com/exercises/padding_oracle/online&#34;&gt;servicio online por PentesterLab&lt;/a&gt;, siempre cuando tengas una &lt;a href=&#34;https://pentesterlab.com/pro&#34;&gt;cuenta Pro&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Play XML Entities, ejercicio de explotación</title>
+				<link>https://www.cyberhades.com/2015/04/09/play-xml-entities-ejercicio-de-explotacion/</link>
+				<pubDate>Thu, 09 Apr 2015 01:32:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/04/09/play-xml-entities-ejercicio-de-explotacion/</guid>
+				<description>&lt;a title=&#34;steps.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stepspng_17057236636_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stepspng_17057236636_o_opt.png&#34; alt=&#34;steps.png&#34; width=&#34;500&#34; height=&#34;359&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Una vez más la fantástica web &lt;a href=&#34;https://pentesterlab.com/&#34;&gt;pentesterlab&lt;/a&gt; ha creado otro laboratorio práctico dónde podemos pasar un buen rato aprediendo/mejorando nuestras habilidad sobre seguridad en aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;Una vez más la aplicación vulnerable está construida sobre el framework &lt;a href=&#34;https://www.playframework.com&#34;&gt;Play&lt;/a&gt;. En este caso exponen una &lt;a href=&#34;https://www.playframework.com/security/vulnerability/20130920-XmlExternalEntity&#34;&gt;vulnarabilidad&lt;/a&gt; (que ya ha sido corregida) que se aprovecha de un error en el procesado de documentos XML.&lt;/p&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;https://pentesterlab.com/exercises/play_xxe&#34;&gt;ejercicio&lt;/a&gt; se basa en el robo de ficheros del sistema aprovechando la vulnerabilidad mencionada anteriormente.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>3 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2026-10-03T01:00:42-05:00">3 de octubre de 2026</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/cyberhades-podcast/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberhades-Podcast
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0x34C-header.png" alt="Cyberhades Podcast"></p>
+<p>Vaya episodio hoy, empezamos con el Dev-Day de OpenAI, los costes y límites de la IA y las opciones locales con Exo y Cascadia. También comentamos GLM-5.3, la presunta publicación de 53 imágenes por agentes y los matices del ataque a firmas RSA y mucho más.</p>
+<p>Luego nos entra la vena retro y hablamos del NewBrain y aprender C en un 386 en 2026. Luego pasamos a IDA Pro, PS5 y el futuro de programar con IA. Recuperamos casetes con listado de BASIC en la carátula, GNU, el fracaso de la red social de Google Orkut y los libros de Dyson (Turing´s Cathetral) y Stoll (The Cuckoo&rsquo;s Egg), con espacio para otro de esos juegos en papel, documentos en audio pero sin resumir y las peripecias consulares de Rafa (que ya no sabe si es español o no). Y por supuesto, más noticias de IA y Ciberseguridad.</p>
+<p>Enlaces de este episodio:</p>
+<ul>
+<li>First DVD player announced, September 26, 1996: 
+<a href="https://dfarq.homeip.net/first-dvd-player-announced-sept-26-1996/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://dfarq.homeip.net/first-dvd-player-announced-sept-26-1996/
+</a></li>
+<li>Counterfeit vinyl record maker sentenced after UK&rsquo;s largest fake vinyl bust: 
+<a href="https://www.tomshardware.com/tech-industry/counterfeit-vinyl-record-maker-sentenced-to-three-years-in-the-slammer-police-bust-largest-fake-vinyl-operation-in-uk-history-raid-uncovers-four-70-year-old-presses-and-3-000-metal-stampers"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.tomshardware.com/tech-industry/counterfeit-vinyl-record-maker-sentenced-to-three-years-in-the-slammer-police-bust-largest-fake-vinyl-operation-in-uk-history-raid-uncovers-four-70-year-old-presses-and-3-000-metal-stampers
+</a></li>
+<li>Un supuesto nuevo ataque contra RSA: 
+<a href="https://it.slashdot.org/story/26/09/24/1652228/theres-a-new-way-to-break-rsa-encryption"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://it.slashdot.org/story/26/09/24/1652228/theres-a-new-way-to-break-rsa-encryption
+</a></li>
+<li>Acusan a agentes de OpenAI de publicar 53 imágenes de usuarios: 
+<a href="https://slashdot.org/story/26/09/26/0328247/rogue-openai-agents-posted-53-user-uploaded-images-onto-the-internet-accessed-us-government-websites"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://slashdot.org/story/26/09/26/0328247/rogue-openai-agents-posted-53-user-uploaded-images-onto-the-internet-accessed-us-government-websites
+</a></li>
+<li>Excel añadirá listas y arrays en una sola celda: 
+<a href="https://slashdot.org/story/26/09/26/0227226/after-40-years-microsoft-excel-will-add-single-cell-lists-and-arrays"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://slashdot.org/story/26/09/26/0227226/after-40-years-microsoft-excel-will-add-single-cell-lists-and-arrays
+</a></li>
+<li>Apple afronta un veredicto de $5.7 mil millones por patentes de hápticos: 
+<a href="https://apple.slashdot.org/story/26/09/27/0751219/apple-faces-57-billion-patent-infringement-verdict-over-iphone-and-apple-watch-haptics"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://apple.slashdot.org/story/26/09/27/0751219/apple-faces-57-billion-patent-infringement-verdict-over-iphone-and-apple-watch-haptics
+</a></li>
+<li>Breaking into Google&rsquo;s gFile for $100K: 
+<a href="https://bughunters.google.com/blog/breaking-into-googles-gfile-for-100k"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://bughunters.google.com/blog/breaking-into-googles-gfile-for-100k
+</a></li>
+<li>Abliteration AI y el negocio de eliminar los guardrails de la IA: 
+<a href="https://techcrunch.com/2026/09/03/abliteration-ai-is-making-a-business-out-of-removing-ai-guardrails/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://techcrunch.com/2026/09/03/abliteration-ai-is-making-a-business-out-of-removing-ai-guardrails/
+</a></li>
+<li>Paper2Audio: documentos completos en audio: 
+<a href="https://www.paper2audio.com/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.paper2audio.com/
+</a></li>
+<li>Herramienta de WhatsApp con IA para agricultores africanos: 
+<a href="https://manypress.com/article/ai-powered-whatsapp-tool-assists-african-farmers-with-planting-decisions"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://manypress.com/article/ai-powered-whatsapp-tool-assists-african-farmers-with-planting-decisions
+</a></li>
+<li>Cuando Internet Explorer superó a Netscape por primera vez: 
+<a href="https://dfarq.homeip.net/when-internet-explorer-passed-netscape-for-the-first-time/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://dfarq.homeip.net/when-internet-explorer-passed-netscape-for-the-first-time/
+</a></li>
+<li>La tesis del desplome de los márgenes de la IA: 
+<a href="https://martinalderson.com/posts/ai-margin-collapse-gathering-pace/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://martinalderson.com/posts/ai-margin-collapse-gathering-pace/
+</a></li>
+<li>Gemini 4 Argon y sus resultados atribuidos: 
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/
+</a></li>
+<li>OpenAI Codex Security Cloud: 
+<a href="https://cybersecuritynews.com/openai-rolled-out-codex-security-cloud/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://cybersecuritynews.com/openai-rolled-out-codex-security-cloud/
+</a></li>
+<li>Supuesta cancelación de GPT-6.1 Astra: 
+<a href="https://cybersecuritynews.com/gpt-6-1-astra-model-scrapped/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://cybersecuritynews.com/gpt-6-1-astra-model-scrapped/
+</a></li>
+<li>Brecha de datos en el Pentágono: 
+<a href="https://cybersecuritynews.com/pentagon-data-breach/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://cybersecuritynews.com/pentagon-data-breach/
+</a></li>
+<li>Superinteligencia y Eslovenia: 
+<a href="https://cybernews.com/ai-news/super-intelligence-slovenia/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://cybernews.com/ai-news/super-intelligence-slovenia/
+</a></li>
+<li>Sam Altman, OpenAI y los agentes en una conferencia: 
+<a href="https://apnews.com/article/sam-altman-openai-conference-dots-agent-77b6b8888145869206996d7509d24256"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://apnews.com/article/sam-altman-openai-conference-dots-agent-77b6b8888145869206996d7509d24256
+</a></li>
+<li>DeepSeek y Huawei liberan herramientas de IA para Ascend: 
+<a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-and-huawei-release-open-source-ascend-ai-programming-tools-to-reduce-reliance-on-nvidia-ecosystem-tools-include-compute-and-communication-libraries-as-well-as-ascend-support-for-tilelang"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-and-huawei-release-open-source-ascend-ai-programming-tools-to-reduce-reliance-on-nvidia-ecosystem-tools-include-compute-and-communication-libraries-as-well-as-ascend-support-for-tilelang
+</a></li>
+<li>El primer reproductor de CD de Sony: 
+<a href="https://www.tomshardware.com/pc-components/storage/sony-released-the-first-cd-audio-player-on-this-day-in-1982-player-cost-usd3-700-when-adjusted-for-inflation-but-it-would-be-another-decade-before-the-cd-rom-driven-multimedia-pc-era-began"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.tomshardware.com/pc-components/storage/sony-released-the-first-cd-audio-player-on-this-day-in-1982-player-cost-usd3-700-when-adjusted-for-inflation-but-it-would-be-another-decade-before-the-cd-rom-driven-multimedia-pc-era-began
+</a></li>
+<li>Relapse para PS5 y sus límites de firmware: 
+<a href="https://www.tomshardware.com/video-games/playstation/new-ps5-relapse-jailbreak-enables-homebrew-and-switch-emulation-but-is-hamstrung-by-rapidly-changing-firmware-revisions-jailbreak-unlocks-firmware-13-60-but-newer-games-already-demand-firmware-14-00"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.tomshardware.com/video-games/playstation/new-ps5-relapse-jailbreak-enables-homebrew-and-switch-emulation-but-is-hamstrung-by-rapidly-changing-firmware-revisions-jailbreak-unlocks-firmware-13-60-but-newer-games-already-demand-firmware-14-00
+</a></li>
+<li>GLM-5.3 y las capacidades avanzadas de ciberseguridad: 
+<a href="https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities
+</a></li>
+<li>Bruce Schneier: un nuevo ataque contra RSA: 
+<a href="https://www.schneier.com/blog/archives/2026/09/new-attack-against-rsa.html"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.schneier.com/blog/archives/2026/09/new-attack-against-rsa.html
+</a></li>
+<li>Bananas que no se ponen marrones gracias a la edición genética: 
+<a href="https://science.slashdot.org/story/26/09/28/210256/bananas-that-dont-go-brown-to-hit-supermarkets-thanks-to-dna-editing"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://science.slashdot.org/story/26/09/28/210256/bananas-that-dont-go-brown-to-hit-supermarkets-thanks-to-dna-editing
+</a></li>
+<li>El día que GIF pasó a ser libre de usar para siempre: 
+<a href="https://dfarq.homeip.net/the-day-gif-became-free-to-use-forever/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://dfarq.homeip.net/the-day-gif-became-free-to-use-forever/
+</a></li>
+<li>Post de Celeste en X: 
+<a href="https://x.com/celestepoasts/status/2103228299392716985?s=20"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://x.com/celestepoasts/status/2103228299392716985?s=20
+</a></li>
+<li>La policía puede evitar el reinicio automático del iPhone para acceder a teléfonos bloqueados: 
+<a href="https://yro.slashdot.org/story/26/10/01/1813207/cops-can-bypass-iphones-automatic-reboot-to-get-into-locked-phones"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://yro.slashdot.org/story/26/10/01/1813207/cops-can-bypass-iphones-automatic-reboot-to-get-into-locked-phones
+</a></li>
+<li>Novedades de IDA Pro 9.5 beta: 
+<a href="https://docs.hex-rays.com/release-notes/9_5beta"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://docs.hex-rays.com/release-notes/9_5beta
+</a></li>
+<li>NewBrain: historia, portabilidad y conexiones: 
+<a href="https://www.scribd.com/document/502463445/NewBrain-Service-Manual-Rev-5"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.scribd.com/document/502463445/NewBrain-Service-Manual-Rev-5
+</a></li>
+<li>NewBrain: características y ampliaciones: 
+<a href="https://archive.org/stream/PersonalComputerWorld1982-07/1982-07_djvu.txt"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://archive.org/stream/PersonalComputerWorld1982-07/1982-07_djvu.txt
+</a></li>
+<li>Política de Ghostty sobre el uso de IA: 
+<a href="https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md
+</a></li>
+<li>Turing&rsquo;s Cathedral, de George Dyson: 
+<a href="https://www.penguinrandomhouse.com/books/44425/turings-cathedral-by-george-dyson/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.penguinrandomhouse.com/books/44425/turings-cathedral-by-george-dyson/
+</a></li>
+<li>Adiós a Orkut: 
+<a href="https://blog.google/intl/pt-br/novidades/iniciativas/adeus-ao-orkut/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://blog.google/intl/pt-br/novidades/iniciativas/adeus-ao-orkut/
+</a></li>
+<li>Cascadia: inferencia distribuida: 
+<a href="https://github.com/labscommunity/cascadia/blob/main/README.md"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://github.com/labscommunity/cascadia/blob/main/README.md
+</a></li>
+<li>Octoverse: la IA y el ascenso de TypeScript en GitHub: 
+<a href="https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/
+</a></li>
+<li>Exo: ejecución local de modelos de IA: 
+<a href="https://github.com/exo-explore/exo"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://github.com/exo-explore/exo
+</a></li>
+<li>Nvidia DGX Spark de 64 GB para IA local: 
+<a href="https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/
+</a></li>
+<li>Los programas impresos de las cintas Emitape: 
+<a href="https://www.journaldulapin.com/2024/01/16/data-record-emitape-zx81/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.journaldulapin.com/2024/01/16/data-record-emitape-zx81/
+</a></li>
+<li>TypeScript, Python y la influencia de la IA: 
+<a href="https://github.blog/news-insights/octoverse/typescript-python-and-the-ai-feedback-loop-changing-software-development/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://github.blog/news-insights/octoverse/typescript-python-and-the-ai-feedback-loop-changing-software-development/
+</a></li>
+<li>Paper Apps Galaxy: estrategia espacial en papel: 
+<a href="https://gladdendesign.com/products/paper-apps-galaxy"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://gladdendesign.com/products/paper-apps-galaxy
+</a></li>
+<li>Meta: racks y refrigeración para IA: 
+<a href="https://about.fb.com/news/2026/09/inside-metas-infrastructure-lab/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://about.fb.com/news/2026/09/inside-metas-infrastructure-lab/
+</a></li>
+<li>Meta: cómputo y comunicaciones para IA: 
+<a href="https://about.fb.com/news/2026/08/closed-loop-cooling-explained-the-plumbing-behind-metas-ai/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://about.fb.com/news/2026/08/closed-loop-cooling-explained-the-plumbing-behind-metas-ai/
+</a></li>
+<li>Aprender C creando un editor de texto en un 386: 
+<a href="https://hackaday.com/2026/07/10/reject-modernity-return-to-80s-learn-c/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://hackaday.com/2026/07/10/reject-modernity-return-to-80s-learn-c/
+</a></li>
+</ul>
+<p>Como siempre puedes ver o escuchar el episodio en:</p>
+<ul>
+<li>
+<a href="https://www.youtube.com/watch?v=0shWRIuQ08g"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   YouTube
+</a></li>
+<li>
+<a href="https://open.spotify.com/episode/3yAQ07t7BCkQ3hda5WZFkA?si=p2KOx7MjSVOyfN47GSi5Bg"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Spotify
+</a></li>
+</ul>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/podcast/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Podcast
+      </a>
+        <a href="/tags/cyberhades/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Cyberhades
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

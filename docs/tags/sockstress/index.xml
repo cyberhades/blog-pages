@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sockstress on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sockstress/</link>
+		<description>Recent content in Sockstress on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 11 Feb 2010 12:00:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sockstress/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sockstress, análisis de esta vulnerabilidad del protocolo TCP</title>
+				<link>https://www.cyberhades.com/2010/02/11/sockstress-analisis-de-esta-vulnerabilidad-del-protocolo-tcp/</link>
+				<pubDate>Thu, 11 Feb 2010 12:00:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/11/sockstress-analisis-de-esta-vulnerabilidad-del-protocolo-tcp/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/ddos.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-12019&#34; title=&#34;ddos&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/ddos.jpg&#34; alt=&#34;&#34; width=&#34;234&#34; height=&#34;330&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/Attack%20of%20the%20bots_1.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La &lt;strong&gt;vulnerabilidad Sockstress&lt;/strong&gt; es un nuevo tipo de ataque&lt;strong&gt; DoS&lt;/strong&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Ataques_de_denegaci%C3%B3n_de_servicio&#34;&gt;Denegación de Servicio&lt;/a&gt;) que puede ser &lt;strong&gt;realmente devastador&lt;/strong&gt;. Usando esta vulnerabilidad, &lt;span style=&#34;text-decoration: underline;&#34;&gt;se pueden parar servicios fundamentales en equipos con conexiones abiertas a Internet muy rápidamente&lt;/span&gt;, en los cuales incluso tendremos que hacer un reinicio para poder volver a funcionar (puede que para un PC no sea tan crítico hacer un reinicio, pero imagina reiniciar servidores...) . Afecta casi cualquier tipo de S.O., Windows, BSD, Linux, Mac, etc ... o sea cualquiera que implemente la&lt;a href=&#34;http://en.wikipedia.org/wiki/TCP/IP_model&#34;&gt; pila TCP/IP&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

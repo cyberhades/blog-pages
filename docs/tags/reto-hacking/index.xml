@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Reto Hacking on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/reto-hacking/</link>
+		<description>Recent content in Reto Hacking on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 09 Nov 2010 04:52:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/reto-hacking/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Resolviendo los retos hacking de la NoConName por Security By Default (1)</title>
+				<link>https://www.cyberhades.com/2010/11/09/resolviendo-los-retos-hacking-de-la-noconname-por-security-by-default-1/</link>
+				<pubDate>Tue, 09 Nov 2010 04:52:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/09/resolviendo-los-retos-hacking-de-la-noconname-por-security-by-default-1/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;code by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/code_5159337158_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/code_5159337158_o_opt.jpg&#34; alt=&#34;code&#34; width=&#34;350&#34; height=&#34;246&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;No pudimos asistir a la &lt;a href=&#34;http://noconname.org/congreso.html&#34;&gt;NoConName&lt;/a&gt; (para la próxima) pero nuestros amigos de &lt;a href=&#34;http://www.securitybydefault.com&#34;&gt;Security By Default &lt;/a&gt;nos explican en estos geniales tutoriales&lt;strong&gt; cómo resolver cada uno de ellos&lt;/strong&gt; (en este post nos ofrecen la solución para el primero).&#xA;&lt;p&gt;Por si quieres intentarlo antes,&lt;a href=&#34;http://noconname.org/concursos/NcN_2010_Reto_Forense.pdf&#34;&gt; aquí tienes el PDF &lt;/a&gt;con el Reto Forense con las siguientes pistas:&lt;/p&gt;&#xA;&lt;div&gt;&lt;strong&gt;PISTAS:&lt;/strong&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;•    Existen, al menos, 4 hallazgos interesantes.&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;•   ¿Cual es el título de la película?&lt;/span&gt;&lt;/div&gt;&#xA;Además se adjunta la imágen de disco que puedes descargarla desde &lt;a href=&#34;http://noconname.org/concursos/okin.dd.bz2&#34;&gt;aquí&lt;/a&gt;.&#xA;&lt;p&gt;Finalmente, en &lt;a href=&#34;http://www.securitybydefault.com/2010/11/resolviendo-los-concursos-de-la-ncn.html&#34;&gt;este enlace de Security By Default &lt;/a&gt;&lt;strong&gt;podrás encontrar la solución&lt;/strong&gt; paso a paso a este &lt;strong&gt;&lt;a href=&#34;http://www.cyberhades.com/2010/09/07/algunas-soluciones-a-retos-hacking/&#34;&gt;reto hacking&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

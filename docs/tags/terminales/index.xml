@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Terminales on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/terminales/</link>
+		<description>Recent content in Terminales on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 09 Feb 2013 08:51:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/terminales/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Códigos ocultos en teléfonos Android</title>
+				<link>https://www.cyberhades.com/2013/02/09/codigos-ocultos-en-telefonos-android/</link>
+				<pubDate>Sat, 09 Feb 2013 08:51:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/09/codigos-ocultos-en-telefonos-android/</guid>
+				<description>&lt;a title=&#34;images.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_8457417298_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;images.jpeg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_8457417298_o_opt.jpg&#34; width=&#34;289&#34; height=&#34;175&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El tema de los códigos ocultos en teléfonos móviles no es nada nuevo y son algo de los teléfonos inteligentes. Aún recuerdo cuando jugueteaba con los primeros Nokias que tuve.&lt;/p&gt;&#xA;&lt;p&gt;La siguiente lista son códigos que se suponen funcionan en la mayoría de terminales con Android. Dependerá de la versión de Android que tengas y también del hardware (del terminal en sí).&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Número IMEI: *#06#&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Información sobre el teléfono: *#*#4636#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Resetea el teléfono como de fábrica (NO EJECUTES ESTA SI NO QUIERES RESETEAR EL TERMINAL): *#*#7780#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Formateo de fábrica (NO LO HAGAS SI NO QUIERES PERDER TODOS LOS DATOS): *2767*3855#&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Monitoriza los servicios de GTalk : *#*#8255#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la configuración de tu cámara: *#*#34971539#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Permite cambiar el menú de apagado : *#*#7594#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Hace una copia de tu teléfono: *#*#273283*255*663282*#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Pone el teléfono en modo servicio: *#*#197328640#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test de WLAN (usa la tecla menú para los tests) : *#*#232339#*#* ó *#*#526#*#* ó *#*#528#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la dirección MAC de la red inalámbrica: *#*#232338#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test del GPS: *#*#1472365#*#* ó *#*#1575#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test del Bluetooth: *#*#232331#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la dirección del Bluetooth : *#*#232337#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la versión del PDA, teléfono, H/W, RF: *#*#4986*2650468#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la versión del PDA y teléfono: *#*#1234#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la versión de la pantalla táctil: *#*#2663#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la versión de la RAM: *#*#3264#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muestra la versión del Software: *#*#1111#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Versión del hardware: *#*#2222#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Versión PDA, teléfono, CSC, etc : *#*#44336#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Packet Loopback: *#*#0283#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test del LCD: *#*#0*#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test de tonos: *#*#0673#*#* OR *#*#0289#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test del vibrador y la retroiluminación: *#*#0842#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test de la pantalla táctil: *#*#2664#*#*&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Test del sensor de proximidad: *#*#0588#*#*&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;a href=&#34;http://www.askvg.com/google-android-hidden-secret-codes/&#34;&gt;Fuente&lt;/a&gt;</description>
+			</item>
+	</channel>
+</rss>

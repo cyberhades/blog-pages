@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ejecutar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ejecutar/</link>
+		<description>Recent content in Ejecutar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Aug 2012 10:00:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ejecutar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tres formas de instalar y ejecutar aplicaciones Android en tu PC</title>
+				<link>https://www.cyberhades.com/2012/08/06/tres-formas-de-instalar-y-ejecutar-aplicaciones-android-en-tu-pc/</link>
+				<pubDate>Mon, 06 Aug 2012 10:00:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/06/tres-formas-de-instalar-y-ejecutar-aplicaciones-android-en-tu-pc/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Captura de pantalla 2012-08-06 a la(s) 01.48.04 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captura-de-pantalla-2012-08-06-a-las-014804_7721269984_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captura-de-pantalla-2012-08-06-a-las-014804_7721269984_o_opt.png&#34; alt=&#34;Captura de pantalla 2012-08-06 a la(s) 01.48.04&#34; width=&#34;597&#34; height=&#34;360&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Android-x86 Project&#34; href=&#34;http://www.android-x86.org/&#34; target=&#34;_blank&#34;&gt;Android x86&lt;/a&gt; (32 bits), es un&lt;strong&gt; SO Android modificado para PC&lt;/strong&gt;, por eso tiene una memoria muy limitada y no funcionan todas las aplicaciones.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Installing the Android SDK&#34; href=&#34;http://developer.android.com/sdk/installing/index.html&#34; target=&#34;_blank&#34;&gt;Android SDK&lt;/a&gt;, esta es la opción más utilizada, no tiene problemas de memoria pero es lento.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Y la tercera, y posiblemente la mejor de todas, puedes usar &lt;strong&gt;Bluestacks App Player&lt;/strong&gt;. Esta utilidad es un simple programa que te permite ejecutar Apps de Android en pantalla completa. Tiene un interface parecido al de un teléfono y es un &lt;strong&gt;&lt;em&gt;framework&lt;/em&gt; virtual donde emula un entorno Android donde se pueden ejecutar las aplicaciones&lt;/strong&gt;. Sólo tienes que descargar &lt;strong&gt;&lt;a title=&#34;BlueStacks&#34; href=&#34;http://www.bluestacks.com/&#34; target=&#34;_blank&#34;&gt;Bluestacks App player&lt;/a&gt; &lt;/strong&gt;e instalarlo (XP y Vista deben tener la última versión de Service Pack para instalarlo), también funciona perfectamente en Windows 7 y Windows 8. Haz doble click sobre el fichero .apk y la App se instalará automáticamente.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Visto en &lt;a href=&#34;http://7labs.heypub.com/tips-tricks/run-android-apps-on-your-pc.html&#34;&gt;7-Labs.&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title>Tutor online de Python</title>
+				<link>https://www.cyberhades.com/2012/02/20/tutor-online-de-python/</link>
+				<pubDate>Mon, 20 Feb 2012 19:53:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/20/tutor-online-de-python/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pythononline_6911178825_o_opt.jpg&#34; alt=&#34;PythonOnline&#34; width=&#34;610&#34; height=&#34;368&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este&lt;a href=&#34;http://people.csail.mit.edu/pgbovine/python/tutor.html#mode=edit&#34;&gt; tutor online de Python&lt;/a&gt; (del &lt;em&gt;MIT&lt;/em&gt;) te &lt;strong&gt;permite escribir el código directamente en la web para luego analizar su ejecución al detalle&lt;/strong&gt;. Esto es genial para analizar como se comporta paso a paso el programa que has creado en &lt;a href=&#34;http://python.org/&#34;&gt;Python&lt;/a&gt;, visualizando variables y su contenido, la memoria, saltos, etc.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Viene con varios ejemplos ya creados como las famosas &lt;a href=&#34;http://people.csail.mit.edu/pgbovine/python/tutor.html#mode=edit&#34;&gt;Torres de Hanoi.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Soporta&lt;em&gt; Python 2.5 (&lt;/em&gt;de momento, anuncian que en breve soportará &lt;em&gt;Python 3&lt;/em&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo ejecutar Mac OS X en VirtualBox sobre Windows</title>
+				<link>https://www.cyberhades.com/2011/05/31/como-ejecutar-mac-os-x-en-virtualbox-sobre-windows/</link>
+				<pubDate>Tue, 31 May 2011 10:00:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/31/como-ejecutar-mac-os-x-en-virtualbox-sobre-windows/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;image[3] by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image3_5778688100_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image3_5778688100_o_opt.png&#34; alt=&#34;image[3]&#34; width=&#34;484&#34; height=&#34;384&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si quieres jugar un rato con el &lt;a href=&#34;http://www.apple.com/es/macosx/&#34;&gt;Mac OS X &lt;/a&gt;sin tener que comprarte un ordenador Apple, en &lt;a href=&#34;http://lifehacker.com&#34;&gt;LifeHacker&lt;/a&gt; nos muestran un &lt;strong&gt;estupendo tutorial de cómo crear una máquina virtual con &lt;a href=&#34;http://www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt; ejecutando Mac OS X&lt;/strong&gt;. El problema es que necesitas una ISOX86 para poder instalarlo, pero bueno, ellos dejan en nuestras manos el encontrar una.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si ya tienes todo el material necesario, VirtualBox y la ISO del Mac OS X, ya sólo tienes que &lt;a href=&#34;http://lifehacker.com/5583650/run-mac-os-x-in-virtualbox-on-windows&#34;&gt;seguir los pasos del tutorial&lt;/a&gt; (&lt;a href=&#34;http://tek411.blogspot.com/2010/06/osx-in-virtual-box-hackintoshed-vm.html&#34;&gt;aquí&lt;/a&gt; original).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ejecutar aplicaciones Android en Ubuntu</title>
+				<link>https://www.cyberhades.com/2009/05/26/ejecutar-aplicaciones-android-en-ubuntu/</link>
+				<pubDate>Tue, 26 May 2009 17:47:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/26/ejecutar-aplicaciones-android-en-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6523 aligncenter&#34; title=&#34;android-rendered&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/android-rendered.jpg&#34; alt=&#34;android-rendered&#34; width=&#34;325&#34; height=&#34;206&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La empresa &lt;a href=&#34;http://www.canonical.com/&#34;&gt;Canonical&lt;/a&gt; ha presentado en la &lt;a href=&#34;https://wiki.ubuntu.com/UDSKarmic?action=show&amp;amp;redirect=UDS&#34;&gt;Ubuntu Developer Summit &lt;/a&gt;en Barcelona un prototipo de entorno de ejecución que permitiría ejecutar aplicaciones &lt;a href=&#34;http://es.wikipedia.org/wiki/Android&#34;&gt;Android&lt;/a&gt; sobre Linux Ubuntu.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Android utiliza un kernel de Linux pero realmente no es una plataforma Linux. Es un entorno basado en Linux donde ejecutar aplicaciones usando un runtime de Google basado en Java.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;De momento aún está en fase inicial.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://arstechnica.com/open-source/news/2009/05/canonical-developers-aim-to-make-android-apps-run-on-ubuntu.ars&#34;&gt;ArsTechnica&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Steel Run As: habilita a usuarios derechos de administrador</title>
+				<link>https://www.cyberhades.com/2009/02/26/steel-run-as-habilita-a-usuarios-derechos-de-administrador/</link>
+				<pubDate>Thu, 26 Feb 2009 12:01:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/26/steel-run-as-habilita-a-usuarios-derechos-de-administrador/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-4735 aligncenter&#34; title=&#34;steelrunas1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/steelrunas1-300x284.png&#34; alt=&#34;steelrunas1&#34; width=&#34;300&#34; height=&#34;284&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Microsoft&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Llevaba tiempo buscando algo parecido a esto y por fin he encontrado esta aplicación. Todo administrador tarde o temprano se enfrenta con el problema de habilitar temporalmente o puntualmente a un usuario para que pueda realizar una función de administrador o instalar algún programa / parche. No nos equivoquemos , nada es comparable al fantástico &#34;&lt;a href=&#34;http://es.wikipedia.org/wiki/Sudo&#34;&gt;sudo&lt;/a&gt;&#34; de Linux, pero esta aplicación nos puede ayudar bastante. Funciona de la siguiente manera, primero tenemos que rellenar todos los datos del administrador, el comando a ejecutar y un directorio. Steel Run As crea un fichero ejecutable que el usuario podrá ejecutar, con todos los privilegios del administrador (nota, si tienes la &lt;a href=&#34;http://en.wikipedia.org/wiki/User_Account_Control&#34;&gt;UAC&lt;/a&gt; habilitada en Vista, en XP no tendrás este problema, tendrás que elevarla, para saber como pulsa &lt;a href=&#34;http://4sysops.com/archives/vista%E2%80%99s-uac-8-ways-how-to-elevate-an-application-to-run-it-with-administrator-rights/&#34;&gt;aquí&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

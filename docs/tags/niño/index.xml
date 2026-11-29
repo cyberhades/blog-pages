@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Niño on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ni%C3%B1o/</link>
+		<description>Recent content in Niño on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 08 Aug 2013 09:21:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ni%C3%B1o/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutorial de iniciación a la programación de juegos en Python ... creado por un niño de 13 años</title>
+				<link>https://www.cyberhades.com/2013/08/08/tutorial-de-iniciacion-a-la-programacion-de-juegos-en-python-creado-por-un-nino-de-13-anos/</link>
+				<pubDate>Thu, 08 Aug 2013 09:21:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/08/tutorial-de-iniciacion-a-la-programacion-de-juegos-en-python-creado-por-un-nino-de-13-anos/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;Captura de pantalla 2013-08-07 a la(s) 23.28.17&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captura-de-pantalla-2013-08-07-a-las-232817_9459300997_o_opt.png&#34; width=&#34;640&#34; height=&#34;116&#34; /&gt;&#xA;&lt;p&gt;El post original se titula &amp;ldquo;&lt;a href=&#34;http://www.raywenderlich.com/24252/beginning-game-programming-for-teens-with-python&#34;&gt;Beginning game programming for teens with python&lt;/a&gt;&amp;rdquo; y ha sido escrito por &lt;i&gt;&lt;a href=&#34;http://www.raywenderlich.com/about#julianmeyer&#34;&gt;Julian Meyer&lt;/a&gt;, &lt;/i&gt;un &lt;strong&gt;desarrollador &lt;a href=&#34;http://www.python.org/&#34;&gt;Python&lt;/a&gt; de 13 años&lt;/strong&gt; (aquí tienes su &lt;i&gt;&lt;a href=&#34;https://plus.google.com/u/0/117404693911977592313?rel=author&#34; target=&#34;_blank&#34; rel=&#34;author&#34;&gt;Google+&lt;/a&gt; y &lt;a href=&#34;https://twitter.com/jmeyer2k&#34; target=&#34;_blank&#34;&gt;Twitter&lt;/a&gt;). &lt;/i&gt;&lt;i&gt;&#xA;&lt;/i&gt;&lt;/p&gt;&#xA;&lt;p&gt;Tan claro como sólo un niño de 13 años puede escribir, te explica desde como instalar Python, instalar algunos recursos para python orientados a juegos y finalmente como programar un sencillo juego.&lt;/p&gt;&#xA;&lt;p&gt;Y tú que tienes ya casi cuarenta ¿sabes programar en Python? ;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Juguete convertido en una máquina Enigma</title>
+				<link>https://www.cyberhades.com/2011/02/22/juguete-convertido-en-una-maquina-enigma/</link>
+				<pubDate>Tue, 22 Feb 2011 17:29:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/22/juguete-convertido-en-una-maquina-enigma/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;enigma_toy.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/enigma_toyjpg_5468694444_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/enigma_toyjpg_5468694444_o_opt.jpg&#34; alt=&#34;enigma_toy.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En esta &lt;a href=&#34;http://www.instructables.com/id/Kids-Game-to-Arduino-Enigma-Machine/&#34;&gt;entrada&lt;/a&gt; de la web de &lt;a href=&#34;http://www.instructables.com/&#34;&gt;instructables&lt;/a&gt;, podemos ver como transformar un juguete de estos para niños, en un &lt;a href=&#34;http://es.wikipedia.org/wiki/Enigma_(m%C3%A1quina)&#34;&gt;máquina Enigma&lt;/a&gt;.&#xA;&lt;p&gt;Con la ayuda, como no, de Arduino, el autor ha sido capaz de replicar el funcionamiento de una de estás máquinas en su versión de tres rotores.&lt;/p&gt;&#xA;&lt;p&gt;Aquí podéis ver un vídeo de dicho juguete en funcionamiento. Esto es hacking en el estado más puro.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;500&#34; height=&#34;311&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/STRc6xCTAIc?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;500&#34; height=&#34;311&#34; src=&#34;http://www.youtube.com/v/STRc6xCTAIc?fs=1&amp;amp;hl=en_US&amp;amp;rel=0&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Bienvenido a este loco mundo Martín ...</title>
+				<link>https://www.cyberhades.com/2010/06/16/bienvenido-a-este-loco-mundo-martin/</link>
+				<pubDate>Wed, 16 Jun 2010 09:54:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/16/bienvenido-a-este-loco-mundo-martin/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;img class=&#34;size-full wp-image-14317 aligncenter&#34; title=&#34;BabyLinux&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/BabyLinux.jpg&#34; alt=&#34;&#34; width=&#34;215&#34; height=&#34;254&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un potencial nuevo geek (digo potencial porque de eso ya me encargaré yo, me autoproclamo mentor tecnológico de Martín) &lt;strong&gt;ha llegado la pasada tarde noche de ayer a nuestro querido y loco mundo&lt;/strong&gt;.  &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todo ha ido perfecto y desde CyberHades enviamos un abrazo y un beso muy fuerte a la mamá (Sara) y al papá (Hono).&lt;/p&gt;&#xA;¡Bienvenido Martín!&#xA;&lt;p&gt;PD: consejo para el papá, vende la moto y cómprale un ordenador al nene &amp;hellip; ;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;JetBlue 171 contact departure&#34; dijo el niño</title>
+				<link>https://www.cyberhades.com/2010/03/04/jetblue-171-contact-departure-dijo-el-nino/</link>
+				<pubDate>Thu, 04 Mar 2010 10:52:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/04/jetblue-171-contact-departure-dijo-el-nino/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-12516&#34; title=&#34;100303185638_sp_traficoaereo_ap_226b1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/100303185638_sp_traficoaereo_ap_226b1.jpg&#34; alt=&#34;&#34; width=&#34;226&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;...a lo que el piloto colaciona: &#34;&lt;em&gt;&lt;strong&gt;Over to departure JetBlue 171, awesome job&lt;/strong&gt;&lt;/em&gt;&#34;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Traducción: &#34;&lt;em&gt;&lt;strong&gt;Jet Blue 171, vía libre para el despegue&lt;/strong&gt;&lt;/em&gt;&#34;, dice la torre de control. El piloto responde: &#34;&lt;em&gt;&lt;strong&gt;Libre para el despegue, Jet Blue 171, buen trabajo&lt;/strong&gt;&lt;/em&gt;&#34;. O_o&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La realidad siempre superará a la ficción. Esta mañana me despierta la radio con la increible noticia de que un chaval estubo controlando el trafico aéreo en el John F. Kennedy de Nueva York, uno de los aeropuertos más importantes del mundo. En otra locución, el niño dice &#34;&lt;em&gt;&lt;strong&gt;MS 4-0-3, libre para el despegue&lt;/strong&gt;&lt;/em&gt;&#34;, y después añade: &#34;&lt;em&gt;&lt;strong&gt;Adiós, amigo&lt;/strong&gt;&lt;/em&gt;&#34;. A lo que el piloto responde: &#34;&lt;em&gt;&lt;strong&gt;Adiós, amigo&lt;/strong&gt;&lt;/em&gt;&#34;. Las autoridades estan investigando los hechos. Es supuesto que es hijo de uno de los controladores que lo dejó pasar a las instalaciones de seguridad, algo terminantemente prohibido. El padre ya está suspendido.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

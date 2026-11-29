@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Botón Apagado on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bot%C3%B3n-apagado/</link>
+		<description>Recent content in Botón Apagado on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 27 Oct 2008 22:02:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bot%C3%B3n-apagado/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Asignar la función &#34;apagado&#34; en vez de &#34;hibernación&#34; al botón de &#34;power&#34; (menu inicio) de Windows Vista</title>
+				<link>https://www.cyberhades.com/2008/10/27/asignar-la-funcion-apagado-en-vez-de-hibernacion-al-boton-de-power-menu-inicio-de-windows-vista/</link>
+				<pubDate>Mon, 27 Oct 2008 22:02:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/27/asignar-la-funcion-apagado-en-vez-de-hibernacion-al-boton-de-power-menu-inicio-de-windows-vista/</guid>
+				<description>&lt;p&gt;Todos conocemos el botoncito de &amp;ldquo;power&amp;rdquo; del Vista:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/vistapower.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2234  aligncenter&#34; title=&#34;vistapower&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/vistapower-300x77.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;77&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Por defecto viene configurado para dejar el equipo en un modo de hibernación (modo que no es habitual entrar), pero que sería más lógico que fuera un apagado real. Pues cambiarlo es muy sencillo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;1. Panel de Control de Vista, Opciones de Energía&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Pulsamos en &amp;ldquo;&lt;em&gt;Cambiar a configuración del plan&lt;/em&gt;&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/plan11.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-2237&#34; title=&#34;plan11&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/plan11.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;253&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/plan2.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ahora en &amp;ldquo;&lt;em&gt;Cambiar a la configuración avanzada de energía&lt;/em&gt;&amp;rdquo;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

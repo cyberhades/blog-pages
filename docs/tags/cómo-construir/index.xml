@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cómo Construir on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/c%C3%B3mo-construir/</link>
+		<description>Recent content in Cómo Construir on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 26 Sep 2011 20:33:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/c%C3%B3mo-construir/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo construir un robot muy simple y un completo tutorial para construir otros más complejos</title>
+				<link>https://www.cyberhades.com/2011/09/26/como-construir-un-robot-muy-simple-y-un-completo-tutorial-para-construir-otros-mas-complejos/</link>
+				<pubDate>Mon, 26 Sep 2011 20:33:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/26/como-construir-un-robot-muy-simple-y-un-completo-tutorial-para-construir-otros-mas-complejos/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.robotshop.com/gorobotics/category/how-to-make-a-robot&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/banner-tutorial-series_6185760731_o_opt.jpg&#34; alt=&#34;banner-tutorial-series&#34; width=&#34;559&#34; height=&#34;244&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Los comentarios de nuestro post de hace algún tiempo llamado &#34;&lt;a href=&#34;http://www.cyberhades.com/2008/05/06/como-construir-tu-propio-robot-en-2-horas/&#34;&gt;Cómo construir un robot en 2 horas&lt;/a&gt;&#34; están que arden, pidiendo más información sobre cómo construirlo. Lo primero es comentar que no se hace solo, y requiere una mínima experiencia en electrónica, algo de soldadura y sobre todo muchas ganas de aprender.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para complementar ese post &lt;a href=&#34;http://www.robotshop.com/gorobotics/articles/robots/how-to-build-a-simple-robot-beetle-robot&#34;&gt;aquí&lt;/a&gt; tenéis la construcción de&lt;strong&gt; un robot muy sencillo&lt;/strong&gt;, el &#34;&lt;em&gt;Beattle&lt;/em&gt;&#34;:&lt;/p&gt;&#xA;&lt;a title=&#34;pg_9_1 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pg_9_1_6186277062_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pg_9_1_6186277062_o_opt.jpg&#34; alt=&#34;pg_9_1&#34; width=&#34;341&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Está compuesto por &lt;strong&gt;unas pilas, unos clips dos motores de corriente contínua y dos interruptores&lt;/strong&gt;. &lt;span style=&#34;text-decoration: underline;&#34;&gt;Nada más&lt;/span&gt;, muy sencillo pero bueno para comenzar y experimentar. &lt;a href=&#34;http://www.robotshop.com/gorobotics/articles/robots/how-to-build-a-simple-robot-beetle-robot&#34;&gt;En este enlace &lt;/a&gt;está explicado paso a paso, eso sí, en inglés.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

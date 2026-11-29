@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Nosql on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nosql/</link>
+		<description>Recent content in Nosql on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Feb 2011 04:41:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nosql/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mejora el rendimiento de tu base de datos</title>
+				<link>https://www.cyberhades.com/2011/02/01/mejora-el-rendimiento-de-tu-base-de-datos/</link>
+				<pubDate>Tue, 01 Feb 2011 04:41:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/01/mejora-el-rendimiento-de-tu-base-de-datos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;cover.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/coverpng_5406736484_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/coverpng_5406736484_o_opt.png&#34; alt=&#34;cover.png&#34; width=&#34;375&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Mucho se ha hablado de las bases de datos &lt;a href=&#34;http://es.wikipedia.org/wiki/NoSQL&#34;&gt;NoSQL&lt;/a&gt;. Que si la rapidez, el escalabilidad, etc, pero lo cierto es que las RDBMs de toda la vida (los más comunes), los sistemas de bases de datos relacionales son potentes, muy potentes, especialmente si tenemos cuidado con el diseño de la misma.&#xA;&lt;p&gt;En &lt;a href=&#34;http://use-the-index-luke.com/&#34;&gt;Use the index, Luke&lt;/a&gt;, han publicado un libro totalmente gratuito dónde nos hace una introducción sobre como mejorar el rendimiento de bases de datos relacionales. El mismo está enfocado al uso de índices.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

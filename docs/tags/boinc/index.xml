@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>BOINC on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/boinc/</link>
+		<description>Recent content in BOINC on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 16 Jul 2009 13:05:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/boinc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BOINC supera la barrera de los 2 petaflops</title>
+				<link>https://www.cyberhades.com/2009/07/16/boinc-supera-la-barrera-de-los-2-petaflops/</link>
+				<pubDate>Thu, 16 Jul 2009 13:05:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/16/boinc-supera-la-barrera-de-los-2-petaflops/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7284    aligncenter&#34; title=&#34;boinc_logo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/07/boinc_logo.gif&#34; alt=&#34;boinc_logo&#34; width=&#34;164&#34; height=&#34;73&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://boinc.berkeley.edu/&#34;&gt;BOINC&lt;/a&gt;, para aquellos que no lo sepan, no es un súper ordenador, sino un proyecto de computación distribuido. Es decir, te puedes descargar e instalar el cliente en tu máquina, escoges 1 o varios de los &lt;a href=&#34;http://boinc.berkeley.edu/projects.php&#34;&gt;proyectos &lt;/a&gt;que estén activos y listo. Cuando tu ordenador no esté trabajando o el uso de la CPU sea bajo, el cliente empieza a hacer uso del procesador y a hacer los cálculos pertinentes para el proyecto en el que estés participando. Básicamente cedes parte de tu CPU.&#xA;Dicho esto, en este momento BOINC, tiene una capacidad de procesamiento mayor que el super ordenador más rápido del mundo de acuerdo con la lista del &lt;a href=&#34;http://www.top500.org/lists/2009/06&#34;&gt;Top500&lt;/a&gt;.&#xA;Así que si eres de esos que dejan el ordenador encendido las 24 horas haciendo prácticamente nada, lo mismo te interesa participar en alguno de los &lt;a href=&#34;http://boinc.berkeley.edu/projects.php&#34;&gt;proyectos de BOINC&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

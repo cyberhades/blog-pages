@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IoT on Cyberhades</title>
+		<link>https://www.cyberhades.com/en/categories/iot/</link>
+		<description>Recent content in IoT on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 19 Sep 2018 21:04:56 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/en/categories/iot/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Controlling your garage doors with an ESP32 - Part 1</title>
+				<link>https://www.cyberhades.com/en/2018/09/19/controlling-your-garage-doors-with-an-esp32-part-1/</link>
+				<pubDate>Wed, 19 Sep 2018 21:04:56 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/2018/09/19/controlling-your-garage-doors-with-an-esp32-part-1/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2014-02-02_13-48-45_462jpg_12273923404_o_opt.jpg&#34; alt=&#34;Garage&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Garage*&lt;/center&gt;&#xA;&lt;p&gt;Four years ago, I got to wire up a Raspberry Pi to a 2 channel relay and a couple of sensors, and hook it up to my garage door openers. This allowed me to open/close any of the doors, as well as to see if the doors were open or closed. Here is blog post I wrote then explaining all I did: &#xA;&lt;a href=&#34;https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   https://www.cyberhades.com/2014/02/04/controlando-las-puertas-del-garaje-con-un-raspberry-pi/ (Spanish)&#xA;&lt;/a&gt;. This setup suffered a couple evolutions, adding into the picture an MQTT broker (&#xA;&lt;a href=&#34;https://mosquitto.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   mosquitto&#xA;&lt;/a&gt;), an Android app and even an application for my good old Pebble watch. Although I never published any of theses evolutions, here you can watch a video opening my garage door (as you can see is also a different house&amp;hellip; military life&amp;hellip;):&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Substrate on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/substrate/</link>
+		<description>Recent content in Substrate on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 15 May 2013 04:53:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/substrate/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cydia Substrate, plataforma de modificación de código de aplicaciones</title>
+				<link>https://www.cyberhades.com/2013/05/15/cydia-substrate-plataform-de-modificacion-de-codigo-de-aplicaciones/</link>
+				<pubDate>Wed, 15 May 2013 04:53:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/15/cydia-substrate-plataform-de-modificacion-de-codigo-de-aplicaciones/</guid>
+				<description>&lt;a title=&#34;logo.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/logopng_8740529186_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;logo.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/logopng_8740529186_o_opt.png&#34; width=&#34;500&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Según la &lt;a href=&#34;http://es.wikipedia.org/wiki/Cydia_%28aplicaci%C3%B3n%29&#34;&gt;wikipedia&lt;/a&gt;: &lt;a href=&#34;http://cydia.saurik.com/&#34;&gt;Cydia&lt;/a&gt; es una aplicación de software para &lt;a title=&#34;IOS (sistema operativo)&#34; href=&#34;http://es.wikipedia.org/wiki/IOS_%28sistema_operativo%29&#34;&gt;iOS&lt;/a&gt; que permite la gestión de paquetes &lt;a title=&#34;Dpkg&#34; href=&#34;http://es.wikipedia.org/wiki/Dpkg&#34;&gt;dpkg&lt;/a&gt; mediante una interfaz gráfica como &amp;ldquo;saurik&amp;rdquo;). Cydia fue lanzado originalmente como una alternativa de código abierto para Installer.app en iOS 1.1.x, pero rápidamente se convirtió en el gestor de paquetes más popular desde la liberación del iOS 2.0 Su nombre se basa en el gusano común de la manzana, &lt;i&gt;&lt;a title=&#34;Cydia pomonella&#34; href=&#34;http://es.wikipedia.org/wiki/Cydia_pomonella&#34;&gt;Cydia pomonella&lt;/a&gt;&lt;/i&gt; para hacer referencia de que es un programa tipo &amp;ldquo;gusano&amp;rdquo; que se mete dentro de los dispositivos de Apple, o sea, la manzana.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

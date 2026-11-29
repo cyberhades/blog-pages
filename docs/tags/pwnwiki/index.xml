@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pwnwiki on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pwnwiki/</link>
+		<description>Recent content in Pwnwiki on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 12 Jul 2015 19:32:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pwnwiki/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Herramientas, tácticas y procedimientos de post-explotación</title>
+				<link>https://www.cyberhades.com/2015/07/12/herramientas-tacticas-y-procedimientos-de-post-explotacion/</link>
+				<pubDate>Sun, 12 Jul 2015 19:32:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/07/12/herramientas-tacticas-y-procedimientos-de-post-explotacion/</guid>
+				<description>&lt;a title=&#34;pwnwiki.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pwnwikijpg_19452142069_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pwnwikijpg_19452142069_o_opt.jpg&#34; alt=&#34;pwnwiki.jpg&#34; width=&#34;500&#34; height=&#34;332&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Recolectas la información de tu objetivo (recon), aprovechas alguna vulnerabilidad y comprometes el sistema, y ¿ahora qué? ¿Qué haces en el sistema? ¿Cómo te mueves por él? ¿Qué ficheros deberías buscar? ¿Cómo puedes dejar el sistema abierto para tu propio beneficio de forma persistente? ¿Es este el sistema objetivo o tienes que empezar a pivotar o moverte por la red interna? ¿Tengo el acceso que necesito o necesito escalar privilegios?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

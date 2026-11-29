@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Descifrar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/descifrar/</link>
+		<description>Recent content in Descifrar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 01 Sep 2014 21:53:23 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/descifrar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ya puedes recuperar tus ficheros cifrados por Cryptolocker de forma gratuita</title>
+				<link>https://www.cyberhades.com/2014/09/01/ya-puedes-recuperar-tus-ficheros-cifrados-por-cryptolocker-de-forma-gratuita/</link>
+				<pubDate>Mon, 01 Sep 2014 21:53:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/09/01/ya-puedes-recuperar-tus-ficheros-cifrados-por-cryptolocker-de-forma-gratuita/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/clss_15107191801_o_opt.png&#34; alt=&#34;clss&#34; width=&#34;595&#34; height=&#34;461&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/CryptoLocker&#34;&gt;Cryptolocker &lt;/a&gt;es un &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Ransomware&#34;&gt;rasomware&lt;/a&gt; (fue visto por primera vez en Septiembre de 2013) que una vez infecta un equipo, &lt;strong&gt;se dedica a cifrar todos los ficheros que encuentra&lt;/strong&gt; (sobre todo de Office y MP3) tanto en el disco duro como en todas las unidades de disco conectadas o incluso, y aquí está el mayor de los problemas, las unidades de red mapeadas. Ya puedes imaginarte el gran daño que puede llegar a hacer en una empresa que tiene conectadas unidades de red a diferentes servidores, etc. El caos puede ser absoluto. La única forma de poder recuperar tus ficheros era pagar, y con suerte, te enviarían la contraseña para poder descifrarlos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Una reflexión sobre el sistema del &#34;Hombre Muerto&#34; que utilizan Snowden y Assange</title>
+				<link>https://www.cyberhades.com/2013/07/18/una-reflexion-del-sistema-hombre-muerto-que-utilizan-snowden-y-assange/</link>
+				<pubDate>Thu, 18 Jul 2013 22:31:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/18/una-reflexion-del-sistema-hombre-muerto-que-utilizan-snowden-y-assange/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;Snowden-Assange-Large&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/snowden-assange-large_9314881719_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Fuente de la imagen, &lt;a class=&#34;vt-p&#34; href=&#34;http://guardianlv.com/2013/06/edward-snowden-espionage-fugitive-seeks-asylum-in-ecuador/&#34;&gt;aquí&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El sistema de seguridad &#34;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Hombre_muerto&#34;&gt;&lt;em&gt;Hombre Muerto&lt;/em&gt;&lt;/a&gt;&#34; ó también llamado &#34;&lt;em&gt;Interruptor del hombre muerto&lt;/em&gt;&#34; &lt;strong&gt;se implementó por primera vez en ferrocarriles.&lt;/strong&gt; Este dispositivo no es más que un &lt;strong&gt;interruptor que una persona tiene que activar cada cierto tiempo simplemente para alertar al sistema que está &#34;&lt;em&gt;vivo&lt;/em&gt;&#34;&lt;/strong&gt; y no ha sufrido algún desmayo, o incluso que esté muerto (lo que pondría en peligro la integridad de los pasajeros del tren). En caso de no activarlo, el sistema se detiene de inmediato.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>GPU Password Cracking en Windows</title>
+				<link>https://www.cyberhades.com/2011/06/02/gpu-password-cracking-en-windows/</link>
+				<pubDate>Thu, 02 Jun 2011 09:30:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/02/gpu-password-cracking-en-windows/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;pass-ig1 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pass-ig1_5788366076_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pass-ig1_5788366076_o_opt.jpg&#34; alt=&#34;pass-ig1&#34; width=&#34;507&#34; height=&#34;264&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Vamos a sacarle más partido a nuestra tarjeta gráfica que ya es hora ;) . &lt;a href=&#34;http://es.wikipedia.org/wiki/GPGPU&#34;&gt;GPGPU&lt;/a&gt; consiste en hacer cálculos con la tarjeta gráfica (&lt;a href=&#34;http://es.wikipedia.org/wiki/Graphics_Processing_Unit&#34;&gt;GPU&lt;/a&gt;) en vez de usar la CPU, ya que estas son más eficientes con cálculos en paralelo. El autor utiliza una aplicación para crackear contraseñas llamado &#34;&lt;a href=&#34;http://www.golubev.com/files/ighashgpu_v0.90.17.1.zip&#34;&gt;ighashgpu&lt;/a&gt;&#34;, desarrollada por &lt;a href=&#34;http://www.golubev.com/blog/&#34;&gt;Ivan Golubev&lt;/a&gt;, que &lt;strong&gt;funciona bajo línea de comandos y aprovecha la potencia de nuestra tarjeta gráfica &lt;/strong&gt;para sus cálculos (en concreto, el autor usa una ATI &lt;a href=&#34;http://www.amd.com/us/products/desktop/graphics/ati-radeon-hd-5000/hd-5770/Pages/ati-radeon-hd-5770-overview.aspx&#34;&gt;Radeon 5770&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

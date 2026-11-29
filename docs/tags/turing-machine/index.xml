@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Turing Machine on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/turing-machine/</link>
+		<description>Recent content in Turing Machine on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 10 Feb 2013 10:37:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/turing-machine/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Turing Machine, Lazy Afternoon of the Jaguar, para este Domingo por la mañana</title>
+				<link>https://www.cyberhades.com/2013/02/10/turing-machine-lazy-afternoon-of-the-jaguar-para-este-domingo-por-la-manana/</link>
+				<pubDate>Sun, 10 Feb 2013 10:37:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/10/turing-machine-lazy-afternoon-of-the-jaguar-para-este-domingo-por-la-manana/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/9PU3F70GuNo?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Desde luego el nombre del grupo mola ;) (y también su música).&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Turing_Machine_(band)&#34;&gt;Turing Machine&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;http://open.spotify.com/track/7Kwumnjxiu60CKa3SRtO3o&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://open.spotify.com/track/7Kwumnjxiu60CKa3SRtO3o&#xA;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Réplica de una Máquina de Turing</title>
+				<link>https://www.cyberhades.com/2010/08/17/replica-de-una-maquina-de-turing/</link>
+				<pubDate>Tue, 17 Aug 2010 03:29:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/17/replica-de-una-maquina-de-turing/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;turingFull560 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/turingfull560_4900124280_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/turingfull560_4900124280_o_opt.jpg&#34; alt=&#34;turingFull560&#34; width=&#34;500&#34; height=&#34;226&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Según Turing en 1936, dijo o escribió un documento donde describía una máquina con un cinta infinitamente larga, desde la cual dicha máquina podía leer, escribir e incluso alterar símbolos, pero además fue más allá y dijo que con una seria de operaciones básicas, dicha máquina podía calcular cualquier operación que fuera computable.&#xA;&lt;p&gt;En este vídeo que os dejo podéis ver una réplica de una &lt;a href=&#34;http://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing&#34;&gt;Máquina de Turing&lt;/a&gt;. En el vídeo, su autor, nos explica el funcionamiento de la misma, pero si quieres saber más las distintas partes del hardware, puedes visitar &lt;a href=&#34;http://aturingmachine.com/hardware.php&#34;&gt;este enlace&lt;/a&gt;, &lt;a href=&#34;http://aturingmachine.com/software.php&#34;&gt;éste&lt;/a&gt; para saber más sobre el software y &lt;a href=&#34;http://aturingmachine.com/examples.php&#34;&gt;este último &lt;/a&gt;para ver distintos ejemplos (vídeos) de la máquina ejecutando algunos de los problemas clásicos de una Máquina de Turing.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

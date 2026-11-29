@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Diseño on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/dise%C3%B1o/</link>
+		<description>Recent content in Diseño on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 24 Mar 2017 09:12:49 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/dise%C3%B1o/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Diseño de sistemas</title>
+				<link>https://www.cyberhades.com/2017/03/24/diseno-de-sistemas/</link>
+				<pubDate>Fri, 24 Mar 2017 09:12:49 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/24/diseno-de-sistemas/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/arquitecturajpeg_33247248780_o_opt.jpg&#34; alt=&#34;Diseño de sistemas&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Cuando alguien me pregunta en que consiste la programación, respondo que consiste, 80% es pensar y el 20% es escribir código. Desde mi punto de vista y experiencia, los errores de programación en comparación con los errores de diseño son ínfimos. Cambiar algunas líneas de código o re-escribir una función es mucho más fácil que un cambio en el diseño.&lt;/p&gt;&#xA;&lt;p&gt;El primer paso a la hora de diseñar un sistema es conocer el dominio del mismo, quién lo va a usar, cuántos usuarios va a tener, qué cantidad de datos vamos a manejar, tiene que ser escalable, qué tipo de persistencia necesitamos, etc.&#xA;Una vez tenemos esos datos o al menos los sufuciente, es hora de crear algunos esquemas, identificar y diseñar los componentes principales del mismo. Luego, cada componente tiene sus problemas específicos, por ejemplo, si estamos hablando con una base de datos relacional, nos debemos preguntar cosas como: replicación, &lt;em&gt;sharding&lt;/em&gt;, denormalización, etc. Si hablemos de bases de datos no relacionales, necesitamos bases de datos de documentos, pares de valores, en memoria, necesitamos mayor rendimiento en operaciones de lectura o escritura, etc. Lo mismo con el resto de componentes que podamos necesitar: cachés, colas de mensajes, seguridad, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fotos de la Maker Faire 2015</title>
+				<link>https://www.cyberhades.com/2015/10/05/fotos-de-la-maker-faire-2015/</link>
+				<pubDate>Mon, 05 Oct 2015 07:00:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/10/05/fotos-de-la-maker-faire-2015/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;MakerFaire&#34; href=&#34;https://www.flickr.com/gp/cyberhades/05iB42&#34; data-flickr-embed=&#34;true&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/makerfaire_21765114708_o_opt.jpg&#34; alt=&#34;MakerFaire&#34; width=&#34;427&#34; height=&#34;346&#34; /&gt;&lt;/a&gt;&lt;script src=&#34;//embedr.flickr.com/assets/client-code.js&#34; async=&#34;&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&lt;script src=&#34;//embedr.flickr.com/assets/client-code.js&#34; async=&#34;&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este año &lt;a href=&#34;http://www.cyberhades.com/2014/11/04/maker-faire-new-york-2014-impresionante/&#34;&gt;hemos tenido también &lt;/a&gt;la suerte de asistir a la fantástica &lt;a href=&#34;http://makerfaire.com/bay-area-2015/video/&#34;&gt;Maker Faire de Queens en Nueva York&lt;/a&gt;. Aquí podéis ver una selección de productos y stands que más nos han llamado la atención. Aún seguimos analizando toda la información que hemos sacado de nuestra visita e intentaremos publicarla también poco a poco en el blog.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;De Nuevo hay que destacar la gran afluencia de público, sobre todo familias, donde se compartían diferentes actividades creativas como aprender a soldar, programar ladrillos de LEGO, coser o incluso a montar pinballs de cartón.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cyberhades en la Maker Faire New York 2014</title>
+				<link>https://www.cyberhades.com/2014/11/04/maker-faire-new-york-2014-impresionante/</link>
+				<pubDate>Tue, 04 Nov 2014 08:00:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/11/04/maker-faire-new-york-2014-impresionante/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Captura de pantalla 2014-11-03 a las 20.32.14 by CyberHades, on Flickr&#34; href=&#34;https://www.flickr.com/photos/cyberhades/sets/72157648558877890/&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captura-de-pantalla-2014-11-03-a-las-203214_15520683540_o_opt.png&#34; alt=&#34;Captura de pantalla 2014-11-03 a las 20.32.14&#34; width=&#34;380&#34; height=&#34;506&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Haz click en la imagen para ver el álbum)&lt;/p&gt;&#xA;&lt;p&gt;El pasado 26 y 27 de Septiembre se celebró en &lt;strong&gt;Brooklyn, NY, la &lt;a href=&#34;http://makerfaire.com/&#34;&gt;Maker Faire&lt;/a&gt;&lt;/strong&gt;.&#xA;Tuve la suerte de ir con mi colega &lt;em&gt;NOP&lt;/em&gt; y la verdad es que alucinamos con todo lo que vimos por allí.&lt;/p&gt;&#xA;&lt;p&gt;No sólo por la cantidad de aparatos, dispositivos, impresoras 3D, electrónica, libros, robots, etc &amp;hellip; sino por el espectacular ambiente que se compartía allí. Nos llamó mucho la atención ver a niños pequeños soldando, jugando con Rasperry Pi, montando LEGO Mindstorm &amp;hellip; así es como se prepara el futuro de un ingeniero.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La tabla periódica del diseño web</title>
+				<link>https://www.cyberhades.com/2014/09/15/la-tabla-periodica-del-diseno-web/</link>
+				<pubDate>Mon, 15 Sep 2014 02:35:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/09/15/la-tabla-periodica-del-diseno-web/</guid>
+				<description>&lt;p&gt;&lt;a href=&#39;http://www.newdesigngroup.ca/blog/web-design-process-infographic/&#39; target=&#39;_blank&#39;&gt;&lt;img src=&#39;http://www.newdesigngroup.ca/wp-content/uploads/2014/08/periodic-table-of-web-design-process-new-design-group.png&#39; alt=&#39;Periodic Table of Web Design Process&#39; width=&#39;540px&#39; border=&#39;0&#39; /&gt;&lt;br /&gt;&lt;strong&gt;Periodic Table of Web Design Process – created by &lt;a href=&#39;http://www.newdesigngroup.ca&#39; target=&#39;_blank&#39;&gt;New Design Group&lt;/a&gt;&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La Pira de Hades, El Bolsón de Higgs</title>
+				<link>https://www.cyberhades.com/2014/01/10/la-pira-de-hades-el-bolson-de-higgs/</link>
+				<pubDate>Fri, 10 Jan 2014 08:35:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/10/la-pira-de-hades-el-bolson-de-higgs/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;BOLSON DE HIGGS by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bolson-de-higgs_11861103725_o_opt.jpglightbox/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;BOLSON DE HIGGS&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bolson-de-higgs_11861103725_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;425&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Películas de acción y terror, desde un punto de vista Manga</title>
+				<link>https://www.cyberhades.com/2013/12/02/peliculas-de-accion-y-terror-desde-un-punto-de-vista-manga/</link>
+				<pubDate>Mon, 02 Dec 2013 11:17:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/02/peliculas-de-accion-y-terror-desde-un-punto-de-vista-manga/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ku-xlarge by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge_11169560853_o_opt.jpg&#34;&gt;&lt;img alt=&#34;ku-xlarge&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge_11169560853_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p data-textannotation-id=&#34;806ab14c5b12099dcee32bd5e1a69086&#34;&gt;&lt;em&gt;Alien&lt;/em&gt;, &lt;em&gt;Predator&lt;/em&gt; ó &lt;em&gt;Robocop&lt;/em&gt; son sólo algunas de las versiones Manga del artista &lt;a href=&#34;http://www.pixiv.net/member_illust.php?id=254096&amp;amp;p=6&#34; target=&#34;_blank&#34;&gt;Matsuda Yuusuke&lt;/a&gt; ¿no son adorables, incluso los &lt;a href=&#34;https://www.google.es/search?q=hellraiser&amp;amp;espv=210&amp;amp;es_sm=119&amp;amp;source=lnms&amp;amp;tbm=isch&amp;amp;sa=X&amp;amp;ei=5F2cUpiqHbSzsQTw6oDwAg&amp;amp;ved=0CAkQ_AUoAQ&amp;amp;biw=1440&amp;amp;bih=761&#34;&gt;terroríficos personajes de HellRaiser&lt;/a&gt;?&lt;/p&gt;&#xA;&lt;p data-textannotation-id=&#34;4050dead6f28fbac77fc34d1e4099092&#34;&gt;&lt;a href=&#34;http://io9.com/action-and-horror-movie-characters-get-cutesy-manga-mak-1474091326&#34;&gt;Visto en io9&lt;/a&gt;, donde hay más caracterizaciones.&lt;/p&gt;&#xA;&lt;a title=&#34;ku-xlarge (2) by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge-2_11169428814_o_opt.jpg&#34;&gt;&lt;img alt=&#34;ku-xlarge (2)&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge-2_11169428814_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;542&#34; /&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title>La charla de Elon Musk en TED</title>
+				<link>https://www.cyberhades.com/2013/10/13/la-charla-de-elon-musk-en-ted/</link>
+				<pubDate>Sun, 13 Oct 2013 12:04:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/13/la-charla-de-elon-musk-en-ted/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Tesla by CyberHades, on Flickr&#34; href=&#34;http://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity.html&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;Tesla&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tesla_10243652893_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Elon Musk y un coche Tesla (click en la foto para ver la charla en TED)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity.html&#34;&gt;Fantástica charla en TED&lt;/a&gt; de&lt;em&gt;&lt;strong&gt; &lt;a href=&#34;http://es.wikipedia.org/wiki/Elon_Musk&#34;&gt;Elon Musk&lt;/a&gt;&lt;/strong&gt;&lt;/em&gt; (quizás el único emprendedor que se podría realmente comparar con el éxito y las ambiciones de &lt;em&gt;&lt;strong&gt;Google&lt;/strong&gt; &lt;/em&gt;) . También posiblemente sea la persona más cercana a la realidad de&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Iron_Man&#34;&gt;&lt;strong&gt; Iron Man&lt;/strong&gt;&lt;/a&gt;&lt;/em&gt; ;) (&lt;em&gt;Anthony &#34;Tony&#34; Edward Stark&lt;/em&gt;)&#xA;&lt;p&gt;No os la perdáis, cuando he profundizado un poco más en la vida de este genio me he quedado realmente alucinado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: La espectacular campaña &#34;Think different&#34; de Apple </title>
+				<link>https://www.cyberhades.com/2013/10/06/microhistorias-la-espectacular-campana-think-different-de-apple/</link>
+				<pubDate>Sun, 06 Oct 2013 13:00:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/06/microhistorias-la-espectacular-campana-think-different-de-apple/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;jimhenson by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/jimhenson_10115411794_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;jimhenson&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/jimhenson_10115411794_o_opt.gif&#34; width=&#34;357&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Jim Henson y la rana Gustavo&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos recordamos el rompedor &lt;a href=&#34;http://www.youtube.com/watch?v=M0XsFBTb5tA&#34;&gt;anuncio del Macintosh en 1984&lt;/a&gt;, pero no nos acordamos de otra no menos espectacular campaña de marketing que &lt;strong&gt;Apple&lt;/strong&gt; realizó en los años 90.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El eslogan era sencillo pero directo: &#34;&lt;em&gt;Think different&lt;/em&gt;&#34; (posiblemente en referencia al eslogan de IBM de la época, que era &#34;&lt;em&gt;THINK&lt;/em&gt;&#34;).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El objetivo principal de esta campaña era renovar la imagen de Apple después del&lt;a href=&#34;http://www.youtube.com/watch?v=V-SJQdREDKM&#34;&gt; fatídico anuncio &#34;&lt;em&gt;Lemmings&lt;/em&gt;&#34; de 1985&lt;/a&gt;, el cual intentaba volver a conseguir el mismo éxito que el gran anuncio de &lt;em&gt;&lt;strong&gt;Ridley Scott&lt;/strong&gt;&lt;/em&gt;. Pero el resultado fue una verdadera catástrofe para Apple. Y además, para hundir más a la empresa, Jobs dejó la compañía ese mismo año (o mejor dicho, lo despidieron).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>¿Y tú de qué vas?, Niko (Nikotxan)</title>
+				<link>https://www.cyberhades.com/2013/10/03/y-tu-de-que-vas-niko-nikotxan/</link>
+				<pubDate>Thu, 03 Oct 2013 09:06:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/03/y-tu-de-que-vas-niko-nikotxan/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;Creando..&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/creando_10059125646_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;387&#34; /&gt;&#xA;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;1) ¿Quién eres y a qué te dedicas?&lt;/strong&gt;&lt;/span&gt;&#xA;&lt;p&gt;Soy &lt;a href=&#34;http://www.nikotxan.com/blog/&#34;&gt;Niko&lt;/a&gt;, creador de &lt;strong&gt;&lt;a href=&#34;http://www.calicoelectronico.com/&#34;&gt;Cálico Electrónico&lt;/a&gt; &lt;/strong&gt;y me dedico a la &lt;a href=&#34;http://es.wikipedia.org/wiki/Animaci%C3%B3n_Flash&#34;&gt;animación Flash &lt;/a&gt;tanto para hacer &lt;strong&gt;webtoons&lt;/strong&gt; del tipo &lt;em&gt;Cálico&lt;/em&gt; como para hacer trabajos para publicidad, televisión o cine.&lt;/p&gt;&#xA;&lt;p&gt;También soy mamporrero de &lt;a href=&#34;http://es.wikipedia.org/wiki/Phasmatodea&#34;&gt;bichos palo &lt;/a&gt;y sexador de chimpancés a tiempo partido.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;2) ¿Qué hardware utilizas en el trabajo y en casa?&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ordenador pepino, monitor más grande que Australia, wacom y cintiq ahí, a todo poder&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vuelve &#34;La Pira de Hades&#34;</title>
+				<link>https://www.cyberhades.com/2013/09/29/vuelve-la-pira-de-hades/</link>
+				<pubDate>Sun, 29 Sep 2013 11:01:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/09/29/vuelve-la-pira-de-hades/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;LAPIRAFINALtotal by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lapirafinaltotal_9995865035_o_opt.jpgsizes/o/&#34;&gt;&lt;img alt=&#34;LAPIRAFINALtotal&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lapirafinaltotal_9995865035_o_opt.jpg&#34; width=&#34;620&#34; height=&#34;405&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(click para ampliar, y &lt;a href=&#34;http://www.microsiervos.com/archivo/mundoreal/la-rana-salio-volando-lanzamiento-cohete.html&#34;&gt;aquí&lt;/a&gt; una noticia que tiene que ver con la viñeta de Pesqui)&lt;/em&gt;&lt;/p&gt;&#xA;Nuestro gran amigo y compañero del blog &lt;em&gt;okajey&lt;/em&gt; comenzó una sección llamada &#34;&lt;a href=&#34;http://www.cyberhades.com/category/la-pira-de-hades-2/&#34;&gt;&lt;em&gt;La Pira de Hades&lt;/em&gt;&lt;/a&gt;&#34;. Ahora tenemos un nuevo fichaje, &lt;em&gt;Pesqui&lt;/em&gt; de&lt;a href=&#34;http://www.urbanarte.es/&#34;&gt; Urbanarte&lt;/a&gt;, todo un crack, que va continuar con esta sección.&#xA;&lt;p&gt;Nos vemos en &amp;ldquo;&lt;em&gt;&lt;a href=&#34;http://www.cyberhades.com/category/la-pira-de-hades-2/&#34;&gt;La Pira de Hades&lt;/a&gt;&lt;/em&gt;&amp;rdquo;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

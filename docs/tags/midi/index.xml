@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Midi on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/midi/</link>
+		<description>Recent content in Midi on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 01 Jul 2011 03:42:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/midi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Música de vídeo juegos</title>
+				<link>https://www.cyberhades.com/2011/07/01/musica-de-video-juegos/</link>
+				<pubDate>Fri, 01 Jul 2011 03:42:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/01/musica-de-video-juegos/</guid>
+				<description>&lt;a title=&#34;music_games_small.gif, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/music_games_smallgif_5889693336_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/music_games_smallgif_5889693336_o_opt.gif&#34; alt=&#34;music_games_small.gif&#34; width=&#34;400&#34; height=&#34;260&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si te gustan los vídeo juegos, seguro que te gustará la música de muchos de ellos. Y si la nostalgia te llama a la puerta, en &lt;a href=&#34;http://vip.aersia.net/vip-source.swf&#34;&gt;vip.aersia.net&lt;/a&gt; y &lt;a href=&#34;http://www.vgmusic.com/&#34;&gt;VGMusic&lt;/a&gt; (con más de 30.000 ficheros de música y ordenados por el tipo de sistema) puedes encontrar casi cualquier cosa. Los ficheros están en formato &lt;a href=&#34;http://es.wikipedia.org/wiki/MIDI&#34;&gt;midi&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Tú ya sabes a que &lt;a href=&#34;http://www.vgmusic.com/music/computer/commodore/amiga/&#34;&gt;sección&lt;/a&gt; voy :)&lt;/p&gt;&#xA;&lt;p&gt;¡Ya no tienes excusa para tener un tono geek en tu móvil!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cifrado en forma de melodía</title>
+				<link>https://www.cyberhades.com/2011/05/17/cifrado-en-forma-de-melodia/</link>
+				<pubDate>Tue, 17 May 2011 09:05:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/17/cifrado-en-forma-de-melodia/</guid>
+				<description>&lt;a title=&#34;atbash_cipher_complete.gif, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/atbash_cipher_completegif_5728926128_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/atbash_cipher_completegif_5728926128_o_opt.gif&#34; alt=&#34;atbash_cipher_complete.gif&#34; width=&#34;500&#34; height=&#34;204&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Otra forma de llevar texto cifrado encima y disimularlo es ser capaz de oirlo como si de una canción se tratara. En este caso no vamos a hablar de &lt;a href=&#34;http://es.wikipedia.org/wiki/Esteganograf%C3%ADa&#34;&gt;esteganografía&lt;/a&gt;, sino de &lt;strong&gt;&lt;a href=&#34;http://cs.oswego.edu/~ebelling/hon301/mcsystem/&#34;&gt;MC System&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;MC System es un sistema capaz de, a partir de un mensaje de texto y de un archivo &lt;a href=&#34;http://es.wikipedia.org/wiki/MIDI&#34;&gt;MIDI&lt;/a&gt;, crear otro archivo &lt;a href=&#34;http://es.wikipedia.org/wiki/MIDI&#34;&gt;MIDI&lt;/a&gt; con los datos del mensaje de texto.&lt;/p&gt;&#xA;&lt;p&gt;A ver me explico, o lo voy a intentar. El sistema se basa en un cifrado por sustitución. Lo que hace es mapear las letras más frecuentes del &lt;a href=&#34;http://gutenberg.org/&#34;&gt;Proyecto Gutenberg&lt;/a&gt; con las notas más frecuentes de la clave (nuestro fichero MIDI) y luego sustituyendo las notas originales por las correspondientes a las letras de nuestro texto. El proceso sería lo opuesto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Charlie on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/charlie/</link>
+		<description>Recent content in Charlie on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 13 Aug 2009 10:42:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/charlie/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Entrevista a Charlie Miller</title>
+				<link>https://www.cyberhades.com/2009/08/13/entrevista-a-charlie-miller/</link>
+				<pubDate>Thu, 13 Aug 2009 10:42:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/13/entrevista-a-charlie-miller/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-744  aligncenter&#34; title=&#34;3g-iphone&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/3g-iphone-300x300.jpg&#34; alt=&#34;3g-iphone&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Y ustedes se preguntarán que quién es ese Charlie Miller. Pues este individuo es el que encontró el famoso bug en el servicio de SMS del iPhone.&#xA;&lt;a href=&#34;http://www.tomshardware.com/reviews/hacking-iphone-security,2384.html&#34;&gt;Aquí&lt;/a&gt; podéis ver la entrevista completa.&lt;/p&gt;&#xA;&lt;p&gt;Entre otras cosas comenta como descubrió el bug. Empezó a enviar SMS con los datos mal formados. Hasta que se dio cuenta del error. Parece ser que le puedes decir al iPhone, hey, te envío x bytes, pero despues no le mandas lo que espera, entonces la función que lee los datos devuelve -1 (error), lo cual se convierte en 0xffffffff, un número muy grande, lo que provoca una denegación de servicio.&#xA;También la anecdota, que durante la charla en la Defcon tuvo lugar. Por lo visto preguntó por un voluntario para ejecutar este ataque contra su iPhone durante la charla y este voluntario no recupero la conexión hasta horas después de que terminara la charla.&#xA;Comenta como mandaron los cientos de SMS para producir el ataque, usando un programa, desarrollado para el iPhone, que usa el modem del teléfono para enviar los mensajes, usando el protocolo TCP para enviar los datos, con lo cual tu compañía no lo cuenta como un mesaje.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

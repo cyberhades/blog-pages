@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ancho De Banda on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ancho-de-banda/</link>
+		<description>Recent content in Ancho De Banda on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 05 Jul 2009 09:08:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ancho-de-banda/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Analizar el ancho de banda con Network Monitor</title>
+				<link>https://www.cyberhades.com/2009/07/05/analizar-el-ancho-de-banda-con-network-monitor/</link>
+				<pubDate>Sun, 05 Jul 2009 09:08:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/05/analizar-el-ancho-de-banda-con-network-monitor/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-7138 aligncenter&#34; title=&#34;networkmonitorexpertstopusersbyendpoint&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/07/networkmonitorexpertstopusersbyendpoint-300x141.jpg&#34; alt=&#34;networkmonitorexpertstopusersbyendpoint&#34; width=&#34;300&#34; height=&#34;141&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si eres administrador de alguna red de datos, seguro que alguna vez te ha pasado que algunas aplicaciones remotas funcionan lento, la carga de las páginas web también, etc &amp;hellip; El problema seguro es que algún equipo está bombardeando la &lt;a href=&#34;http://es.wikipedia.org/wiki/Red_de_%C3%A1rea_local&#34;&gt;LAN&lt;/a&gt; con paquetes a causa de un virus, un error en la tarjeta de red, alguna aplicación P2P, etc &amp;hellip; Pues con este &lt;strong&gt;plugin&lt;/strong&gt; para el &lt;a href=&#34;http://nmexperts.codeplex.com/&#34;&gt;Network Monitor &lt;/a&gt;(aplicación gratuita para monitorizar redes)  puedes ver fácilmente qué ordenador es el que está &lt;strong&gt;consumiendo más ancho de banda&lt;/strong&gt; en la red.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Monitorizando el uso del ancho de banda</title>
+				<link>https://www.cyberhades.com/2009/05/15/monitorizando-el-uso-de-ancho-de-banda/</link>
+				<pubDate>Fri, 15 May 2009 20:44:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/15/monitorizando-el-uso-de-ancho-de-banda/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6291 aligncenter&#34; title=&#34;vnstat_png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/vnstat_png-300x222.png&#34; alt=&#34;vnstat_png&#34; width=&#34;300&#34; height=&#34;222&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.linux-magazine.com&#34;&gt;Linux Magazine&lt;/a&gt; nos trae este&lt;a href=&#34;http://www.linux-magazine.com/online/blogs/productivity_sauce_dmitri_s_open_source_blend_of_productive_computing/monitor_bandwidth_usage_with_vnstat&#34;&gt; artículo&lt;/a&gt; dónde nos explican sobre el uso (y la existencia, yo no conocía esta herramienta) de vnStat.&#xA;&lt;a href=&#34;http://humdi.net/vnstat/&#34;&gt;vnStat&lt;/a&gt; nos permite guardar los datos estadísticos del uso de nuestro ancho de banda por una interfaz de red determinada.&#xA;Por ejemplo, para monitorizar wlan0, podemos hacerlo de la siguiente manera:&lt;/p&gt;&#xA;&lt;p&gt;sudo vnstat -u -i wlan0&lt;/p&gt;&#xA;&lt;p&gt;vnStat también te permite ver el tráfico por día (&amp;ndash;day), semanas (&amp;ndash;week), etc.&#xA;El post también habla sobre otra pequeña utilidad &lt;a href=&#34;http://humdi.net/vnstat/man/vnstati.html&#34;&gt;vnStati&lt;/a&gt;. Básicamente con esta herramienta podremos ver los datos estadísticos gráficamente.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo controlar el ancho de banda que usan tus aplicaciones en Windows</title>
+				<link>https://www.cyberhades.com/2008/07/21/como-controlar-el-ancho-de-banda-que-usas/</link>
+				<pubDate>Mon, 21 Jul 2008 16:29:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/07/21/como-controlar-el-ancho-de-banda-que-usas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/netlimitor-monitor-tab.png&#34;&gt;&lt;img class=&#34;size-medium wp-image-663  aligncenter&#34; title=&#34;netlimitor-monitor-tab&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/netlimitor-monitor-tab-270x300.png&#34; alt=&#34;&#34; width=&#34;270&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;A veces puede ser necesario saber qué aplicación está consumiendo ancho de banda en tu sistema, como por ejemplo controlar accesos de P2P, etc &amp;hellip; al final puedes incluso hacer informes sobre cuantos kB ha descargado cierta aplicación.&lt;/p&gt;&#xA;&lt;p&gt;Puedes usar esta aplicación gratuita para hacerlo, NetLimiter 2 Monitor (instala también las librerías PCAP, ya que las usa para funcionar):&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.netlimiter.com/download.php&#34;&gt;&#xA;&lt;a href=&#34;http://www.netlimiter.com/download.php&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.netlimiter.com/download.php&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;(Windows XP y Vista)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

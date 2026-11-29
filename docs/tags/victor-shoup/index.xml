@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Victor Shoup on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/victor-shoup/</link>
+		<description>Recent content in Victor Shoup on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 26 Aug 2015 15:21:23 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/victor-shoup/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A Graduate Course in Applied Cryptography, libro gratuito</title>
+				<link>https://www.cyberhades.com/2015/08/26/a-graduate-course-in-applied-cryptography-libro-gratuito/</link>
+				<pubDate>Wed, 26 Aug 2015 15:21:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/08/26/a-graduate-course-in-applied-cryptography-libro-gratuito/</guid>
+				<description>&lt;a title=&#34;encryption-100410132-primary.idge.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/encryption-100410132-primaryidgejpg_20711405390_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/encryption-100410132-primaryidgejpg_20711405390_o_opt.jpg&#34; alt=&#34;encryption-100410132-primary.idge.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://crypto.stanford.edu/~dabo/cryptobook/draft_0_2.pdf&#34;&gt;A Graduate Course in Applied Cryptography&lt;/a&gt; es el título de un libro que podemos descargarnos en formato PDF de forma totalmente gratuita.&lt;/p&gt;&#xA;&lt;p&gt;Como su nombre indica, dicho libro trata sobre criptografía aplicada. Todavía no está terminado y seguramente sufra algunos cambios/correcciones.&lt;/p&gt;&#xA;&lt;p&gt;Los autores del mismo: Dan Boneh y Victor Shoup. A muchos os sonara el nombre de Dan Boneh, éste el profesor del tan popular curso &lt;a href=&#34;https://www.coursera.org/course/crypto&#34;&gt;Cryptography I&lt;/a&gt; en Coursera y del tan esperado &lt;a href=&#34;https://www.coursera.org/course/crypto2&#34;&gt;Cryptography II&lt;/a&gt;, el que tantos retrasos a sufrido. Me pregunto cuanta culpa ha tenido este libro :), el cual, posiblemente se use como material de referencia en sus cursos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

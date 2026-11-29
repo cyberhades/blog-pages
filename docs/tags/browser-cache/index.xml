@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Browser Cache on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/browser-cache/</link>
+		<description>Recent content in Browser Cache on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 May 2012 10:00:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/browser-cache/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Todo lo que necesitas saber sobre la caché Web (Web Caching)</title>
+				<link>https://www.cyberhades.com/2012/05/21/todo-lo-que-necesitas-saber-sobre-la-cache-web-web-caching/</link>
+				<pubDate>Mon, 21 May 2012 10:00:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/21/todo-lo-que-necesitas-saber-sobre-la-cache-web-web-caching/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/servidor_7235992214_o_opt.png&#34; alt=&#34;servidor&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Foto: &lt;a href=&#34;http://www.idownloadblog.com/2010/07/28/site-info-did-you-notice-how-fast-the-blog-is-now/&#34;&gt;idownloadblog.com&lt;/a&gt;) &lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Genial documento (&lt;a href=&#34;http://www.mnot.net/cache_docs/&#34;&gt;aquí&lt;/a&gt; la web original) muy bien explicado y organizado donde nos explican &lt;strong&gt;el funcionamiento del &lt;em&gt;Web Caching&lt;/em&gt; o &lt;a href=&#34;http://es.wikipedia.org/wiki/Cach%C3%A9_web&#34;&gt;Caché Web&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Un servidor de caché Web&lt;/strong&gt; está situado entre uno o varios servidores web y los clientes, monitorizando las peticiones y almacenando copias de las respuestas (como páginas &lt;em&gt;HTML&lt;/em&gt;, imágenes, ficheros, etc). Entonces cuando se hace una nueva petición a la misma &lt;em&gt;URL&lt;/em&gt;,  el servidor de la caché Web mostrará los datos que tiene almacenados en vez de conectar de nuevo con el servidor Web original. &lt;strong&gt;Esto tiene dos consecuencias positivas para la red, se reduce la lantencia y también se reduce el tráfico de red&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

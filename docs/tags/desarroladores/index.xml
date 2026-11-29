@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Desarroladores on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/desarroladores/</link>
+		<description>Recent content in Desarroladores on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Sep 2009 17:30:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/desarroladores/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Videos de la Google Developers Conference</title>
+				<link>https://www.cyberhades.com/2009/09/23/videos-de-la-google-developers-conference/</link>
+				<pubDate>Wed, 23 Sep 2009 17:30:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/23/videos-de-la-google-developers-conference/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-8513&#34; title=&#34;googleIO&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/googleIO.jpg&#34; alt=&#34;googleIO&#34; width=&#34;464&#34; height=&#34;303&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esta conferencia &lt;strong&gt;se realizó en Mayo en la la ciudad de San Francisco&lt;/strong&gt;. Fueron más de 80 sesiones magistrales hablando sobre &lt;a href=&#34;http://wave.google.com/&#34;&gt;Google Wave&lt;/a&gt;, &lt;a href=&#34;http://code.google.com/intl/es/android/&#34;&gt;Android&lt;/a&gt;, &lt;a href=&#34;http://code.google.com/intl/es-ES/appengine/&#34;&gt;App Engine&lt;/a&gt;, &lt;a href=&#34;http://code.google.com/intl/es-ES/chromium/&#34;&gt;Chrome&lt;/a&gt;, &lt;strong&gt;Google Web Toolkit&lt;/strong&gt;, &lt;strong&gt;AJAX APIs&lt;/strong&gt;, y mucho más.&lt;/p&gt;&#xA;&lt;p&gt;Fotos de la conferencia &lt;a href=&#34;http://code.google.com/intl/es-ES/events/io/photos.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Nos os perdáis la lista con todos los videos en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://code.google.com/intl/es-ES/events/io/sessions.html&#34;&gt;Google Code&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

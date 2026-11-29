@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Oficiales on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/oficiales/</link>
+		<description>Recent content in Oficiales on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 19 Nov 2013 04:02:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/oficiales/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cursos oficiales de Github</title>
+				<link>https://www.cyberhades.com/2013/11/19/cursos-oficiales-de-github/</link>
+				<pubDate>Tue, 19 Nov 2013 04:02:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/19/cursos-oficiales-de-github/</guid>
+				<description>&lt;a title=&#34;Selection_006.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10937117534_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_006.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10937117534_o_opt.png&#34; width=&#34;500&#34; height=&#34;174&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/&#34;&gt;Github&lt;/a&gt; creo que no necesita ningún tipo de presentación, pero si hay algún despistado por la sala, es un sitio web que ofrece servicios de alojamiento de proyectos basado en &lt;a href=&#34;http://git-scm.com/&#34;&gt;Git&lt;/a&gt;. Y el despistado de turno se preguntará que es Git. Pues Git es un servidor de control de versiones distribuido.&lt;/p&gt;&#xA;&lt;p&gt;Git es una herramienta muy potente y ha revolucionado el campo de los repositorios de versión control. Por lo que Github, estando basado en Git, se aprovecha de dicha potencia. Uno de los problemas que tiene Git, desde mi punto de vista, es que la curva de aprendizaje no es muy liviana, sobre todo para el que se enfrenta por primera vez con esta tecnología. Y por lo tanto, lo mismo ocurre con Github.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

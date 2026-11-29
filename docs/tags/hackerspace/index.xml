@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hackerspace on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hackerspace/</link>
+		<description>Recent content in Hackerspace on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 25 Nov 2017 08:32:42 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hackerspace/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>HackSpace, Tu Revista Gratuita Sobre Hackerspaces</title>
+				<link>https://www.cyberhades.com/2017/11/25/hackspace-magazine/</link>
+				<pubDate>Sat, 25 Nov 2017 08:32:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/2017/11/25/hackspace-magazine/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hackspace1png_24764493588_o_opt.png&#34; alt=&#34;HackSpace Número 1&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*HackSpace Número 1*&lt;/center&gt;&#xA;[HackSpace](https://hackspace.raspberrypi.org), una nueva revista gratuita en formato electrónico o de pago (en papel) que pretende promover la culura de los espacios para *&#34;hackers&#34;*, o más conocidos como *hackerspaces*.&#xA;&lt;p&gt;Más allá de la revista en sí, HackSpace quiere formar una comunidad a nivel mundial entorno a este concepto, donde se compartan ideas, proyectos, creación de hackerspaces, etc. El dinero que se recaude a través de HackSpace, será donado a la Fundación Raspberry Pi.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

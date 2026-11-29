@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cheat Sheel on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cheat-sheel/</link>
+		<description>Recent content in Cheat Sheel on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 29 Feb 2012 11:02:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cheat-sheel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tabla de referencia comparando con todo detalle PHP, Perl, Python y Ruby</title>
+				<link>https://www.cyberhades.com/2012/02/29/tabla-de-referencia-comparando-con-todo-detalle-php-perl-python-y-ruby/</link>
+				<pubDate>Wed, 29 Feb 2012 11:02:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/29/tabla-de-referencia-comparando-con-todo-detalle-php-perl-python-y-ruby/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://hyperpolyglot.org/scripting&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/comparapppr_6794567030_o_opt.jpg&#34; alt=&#34;ComparaPPPR&#34; width=&#34;620&#34; height=&#34;248&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(click para ampliar)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Casi podrías aprender a programar en estos cuatro lenguajes de programación simplemente mirando esta hoja de referencia&lt;/strong&gt; (formato tabla) donde nos muestran con todo nivel de detalle desde los &lt;em&gt;operadores&lt;/em&gt;, &lt;em&gt;separadores&lt;/em&gt;, &lt;em&gt;matrices&lt;/em&gt;, &lt;em&gt;declaración de variables&lt;/em&gt;,  &lt;em&gt;debuggin&lt;/em&gt;, &lt;em&gt;funciones&lt;/em&gt;, &lt;em&gt;operadores lógicos&lt;/em&gt;, etc, de &lt;a href=&#34;http://es.wikipedia.org/wiki/Php&#34;&gt;PHP&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Perl&#34;&gt;Perl&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Python&#34;&gt;Python&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Ruby&#34;&gt;Ruby&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puedes consultarla al completo&lt;a href=&#34;http://hyperpolyglot.org/scripting&#34;&gt; aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una genial hoja de referencia (&lt;a href=&#34;http://www.cyberhades.com/?s=cheat+sheet&#34;&gt;Cheat Sheet&lt;/a&gt;) muy útil.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en&lt;a href=&#34;http://news.ycombinator.com/&#34;&gt; HackerNews&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bases on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bases/</link>
+		<description>Recent content in Bases on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 15 Sep 2011 18:47:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bases/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El juego online multijugador (MMO) de la NASA, &#34;Astronaut: Moon, Mars and beyond&#34;</title>
+				<link>https://www.cyberhades.com/2011/09/15/el-juego-online-multijugador-mmo-de-la-nasa-astronaut-moon-mars-and-beyond/</link>
+				<pubDate>Thu, 15 Sep 2011 18:47:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/15/el-juego-online-multijugador-mmo-de-la-nasa-astronaut-moon-mars-and-beyond/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;NASAMMO by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nasammo_6150043679_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nasammo_6150043679_o_opt.png&#34; alt=&#34;NASAMMO&#34; width=&#34;620&#34; height=&#34;74&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El proyecto ya ha conseguido todos los fondos necesarios (&lt;strong&gt;25.000$&lt;/strong&gt;) y ya se está programando (usando el motor de &lt;a href=&#34;http://es.wikipedia.org/wiki/Unreal_Engine&#34;&gt;Unreal 3&lt;/a&gt;). Un equipo de 20 desarrolladores de &lt;a href=&#34;http://www.projectwhitecard.com/pwc/pwcdru/&#34;&gt;Project Whitecard&lt;/a&gt; Inc ha ganado el concurso con la mejor idea para este nuevo juego online multijugador. Según comentan los mismos desarrolladores, &lt;strong&gt;tendrá lugar en 2035 y en ella tendrás tu avatar 3d que empezará en una academia espacial&lt;/strong&gt; (puede ser ingeniero, físico o piloto) y&lt;strong&gt; luego tendrás la posibilidad de viajar a otros planetas del Sistema Solar&lt;/strong&gt;, crear bases en ellos, etc. Lo mejor de todo es que &lt;strong&gt;la tecnología que se usará en el juego son prototipos o ideas conceptuales que la NASA está actualmente estudiando&lt;/strong&gt; para poder algún día llevarlas a cabo en el mundo real para la conquista espacial.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>WWW SQL Designer</title>
+				<link>https://www.cyberhades.com/2009/01/24/www-sql-designer/</link>
+				<pubDate>Sat, 24 Jan 2009 22:00:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/24/www-sql-designer/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4140 aligncenter&#34; title=&#34;sql-logo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/sql-logo.png&#34; alt=&#34;sql-logo&#34; width=&#34;96&#34; height=&#34;96&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos interesados en el desarrollo de bases de datos, esta mañana me he topado en code.google.com con este interesante proyecto: &lt;a href=&#34;http://code.google.com/p/wwwsqldesigner/&#34; target=&#34;_self&#34;&gt;wwwsqldesigner&lt;/a&gt;.&#xA;Como en la propia página web del proyecto se indica, &lt;a href=&#34;http://code.google.com/p/wwwsqldesigner/&#34; target=&#34;_self&#34;&gt;WWW SQL Designer&lt;/a&gt; te permite crear diseños de bases de datos (esquemas E-R), los cuales pueden ser grabados, cargados y exportados a scripts de SQL. Soporta varias bases de datos y lenguajes. También ofrece la posibilidad de importar un diseño exsitente.&#xA;El proyecto ha sido desarrollado en JavaScript sobre &lt;a href=&#34;http://code.google.com/p/oz-js/&#34; target=&#34;_self&#34;&gt;oz.js&lt;/a&gt; y es distribuido bajo la licencia GNU GPL.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

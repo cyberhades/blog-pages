@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Licencia on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/licencia/</link>
+		<description>Recent content in Licencia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Jul 2014 03:22:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/licencia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Generador de número de licencias de Windows XP</title>
+				<link>https://www.cyberhades.com/2014/07/11/generador-de-numero-de-licencias-de-windows-xp/</link>
+				<pubDate>Fri, 11 Jul 2014 03:22:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/11/generador-de-numero-de-licencias-de-windows-xp/</guid>
+				<description>&lt;a title=&#34;cod-sticker.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cod-stickerjpg_14622415044_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cod-stickerjpg_14622415044_o_opt.jpg&#34; alt=&#34;cod-sticker.jpg&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Como ya Microsoft terminó de dar soporte a Windows XP y ya [sarcasmo]nadie lo usa[/sarcasmo], para aquellos curiosos que quieran saber como se pueden generar los números de licencia para dicho sistema operativo, &lt;a href=&#34;http://antiwpa.planet-dl.org/Other/tmp/xpkey-0.03.cpp.txt&#34;&gt;aquí&lt;/a&gt; puedes encontrar la implementación de un algortimo en C++ capaz de ello. Si lo prefieres en javascript, desde este otro &lt;a href=&#34;http://pastehtml.com/view/5ucd3ts.html&#34;&gt;enlace&lt;/a&gt;, puedes incluso ejecutarlo y generar las claves desde el propio navegador.&lt;/p&gt;&#xA;&lt;p&gt;Y si te interesa conocer como se pueden generar dichos números para Windows 2003, visita este &lt;a href=&#34;http://antiwpa.planet-dl.org/Other/tmp/win2k3key.c.txt&#34;&gt;enlace&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Protege fácilmente tus contenidos con una licencia</title>
+				<link>https://www.cyberhades.com/2009/12/14/proteger-contenidos-con-licencia/</link>
+				<pubDate>Mon, 14 Dec 2009 12:24:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/14/proteger-contenidos-con-licencia/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-10578&#34; title=&#34;2007-07-18-drawing-explains-copyright-830x470&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/2007-07-18-drawing-explains-copyright-830x470.png&#34; alt=&#34;2007-07-18-drawing-explains-copyright-830x470&#34; width=&#34;349&#34; height=&#34;197&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Realizar un &lt;a href=&#34;http://es.wikipedia.org/wiki/Derecho_de_autor&#34; target=&#34;_blank&#34;&gt;Copyright&lt;/a&gt; de, por ejemplo, una fotografía requiere de varios pasos. Uno de ellos es ir, físicamente, a una oficina del &lt;strong&gt;Registro de la Propiedad Intelectual&lt;/strong&gt;, rellenar una serie de formularios y entregar la obra en los formatos que te indiquen. Desde hace algunos años se está intentando agilizar estos trámites y en, según que tipo de obras, ya se puede hacer desde internet con firma digital en algunas comunidades españolas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

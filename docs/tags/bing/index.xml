@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bing on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bing/</link>
+		<description>Recent content in Bing on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 27 Apr 2012 02:24:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bing a lo retro</title>
+				<link>https://www.cyberhades.com/2012/04/27/bing-a-lo-retro/</link>
+				<pubDate>Fri, 27 Apr 2012 02:24:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/27/bing-a-lo-retro/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_7117304645_o_opt.png&#34; alt=&#34;Bing BBS&#34; /&gt;&#xA;&lt;p&gt;Ya os contamos el otro día sobre el &lt;a href=&#34;http://www.cyberhades.com/2012/04/16/buscador-de-google-a-lo-retro/&#34;&gt;buscador de Google en plan retro&lt;/a&gt;. Pues ahora le ha tocado el turno a &lt;a href=&#34;http://www.masswerk.at/bingBBS/&#34;&gt;Bing&lt;/a&gt;, el buscador de Microsoft. &lt;a href=&#34;http://www.masswerk.at&#34;&gt;Creado&lt;/a&gt; por los mismos que crearon el de Google y usando la misma tecnología, pero evidentemente usando el API de Microsoft.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;* mass:werk termlib.js[3] * Fixed Excelsior 3.00 Truetype Font[4] * API de Bing[5] * HTML5 * Javascript * CSS &lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

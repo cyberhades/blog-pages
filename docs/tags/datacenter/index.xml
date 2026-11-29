@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Datacenter on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/datacenter/</link>
+		<description>Recent content in Datacenter on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 19 Jun 2014 20:50:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/datacenter/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Microhistorias: Urs Hölzle, el hombre que hizo realidad el sueño de Sergey y Larry</title>
+				<link>https://www.cyberhades.com/2014/06/19/microhistorias-urs-holzle-el-hombre-que-hizo-realidad-del-sueno-de-sergei-y-larry/</link>
+				<pubDate>Thu, 19 Jun 2014 20:50:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/06/19/microhistorias-urs-holzle-el-hombre-que-hizo-realidad-del-sueno-de-sergei-y-larry/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/urs_14437789196_o_opt.jpg&#34; alt=&#34;Urs&#34; width=&#34;500&#34; height=&#34;334&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;He de admitir que no tenía ni idea de quién era &lt;em&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Urs_H%C3%B6lzle&#34;&gt;Urs Hözle&lt;/a&gt; &lt;/em&gt;hasta ahora que estoy leyendo el fantástico libro &#34;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.amazon.com/Im-Feeling-Lucky-Confessions-Employee/dp/B009F7CVP6&#34;&gt;&lt;em&gt;I&#39;m feeling lucky&lt;/em&gt;&lt;/a&gt;&#34; de &lt;em&gt;Douglas Edwards&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para saber la gran importancia de Urs en la creación del actual &lt;strong&gt;&lt;em&gt;Google&lt;/em&gt;&lt;/strong&gt;, volvamos a esa &lt;a class=&#34;vt-p&#34; href=&#34;http://www.cyberhades.com/2010/09/22/microhistorias-la-habitacion-gates-360-y-los-chicos-de-google/&#34;&gt;habitación Gates 360&lt;/a&gt; de la &lt;em&gt;Universidad de Standford&lt;/em&gt; donde &lt;em&gt;Sergei Brin&lt;/em&gt; y &lt;em&gt;Larry Page&lt;/em&gt; estaban ya desarrollando sus &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Google_platform&#34;&gt;primeros prototipos&lt;/a&gt; basados en su famoso algoritmo de búsqueda. Por fin, viendo que funcionaba bastante mejor que otros buscadores de la época, &lt;strong&gt;se animaron a montar su propia empresa y así nació &lt;em&gt;Google&lt;/em&gt;&lt;/strong&gt;. El problema era que al principio las búsquedas funcionaban a la perfección pero &lt;strong&gt;había un gran problema: la velocidad&lt;/strong&gt;. Los &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Web_crawler&#34;&gt;&lt;em&gt;crawlers&lt;/em&gt;&lt;/a&gt; y &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Ara%C3%B1a_web&#34;&gt;&lt;em&gt;spiders&lt;/em&gt;&lt;/a&gt; de &lt;em&gt;Google&lt;/em&gt; ya estaban viajando por  Internet de aquella época, recopilando y almacenando información sobre las páginas web segundo a segundo. &lt;strong&gt;Y esto era un gran problema&lt;/strong&gt;. Almacenar esta información y sobre todo, procesarla en un tiempo decente para mostrarlo al usuario era una tarea bastante complicada. Además Google ya estaba siendo utilizado por miles de personas debido a la gran eficiencia de su algoritmo, acrecentando su problema de escalabilidad.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Enfría tu servidor con agua de mar</title>
+				<link>https://www.cyberhades.com/2010/04/06/enfria-tu-servidor-con-agua-de-mar/</link>
+				<pubDate>Tue, 06 Apr 2010 19:53:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/06/enfria-tu-servidor-con-agua-de-mar/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-13188  aligncenter&#34; title=&#34;datacenter-ecologico&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/datacenter-ecologico-300x225.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Por todos es sabido que cualquier CPD, por pequeño que sea, necesita una energía brutal en refrigeración aislada. Si vamos un paso más allá y analizamos sistemas clusters, datacenters, hpcc&#39;s y demás engendros, veremos que esas necesidades se multiplican por mil. Es tanto su consumo que pone en riesgo su posible instalación y hasta el que una gran empresa se vaya a pique.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En Mauritania, un grupo de inversores, planea crear un  nuevo sistema de refrigeración que extraería agua del mar y la usaría  para enfriar los equipos. El proyecto consiste en construir un &lt;strong&gt;&lt;strong&gt;sistema  de tuberías&lt;/strong&gt; que se internaría tres kilómetros mar adentro y a  unos mil metros de profundidad, &lt;strong&gt;tomaría el agua fría del océano y  la transportaría al datacenter&lt;/strong&gt;&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

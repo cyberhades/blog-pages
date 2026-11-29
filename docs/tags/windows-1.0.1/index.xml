@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Windows 1.0.1 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/windows-1.0.1/</link>
+		<description>Recent content in Windows 1.0.1 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 18 Nov 2013 16:27:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/windows-1.0.1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Simulador de IBM PC 8088 escrito en Javascript</title>
+				<link>https://www.cyberhades.com/2013/11/18/simulador-de-ibm-pc-8088-escrito-en-javascript/</link>
+				<pubDate>Mon, 18 Nov 2013 16:27:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/18/simulador-de-ibm-pc-8088-escrito-en-javascript/</guid>
+				<description>&lt;a title=&#34;Selection_006.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10927177514_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_006.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10927177514_o_opt.png&#34; width=&#34;500&#34; height=&#34;242&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://jsmachines.net/docs/pcjs/&#34;&gt;PCjs&lt;/a&gt; es el nombre de un simulador de IBM PC 8088 escrito totalmente en Javascript y que por lo tanto puedes ejecutar en tu navegador.&lt;/p&gt;&#xA;&lt;p&gt;Una de las cosas que me más me llamaron la atención de este simulador, es que es configurable y nos permite crear nuestros propios sistemas basados en la arquitectura mencionada IBM PC (PC XT). Te permite crear tu propio sistema personalizado. En el ejemplo de la documentación podemos ver por ejemplo la creación de un sistema con una velocidad de reloj de 4.77Mhz, 64Kb de RAM y pantalla monocromo, usando la ROM BIOS del IBM PC modelo 5150, pero podemos cambiar dichos parámetros a nuestros gustos y necesidades.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

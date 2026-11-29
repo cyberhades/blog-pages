@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MacOS on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/macos/</link>
+		<description>Recent content in MacOS on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 01 Apr 2017 21:46:26 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/macos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Monitor de sistema para macOS</title>
+				<link>https://www.cyberhades.com/2017/04/01/monitor-app/</link>
+				<pubDate>Sat, 01 Apr 2017 21:46:26 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/04/01/monitor-app/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/monitor-apppng_33743155106_o_opt.png&#34; alt=&#34;Monitor.app&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Monitor.app*&lt;/center&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;https://www.fireeye.com/blog/threat-research/2017/03/introducing_monitor.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   FireEye ha creado una herramienta&#xA;&lt;/a&gt; para macOS llaamada &#xA;&lt;a href=&#34;https://www.fireeye.com/services/freeware/monitor.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Monitor.app&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Esta es una herramienta de escritorio que te permite monitorizar ciertos eventos del sistema, tales como:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ejecución de procesos con argumentos en línea de comandos&lt;/li&gt;&#xA;&lt;li&gt;Creación de ficheros (si se escriben datos)&lt;/li&gt;&#xA;&lt;li&gt;Renombramiento de ficheros&lt;/li&gt;&#xA;&lt;li&gt;Actividad de red&lt;/li&gt;&#xA;&lt;li&gt;Peticiones y respuestas DNS&lt;/li&gt;&#xA;&lt;li&gt;Carga dinámica de librerías&lt;/li&gt;&#xA;&lt;li&gt;Eventos de consola (TTY)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Viene a ser algo así como la famosa herramienta Procmon de &#xA;&lt;a href=&#34;https://technet.microsoft.com/en-us/sysinternals/bb842062.aspx&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Sysinternal&#xA;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

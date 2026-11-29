@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Inalambrica on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/inalambrica/</link>
+		<description>Recent content in Inalambrica on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 23 Aug 2011 17:12:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/inalambrica/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Conoce tu red</title>
+				<link>https://www.cyberhades.com/2011/08/23/conoce-tu-red/</link>
+				<pubDate>Tue, 23 Aug 2011 17:12:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/23/conoce-tu-red/</guid>
+				<description>&lt;a title=&#34;1730-router-night-school-cg.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1730-router-night-school-cgjpg_6073538422_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1730-router-night-school-cgjpg_6073538422_o_opt.jpg&#34; alt=&#34;1730-router-night-school-cg.jpg&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con ese título han ido publicando en &lt;a href=&#34;http://lifehacker.com/&#34;&gt;Lifehacker&lt;/a&gt; (&lt;a href=&#34;http://lifehacker.com/5833254/know-your-network-the-complete-guide&#34;&gt;Know your network&lt;/a&gt;) una serie de artículos, concretamente 5, sobre los conceptos básicos que necesitas saber para ajustar tu red a tus necesidades.&lt;/p&gt;&#xA;&lt;p&gt;Comenzando con la compra del router, en el &lt;strong&gt;primero de los artículos&lt;/strong&gt; &lt;a href=&#34;http://lifehacker.com/5830886/know-your-network-lesson-1-router-hardware-101?tag=nightschool&#34;&gt;Router Hardware 101&lt;/a&gt;, dónde hablan de algunas de las características a tener en cuenta a la hora de la adquisición del mismo.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;strong&gt;el segundo de los artículos&lt;/strong&gt;: &lt;a href=&#34;http://lifehacker.com/5831529/know-your-network-lesson-2-getting-started-with-your-routers-admin-page&#34;&gt;Entendiendo la página de administración de tu router&lt;/a&gt;, información esencial, ya desde la misma configuraremos nuestro router. En el artículo nos explican como configurar el nombre del router y su importancia, así como la configuración de la red inalámbrica, el uso de NAT y algunas de las opciones de seguridad a tener en cuenta.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rompiendo claves WEP y WPA a golpe de ratón</title>
+				<link>https://www.cyberhades.com/2010/02/27/rompiendo-claves-wep-y-wpa-a-golpe-de-raton/</link>
+				<pubDate>Sat, 27 Feb 2010 04:06:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/27/rompiendo-claves-wep-y-wpa-a-golpe-de-raton/</guid>
+				<description>&lt;p&gt;La herramienta se llama &lt;a href=&#34;http://code.google.com/p/grimwepa/&#34;&gt;GRIM WEPA&lt;/a&gt;, está desarrollada en Java y preparada para ser instalada sobre &lt;a href=&#34;http://www.backtrack-linux.org/&#34;&gt;Backtrack 4&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Los pasos son tan sencillos como:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Poner tu tarjeta en modo monitor.&lt;/li&gt;&#xA;&lt;li&gt;Instalar GRIM WEPA, si no lo tienes instalado aún.&lt;/li&gt;&#xA;&lt;li&gt;Ejecutar dicho programa.&lt;/li&gt;&#xA;&lt;li&gt;Seleccionar to tarjeta, tu objetivo y el tipo de ataque.&lt;/li&gt;&#xA;&lt;li&gt;Y por supuesto esperar.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Esto no es ninguna técnica nueva que acelera al crackeo de las claves WEP o WPA, sino una interfaz gráfica que en varios clicks nos permite ejecutar dicho proceso.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>WIFI a velocidad luz</title>
+				<link>https://www.cyberhades.com/2010/02/17/wifi-a-velocidad-luz/</link>
+				<pubDate>Wed, 17 Feb 2010 13:09:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/17/wifi-a-velocidad-luz/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-12181  aligncenter&#34; title=&#34;A245x580y1000&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/A245x580y1000-300x187.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;187&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El truco está en pasar los datos por luz laser infrarroja de baja potencia, para prevenir daño en los ojos y en la piel, según dicen. Los investigadores Jarir Fadlullah y Mohsen Kavehrad, expertos del&lt;em&gt; Centro de Información e Investigación de Tecnología de las Comunicaciones de la Universidad de Pennsylvania&lt;/em&gt;, han conseguido superar todos los records de velocidad constatados en redes inalámbricas, &lt;strong&gt;alcanzando &lt;strong&gt;1.6 gigabites por segundo&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Haz tu propia antena inalámbrica</title>
+				<link>https://www.cyberhades.com/2009/12/16/haz-tu-propia-antena-inalambrica/</link>
+				<pubDate>Wed, 16 Dec 2009 03:33:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/16/haz-tu-propia-antena-inalambrica/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10665  aligncenter&#34; title=&#34;howmakewifiantenna&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/howmakewifiantenna.jpg&#34; alt=&#34;howmakewifiantenna&#34; width=&#34;320&#34; height=&#34;240&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aumenta la potencia de tu red inalámbrica con tu antena casera. Eso sí, es una &lt;a href=&#34;http://es.wikipedia.org/wiki/Antena_direccional&#34;&gt;antena direccional&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Material que necesitas:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Papel de aluminio.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://i2.photobucket.com/albums/y24/marketwizard93c/wickedhowtos/windsurfertemplate.jpg&#34;&gt;Esta&lt;/a&gt; plantilla.&lt;/li&gt;&#xA;&lt;li&gt;Pegamento.&lt;/li&gt;&#xA;&lt;li&gt;Ver el siguiente vídeo.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/sUTT8wdN_VA&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/sUTT8wdN_VA&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya más fácil es comprarla hecha :-).&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://wickedhowtos.com/index.php/2009/12/10/how-to-make-a-wifi-antenna/&#34;&gt;Fuente original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

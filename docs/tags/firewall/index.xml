@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Firewall on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/firewall/</link>
+		<description>Recent content in Firewall on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 20 Apr 2012 03:49:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/firewall/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Te vas a poner el cortafuegos esta noche para salir?</title>
+				<link>https://www.cyberhades.com/2012/04/20/te-vas-a-poner-el-cortafuegos-esta-noche-para-salir/</link>
+				<pubDate>Fri, 20 Apr 2012 03:49:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/20/te-vas-a-poner-el-cortafuegos-esta-noche-para-salir/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pacemaker-hackingjpg_7095148691_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pacemaker-hackingjpg_7095148691_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Los cortafuegos o firewalls solían ser sistemas para proteger redes en las empresas, sus servidores, etc. Luego llegaron los cortafuegos personales hasta el punto que hoy día vienen integrados en el sistema operativo y ya hace tiempo, aunque no son muy populares todavía, empezaron a aparecer cortafuegos para teléfonos móviles.&lt;/p&gt;&#xA;&lt;p&gt;Aquí no queda la cosa. Investigadores de las prestigiosas universidades de Princeton y Purdue, han creado un prototipo de cortafuego cuyo objetivo es el de proteger dispositivos médicos, tales como marcapasos, futuros implantes cerebrales que se están desarrollando actualmente, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>5 trucos para sacar más partido a WireShark</title>
+				<link>https://www.cyberhades.com/2012/02/21/5-trucos-para-sacar-mas-partido-a-wireshark/</link>
+				<pubDate>Tue, 21 Feb 2012 23:47:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/21/5-trucos-para-sacar-mas-partido-a-wireshark/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wireshark-header-b_6918713161_o_opt.png&#34; alt=&#34;wireshark-header-b&#34; width=&#34;610&#34; height=&#34;216&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Antes de seguir, si no conoces &lt;strong&gt;&lt;em&gt;&lt;a href=&#34;http://www.wireshark.org/&#34;&gt;WireShark&lt;/a&gt;&lt;/em&gt;&lt;/strong&gt; &lt;a href=&#34;http://www.howtogeek.com/104278/how-to-use-wireshark-to-capture-filter-and-inspect-packets/&#34;&gt;aquí&lt;/a&gt; tienes un tutorial donde explica como empezar a utilizarlo. Una vez ya sabemos algo de este fantástico programa, &lt;strong&gt;en &lt;a href=&#34;http://www.howtogeek.com&#34;&gt;HowToGeek&lt;/a&gt; nos muestran 5 trucos para optimizar nuestro uso de la herramienta de captura de paquetes por excelencia.&lt;/strong&gt; Voy a resumirlos para que veas el &lt;a href=&#34;http://www.howtogeek.com/106191/5-killer-tricks-to-get-the-most-out-of-wireshark/&#34;&gt;artículo completo &lt;/a&gt;por si te interesa:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Activar la resolución de nombres de red&lt;/strong&gt;, en vez IP veremos los nombres de dominio.&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Comenzar la captura automáticamente&lt;/strong&gt;, creando un acceso directo que lanza el programa desde la línea de comandos para empezar a capturar sin ningún tipo de retardo.&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Capturar tráfico de ordenadores (o dispositivos de red) remotos,&lt;/strong&gt; si tienes Windows y tienes instalado &lt;a href=&#34;http://www.winpcap.org/install/default.htm&#34;&gt;WinPcap&lt;/a&gt;, puedes capturar tráfico de red no sólo desde tu tarjeta de red local, sino desde un router, un servidor o cualquier ordenador situado en otra localización de la red.&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Usar WireShark en la línea de comandos&lt;/strong&gt;, perfecto si queremos instalarlo en Linux o Windows (Server) sin interface gráfico.&lt;/li&gt;&#xA;&#x9;&lt;li style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Crear &lt;a href=&#34;http://en.wikipedia.org/wiki/Access_control_list&#34;&gt;reglas ACL &lt;/a&gt;para un firewall&lt;/strong&gt;, si quieres crear reglas en función del tráfico que detectas con WireShark , esta opción te genera los comandos que necesitas para poder hacerlo.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si usas &lt;em&gt;WireShark&lt;/em&gt;, no puedes perderte el artículo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Dos tutoriales de iptables</title>
+				<link>https://www.cyberhades.com/2011/06/01/dos-tutoriales-de-iptables/</link>
+				<pubDate>Wed, 01 Jun 2011 18:55:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/01/dos-tutoriales-de-iptables/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;iptables by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/iptables_5787217680_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/iptables_5787217680_o_opt.jpg&#34; alt=&#34;iptables&#34; width=&#34;388&#34; height=&#34;291&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si usas Linux ya &lt;del&gt;deberías&lt;/del&gt; conocerás &lt;a href=&#34;http://en.wikipedia.org/wiki/Iptables&#34;&gt;iptables&lt;/a&gt;, y sino ahora es el momento de ponerte al día con estos dos tutoriales, uno en inglés y otro en castellano donde &lt;strong&gt;podrás desde aprender lo básico hasta las técnicas más avanzadas&lt;/strong&gt;. Las iptables son la columna vertebral de la seguridad (Firewall) de cualquier sistema Linux, por lo tanto su conocimiento y uso es fundamental para mantener un sistema seguro.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>WhisperMonitor, filtrado de tráfico saliente para Android</title>
+				<link>https://www.cyberhades.com/2011/05/04/whispermonitor-filtrado-de-trafico-saliente-para-android/</link>
+				<pubDate>Wed, 04 May 2011 04:26:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/04/whispermonitor-filtrado-de-trafico-saliente-para-android/</guid>
+				<description>&lt;a title=&#34;dialog_doubleclick.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dialog_doubleclickpng_5685935454_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dialog_doubleclickpng_5685935454_o_opt.png&#34; alt=&#34;dialog_doubleclick.png&#34; width=&#34;240&#34; height=&#34;400&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Tal y como están las cosas por el Market de Android y el tema del filtrado de datos personales en  nuestro sistemas Android, esta aplicación nos viene como anillo al dedo.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.whispersys.com/whispermonitor.html&#34;&gt;WhisperMonitor&lt;/a&gt; es una aplicación para Android que es capaz de monitorizar el tráfico saliente de nuestro terminal e incluso controlar las conexiones que tenemos activa.&lt;/p&gt;&#xA;&lt;p&gt;Cuando dicha aplicación detecta tráfico saliente, nos avisa y nos pregunta si lo queremos permitir, dándonos la opción de permitirlo una vez, hasta que reiniciemos el sistema o permitirlo para siempre.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TMG Firewall, el sustituto de ISA Firewall de Microsoft</title>
+				<link>https://www.cyberhades.com/2008/12/02/tmg-firewall-el-sustituto-de-isa-firewall-de-microsoft/</link>
+				<pubDate>Tue, 02 Dec 2008 05:00:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/02/tmg-firewall-el-sustituto-de-isa-firewall-de-microsoft/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/isatmg.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2859  aligncenter&#34; title=&#34;isatmg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/isatmg-300x223.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://en.wikipedia.org/wiki/ISA_Server#Microsoft_Forefront_Threat_Management_Gateway_.28TMG.29&#34;&gt;ForeFront TMG Firewall &lt;/a&gt;es el nuevo nombre de la suite de seguridad de Microsoft, ya que la marca ISA parece que ya ha desaparecido. Este nuevo firewall reune las mismas características que el ISA pero unificando el cortafuegos con un sistema anti-malware (antivirus y antispam) integradas en el mismo producto.  Estará integrado como parte de la distribución de Windows Server 2008 EBS, &lt;a href=&#34;http://www.microsoft.com/ebs/en/us/default.aspx&#34;&gt;Essential Bussines Server&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Webcast del lanzamiento:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Add On on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/add-on/</link>
+		<description>Recent content in Add On on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 06 Feb 2010 14:52:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/add-on/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Malware en extensiones de Firefox</title>
+				<link>https://www.cyberhades.com/2010/02/06/malware-en-extensiones-de-firefox/</link>
+				<pubDate>Sat, 06 Feb 2010 14:52:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/06/malware-en-extensiones-de-firefox/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-9703  aligncenter&#34; title=&#34;malware&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34; alt=&#34;&#34; width=&#34;272&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Mozilla&lt;a href=&#34;http://blog.mozilla.com/addons/2010/02/04/please-read-security-issue-on-amo/&#34;&gt; ha anunciado en su blog oficial&lt;/a&gt; sobre al menos 2 extensiones o plugins donde se han detectado código malicioso.&#xA;&lt;p&gt;Concretamente, estas dos extensiones son Sothink Video Downloader 4.0 y Master Filer. En ambos casos, según parece el objetivo son usuarios de Windows, por lo que usuarios de otros sistemas no se verían afectados.&lt;/p&gt;&#xA;&lt;p&gt;Sothink Video Downloader estaría infectado con el troyano Win32.LdPinch.gen (versiones posteriores a la 4.0 no están infectadas) y en el caso de Master Filer con Win32.Bifrose.32.Bifrose. Mozilla ya deshabilitado ambos plugins del repositorio de plugins.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

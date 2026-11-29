@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Assembler on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/assembler/</link>
+		<description>Recent content in Assembler on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 06 Apr 2013 11:43:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/assembler/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Introducción a la programación en ensamblador x64 (PDF)</title>
+				<link>https://www.cyberhades.com/2013/04/06/introduccion-a-la-programacion-en-ensamblador-x64-pdf/</link>
+				<pubDate>Sat, 06 Apr 2013 11:43:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/06/introduccion-a-la-programacion-en-ensamblador-x64-pdf/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;x64RegisterSet&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/x64registerset_8624494854_o_opt.png&#34; width=&#34;603&#34; height=&#34;629&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si te ha costado casi toda una vida aprender más o menos a programar en ensamblador para x86 ;) (como es mi caso), ahora tienes que ir preparándote para programar en x64. Es imprescindible aprenderlo si sueles programar y quieres sacar el máximo partido a esta arquitectura (por ejemplo insertar parte de tu código en ensamblador x64 en tus programas). También es útil si tienes que hacer &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Depuraci%C3%B3n_de_programas&#34;&gt;debugging&lt;/a&gt; o &lt;em&gt;desensamblar &lt;/em&gt;programas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Editor de ensamblador MIPS con simulador incluido</title>
+				<link>https://www.cyberhades.com/2011/08/23/editor-de-ensamblador-mips-con-simulador-incluido/</link>
+				<pubDate>Tue, 23 Aug 2011 22:42:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/23/editor-de-ensamblador-mips-con-simulador-incluido/</guid>
+				<description>&lt;a title=&#34;mars.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/marsjpg_6074493772_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/marsjpg_6074493772_o_opt.jpg&#34; alt=&#34;mars.jpg&#34; width=&#34;500&#34; height=&#34;301&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/&#34;&gt;MARS&lt;/a&gt; (MIPS Assembler and Runtime Simulator) es un &lt;a href=&#34;http://es.wikipedia.org/wiki/Entorno_de_desarrollo_integrado&#34;&gt;IDE&lt;/a&gt; (entorno de desarrollo integrado) que soporta el lenguaje ensamblador &lt;a href=&#34;http://es.wikipedia.org/wiki/MIPS_(procesador)&#34;&gt;MIPS&lt;/a&gt; y además integra un simulador de ejecución a la vez.&lt;/p&gt;&#xA;&lt;p&gt;Es un proyecto orientado a la enseñanza. Está escrito en Java y requiere por lo menos la versión 1.5 de éste. Algunas de las características son:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Depuración paso a paso&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Permite editar múltiples ficheros (pestañas)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Uso de breakpoints&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mostrar los valores en hexadecimal o decimal&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Línea de comandos para evaluación rápida de los programas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Control de velocidad de ejecución&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Registros de coma flotante&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Para ver las características por cada versión liberada: &lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/features_3_0.htm&#34;&gt;aquí&lt;/a&gt;.&#xA;&lt;p&gt;Lo puedes descargar desde &lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/download.htm&#34;&gt;esta página&lt;/a&gt;. Y &lt;a href=&#34;http://courses.missouristate.edu/KenVollmar/MARS/tutorial.htm&#34;&gt;aquí&lt;/a&gt; tienes algo de documentación y algunos ejemplos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

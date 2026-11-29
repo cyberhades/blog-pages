@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Defecto on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/defecto/</link>
+		<description>Recent content in Defecto on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Jun 2010 07:32:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/defecto/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lista de claves por defecto</title>
+				<link>https://www.cyberhades.com/2010/06/01/lista-de-claves-por-defecto/</link>
+				<pubDate>Tue, 01 Jun 2010 07:32:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/01/lista-de-claves-por-defecto/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/security.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-9320  aligncenter&#34; title=&#34;security&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/security-300x214.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;214&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.phenoelit-us.org/dpl/dpl.html&#34;&gt;Este&lt;/a&gt; es un recurso que nos puede venir muy bien cuando nos encontramos delante de un dispositivo (router, switch, etc) y no sabemos la clave de acceso al mismo. Con un poco de suerte la clave de acceso es la que viene por defecto y si tenemos que llegar al punto de resetear el dispositivo a su configuración de fábrica, necesitaremos la clave de acceso al mismo.&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Nota&lt;/strong&gt;: no te puedes ni imaginar cuanta gente, incluso empresas, dejan las claves de acceso por defecto en todo tipo de sistemas.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

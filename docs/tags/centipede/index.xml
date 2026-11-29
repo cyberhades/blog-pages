@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Centipede on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/centipede/</link>
+		<description>Recent content in Centipede on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 03 Jul 2009 16:19:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/centipede/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Código fuente de algunos clásicos de Atari</title>
+				<link>https://www.cyberhades.com/2009/07/03/codigo-fuente-de-algunos-clasicos-de-atari/</link>
+				<pubDate>Fri, 03 Jul 2009 16:19:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/03/codigo-fuente-de-algunos-clasicos-de-atari/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7120 aligncenter&#34; title=&#34;galaga&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/07/galaga.gif&#34; alt=&#34;galaga&#34; width=&#34;228&#34; height=&#34;292&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La &lt;a href=&#34;http://www.atarimuseum.com/&#34;&gt;Atari Historical Society &lt;/a&gt;ha sacado de forma &lt;strong&gt;NO OFICIAL&lt;/strong&gt; el &lt;span style=&#34;text-decoration: underline;&#34;&gt;código fuente&lt;/span&gt; de algunos de los juegos clásicos para la &lt;a href=&#34;http://es.wikipedia.org/wiki/Atari_7800&#34;&gt;Atari 7800&lt;/a&gt;. Algunos de estos juegos son el &lt;strong&gt;Centipede, Xevious, Robotron, Galaga&lt;/strong&gt;, etc ...&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Según &lt;strong&gt;Atari Museum&lt;/strong&gt;, estos juegos fueros rescatados de disquetes en formato &lt;a href=&#34;http://es.wikipedia.org/wiki/Atari_ST&#34;&gt;Atari ST &lt;/a&gt;que fueron tirados cuando dejaron sus oficinas en 1996.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La intención de publicar este código es  fomentar el &#34;&lt;em&gt;homebrew&lt;/em&gt;&#34; (programación casera) para que la gente siga programando bajo esta clásica plataforma.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

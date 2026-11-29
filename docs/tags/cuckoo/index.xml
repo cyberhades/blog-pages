@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cuckoo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cuckoo/</link>
+		<description>Recent content in Cuckoo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 02 Apr 2017 09:31:53 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cuckoo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Análisis de malware online con Cuckoo</title>
+				<link>https://www.cyberhades.com/2017/04/02/analisis-de-malware-online-con-cuckoo/</link>
+				<pubDate>Sun, 02 Apr 2017 09:31:53 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/04/02/analisis-de-malware-online-con-cuckoo/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dashboard-cuckoopng_33663551391_o_opt.png&#34; alt=&#34;Cuckoo Sandbox web&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Cuckoo Sandbox Dashboard*&lt;/center&gt;&#xA;&lt;p&gt;Idealmente si nos dedicamos al análisis de &lt;em&gt;malware&lt;/em&gt;, deberíamos tener nuestro propio laboratoriio. Una de las herramientas esenciales en dicho laboratorio debería ser &#xA;&lt;a href=&#34;https://cuckoosandbox.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Cuckoo&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Pero si no nos dedicamos a ello, no tenemos los recursos para montar nuestro laboratorio o simplemente no tenemos acceso al mismo, podemos ayudarnos de herramientas online, como: &#xA;&lt;a href=&#34;https://www.virustotal.com/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   VirusTotal&#xA;&lt;/a&gt; o en este caso, motivo de esta entrada, desde este sitio web: &#xA;&lt;a href=&#34;https://linux.huntingmalware.com/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   https://linux.huntingmalware.com/&#xA;&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

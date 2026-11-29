@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mac OS on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mac-os/</link>
+		<description>Recent content in Mac OS on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 29 May 2015 00:35:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mac-os/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Análisis forense en sistemas Mac OS X</title>
+				<link>https://www.cyberhades.com/2015/05/29/analisis-forense-en-sistemas-mac-os-x/</link>
+				<pubDate>Fri, 29 May 2015 00:35:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/29/analisis-forense-en-sistemas-mac-os-x/</guid>
+				<description>&lt;a title=&#34;forensics_mac_osx.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/forensics_mac_osxpng_18026123069_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/forensics_mac_osxpng_18026123069_o_opt.png&#34; alt=&#34;forensics_mac_osx.png&#34; width=&#34;500&#34; height=&#34;251&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En un trabajo de investigación académica para la Universidad de Londres (Royal Holloway) realizado por Joaquín Moreno Garijo, éste ha publicado un documento basado en el que se detallan la recuperación de datos internos en Mac OS X usando técnicas de análisis forense.&lt;/p&gt;&#xA;&lt;p&gt;El estudio se basa en la documentación y recuperación de datos persistentes generados por el sistema operativo, es decir, datos que Mac OS X genera y escribe en el sistema de ficheros, que no están publicamente documentado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vim cumplió ayer 20 años ¡qué haríamos sin él!</title>
+				<link>https://www.cyberhades.com/2011/11/03/vim-cumplio-ayer-20-anos-%c2%a1que-hariamos-sin-el/</link>
+				<pubDate>Thu, 03 Nov 2011 16:59:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/03/vim-cumplio-ayer-20-anos-%c2%a1que-hariamos-sin-el/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;VIM by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/vim_6308899149_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/vim_6308899149_o_opt.jpg&#34; alt=&#34;VIM&#34; width=&#34;620&#34; height=&#34;345&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;El editor de textos &lt;a href=&#34;http://es.wikipedia.org/wiki/Vim&#34;&gt;Vim&lt;/a&gt; salió a la luz el día 2 de noviembre de 1991&lt;/strong&gt;. Inicialmente sólo era un &lt;a href=&#34;http://es.wikipedia.org/wiki/Vi&#34;&gt;clon de vi&lt;/a&gt; para el &lt;em&gt;Amiga&lt;/em&gt;, pero pronto se expandió a otras plataformas convirtiéndose en el editor de textos compatible con vi más conocido y utilizado.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Por qué seguimos usando &lt;em&gt;Vim&lt;/em&gt;?, yo desde luego no podría estar sin usarlo, aunque ahora cada vez más utilizo&lt;a href=&#34;http://es.wikipedia.org/wiki/Nano_(editor_de_texto)&#34;&gt; nano &lt;/a&gt;como editor de textos en Linux. Pero si quieres editar un fichero en cualquier distribución Linux y no quieres volverte loco con vi, &lt;em&gt;Vim&lt;/em&gt; es tu mejor opción.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Microhistorias: Windows 1.0 vs Mac OS, cuando Bill Gates le dijo una verdad como un templo a Steve Jobs</title>
+				<link>https://www.cyberhades.com/2010/09/30/microhistorias-windows-1-0-vs-mac-os-cuando-bill-gates-le-dijo-una-verdad-como-un-templo-a-steve-jobs/</link>
+				<pubDate>Thu, 30 Sep 2010 10:30:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/30/microhistorias-windows-1-0-vs-mac-os-cuando-bill-gates-le-dijo-una-verdad-como-un-templo-a-steve-jobs/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/steve-jobs-bill-gates-1991_5036859522_o_opt.jpg&#34; alt=&#34;steve-jobs-bill-gates-1991&#34; width=&#34;500&#34; height=&#34;373&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Rara foto de Jobs y Bill Gates en Palo Alto, vista en &lt;a href=&#34;http://www.edibleapple.com/rare-photo-of-steve-jobs-and-bill-gates/&#34;&gt;Edible Apple&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; Hola amigos, os voy a contar una breve pero interesante historia sobre uno de los primeros enfrentamientos entre esa relación de &#34;&lt;em&gt;ni contigo ni sin tí&lt;/em&gt;&#34; que tienen Bill Gates y Steve Jobs.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Antes os pongo un poco en situación. Apple firmó un acuerdo con Microsoft como el primer desarrollador de aplicaciones para el&lt;a href=&#34;http://es.wikipedia.org/wiki/Apple_Macintosh&#34;&gt; Macintosh&lt;/a&gt;, y sabía que tarde o temprano habría algún enfrentamiento por la nueva interface gráfica (uso del ratón y ventanas) que Apple estaba desarrollando llamada &lt;a href=&#34;http://en.wikipedia.org/wiki/Macintosh_OS#.22Classic.22_Mac_OS_.281984.E2.80.932001.29&#34;&gt;Mac OS &lt;/a&gt;y que ambas empresas sabían que sería el futuro de la Informática (tenían por contrato prohibido hacer ninguna aplicación basada en este entorno hasta un año después de la salida al mercado del Macintosh). &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>10 Sistemas Operativos que fueron olvidados</title>
+				<link>https://www.cyberhades.com/2009/03/27/10-sistemas-operativos-que-fueron-olvidados/</link>
+				<pubDate>Fri, 27 Mar 2009 03:00:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/27/10-sistemas-operativos-que-fueron-olvidados/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5398  aligncenter&#34; title=&#34;cpm2_770&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/cpm2_770.jpg&#34; alt=&#34;cpm2_770&#34; width=&#34;425&#34; height=&#34;336&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aprovechando la celebración del 40 aniversario de Unix este verano, en &lt;a href=&#34;http://www.computerworld.com&#34;&gt;ComputerWorld&lt;/a&gt; repasan a otros sistemas operativos que no han tenido el apoyo y la suerte de &lt;a href=&#34;http://es.wikipedia.org/wiki/Unix&#34;&gt;Unix&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Algunos de nosotros ya sufrimos (y también disfrutamos) la mayoría de estos sistemas operativos:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/CP/M&#34;&gt;CP/M&lt;/a&gt; &lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/MS-DOS&#34;&gt;MSDOS&lt;/a&gt; &lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Mac_OS&#34;&gt;Mac OS&lt;/a&gt; &lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Amiga_OS&#34;&gt;AmigaOS &lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/GEOS&#34;&gt;GEOS &lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/OS/2&#34;&gt;OS/2 &lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/NEXTSTEP&#34;&gt;NeXTStep &lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/BeOS&#34;&gt;BeOS&lt;/a&gt; &lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_95&#34;&gt;Windows 95&lt;/a&gt; &lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/X_Windows&#34;&gt;X Window&lt;/a&gt; &lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Análisis completo y fantástica galería de imágenes en:&#xA;&lt;p&gt;&lt;a href=&#34;http://www.computerworld.com/action/article.do?command=viewArticleBasic&amp;amp;taxonomyName=Operating+Systems&amp;amp;articleId=9129459&amp;amp;taxonomyId=89&amp;amp;pageNumber=1&#34;&gt;ComputerWorld&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

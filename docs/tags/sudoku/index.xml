@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sudoku on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sudoku/</link>
+		<description>Recent content in Sudoku on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Nov 2011 23:22:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sudoku/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Más Python, creando un programa para resolver cualquier sudoku</title>
+				<link>https://www.cyberhades.com/2011/11/19/mas-python-creando-un-programa-para-resolver-cualquier-sudoku/</link>
+				<pubDate>Sat, 19 Nov 2011 23:22:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/19/mas-python-creando-un-programa-para-resolver-cualquier-sudoku/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sudoku_6365442171_o_opt.jpg&#34; alt=&#34;sudoku&#34; width=&#34;500&#34; height=&#34;143&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://norvig.com/sudoku.html&#34;&gt;Gran tutorial&lt;/a&gt; donde s&lt;strong&gt;e explica paso a paso toda la teoría para resolver cualquier &lt;a href=&#34;http://es.wikipedia.org/wiki/Sudoku&#34;&gt;sudoku&lt;/a&gt; de 9x9 para luego implementarlo en nuestro querido &lt;a href=&#34;http://es.wikipedia.org/wiki/Python&#34;&gt;Python&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para realizarlo, utiliza dos técnicas, una es la llamada &#34;&lt;a href=&#34;http://en.wikipedia.org/wiki/Constraint_satisfaction&#34;&gt;constraint propagation&lt;/a&gt;&#34; y la otra es usar &lt;a href=&#34;http://en.wikipedia.org/wiki/Search_algorithm&#34;&gt;algoritmos de búsqueda&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://norvig.com/sudopy.shtml&#34;&gt;Aquí &lt;/a&gt;tienes el programa completo.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Según el autor &lt;strong&gt;Peter Norvig&lt;/strong&gt; (que por cierto, no le gustan los sudokus y dice que son el &lt;a href=&#34;http://es.wikipedia.org/wiki/Ataque_de_denegaci%C3%B3n_de_servicio&#34;&gt;ataque de Denegación de Servicio&lt;/a&gt; humano), los&lt;a href=&#34;http://www.mirror.co.uk/fun-games/sudoku/2010/08/19/world-s-hardest-sudoku-can-you-solve-dr-arto-inkala-s-puzzle-115875-22496946/&#34;&gt; Sudokus más difíciles&lt;/a&gt; &lt;strong&gt;los puede resolver en 0,01 segundos.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Robot Lego resolviendo un sudoku</title>
+				<link>https://www.cyberhades.com/2009/09/22/robot-lego-resolviendo-un-sudoku/</link>
+				<pubDate>Tue, 22 Sep 2009 14:26:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/22/robot-lego-resolviendo-un-sudoku/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;473&#34; height=&#34;279&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/Mp8Y2yjV4fU&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;473&#34; height=&#34;279&#34; src=&#34;http://www.youtube.com/v/Mp8Y2yjV4fU&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Nuestro compañero &lt;a href=&#34;http://www.cyberhades.com/author/cybercaronte/&#34;&gt;Cybercaronte&lt;/a&gt;, compartía con nosotros el otro día un vídeo que mostraba un &lt;a href=&#34;http://www.cyberhades.com/2009/09/16/robots-resolviendo-el-cubo-de-rubik/&#34;&gt;robot resolviendo un cubo de rubik&lt;/a&gt;, hoy os dejo otro vídeo, pero esta vez de un robot hecho con Legos, resolviendo un sudoku. Im-precionante!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Robot Lego MindStorm NTX que resuelve sudokus</title>
+				<link>https://www.cyberhades.com/2009/08/25/robot-lego-mindstorm-ntx-que-resuelve-sudokus/</link>
+				<pubDate>Tue, 25 Aug 2009 11:18:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/25/robot-lego-mindstorm-ntx-que-resuelve-sudokus/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;493&#34; height=&#34;338&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/Mp8Y2yjV4fU&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;493&#34; height=&#34;338&#34; src=&#34;http://www.youtube.com/v/Mp8Y2yjV4fU&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Alucinante, este robot hecho con el kit de Lego &lt;a href=&#34;http://es.wikipedia.org/wiki/Lego_Mindstorms&#34;&gt;MindStorm NTX &lt;/a&gt;es capaz de leer directamente de la página del sudoku, resolverlo  y luego escribirlo sobre la misma hoja.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Creado por un &lt;a href=&#34;http://tiltedtwister.com/sudokusolver.html&#34;&gt;hacker sueco&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://hackaday.com/2009/08/24/lego-mindstorms-sudoku-solver/&#34;&gt;HackADay&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Resolviendo Sudokus</title>
+				<link>https://www.cyberhades.com/2009/02/13/resolviendo-sudokus/</link>
+				<pubDate>Fri, 13 Feb 2009 21:00:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/13/resolviendo-sudokus/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4509 aligncenter&#34; title=&#34;sudoku&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/sudoku.png&#34; alt=&#34;sudoku&#34; width=&#34;314&#34; height=&#34;314&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hace un par de años tuve que hacer una práctica, donde, dado un soduko, tenías que escribir un algoritmo que diera la solución. El lenguaje que tenía que usar era Java y por supuesto para resolver el sudoku tenía que decidir qué algoritmo usar, de acuerdo con la teoría, estudio del costa, etc. Cuando lo terminé anda que no estaba yo orgulloso, de esas veces que programas algo basándote extrictamene en la teoría de algoritmia, etc. Pues bien en este &lt;a href=&#34;http://dev.juokaz.com/mysql/solving-soduku-with-only-mysql&#34; target=&#34;_self&#34;&gt;post&lt;/a&gt; puedes encontrar una solución bastante peculiar. ¿El lenuaje usado? SQL!!! Sobre una base de datos de MySQL. En la teoría, dicha solución se puede exportar a cualquier base de datos.&#xA;Una solución más que curiosa.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

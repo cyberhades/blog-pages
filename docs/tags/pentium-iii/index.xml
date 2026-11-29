@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pentium III on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pentium-iii/</link>
+		<description>Recent content in Pentium III on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Sep 2011 16:08:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pentium-iii/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Autopsia de un Pentium III</title>
+				<link>https://www.cyberhades.com/2011/09/01/autopsia-de-un-pentium-iii/</link>
+				<pubDate>Thu, 01 Sep 2011 16:08:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/01/autopsia-de-un-pentium-iii/</guid>
+				<description>&lt;a title=&#34;0000047-1024x768.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0000047-1024x768jpg_6102706807_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0000047-1024x768jpg_6102706807_o_opt.jpg&#34; alt=&#34;0000047-1024x768.jpg&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;¿Alguna vez te has preguntado que hay dentro de un microprocesador?&lt;/p&gt;&#xA;&lt;p&gt;En esta magnífica &lt;a href=&#34;http://www.sciencystuff.com/?p=24&#34;&gt;entrada&lt;/a&gt;, podemos ver el proceso que al autor siguió para llegar a las entrañas del micro. Éste también nos deleita con unas magníficas fotografías del mismo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

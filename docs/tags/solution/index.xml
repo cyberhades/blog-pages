@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Solution on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/solution/</link>
+		<description>Recent content in Solution on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2009 22:25:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/solution/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Solución al reto t2&#39;09</title>
+				<link>https://www.cyberhades.com/2009/12/19/solucion-al-reto-t209/</link>
+				<pubDate>Sat, 19 Dec 2009 22:25:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/19/solucion-al-reto-t209/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-10716&#34; title=&#34;t209&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/t209.png&#34; alt=&#34;t209&#34; width=&#34;487&#34; height=&#34;117&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Este año el &lt;a href=&#34;http://www.t2.fi/challenge/&#34;&gt;reto t2&#39;09&lt;/a&gt; consistía en analizar un fichero que contenía una captura de red y a partir de ahí dependiendo de tus habilidades tendrás que encontrar la solución al reto.&lt;/p&gt;&#xA;&lt;p&gt;El reto ya terminó, pero ahora han publicado la &lt;a href=&#34;http://www.t2.fi/materials/solving-the-t2-09-challenge-authors-view.pdf&#34;&gt;solución de los organizadores&lt;/a&gt; y la del &lt;a href=&#34;http://www.t2.fi/materials/solving-the-t2-09-challenge-winners-view.pdf&#34;&gt;ganador&lt;/a&gt; de este año, ambos en PDF.&lt;/p&gt;&#xA;&lt;p&gt;Siempre me ha gustado leer las soluciones a este tipo retos. En realidad cualquier tipo de reto que se relacione con la programación o la seguridad.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Solución del Cubo de Rubik para principiantes</title>
+				<link>https://www.cyberhades.com/2009/09/19/solucion-del-cubo-de-rubik-para-principiantes/</link>
+				<pubDate>Sat, 19 Sep 2009 10:57:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/19/solucion-del-cubo-de-rubik-para-principiantes/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8448  aligncenter&#34; title=&#34;cube-scrambled&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/cube-scrambled.gif&#34; alt=&#34;cube-scrambled&#34; width=&#34;90&#34; height=&#34;94&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Cuando era pequeño, recuerdo que tenía uno de estos cubos de rubik y si te digo la verdad no me acuerdo si alguna vez lo hice o no, pero lo que si me acuerdo es que sacaba las piezas del cubo y luego las ponía de forma que todas las caras tenían el mismo color. A eso se le llama solución por fuerza bruta :-) y nunca mejor dicho.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

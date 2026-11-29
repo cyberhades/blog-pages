@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kubectl on Cyberhades</title>
+		<link>https://www.cyberhades.com/en/tags/kubectl/</link>
+		<description>Recent content in Kubectl on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 07 Sep 2019 15:42:01 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/en/tags/kubectl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Extending kubectl</title>
+				<link>https://www.cyberhades.com/en/2019/09/07/extending-kubectl/</link>
+				<pubDate>Sat, 07 Sep 2019 15:42:01 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/2019/09/07/extending-kubectl/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kubectl-plugin.png&#34; alt=&#34;Kubectl&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Kubectl Plugin*&lt;/center&gt;&#xA;&lt;p&gt;As you probably already know, &#xA;&lt;a href=&#34;https://kubernetes.io/docs/reference/kubectl/overview/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   &lt;em&gt;kubectl&lt;/em&gt;&#xA;&lt;/a&gt; is the official tool to interact with &#xA;&lt;a href=&#34;https://kubernetes.io/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Kubernetes&#xA;&lt;/a&gt; from the command line. This tool, besides all the functionality that it already provides, allows us to extend its functionality through plugins.&lt;/p&gt;&#xA;&lt;p&gt;A &#xA;&lt;a href=&#34;https://kubernetes.io/docs/tasks/extend-kubectl/kubectl-plugins/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   kubectl plugin&#xA;&lt;/a&gt; is nothing but a file with the following three requirements:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;It has to be an executable (binary or script)&lt;/li&gt;&#xA;&lt;li&gt;It must be in your system&amp;rsquo;s PATH&lt;/li&gt;&#xA;&lt;li&gt;Its name must start with &lt;em&gt;kubectl-&lt;/em&gt; (including the dash!)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The plugin system in &lt;code&gt;kubectl&lt;/code&gt; was introduced as alpha in version 1.8.0 and it was rewritten in version 1.12.0, which is the minimum version recommended if you are going to play with this feature.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How kubectl uses Kubernetes API</title>
+				<link>https://www.cyberhades.com/en/2019/08/19/how-kubectl-uses-kubernetes-api/</link>
+				<pubDate>Mon, 19 Aug 2019 10:20:27 -0400</pubDate>
+				<guid>https://www.cyberhades.com/en/2019/08/19/how-kubectl-uses-kubernetes-api/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kubectl.png&#34; alt=&#34;kubectl&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*kubectl Fuente: https://blog.risingstack.com/what-is-kubernetes-how-to-get-started/*&lt;/center&gt;&#xA;&lt;p&gt;As you probably already know, any type of query or command that you run against &#xA;&lt;a href=&#34;https://kubernetes.io/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Kubernetes&#xA;&lt;/a&gt;, it is done by sending an &#xA;&lt;a href=&#34;https://kubernetes.io/docs/concepts/overview/kubernetes-api/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   API&#xA;&lt;/a&gt; request to a component called API server. This component lives in the master node/s.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/api-server.png&#34; alt=&#34;API Server&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Fuente: https://blog.openshift.com/kubernetes-deep-dive-api-server-part-1/*&lt;/center&gt;&#xA;&lt;p&gt;The most common way to interact with a Kubernetes cluster, although you have several graphical options, it is through a command line tool called &lt;code&gt;kubectl&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

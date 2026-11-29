@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Virtualizacion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/virtualizacion/</link>
+		<description>Recent content in Virtualizacion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 08 Aug 2011 02:01:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/virtualizacion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Máquinas virtuales para VirtualBox</title>
+				<link>https://www.cyberhades.com/2011/08/08/maquinas-virtuales-para-virtualbox/</link>
+				<pubDate>Mon, 08 Aug 2011 02:01:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/08/maquinas-virtuales-para-virtualbox/</guid>
+				<description>&lt;a title=&#34;about_1024px.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/about_1024pxpng_6019570965_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/about_1024pxpng_6019570965_o_opt.png&#34; alt=&#34;about_1024px.png&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya hace tiempo hablamos &lt;a href=&#34;http://www.cyberhades.com/2009/02/18/repositorio-de-imagenes-de-virtual-box/&#34;&gt;aquí&lt;/a&gt; de un repositorio de imágenes ya preparadas para &lt;strong&gt;&lt;a href=&#34;http://www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt;&lt;/strong&gt;. Pues bien, hoy os hablaremos de otro sitio desde donde nos podremos descargar más de lo mismo.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://virtualboxes.org/images/&#34;&gt;virtualboxes.org&lt;/a&gt; podemos encontrar gran cantidad de sistemas operativos (gratuitos) ya montados y listos para poder ser descargados e instalados en nuestro VirtualBox, ahorrándonos así la tarea de tener que hacer la instalación desde cero de los mismos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo ejecutar Mac OS X en VirtualBox sobre Windows</title>
+				<link>https://www.cyberhades.com/2011/05/31/como-ejecutar-mac-os-x-en-virtualbox-sobre-windows/</link>
+				<pubDate>Tue, 31 May 2011 10:00:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/31/como-ejecutar-mac-os-x-en-virtualbox-sobre-windows/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;image[3] by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image3_5778688100_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image3_5778688100_o_opt.png&#34; alt=&#34;image[3]&#34; width=&#34;484&#34; height=&#34;384&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si quieres jugar un rato con el &lt;a href=&#34;http://www.apple.com/es/macosx/&#34;&gt;Mac OS X &lt;/a&gt;sin tener que comprarte un ordenador Apple, en &lt;a href=&#34;http://lifehacker.com&#34;&gt;LifeHacker&lt;/a&gt; nos muestran un &lt;strong&gt;estupendo tutorial de cómo crear una máquina virtual con &lt;a href=&#34;http://www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt; ejecutando Mac OS X&lt;/strong&gt;. El problema es que necesitas una ISOX86 para poder instalarlo, pero bueno, ellos dejan en nuestras manos el encontrar una.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si ya tienes todo el material necesario, VirtualBox y la ISO del Mac OS X, ya sólo tienes que &lt;a href=&#34;http://lifehacker.com/5583650/run-mac-os-x-in-virtualbox-on-windows&#34;&gt;seguir los pasos del tutorial&lt;/a&gt; (&lt;a href=&#34;http://tek411.blogspot.com/2010/06/osx-in-virtual-box-hackintoshed-vm.html&#34;&gt;aquí&lt;/a&gt; original).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>VirtualBox 3</title>
+				<link>https://www.cyberhades.com/2009/07/01/virtualbox-3/</link>
+				<pubDate>Wed, 01 Jul 2009 18:01:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/01/virtualbox-3/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4583  aligncenter&#34; title=&#34;logo_vbox-sun&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/logo_vbox-sun.png&#34; alt=&#34;logo_vbox-sun&#34; width=&#34;145&#34; height=&#34;150&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Parece ser que los grandes del Software Libre nos quieren refrescar el verano con nuevas versiones de sus productos estrella. En este caso la versión 3 de &lt;a href=&#34;http://www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt;. Como novedades, además de una lista considerable de pequeños errores corregidos, nos traen:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Soporte de hasta 32 CPUs virtuales.&lt;/li&gt;&#xA;&lt;li&gt;Soporte para Direct3D 8/9 en las máquinas huésped Windows. Aunque esta característica esta en modo experimental.&lt;/li&gt;&#xA;&lt;li&gt;Soporte de OpenGL 2.0 para máquinas huésped Windows, Linux y Solaris.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Habrá que ir &lt;a href=&#34;http://www.virtualbox.org/wiki/Downloads&#34;&gt;probándolo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>VMWare MVP: usa en tu móvil el Sistema Operativo que quieras</title>
+				<link>https://www.cyberhades.com/2009/02/28/vmware-mvp-usa-en-tu-movil-el-sistema-operativo-que-quieras/</link>
+				<pubDate>Sat, 28 Feb 2009 09:34:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/28/vmware-mvp-usa-en-tu-movil-el-sistema-operativo-que-quieras/</guid>
+				<description>&lt;p&gt;Esta semana en la &lt;a href=&#34;http://www.vmworld.com/europe&#34;&gt;VMWorld Europe 2009 &lt;/a&gt;en Cannes, &lt;a href=&#34;http://www.vmware.com/es/&#34;&gt;VMWare&lt;/a&gt; ha demostrado las nuevas características de la nueva tecnlogía hipervisor para móviles. Para ello han ejecutado Windows 6.0 y Android en el mismo dispositivo móvil (un Nokia N800). La tecnología se llama Mobile Virtualization Plataform (MVP).&lt;/p&gt;&#xA;&lt;p&gt;La revista IT Pro Magazine ha capturado este video donde se ve en acción el MVP:&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;480&#34; height=&#34;295&#34; data=&#34;http://www.youtube.com/v/UNo6pn-dnSQ&amp;amp;hl=es&amp;amp;fs=1&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/UNo6pn-dnSQ&amp;amp;hl=es&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Las imágenes de cada SO ocupan sólo 40Mb y el arranque del MVP 20kb.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Windows 7 en Virtual Box</title>
+				<link>https://www.cyberhades.com/2009/02/22/windows-7-en-virtual-box/</link>
+				<pubDate>Sun, 22 Feb 2009 16:00:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/22/windows-7-en-virtual-box/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4583 aligncenter&#34; title=&#34;logo_vbox-sun&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/logo_vbox-sun.png&#34; alt=&#34;logo_vbox-sun&#34; width=&#34;145&#34; height=&#34;150&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si eres de los que se bajaron la beta de Windows 7 y todavía no la has probado por no tener que reparticionar tu disco duro, etc. En &lt;a href=&#34;http://www.computerworld.com/action/article.do?command=viewArticleBasic&amp;amp;taxonomyName=Operating+Systems&amp;amp;articleId=9127980&amp;amp;taxonomyId=89&amp;amp;pageNumber=1&#34; target=&#34;_self&#34;&gt;ComputerWorld&lt;/a&gt; podéis encontrar una entrada donde explican paso a paso, no solo la instalación de Windows 7, sino también la instalación del propio Virtual Box.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Repositorio de imágenes de Virtual Box</title>
+				<link>https://www.cyberhades.com/2009/02/18/repositorio-de-imagenes-de-virtual-box/</link>
+				<pubDate>Wed, 18 Feb 2009 00:05:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/18/repositorio-de-imagenes-de-virtual-box/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4583 aligncenter&#34; title=&#34;logo_vbox-sun&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/logo_vbox-sun.png&#34; alt=&#34;logo_vbox-sun&#34; width=&#34;145&#34; height=&#34;150&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://virtualboximages.com/&#34; target=&#34;_self&#34;&gt;VirtualBoxVirtual&lt;/a&gt; es un sitio web donde ponen a disposición del público una serie de imágenes de sistemas operativos de fuente abierta (Open Source) en formato VDIs (Virtual Disk Image) para ser usados directamente con &lt;a href=&#34;http://www.sun.com/software/products/virtualbox/get.jsp&#34; target=&#34;_self&#34;&gt;Virtual Box&lt;/a&gt;, el software de virtualización que fue adquirido por Sun.&#xA;&lt;a href=&#34;http://virtualboximages.com/GettingStarted&#34; target=&#34;_self&#34;&gt;Aquí&lt;/a&gt; nos explican los pasos a seguir para instalar las imágnes que queramos probar. Este es sin duda un magnífico recurso, que si somos de esos que nos gusta probar otros sistemas, nos ahorrará muchísimo tiempo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

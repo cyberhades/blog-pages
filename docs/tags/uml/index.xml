@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Uml on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/uml/</link>
+		<description>Recent content in Uml on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 07 Jun 2012 09:06:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/uml/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Diagramas UML de la API de colecciones de Java</title>
+				<link>https://www.cyberhades.com/2012/06/07/diagramas-uml-de-la-api-de-colecciones-de-java/</link>
+				<pubDate>Thu, 07 Jun 2012 09:06:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/07/diagramas-uml-de-la-api-de-colecciones-de-java/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/collections_partpng_7347090742_o_opt.png&#34; alt=&#34;collections&#34; /&gt;&#xA;&lt;p&gt;Una de las librarías más potentes de Java, es la Java Collections API o librería de colecciones. Ello conlleva que esta librería sea bastante amplia y en muchas ocasiones los desarrolladores desconozcan muchas de sus funcionalidades.&lt;/p&gt;&#xA;&lt;p&gt;Aparte de tener Google, también es muy bueno tener a mano una buena documentación y si es en forma gráfica, en muchas ocasiones, mejor que mejor. Si programas en Java estos diagramas deberías no sólo de tenerlos a mano, sino también entender lo que nos ofrece la Java Collections:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Herramientas de UML de código abierto</title>
+				<link>https://www.cyberhades.com/2009/11/08/herramientas-de-uml-de-codigo-abierto/</link>
+				<pubDate>Sun, 08 Nov 2009 14:39:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/08/herramientas-de-uml-de-codigo-abierto/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9619  aligncenter&#34; title=&#34;UML_logo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/UML_logo.gif&#34; alt=&#34;UML_logo&#34; width=&#34;294&#34; height=&#34;209&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Lenguaje_Unificado_de_Modelado&#34;&gt;UML&lt;/a&gt;, lenguaje unificado de modelado, es un lenguaje que nos ayuda al diseño de sistemas de una forma visual y muy cómoda. En esta entrada no voy a hablar del lenguaje en si, sino más bien de varias de las herramientas de código abierto que podemos usar a la hora de diseñar nuestro sistema.&lt;/p&gt;&#xA;&lt;p&gt;1.- &lt;a href=&#34;http://staruml.sourceforge.net/en/&#34;&gt;StarUML&lt;/a&gt; (Sólo Windows).&#xA;2.- &lt;a href=&#34;http://netbeans.org/features/uml/&#34;&gt;Plugin UML&lt;/a&gt; para &lt;a href=&#34;http://netbeans.org/&#34;&gt;NetBeans&lt;/a&gt; (al ser un plugin para Netbeans podrás usarlo en cualquier plataforma donde corra dicho IDE).&#xA;3.- &lt;a href=&#34;http://www.acceleo.org/pages/home/en&#34;&gt;Acceleo&lt;/a&gt; (empotrado en &lt;a href=&#34;http://www.eclipse.org/&#34;&gt;Eclipse&lt;/a&gt;, al igual que el anterior podrás usarlo donde Eclipse corra).&#xA;4.- &lt;a href=&#34;http://argouml.tigris.org/&#34;&gt;ArgoUML&lt;/a&gt; (escrito en Java).&#xA;5.- &lt;a href=&#34;http://bouml.free.fr/&#34;&gt;BOUML&lt;/a&gt; (Corre sobre Solaris, Unix, Linux, MacOS y Windows).&#xA;6.- &lt;a href=&#34;http://www.eclipse.org/modeling/mdt/?project=uml2tools&#34;&gt;Eclipse UML2 tools&lt;/a&gt; (Extensión para Eclipse).&#xA;7.- &lt;a href=&#34;http://uml.sourceforge.net/&#34;&gt;Umbrello UML Modeller&lt;/a&gt; (basado en &lt;a href=&#34;http://es.wikipedia.org/wiki/Qt_%28biblioteca%29&#34;&gt;QT&lt;/a&gt;, así que correra donde tengas &lt;a href=&#34;http://www.kde.org/&#34;&gt;KDE&lt;/a&gt;).&#xA;8.- &lt;a href=&#34;http://www.umlet.com/&#34;&gt;UMLet&lt;/a&gt; (además de una versión stand alone, también proveen de un plaugin para Eclipse).&#xA;9 .- &lt;a href=&#34;http://sourceforge.net/projects/tinyuml/&#34;&gt;TinyUML&lt;/a&gt; (escrito en Java. Requiere la versión 6).&#xA;10.- &lt;a href=&#34;http://taylor.sourceforge.net/index.php/Overview&#34;&gt;Taylor&lt;/a&gt; (extensión para Eclipse).&#xA;11.- &lt;a href=&#34;http://www.papyrusuml.org/scripts/home/publigen/content/templates/show.asp?L=EN&amp;amp;P=55&amp;amp;vTicker=alleza&amp;amp;ITEMID=3&#34;&gt;Papyrus UML&lt;/a&gt; (dispones de una versión stand alone para Linux, Windows y MacOS, así como de un plugin para Eclipse).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>UML mediante textos y frases</title>
+				<link>https://www.cyberhades.com/2009/09/01/uml-mediante-textos-y-frases/</link>
+				<pubDate>Tue, 01 Sep 2009 14:37:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/01/uml-mediante-textos-y-frases/</guid>
+				<description>&lt;p&gt;Leo en &lt;a href=&#34;http://www.astracanada.net&#34;&gt;astracanada&lt;/a&gt; un interesante &lt;a href=&#34;http://www.astracanada.net/2009/08/31/modelo-y-crea-diagramas-mediante-textos-y-frases/&#34;&gt;artículo&lt;/a&gt; sobre la generación de diagramas UML a través de textos y frases. En el artículo comentan sobre 2 herramientas distintas, &lt;a href=&#34;http://yuml.me/&#34;&gt;yUML&lt;/a&gt; que hace uso de la notación &lt;a href=&#34;http://sourceforge.net/apps/mediawiki/textuml/index.php?title=TextUML_Tutorial&#34;&gt;TextUML&lt;/a&gt; para la generación de dichos diagramas y diagrammr que genera los diagramas mediante la interpretación de frases.&lt;/p&gt;&#xA;&lt;p&gt;Ejemplo en yUML:&#xA;[Cliente]+1-&amp;gt;&lt;em&gt;[Pedido], [Pedido]-[note: No huelo mal :) {bg:cornsilk}]“/&amp;gt;&#xA;[Pedido]++1-items &amp;gt;&lt;/em&gt;[Item]&lt;/p&gt;&#xA;&lt;img class=&#34;aligncenter size-medium wp-image-8098&#34; title=&#34;yuml&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/yuml-300x97.png&#34; alt=&#34;yuml&#34; width=&#34;300&#34; height=&#34;97&#34; /&gt;&#xA;&lt;p&gt;Ejemplo en diagrammr:&#xA;&lt;img class=&#34;aligncenter size-medium wp-image-8099&#34; title=&#34;diagrammr&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/diagrammr-300x240.png&#34; alt=&#34;diagrammr&#34; width=&#34;300&#34; height=&#34;240&#34; /&gt;Sin duda alguna, un par de herramientas un tanto curiosas y creo que muy buenas desde al punto de vista didáctico, para introducir la generación de diagramas UML a principiantes.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

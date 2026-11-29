@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Visual on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/visual/</link>
+		<description>Recent content in Visual on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 09 Jul 2013 21:36:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/visual/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aprendiendo PowerShell con ejemplos</title>
+				<link>https://www.cyberhades.com/2013/07/09/aprendiendo-powershell-con-ejemplos/</link>
+				<pubDate>Tue, 09 Jul 2013 21:36:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/09/aprendiendo-powershell-con-ejemplos/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;PowershellHTG&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/powershellhtg_9251408894_o_opt.png&#34; width=&#34;500&#34; height=&#34;203&#34; /&gt;&#xA;&lt;p&gt;Excelente tutorial lleno de ejemplos, visual y muy bien explicado de la web &lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com/&#34;&gt;HowToGeek&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Perfecto si quieres empezar a trastear un poco con esta estupenda y &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Windows_PowerShell&#34;&gt;poderosa herramienta&lt;/a&gt; de una forma amena y directa al grano.&lt;/p&gt;&#xA;&lt;p&gt;Estos son los tutoriales:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Geek School: Learn How to Automate Windows with PowerShell&#34; href=&#34;http://www.howtogeek.com/137803/geek-school-learn-how-to-automate-windows-with-powershell/&#34; rel=&#34;bookmark&#34;&gt;Learn How to Automate Windows with PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Geek School: Learning to Use Cmdlets in PowerShell&#34; href=&#34;http://www.howtogeek.com/138188/geek-school-learning-to-use-cmdlets-in-powershell/&#34; rel=&#34;bookmark&#34;&gt;Learning to Use Cmdlets in PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Geek School: Learning How to Use Objects in PowerShell&#34; href=&#34;http://www.howtogeek.com/138121/geek-school-learning-powershell-objects/&#34; rel=&#34;bookmark&#34;&gt;Learning How to Use Objects in PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Geek School: Learning Formatting, Filtering and Comparing in PowerShell&#34; href=&#34;http://www.howtogeek.com/138324/geek-school-learning-formatting-filtering-and-comparing-in-powershell/&#34; rel=&#34;bookmark&#34;&gt;Learning Formatting, Filtering and Comparing in PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Geek School: Learn to Use Remoting in PowerShell&#34; href=&#34;http://www.howtogeek.com/138624/geek-school-learn-to-use-remoting-in-powershell/&#34; rel=&#34;bookmark&#34;&gt;Learn to Use Remoting in PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Geek School: Using PowerShell to Get Computer Information&#34; href=&#34;http://www.howtogeek.com/138801/geek-school-using-powershell-to-get-computer-information/&#34; rel=&#34;bookmark&#34;&gt;Using PowerShell to Get Computer Information&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Geek School: Working with Collections in PowerShell&#34; href=&#34;http://www.howtogeek.com/138974/geek-school-working-with-collections-in-powershell/&#34; rel=&#34;bookmark&#34;&gt;Working with Collections in PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com/138856/geek-school-learn-how-to-use-jobs-in-powershell/&#34;&gt;Learn How to Use Jobs in PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com/139077/geek-school-learn-how-to-extend-powershell/&#34;&gt;Learn How to Extend PowerShell&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.howtogeek.com/141099/geek-school-learning-powershell-variables-input-and-output/&#34;&gt;Learning PowerShell Variables, Input and Output&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Perfectos para este Verano ;)</description>
+			</item>
+			<item>
+				<title>Guía visual sobre Git</title>
+				<link>https://www.cyberhades.com/2012/07/01/guia-visual-sobre-git/</link>
+				<pubDate>Sun, 01 Jul 2012 13:39:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/01/guia-visual-sobre-git/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/conventionsjpg_7478636354_o_opt.jpg&#34; alt=&#34;gitvisual&#34; /&gt;&#xA;&lt;p&gt;Git, del que &lt;a href=&#34;http://www.cyberhades.com/?s=git&#34;&gt;hemos ya hablado&lt;/a&gt; y publicado otras guías, es uno de esos sitemas con mucho potencial, pero que al principio cuesta un poco de coger la idea. A los que nunca han usado un repositorio de código fuente, uso más común de este tipo de sistemas, les cuesta coger la idea en general y a los que vienen de sistemas como Subversion, CVS, SourceSafe, etc les cuesta entender la architectura distribuída del mismo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rijndael Cipher (AES) - Tutorial Visual </title>
+				<link>https://www.cyberhades.com/2010/10/12/rijndael-cipher-aes-tutorial-visual/</link>
+				<pubDate>Tue, 12 Oct 2010 14:50:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/12/rijndael-cipher-aes-tutorial-visual/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;800px-AES-SubBytes.svg by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/800px-aes-subbytessvg_5075331850_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/800px-aes-subbytessvg_5075331850_o_opt.png&#34; alt=&#34;800px-AES-SubBytes.svg&#34; width=&#34;500&#34; height=&#34;259&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;El algoritmo de cifrado o encriptación &lt;a href=&#34;http://es.wikipedia.org/wiki/Advanced_Encryption_Standard&#34;&gt;Rijndael&lt;/a&gt; o también conocido como AES (Advanced Encryption Standard), es un algoritmo de clave simétrica que fue aceptado en 2001 como un estándar por el gobierno de los EEUU.&#xA;&lt;p&gt;Este algoritmo fue inventado por 2 Belgas, &lt;a href=&#34;http://es.wikipedia.org/wiki/Joan_Daemen&#34;&gt;Joan Daemen&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Vincent_Rijmen&#34;&gt;Vincent Rijmen&lt;/a&gt;. De ahí su nombre Rijndael (Rij and Dae, no sé de dónde sale la &amp;ldquo;l&amp;rdquo; :-()&lt;/p&gt;&#xA;&lt;p&gt;Y esta pequeña y muy reducida introducción, sólo para dejaros este &lt;a href=&#34;http://www.cs.bc.edu/~straubin/cs381-05/blockciphers/rijndael_ingles2004.swf&#34;&gt;enlace&lt;/a&gt; con una animación hecha en flash dónde nos enseña de forma visual el funcionamiento de dicho algoritmo en su versión de 128 bits.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Disk Space Fan, para analizar el contenido de tu disco duro</title>
+				<link>https://www.cyberhades.com/2010/03/01/disk-space-fan-para-analizar-el-contenido-de-tu-disco-duro/</link>
+				<pubDate>Mon, 01 Mar 2010 18:30:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/01/disk-space-fan-para-analizar-el-contenido-de-tu-disco-duro/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/diskspacefan.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12445 aligncenter&#34; title=&#34;diskspacefan&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/diskspacefan.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;316&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&#xA;&lt;p&gt;Esta aplicación &lt;span style=&#34;text-decoration: underline;&#34;&gt;analiza el contenido del disco duro y luego te muestra en un gráfico el resultado&lt;/span&gt;.  Tiene dos características que lo hacen especial al resto de aplicaciones similares, la primera es la velocidad a la hora de analizar el disco duro y la segunda es la posibilidad de&lt;strong&gt; hacer click en cualquiera de los resultados mostrados&lt;/strong&gt; (sectores)  e ir &lt;strong&gt;avanzando&lt;/strong&gt; (haciendo un &lt;strong&gt;zoom con una animación espectacular&lt;/strong&gt;) hasta el nivel mismo del fichero.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurador Visual para C64</title>
+				<link>https://www.cyberhades.com/2009/09/11/depurador-visual-para-c64/</link>
+				<pubDate>Fri, 11 Sep 2009 18:36:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/11/depurador-visual-para-c64/</guid>
+				<description>&lt;p&gt;Impresionante&lt;a href=&#34;http://icu64.blogspot.com/&#34;&gt; depurador&lt;/a&gt; para C64.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/tjcvR5McmSg&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/tjcvR5McmSg&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como añoro mi transtape para mi Spectrum y mi ¡¡¡¡Action Replay!!!! Esto me ha tocado la fibra.&lt;/p&gt;&#xA;&lt;p&gt;Visto &lt;a href=&#34;http://rdist.root.org/2009/08/11/awesome-c64-visual-debugger/&#34;&gt;aquí&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>QR on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/qr/</link>
+		<description>Recent content in QR on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 15 Oct 2013 15:37:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/qr/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Quién sustituirá tu tarjeta de crédito? ¿QR o NFC?</title>
+				<link>https://www.cyberhades.com/2013/10/15/quien-sustituira-tu-tarjeta-de-credito-qr-o-nfc/</link>
+				<pubDate>Tue, 15 Oct 2013 15:37:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/15/quien-sustituira-tu-tarjeta-de-credito-qr-o-nfc/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Comparing QR Codes vs NFC in the Battle for Your Mobile Wallet&#34; href=&#34;http://merchantwarehouse.com/comparing-qr-codes-vs-nfc-in-battle-for-your-mobile-wallet&#34; rel=&#34;nofollow&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;QR Codes vs NFC - Infographic | Merchant Warehouse&#34; src=&#34;http://merchantwarehouse.com/sites/merchantwarehouse.com/files/qrvsnfc600.png&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El primer supermercado &#34;QR&#34; abre en España</title>
+				<link>https://www.cyberhades.com/2012/07/13/el-primer-supermercado-qr-abre-en-espana/</link>
+				<pubDate>Fri, 13 Jul 2012 09:57:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/13/el-primer-supermercado-qr-abre-en-espana/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;76 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/76_7560773102_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/76_7560773102_o_opt.jpg&#34; alt=&#34;76&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Un supermercado QR es aquel en el que los productos son sustituidos por imágenes referenciadas a código QR (~400) con los cuales, a través de tu smartphone, poder hacer un sumatorio de productos y realizar la compra diaria, que después envían a tu domicilio. Tan solo existen unos cuantos supermercados así en el mundo: Corea del Sur, Sydney (Australia) y Filadelfia (EE.UU.) y ahora en&lt;strong&gt; la estación de Sarrià en Barcelona. Se prevé un total de entre 1.000 y 1.500 clientes diarios gracias a la situación estratégica de la tienda. &lt;/strong&gt;La cadena quiere dar continuidad al proyecto del supermercado virtual en otras estaciones de tren o en distintas ubicaciones.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo imprimir tu logo en un código QR</title>
+				<link>https://www.cyberhades.com/2011/09/30/como-imprimir-tu-logo-en-un-codigo-qr/</link>
+				<pubDate>Fri, 30 Sep 2011 16:00:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/30/como-imprimir-tu-logo-en-un-codigo-qr/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://hackaday.com/2011/08/11/how-to-put-your-logo-in-a-qr-code/&#34;&gt;How-To sencillo de HackADay&lt;/a&gt; donde se explica cómo insertar el logo que quieras dentro de un &lt;strong&gt;código QR&lt;/strong&gt;, voy a intentar traducirlo y explicarlo un poco. En concreto para la &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_QR&#34;&gt;versión 6 de un código QR&lt;/a&gt;&lt;/strong&gt; (41 pixels alto y ancho). Estos códigos tienen esta plantilla base (sobre ella construimos el nuestro propio, echa un vistazo a la &lt;em&gt;ISO 18004&lt;/em&gt; donde están las especificaciones técnicas del código QR):&lt;/p&gt;&#xA;&lt;a title=&#34;blankbanner1 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blankbanner1_6197155157_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blankbanner1_6197155157_o_opt.png&#34; alt=&#34;blankbanner1&#34; width=&#34;450&#34; height=&#34;150&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;El color negro será siempre negro, los pixeles en blanco serán blancos, los rojos son zona donde no debes tocar y la parte gris es donde podemos hacer lo que queramos&lt;/strong&gt;. La línea discontinua de colores blanco/negro arriba y a la izquierda se llaman &#34;&lt;em&gt;timming pattern&lt;/em&gt;&#34; (patron de sincronización). Cada bit blanco/negro divide toda la cuadrícula en filas y columnas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Llévate una página web de tu ordenador a tu móvil</title>
+				<link>https://www.cyberhades.com/2010/02/08/llevate-una-pagina-web-de-tu-ordenador-a-tu-movil/</link>
+				<pubDate>Mon, 08 Feb 2010 13:49:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/08/llevate-una-pagina-web-de-tu-ordenador-a-tu-movil/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-11948  aligncenter&#34; title=&#34;bookmarkQR&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/bookmarkQR.jpg&#34; alt=&#34;&#34; width=&#34;276&#34; height=&#34;207&#34; /&gt;&lt;/p&gt;&#xA;Supongamos que estas visitando una página web, por ejemplo esta misma y quieres abrir la misma página en tu terminal Android ¿Cómo lo haces?&#xA;&lt;p&gt;Evidentemente puedes escribir la URL de la página en tu móvil, pero las URLs de la mayoría de las páginas son enormes e incluso muchas veces ilegibles.&lt;/p&gt;&#xA;&lt;p&gt;Te mandas un email a la cuenta que tienes configurada en el móvil. Miras el correo y pinchas sobre el enlace. Mejor que antes, pero todavía sigue siendo un poco pesado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CyberHades ahora en versión móvil</title>
+				<link>https://www.cyberhades.com/2009/11/19/cyberhades-ahora-en-version-movil/</link>
+				<pubDate>Thu, 19 Nov 2009 00:36:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/19/cyberhades-ahora-en-version-movil/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img title=&#34;MiniCyberhades&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/MiniCyberhades1.jpg&#34; alt=&#34;MiniCyberhades&#34; width=&#34;197&#34; height=&#34;248&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;CyberHades&lt;/span&gt;&lt;/strong&gt; usa el plugin &lt;a href=&#34;http://wordpress.org/extend/plugins/wordpress-mobile-edition/&#34;&gt;WordPress Mobile Edition &lt;/a&gt;para optimizar su &lt;strong&gt;visualización en tu dispositivo móvil de forma automática&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img title=&#34;MiniCyberhades2&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/MiniCyberhades2.jpg&#34; alt=&#34;MiniCyberhades2&#34; width=&#34;198&#34; height=&#34;232&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Simplemente conecta desde tu móvil o PDA a:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.cyberhades.com/&#34;&gt;www.cyberhades.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;ó usa este &lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_QR&#34;&gt;código de barras QR&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;QRCyberHades&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/QRCyberHades.bmp&#34; alt=&#34;QRCyberHades&#34; /&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

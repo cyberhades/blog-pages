@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lfi on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lfi/</link>
+		<description>Recent content in Lfi on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 27 May 2009 22:33:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lfi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>DVWA</title>
+				<link>https://www.cyberhades.com/2009/05/27/dvwa/</link>
+				<pubDate>Wed, 27 May 2009 22:33:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/27/dvwa/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-1335&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34; alt=&#34;hack&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&#xA;&lt;p&gt;DVWA o Damn Vulnerable Web Application es una aplicación web con ciertas vulnerabilidades creadas a propósito. Es una aplicación ideal para enseñar técnicas de penetración o incluso para nuestra práctica personal.&#xA;Entre otras, estas son algunas de las vulnerabilidades que puedes encontrar:&lt;/p&gt;&#xA;&lt;p&gt;SQL Injection&#xA;XSS (Cross Site Scripting)&#xA;LFI (Local File Inclusion)&#xA;RFI (Remote File Inclusion)&#xA;Command Execution&#xA;Upload Script&#xA;Login Brute Force&lt;/p&gt;&#xA;&lt;p&gt;Muy importante, no instales esta aplicación en tu hosting o algún otro host público a menos que sepas lo que estás haciendo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

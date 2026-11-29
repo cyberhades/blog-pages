@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fork on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fork/</link>
+		<description>Recent content in Fork on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 03 Sep 2012 09:40:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fork/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Los proyectos más duplicados en Github (Infografía)</title>
+				<link>https://www.cyberhades.com/2012/09/03/los-proyectos-mas-duplicados-github-infografia/</link>
+				<pubDate>Mon, 03 Sep 2012 09:40:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/09/03/los-proyectos-mas-duplicados-github-infografia/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github1_7918858724_o_opt.jpg&#34; title=&#34;github1 by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github1_7918858724_o_opt.jpg&#34; width=&#34;600&#34; height=&#34;1190&#34; alt=&#34;github1&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github2_7918881746_o_opt.jpg&#34; title=&#34;github2 by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github2_7918881746_o_opt.jpg&#34; width=&#34;600&#34; height=&#34;2027&#34; alt=&#34;github2&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github3_7918882024_o_opt.jpg&#34; title=&#34;github3 by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github3_7918882024_o_opt.jpg&#34; width=&#34;600&#34; height=&#34;1860&#34; alt=&#34;github3&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github4_7918882308_o_opt.jpg&#34; title=&#34;github4 by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/github4_7918882308_o_opt.jpg&#34; width=&#34;600&#34; height=&#34;2110&#34; alt=&#34;github4&#34;&gt;&lt;/a&gt;&lt;a href=&#34;http://www.moretechtips.net/2012/08/most-forked-github-repositories.html&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Drizzle </title>
+				<link>https://www.cyberhades.com/2009/02/26/drizzle/</link>
+				<pubDate>Thu, 26 Feb 2009 10:00:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/26/drizzle/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4731 aligncenter&#34; title=&#34;drizzle192&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/drizzle192.png&#34; alt=&#34;drizzle192&#34; width=&#34;192&#34; height=&#34;192&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://launchpad.net/drizzle&#34; target=&#34;_self&#34;&gt;Drizzle&lt;/a&gt; es una base de datos ligera pensada para la Web y para la Nube. Esta siendo diseñada para aprovechar al máximo la concurrencia que ofrece la arquitectura multi-nucleo. El código base es una copia (fork) de MySQL.&#xA;La meta es conseguir una base de datos:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Fiable.&lt;/li&gt;&#xA;&lt;li&gt;Escalable.&lt;/li&gt;&#xA;&lt;li&gt;Diseño de fácil instalación y administración.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Mas información en su &lt;a href=&#34;http://drizzle.org/wiki/Main_Page&#34; target=&#34;_self&#34;&gt;wiki&lt;/a&gt; y en los &lt;a href=&#34;https://launchpad.net/~drizzle-discuss/&#34; target=&#34;_self&#34;&gt;grupos de discusión&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

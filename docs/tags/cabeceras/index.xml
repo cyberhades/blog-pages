@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cabeceras on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cabeceras/</link>
+		<description>Recent content in Cabeceras on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 13 Apr 2013 13:19:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cabeceras/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Conoce tu HTTP</title>
+				<link>https://www.cyberhades.com/2013/04/13/conoce-tu-http/</link>
+				<pubDate>Sat, 13 Apr 2013 13:19:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/13/conoce-tu-http/</guid>
+				<description>&lt;a title=&#34;http.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/httpjpg_8644405445_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;http.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/httpjpg_8644405445_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;328&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si hay un protocolo que todo programador web debe conocer, ese es el HTTP. HTTP es la base de cualquier aplicación web y cuanto más cómo y mejor conozcamos éste, más fácil se nos hará la vida a la hora de no sólo programar, sino de depurar posibles problemas en nuestra aplicación, especialmente cuando tu aplicación corre en un entorno empresarial con Firewalls, Single Sign On, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

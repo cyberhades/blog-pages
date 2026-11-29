@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Publicado on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/publicado/</link>
+		<description>Recent content in Publicado on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 04 Apr 2011 19:53:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/publicado/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Publicado el código fuente de Symbian</title>
+				<link>https://www.cyberhades.com/2011/04/04/publicado-el-codigo-fuente-de-symbian/</link>
+				<pubDate>Mon, 04 Apr 2011 19:53:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/04/publicado-el-codigo-fuente-de-symbian/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;aplicaciones-symbian by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/aplicaciones-symbian_5589290481_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/aplicaciones-symbian_5589290481_o_opt.jpg&#34; alt=&#34;aplicaciones-symbian&#34; width=&#34;454&#34; height=&#34;267&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya vi esta noticia en el &lt;a href=&#34;http://twitter.com/#!/tuxotron&#34;&gt;twitter de mi compañero y gran amigo tuxotron &lt;/a&gt;pero creo interesante postearlo. No todos los días tienes acceso al código fuente de un sistema operativo móvil completo. Posiblemente algo mucho más grande e interesante salga de esta iniciativa.&lt;/p&gt;&#xA;&lt;p&gt;Puedes acceder a todo el código fuente registrándote &lt;a href=&#34;http://symbian.nokia.com/registration/register&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;No hay mucha documentación pero  poco a poco se está añadiendo a varios sitios webs:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Linux Kernel 2.6.31 publicado</title>
+				<link>https://www.cyberhades.com/2009/09/11/linux-kernel-2-6-31-publicado/</link>
+				<pubDate>Fri, 11 Sep 2009 08:30:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/11/linux-kernel-2-6-31-publicado/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-none aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/linux_tux.jpg&#34; alt=&#34;linux_tux.jpg&#34; width=&#34;188&#34; height=&#34;222&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Con una lista jugosa de modificaciones y nuevas características, puedes verlas &lt;a href=&#34;http://kernelnewbies.org/Linux_2_6_31&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://linux.slashdot.org/story/09/09/10/1156218/Linux-Kernel-2631-Released&#34;&gt;Slashdot&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

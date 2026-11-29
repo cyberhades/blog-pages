@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>HTC Magic on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/htc-magic/</link>
+		<description>Recent content in HTC Magic on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 18 Nov 2009 00:34:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/htc-magic/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Android Dev Phone 2</title>
+				<link>https://www.cyberhades.com/2009/11/18/android-dev-phone-2/</link>
+				<pubDate>Wed, 18 Nov 2009 00:34:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/18/android-dev-phone-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-9895  aligncenter&#34; title=&#34;adp2&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/adp25-300x116.png&#34; alt=&#34;adp2&#34; width=&#34;300&#34; height=&#34;116&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El nuevo teléfono de desarrollo oficial de desarrollo de Android (ADP2) será el HTC Magic, también conocido como MyTouch 3G o Google Ion. La principal ventaja de estos teléfonos es que vienen libres, es decir, que puedes usarlo con cualquier compañía telefónica y no viene con ningún tipo de restricción.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.androidcentral.com/android-dev-phone-2-mytouch-3g-htc-magic-google-ion&#34;&gt;androidcentral.com&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>HTC Magic y WiFi, solución a algunos problemas</title>
+				<link>https://www.cyberhades.com/2009/11/10/htc-magic-y-wifi-solucion-a-algunos-problemas-wifi/</link>
+				<pubDate>Tue, 10 Nov 2009 05:00:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/10/htc-magic-y-wifi-solucion-a-algunos-problemas-wifi/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;strong&gt;&lt;img class=&#34;size-full wp-image-9646 aligncenter&#34; title=&#34;magic&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/magic.jpg&#34; alt=&#34;magic&#34; width=&#34;262&#34; height=&#34;301&#34; /&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Mi fantástico &lt;a href=&#34;http://www.htc.com/es/product/magic/overview.html&#34;&gt;HTC Magic &lt;/a&gt;funciona bien en algunas WiFi y en otras no. Para colmo, la de mi casa es la que funciona peor de todas.  Algunos síntomas eran &lt;strong&gt;lentitud&lt;/strong&gt;, &lt;strong&gt;se colgaba en el Android Market&lt;/strong&gt;, &lt;strong&gt;poca señal&lt;/strong&gt; aunque estuviera cerca del router, etc ...&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Después de leer, probar y buscar alguna solución, he conseguido que de momento funcione perfectamente.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Independientemente del router que tengas&lt;/strong&gt;, hay que buscar &lt;span style=&#34;text-decoration: underline;&#34;&gt;al menos estos tres parámetros&lt;/span&gt;, ojo estos cambios no tienen porqué afectar para nada a la navegación WiFi de otros aparatos que la usen, pero de todas formas antes de cambiarlos asegúrate de apuntar los valores originales y sobre todo &lt;strong&gt;hazlo bajo tu propia responsabilidad&lt;/strong&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Docker on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/docker/</link>
+		<description>Recent content in Docker on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 09 May 2020 11:23:28 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/docker/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Creando certificados X.509 caducados</title>
+				<link>https://www.cyberhades.com/2020/05/09/creando-certificados-x.509-caducados/</link>
+				<pubDate>Sat, 09 May 2020 11:23:28 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2020/05/09/creando-certificados-x.509-caducados/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/expired-cert.png&#34; alt=&#34;Expired Certificate&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ayer hice una presentación sobre TLS para desarrolladores, bueno más bien un taller, y uno de los ejercicios consistía en ejecutar un servicio con un certificado caducado para hacer algunas pruebas.&lt;/p&gt;&#xA;&lt;p&gt;Para ello tenía que crearme un certificado caducado, y yo que soy muy listo, me dije nada, cuando cree al certificado lo pongo el número de días de caducidad en negativo y listo. Así, si queremos crear un certificado que caducó hace 5 días:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Docker: SecDevOps. Nuevo Libro</title>
+				<link>https://www.cyberhades.com/2018/04/29/2018-04-29-docker-secdevops/</link>
+				<pubDate>Sun, 29 Apr 2018 08:41:00 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2018/04/29/2018-04-29-docker-secdevops/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/docker-secdevopsjpg_41737445002_o_opt.jpg&#34; alt=&#34;Libro Docker: SevDevOps&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Libro Docker: SevDevOps*&lt;/center&gt;&#xA;&lt;p&gt;Cómo ya nos adelantó Chema en su &#xA;&lt;a href=&#34;http://www.elladodelmal.com/2018/04/docker-secdevops-el-nuevo-libro-de.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   blog&#xA;&lt;/a&gt;, la editorial &#xA;&lt;a href=&#34;http://0xword.com/es/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   0xWord&#xA;&lt;/a&gt; acaba de publicar un nuevo &#xA;&lt;a href=&#34;http://0xword.com/es/libros/103-docker-secdevops.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   libro sobre Docker y su uso en entornos SecDevOps&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El libro ha sido escrito por Fran Ramírez (&#xA;&lt;a href=&#34;https://twitter.com/cybercaronte/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   @Cybercaronte&#xA;&lt;/a&gt;), Elías Grande (&#xA;&lt;a href=&#34;https://twitter.com/3grander/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   @3grander&#xA;&lt;/a&gt;) y el que escribe, Rafael Troncoso (&#xA;&lt;a href=&#34;https://twitter.com/tuxotron/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   @tuxotron&#xA;&lt;/a&gt;).&lt;/p&gt;&#xA;&lt;p&gt;El libro contiene material tanto para los no iniciados, como para los que ya conocen Docker. Aunque Docker no es la única opción en el ámbito de los contenedores de aplicaciones, es sin duda alguna la más conocida y extendida hasta la fecha.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Máquina Virtual Vulnerable Con Docker</title>
+				<link>https://www.cyberhades.com/2017/09/09/maquina-virtual-vulnerable-docker/</link>
+				<pubDate>Sat, 09 Sep 2017 07:31:56 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/09/09/maquina-virtual-vulnerable-docker/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/vulndockervmpng_37119811345_o_opt.png&#34; alt=&#34;Vulnerable Docker VM&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Vulnerable Docker VM*&lt;/center&gt;&#xA;&lt;p&gt;Si no has vivido bajo una roca en los últimos años, además de que Donald Trump es presidente de los EEUU, también habrás oído sobre Docker.&#xA;De hecho, aquí en el blog ya &#xA;&lt;a href=&#34;https://www.google.com/search?q=docker&amp;amp;q=site%3Ahttps%3A%2F%2Fwww.cyberhades.com%2F&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   hemos hablado&#xA;&lt;/a&gt; varias veces sobre éste.&lt;/p&gt;&#xA;&lt;p&gt;Docker ha recibido muchas críticas desde la comunidad de seguridad. Además de correr como &lt;em&gt;root&lt;/em&gt;, Docker también permite que los contenedores interactúen con el &lt;em&gt;host&lt;/em&gt;, y esto supone un gran riesgo. Aunque la seguridad en Docker ha mejorado muchísimo, si no eres cuidadoso con su configuración, un contenedor malicioso podría escapar de su entorno virtual o &lt;em&gt;sandbox&lt;/em&gt; y llegar al &lt;em&gt;host&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Infraestructura del nuevo blog</title>
+				<link>https://www.cyberhades.com/2017/03/15/infraestructura-nuevo-blog/</link>
+				<pubDate>Wed, 15 Mar 2017 18:00:30 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/15/infraestructura-nuevo-blog/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pipelinepng_33465648915_o_opt.png&#34; alt=&#34;Pipeline&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como publicamos &#xA;&lt;a href=&#34;https://www.cyberhades.com/2017/03/14/nuevo-cambio-de-look-y-plataforma/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   ayer&#xA;&lt;/a&gt;, no sólo hemos cambiado la imagen del blog, sino practicamante toda la infraestructura del mismo.&lt;/p&gt;&#xA;&lt;p&gt;Hace bastante tiempo que tenía en la cabeza la idea de mover el blog de Wordpress a un sitio estático por las razones que ya comentamos.&lt;/p&gt;&#xA;&lt;p&gt;El primer intento de migración fue usando &#xA;&lt;a href=&#34;https://jekyllrb.com/news/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Jekyll&#xA;&lt;/a&gt; (la versión 3 acababa de salir), quizás el generador de sitiios web estático más popular. Éste tiene gran soporte y la plataforma esta muy bien, pero el problema es que tardaba en generar el blog unos 45 minutos. Todo esto corriendo en un sistema con Ubuntu Linux, 16Gb de RAM, SSD y un procesador Intel i7 quad core.&#xA;Luego probamos &#xA;&lt;a href=&#34;http://octopress.org/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Octopress&#xA;&lt;/a&gt;, con prácticamente el mismo resultado. Ambas plataformas están escritas en Ruby. También probé otra, que no recuerdo el nombre, que estaba escrita en Python, a parte de no mejorar el rendimiento, no era tan versátil como Jekyll. Aquí el problema estaba claro, el languaje de programación. No es secreto alguno, que los lenguajes interpreatados son mucho más lentos que los compilados.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Proyectos IoT con Raspeberry Pi en contenedores Docker</title>
+				<link>https://www.cyberhades.com/2016/05/23/proyectos-iot-con-raspeberry-pi-en-contenedores-docker/</link>
+				<pubDate>Mon, 23 May 2016 03:51:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/05/23/proyectos-iot-con-raspeberry-pi-en-contenedores-docker/</guid>
+				<description>&lt;a title=&#34;DockerARM.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerarmpng_26578034164_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerarmpng_26578034164_o_opt.png&#34; alt=&#34;DockerARM.png&#34; width=&#34;500&#34; height=&#34;123&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con anterioridad hemos publicado varias &lt;a href=&#34;https://www.cyberhades.com/category/cyberlab/&#34;&gt;entradas&lt;/a&gt; dedicadas a proyectos con Raspberry Pi. Dependiendo del proyecto en si y la tecnología que uses, normalmente tienes que instalar ciertas dependencias y/o servicios. Y si por el motivo que sea necesitas tener diferentes versiones de dichas tecnologías, por ejemplo distintas versiones de ruby, python, etc aquello se puede convertir en un pequeño infierno. Para evitar este posible lío y poder fácilmente instalar tus proyectos de forma automática y sencilla, Docker es un perfecto candidato.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Imagen docker con aplicación Node.js vulnerable</title>
+				<link>https://www.cyberhades.com/2016/01/15/imagen-docker-con-aplicacion-node-js-vulnerable/</link>
+				<pubDate>Fri, 15 Jan 2016 03:07:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/01/15/imagen-docker-con-aplicacion-node-js-vulnerable/</guid>
+				<description>&lt;a title=&#34;dvna.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dvnapng_24386180125_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dvnapng_24386180125_o_opt.png&#34; alt=&#34;dvna.png&#34; width=&#34;500&#34; height=&#34;273&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/quantumfoam/DVNA/&#34;&gt;Damn Vulnerable Node Application (DVNA)&lt;/a&gt; es una aplicación intencionadamente vulnerable implementada sobre &lt;a href=&#34;https://nodejs.org/&#34;&gt;Node.js&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Node.js es una plataforma de Javascript escrita sobre el motor &lt;a href=&#34;https://developers.google.com/v8/&#34;&gt;Chrome&amp;rsquo;s V8 JavaScript&lt;/a&gt;. Básicamente nos permite ejecutar código Javascript fuera del navegador. Está siendo muy usado actualmente en aplicaciones web, por aquellos que quieren basar toda su &lt;em&gt;stack&lt;/em&gt; en Javascript. Por ello, familiarizarnos con esta arquitectura y conocer los distintos vectores de ataque es crucial para el auditor de seguridad o el desarrollador. El uno para encontrar posibles vulnerabilidades y el otro para evitarlas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Contenedor Docker con prácticas de SQLi</title>
+				<link>https://www.cyberhades.com/2015/12/16/contenedor-docker-con-practicas-de-sqli/</link>
+				<pubDate>Wed, 16 Dec 2015 21:50:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/16/contenedor-docker-con-practicas-de-sqli/</guid>
+				<description>&lt;a title=&#34;audi_sqli.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/audi_sqlipng_23167581124_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/audi_sqlipng_23167581124_o_opt.png&#34; alt=&#34;audi_sqli.png&#34; width=&#34;500&#34; height=&#34;279&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En mi afán por aprender y familiarizarme con el entorno de contenedores y más específicamente con &lt;a href=&#34;http://www.docker.com/&#34;&gt;Docker&lt;/a&gt;, he creado un contenedor con una aplicación web vulnerable diseñada para la práctica de ataques de &lt;a href=&#34;https://es.wikipedia.org/wiki/Inyecci%C3%B3n_SQL&#34;&gt;inyección de SQL&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El código de dicha web no lo he creado yo y está disponible en &lt;a href=&#34;https://github.com/Audi-1/sqli-labs&#34;&gt;Github&lt;/a&gt;. De hecho, tampoco es algo nuevo, pero cumple con el propósito de &amp;ldquo;mi práctica&amp;rdquo;. Las lecciones son perfectamente válidas, porque la inyección de SQL es todavía un factor muy presente en las aplicaciones web.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Contenedor Docker oficial de Kali Linux</title>
+				<link>https://www.cyberhades.com/2015/05/27/kali-linux-contenedor-docker-oficial/</link>
+				<pubDate>Wed, 27 May 2015 03:02:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/27/kali-linux-contenedor-docker-oficial/</guid>
+				<description>&lt;a title=&#34;docker-kali.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/docker-kalipng_18140063152_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/docker-kalipng_18140063152_o_opt.png&#34; alt=&#34;docker-kali.png&#34; width=&#34;500&#34; height=&#34;295&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El servidor de contenedores Docker está causando estragos allá por donde anda. Aunque ha recibido muchas críticas, especialmente por parte de la comunidad de seguridad, está revolucionando el mercado de la programación y el despliegue de aplicaciones.&lt;/p&gt;&#xA;&lt;p&gt;Inicialmente Docker fue concebido con la idea de correr aplicaciones de manera aislada, idea que se adapta muy bien con un par de conceptos muy de moda: &lt;a href=&#34;http://en.wikipedia.org/wiki/Microservices&#34;&gt;micro-servicios&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/DevOps&#34;&gt;DevOps&lt;/a&gt;, pero ha ido evolucionando de tal forma que su uso se está expandiendo más allá de eso.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

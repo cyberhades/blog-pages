@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fat32 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/fat32/</link>
+		<description>Recent content in Fat32 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 16 Apr 2011 09:00:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/fat32/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>La forma más sencilla de convertir un disco FAT32 a NTFS</title>
+				<link>https://www.cyberhades.com/2011/04/16/la-forma-mas-sencilla-de-convertir-un-disco-fat32-a-ntfs/</link>
+				<pubDate>Sat, 16 Apr 2011 09:00:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/16/la-forma-mas-sencilla-de-convertir-un-disco-fat32-a-ntfs/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;convertfat32 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/convertfat32_5621662915_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/convertfat32_5621662915_o_opt.png&#34; alt=&#34;convertfat32&#34; width=&#34;510&#34; height=&#34;297&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Abre una línea de comandos y, suponiendo que la unidad G: es la que queremos convertir, escribe:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;convert G: /FS:NTFS&lt;/span&gt;&lt;/pre&gt;&#xA;&lt;p&gt;Tardará un rato pero &lt;strong&gt;no tienes que copiar tus datos &lt;/strong&gt;(yo de todas formas haría copia de seguridad por si acaso), este comando&lt;span style=&#34;text-decoration: underline;&#34;&gt; no debería borrarlos&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p&gt;No se puede hacer al revés, NTFS a FAT32, tendrías que volver a formatear el disco. Sencillo pero efectivo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Convertir un disco de FAT32 a NTFS sin perder datos </title>
+				<link>https://www.cyberhades.com/2009/08/01/convertir-un-disco-de-fat32-a-ntfs-sin-perder-datos/</link>
+				<pubDate>Sat, 01 Aug 2009 01:30:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/01/convertir-un-disco-de-fat32-a-ntfs-sin-perder-datos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7543 aligncenter&#34; title=&#34;sushiusb&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/07/sushiusb.JPG&#34; alt=&#34;sushiusb&#34; width=&#34;425&#34; height=&#34;278&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Bueno esto a alguno le sonará que es una tontería y no es que haya descubierto nada nuevo, pero por ejemplo hoy tenía que &lt;strong&gt;volcar una imágen de 35Gb &lt;/strong&gt;de mi disco duro a uno externo que tengo en &lt;a href=&#34;http://es.wikipedia.org/wiki/Tabla_de_Asignaci%C3%B3n_de_Archivos&#34;&gt;FAT32&lt;/a&gt;.  Por supuesto n&lt;span style=&#34;text-decoration: underline;&#34;&gt;o quería ni perder la información ni tener que crear otra partición&lt;/span&gt; (y sobre todo tener que usar un programa comercial). Todos sabéis que no puedes copiar un fichero de más de 4Gb, con lo que tienes que convertir la partición a &lt;a href=&#34;http://es.wikipedia.org/wiki/NTFS&#34;&gt;NTFS&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

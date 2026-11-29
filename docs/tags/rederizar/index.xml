@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rederizar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rederizar/</link>
+		<description>Recent content in Rederizar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 09 Dec 2009 10:12:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rederizar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Demoscene</title>
+				<link>https://www.cyberhades.com/2009/12/09/demoscene/</link>
+				<pubDate>Wed, 09 Dec 2009 10:12:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/09/demoscene/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10454  aligncenter&#34; title=&#34;lig_gfx_01&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/lig_gfx_01.jpg&#34; alt=&#34;lig_gfx_01&#34; width=&#34;512&#34; height=&#34;384&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos aficionados a la demoscene que estén interesados en como se programan fractales, técnicas de renderizado, iluminación, etc. En la &lt;a href=&#34;http://iquilezles.org/www/&#34;&gt;web Iñigo Quiles&lt;/a&gt; podéis encontrar mucha información de este tipo, así como demos, vídeos, etc. Que sin duda alguna es de gran valor, tanto para los no iniciados como los ya iniciados.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

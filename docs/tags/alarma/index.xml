@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Alarma on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/alarma/</link>
+		<description>Recent content in Alarma on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 11 Aug 2011 04:16:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/alarma/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>War Texting, weaponizing Machine 2 Machine</title>
+				<link>https://www.cyberhades.com/2011/08/11/war-texting-weaponizing-machine-2-machine/</link>
+				<pubDate>Thu, 11 Aug 2011 04:16:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/11/war-texting-weaponizing-machine-2-machine/</guid>
+				<description>&lt;a title=&#34;remote_image20110730-9437-hq8yw0-0.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/remote_image20110730-9437-hq8yw0-0jpg_6031163444_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/remote_image20110730-9437-hq8yw0-0jpg_6031163444_o_opt.jpg&#34; alt=&#34;remote_image20110730-9437-hq8yw0-0.jpg&#34; width=&#34;320&#34; height=&#34;212&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Una de las charlas que más expectación a levantado en la &lt;a href=&#34;https://www.blackhat.com/html/bh-us-11/bh-us-11-home.html&#34;&gt;Black Hat 2011&lt;/a&gt;, es la que dieron los investigadores Don Bailey y Matthew Solnik de iSec Partners.&lt;/p&gt;&#xA;&lt;p&gt;En la presentación demostraron como los dispositivos &lt;a href=&#34;http://es.wikipedia.org/wiki/M2M&#34;&gt;M2M&lt;/a&gt; (Machine 2 Machine) son vulnerables a una técnica que definen como &amp;ldquo;War texting&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;Básicamente es como hacer un &lt;a href=&#34;http://es.wikipedia.org/wiki/MitM&#34;&gt;MITM&lt;/a&gt; entre los dispositivos que hablan entre ellos y de esta forma poder esnifar los datos de autenticación usados y mandando mensajes al dispositivo receptor usando SMS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El &#34;Air Force One&#34; crea la alarma en Nueva York</title>
+				<link>https://www.cyberhades.com/2009/04/28/el-air-force-one-crea-la-alarma-en-nueva-york/</link>
+				<pubDate>Tue, 28 Apr 2009 02:30:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/28/el-air-force-one-crea-la-alarma-en-nueva-york/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6017  aligncenter&#34; title=&#34;hudson-480&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/hudson-480.jpg&#34; alt=&#34;hudson-480&#34; width=&#34;480&#34; height=&#34;275&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El avión de reserva (o de &lt;em&gt;backup&lt;/em&gt; como indican en la noticia original) del &lt;a href=&#34;http://es.wikipedia.org/wiki/Air_Force_One&#34;&gt;Air Force One &lt;/a&gt;ha causado un revuelo e incluso la evacuación de algunos edificios en la ciudad de Nueva York. La causa ha sido el vuelo bajo que ha realizado y la espectacularidad de ir escoltado por dos F-16 a cada lado. Ha sido una operación para tomar fotografías que no había sido avisada al público.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bypass on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bypass/</link>
+		<description>Recent content in Bypass on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 26 Feb 2013 01:28:05 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bypass/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Otra forma de saltarse la pantalla de bloqueo de iOS 6.1</title>
+				<link>https://www.cyberhades.com/2013/02/26/otra-forma-de-saltarse-la-pantalla-de-bloqueo-de-ios-6-1/</link>
+				<pubDate>Tue, 26 Feb 2013 01:28:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/26/otra-forma-de-saltarse-la-pantalla-de-bloqueo-de-ios-6-1/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;iPhone-lock-screen.jpg by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/iphone-lock-screenjpg_8472928791_o_opt.jpg&#34;&gt;&lt;img alt=&#34;iPhone-lock-screen.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/iphone-lock-screenjpg_8472928791_o_opt.jpg&#34; width=&#34;333&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Se ha hecho publica otra &lt;a href=&#34;http://seclists.org/fulldisclosure/2013/Feb/90&#34;&gt;nueva forma de saltarse la pantalla de bloqueo de iOS 6.1.&lt;/a&gt; El método es muy parecido al que ya &lt;a href=&#34; http://www.cyberhades.com/2013/02/14/saltando-la-pantalla-de-bloqueo-en-ios-6-1/ &#34;&gt;publicamos anteriormente&lt;/a&gt;, pero esta vez conectando el teléfono vía USB se pueden volcar los datos (sincronizar con iTunes) del terminal.&lt;/p&gt;&#xA;&lt;p&gt;El procedimiento es el siguiente:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Pulsa el botón de encendido.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Llamada de emergencia&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Llama a cualquier número (3 dígitos sólo?) y cancela la llamada inmediatamente&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Pulsa de nuevo el botón de encendido y justo después pulsa el botón del terminal (cuadrado).&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Ahora pulsa el botón de encendido de nuevo por 3 segundos, al tercer segundo pulsa el botón de teléfono y manteniendo éste pulsado, toca el botón de emergencia.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Una vez que tienes los 3 botones pulsados, suelta el del teléfono (cuadrado) y después el de encendido.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;En este momento si has seguido los pasos correctamente, la pantalla se habrá puesto en negra.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Conecta tu terminal vía USB a tu sistema y espera que se sincronicen las fotos, contacto, etc sin necesidad de introducir ningún código PIN.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Aquí un vídeo de demostración:&#xA;&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/oKOj0GMf810?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;a href=&#34;http://arstechnica.com/apple/2013/02/researchers-find-yet-another-way-to-get-around-ios-6-1-passcode/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

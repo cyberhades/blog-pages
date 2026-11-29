@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Enciplopedia on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/enciplopedia/</link>
+		<description>Recent content in Enciplopedia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 23 Nov 2009 17:33:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/enciplopedia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hakipedia</title>
+				<link>https://www.cyberhades.com/2009/11/23/hakipedia/</link>
+				<pubDate>Mon, 23 Nov 2009 17:33:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/23/hakipedia/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10074  aligncenter&#34; title=&#34;hakipedia&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/hakipedia.png&#34; alt=&#34;hakipedia&#34; width=&#34;116&#34; height=&#34;155&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;La &lt;a href=&#34;http://www.hakipedia.com/&#34;&gt;Hakipedia&lt;/a&gt; es una web de colaboración, exacto como la &lt;a href=&#34;http://wikipedia.org/&#34;&gt;Wikipedia&lt;/a&gt;, pero orientada al campo de la seguridad y el hacking.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

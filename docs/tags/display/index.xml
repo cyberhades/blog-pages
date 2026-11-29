@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Display on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/display/</link>
+		<description>Recent content in Display on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 24 Oct 2012 23:34:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/display/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fabricando un display LCD conectado a tu ordenador por USB</title>
+				<link>https://www.cyberhades.com/2012/10/24/fabricando-un-display-lcd-conectado-a-tu-ordenador-por-usb/</link>
+				<pubDate>Wed, 24 Oct 2012 23:34:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/24/fabricando-un-display-lcd-conectado-a-tu-ordenador-por-usb/</guid>
+				<description>&lt;p&gt;Interesante &lt;strong&gt;proyecto para crear un display externo para controlar el estado de algunos parámetros del ordenador&lt;/strong&gt; como el tiempo que lleva conectado (útil para servidores por ejemplo), uso de la CPU, uso de la RAM, fecha, hora o lo que se te ocurra.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Front by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/front_8120432595_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/front_8120432595_o_opt.jpg&#34; alt=&#34;Front&#34; width=&#34;500&#34; height=&#34;233&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es bastante sencillo, &amp;ldquo;sólo&amp;rdquo; utiliza un &lt;a class=&#34;vt-p&#34; href=&#34;http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en010280&#34;&gt;PIC 18F2550&lt;/a&gt;, que ofrece de forma nativa control sobre el puerto USB.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.agehringer.com/usb-computer-status-display&#34;&gt;Aquí&lt;/a&gt; tienes toda la información, materiales, esquemas y todo lo que necesites para fabricarlo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Razer Switchblade, la consola PC</title>
+				<link>https://www.cyberhades.com/2011/01/08/razer-switchblade-la-consola-pc/</link>
+				<pubDate>Sat, 08 Jan 2011 13:29:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/08/razer-switchblade-la-consola-pc/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;513&#34; height=&#34;340&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/UiQ0AnlfBu4?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;513&#34; height=&#34;340&#34; src=&#34;http://www.youtube.com/v/UiQ0AnlfBu4?fs=1&amp;amp;hl=es_ES&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p&gt;Básicamente es un &lt;strong&gt;pequeño ordenador portátil con una pantalla táctil y un teclado programable con una mini pantalla para cada tecla&lt;/strong&gt; (por lo que puedes mostrar el icono que quieras). Además lleva Wifi, 3G, Mini hdmi, Windows 7, pantalla de 7&amp;quot; y un  procesador Atom &amp;hellip; esto es lo que más me ha llamado la atención ya que estos microprocesadores no son precisamente potentes para videojuegos. Supongo que esta debilidad en cálculo se equilibra con la instalación de una buenta tarjeta de video.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Smartlcd, añadiendo una pantalla a nuestros proyectos con Arduino</title>
+				<link>https://www.cyberhades.com/2010/11/23/smartlcd-anadiendo-una-pantalla-a-nuestros-proyectos-con-arduino/</link>
+				<pubDate>Tue, 23 Nov 2010 12:00:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/23/smartlcd-anadiendo-una-pantalla-a-nuestros-proyectos-con-arduino/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;482&#34; height=&#34;327&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/sQVbI7Ss4ns?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;482&#34; height=&#34;327&#34; src=&#34;http://www.youtube.com/v/sQVbI7Ss4ns?fs=1&amp;amp;hl=es_ES&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p&gt;Existen &lt;a href=&#34;http://rossum.posterous.com/screen-play-lots-of-other-screens-for-microco&#34;&gt;muchos dispositivos &lt;/a&gt;(cámaras, MP3, etc) que tienen una pantalla (display) muy interesantes y reutilizables para otros proyectos. &lt;a href=&#34;http://rossum.posterous.com/a-smarter-display&#34;&gt;En este artículo &lt;/a&gt;el autor habla en particular sobre dos de sus favoritos: el &lt;strong&gt;display del&lt;a href=&#34;http://www.google.es/images?hl=es&amp;amp;q=ipod+nano+2g&amp;amp;um=1&amp;amp;ie=UTF-8&amp;amp;source=univ&amp;amp;ei=PVfrTPiVNsaAhAeFqbjWBA&amp;amp;sa=X&amp;amp;oi=image_result_group&amp;amp;ct=title&amp;amp;resnum=1&amp;amp;ved=0CCoQsAQwAA&amp;amp;biw=923&amp;amp;bih=862&#34;&gt; iPod Nano 2G&lt;/a&gt;&lt;/strong&gt;&lt;a href=&#34;http://www.google.es/images?hl=es&amp;amp;q=ipod+nano+2g&amp;amp;um=1&amp;amp;ie=UTF-8&amp;amp;source=univ&amp;amp;ei=PVfrTPiVNsaAhAeFqbjWBA&amp;amp;sa=X&amp;amp;oi=image_result_group&amp;amp;ct=title&amp;amp;resnum=1&amp;amp;ved=0CCoQsAQwAA&amp;amp;biw=923&amp;amp;bih=862&#34;&gt; &lt;/a&gt;y otro llamado &amp;ldquo;&lt;strong&gt;el display TFT más barato del mundo&lt;/strong&gt;&amp;rdquo; (él lo llama&lt;em&gt; smartlcd&lt;/em&gt;). Es muy interesante ya que te explica qué tipo de interface (patillaje incluido) utiliza para su conexión con nuestro circuito y la forma de comunicarnos con él. &lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

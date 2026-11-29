@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Radare2 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/radare2/</link>
+		<description>Recent content in Radare2 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2015 05:13:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/radare2/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BlessR2, nueva interfaz para Radare2</title>
+				<link>https://www.cyberhades.com/2015/12/25/blessr2-nueva-interfaz-para-radare2/</link>
+				<pubDate>Fri, 25 Dec 2015 05:13:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/25/blessr2-nueva-interfaz-para-radare2/</guid>
+				<description>&lt;p&gt;[embed]https://flic.kr/p/CkkWkW%5D%5Bimg%5Dhttps://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blessr2_23847747012_o_opt.png[/embed]&lt;/p&gt;&#xA;&lt;p&gt;Ya hemos &lt;a href=&#34;http://www.cyberhades.com/2015/05/06/bokken-una-interfaz-grafica-encima-radare-y-pyew/&#34;&gt;hablado anteriormente&lt;/a&gt; sobre alguna interfaz gráfica para &lt;a href=&#34;http://radare.org/&#34;&gt;radare2&lt;/a&gt;. En esta ocasión, hablaremos de una nueva interfaz, aunque no gráfica. Según su web, éÉsta está basada en node.js, r2pipe y módulos blessed, lo que provee una interacción muy amigable y dinámica con radare2, responsiva y asíncrona. Su nombre &lt;a href=&#34;http://radare.org/r/blessr2.html&#34;&gt;BlessR2&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Dicha interfaz está en versión beta y funciona bajo sistemas Linux, Mac OS y Windows.&lt;/p&gt;&#xA;&lt;p&gt;Ésta también puede ser usada para depuraración de código, permite crear marcos, interactuar con estos usando el ratón y aplicar estilos de colores, entre otras cosas. Soporta hasta 256 colores y arte ASCII.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

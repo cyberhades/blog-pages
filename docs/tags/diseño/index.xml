@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Diseño on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dise%C3%B1o/</link>
+		<description>Recent content in Diseño on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 24 Mar 2017 09:12:49 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dise%C3%B1o/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Diseño de sistemas</title>
+				<link>https://www.cyberhades.com/2017/03/24/diseno-de-sistemas/</link>
+				<pubDate>Fri, 24 Mar 2017 09:12:49 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/24/diseno-de-sistemas/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/arquitecturajpeg_33247248780_o_opt.jpg&#34; alt=&#34;Diseño de sistemas&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Cuando alguien me pregunta en que consiste la programación, respondo que consiste, 80% es pensar y el 20% es escribir código. Desde mi punto de vista y experiencia, los errores de programación en comparación con los errores de diseño son ínfimos. Cambiar algunas líneas de código o re-escribir una función es mucho más fácil que un cambio en el diseño.&lt;/p&gt;&#xA;&lt;p&gt;El primer paso a la hora de diseñar un sistema es conocer el dominio del mismo, quién lo va a usar, cuántos usuarios va a tener, qué cantidad de datos vamos a manejar, tiene que ser escalable, qué tipo de persistencia necesitamos, etc.&#xA;Una vez tenemos esos datos o al menos los sufuciente, es hora de crear algunos esquemas, identificar y diseñar los componentes principales del mismo. Luego, cada componente tiene sus problemas específicos, por ejemplo, si estamos hablando con una base de datos relacional, nos debemos preguntar cosas como: replicación, &lt;em&gt;sharding&lt;/em&gt;, denormalización, etc. Si hablemos de bases de datos no relacionales, necesitamos bases de datos de documentos, pares de valores, en memoria, necesitamos mayor rendimiento en operaciones de lectura o escritura, etc. Lo mismo con el resto de componentes que podamos necesitar: cachés, colas de mensajes, seguridad, etc.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La tabla periódica del diseño web</title>
+				<link>https://www.cyberhades.com/2014/09/15/la-tabla-periodica-del-diseno-web/</link>
+				<pubDate>Mon, 15 Sep 2014 02:35:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/09/15/la-tabla-periodica-del-diseno-web/</guid>
+				<description>&lt;p&gt;&lt;a href=&#39;http://www.newdesigngroup.ca/blog/web-design-process-infographic/&#39; target=&#39;_blank&#39;&gt;&lt;img src=&#39;http://www.newdesigngroup.ca/wp-content/uploads/2014/08/periodic-table-of-web-design-process-new-design-group.png&#39; alt=&#39;Periodic Table of Web Design Process&#39; width=&#39;540px&#39; border=&#39;0&#39; /&gt;&lt;br /&gt;&lt;strong&gt;Periodic Table of Web Design Process – created by &lt;a href=&#39;http://www.newdesigngroup.ca&#39; target=&#39;_blank&#39;&gt;New Design Group&lt;/a&gt;&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La Pira de Hades, El Bolsón de Higgs</title>
+				<link>https://www.cyberhades.com/2014/01/10/la-pira-de-hades-el-bolson-de-higgs/</link>
+				<pubDate>Fri, 10 Jan 2014 08:35:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/01/10/la-pira-de-hades-el-bolson-de-higgs/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;BOLSON DE HIGGS by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bolson-de-higgs_11861103725_o_opt.jpglightbox/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;BOLSON DE HIGGS&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bolson-de-higgs_11861103725_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;425&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Películas de acción y terror, desde un punto de vista Manga</title>
+				<link>https://www.cyberhades.com/2013/12/02/peliculas-de-accion-y-terror-desde-un-punto-de-vista-manga/</link>
+				<pubDate>Mon, 02 Dec 2013 11:17:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/02/peliculas-de-accion-y-terror-desde-un-punto-de-vista-manga/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ku-xlarge by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge_11169560853_o_opt.jpg&#34;&gt;&lt;img alt=&#34;ku-xlarge&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge_11169560853_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p data-textannotation-id=&#34;806ab14c5b12099dcee32bd5e1a69086&#34;&gt;&lt;em&gt;Alien&lt;/em&gt;, &lt;em&gt;Predator&lt;/em&gt; ó &lt;em&gt;Robocop&lt;/em&gt; son sólo algunas de las versiones Manga del artista &lt;a href=&#34;http://www.pixiv.net/member_illust.php?id=254096&amp;amp;p=6&#34; target=&#34;_blank&#34;&gt;Matsuda Yuusuke&lt;/a&gt; ¿no son adorables, incluso los &lt;a href=&#34;https://www.google.es/search?q=hellraiser&amp;amp;espv=210&amp;amp;es_sm=119&amp;amp;source=lnms&amp;amp;tbm=isch&amp;amp;sa=X&amp;amp;ei=5F2cUpiqHbSzsQTw6oDwAg&amp;amp;ved=0CAkQ_AUoAQ&amp;amp;biw=1440&amp;amp;bih=761&#34;&gt;terroríficos personajes de HellRaiser&lt;/a&gt;?&lt;/p&gt;&#xA;&lt;p data-textannotation-id=&#34;4050dead6f28fbac77fc34d1e4099092&#34;&gt;&lt;a href=&#34;http://io9.com/action-and-horror-movie-characters-get-cutesy-manga-mak-1474091326&#34;&gt;Visto en io9&lt;/a&gt;, donde hay más caracterizaciones.&lt;/p&gt;&#xA;&lt;a title=&#34;ku-xlarge (2) by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge-2_11169428814_o_opt.jpg&#34;&gt;&lt;img alt=&#34;ku-xlarge (2)&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ku-xlarge-2_11169428814_o_opt.jpg&#34; width=&#34;640&#34; height=&#34;542&#34; /&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title>¿Y tú de qué vas?, Niko (Nikotxan)</title>
+				<link>https://www.cyberhades.com/2013/10/03/y-tu-de-que-vas-niko-nikotxan/</link>
+				<pubDate>Thu, 03 Oct 2013 09:06:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/03/y-tu-de-que-vas-niko-nikotxan/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; alt=&#34;Creando..&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/creando_10059125646_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;387&#34; /&gt;&#xA;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;1) ¿Quién eres y a qué te dedicas?&lt;/strong&gt;&lt;/span&gt;&#xA;&lt;p&gt;Soy &lt;a href=&#34;http://www.nikotxan.com/blog/&#34;&gt;Niko&lt;/a&gt;, creador de &lt;strong&gt;&lt;a href=&#34;http://www.calicoelectronico.com/&#34;&gt;Cálico Electrónico&lt;/a&gt; &lt;/strong&gt;y me dedico a la &lt;a href=&#34;http://es.wikipedia.org/wiki/Animaci%C3%B3n_Flash&#34;&gt;animación Flash &lt;/a&gt;tanto para hacer &lt;strong&gt;webtoons&lt;/strong&gt; del tipo &lt;em&gt;Cálico&lt;/em&gt; como para hacer trabajos para publicidad, televisión o cine.&lt;/p&gt;&#xA;&lt;p&gt;También soy mamporrero de &lt;a href=&#34;http://es.wikipedia.org/wiki/Phasmatodea&#34;&gt;bichos palo &lt;/a&gt;y sexador de chimpancés a tiempo partido.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;2) ¿Qué hardware utilizas en el trabajo y en casa?&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ordenador pepino, monitor más grande que Australia, wacom y cintiq ahí, a todo poder&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vuelve &#34;La Pira de Hades&#34;</title>
+				<link>https://www.cyberhades.com/2013/09/29/vuelve-la-pira-de-hades/</link>
+				<pubDate>Sun, 29 Sep 2013 11:01:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/09/29/vuelve-la-pira-de-hades/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;LAPIRAFINALtotal by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lapirafinaltotal_9995865035_o_opt.jpgsizes/o/&#34;&gt;&lt;img alt=&#34;LAPIRAFINALtotal&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lapirafinaltotal_9995865035_o_opt.jpg&#34; width=&#34;620&#34; height=&#34;405&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(click para ampliar, y &lt;a href=&#34;http://www.microsiervos.com/archivo/mundoreal/la-rana-salio-volando-lanzamiento-cohete.html&#34;&gt;aquí&lt;/a&gt; una noticia que tiene que ver con la viñeta de Pesqui)&lt;/em&gt;&lt;/p&gt;&#xA;Nuestro gran amigo y compañero del blog &lt;em&gt;okajey&lt;/em&gt; comenzó una sección llamada &#34;&lt;a href=&#34;http://www.cyberhades.com/category/la-pira-de-hades-2/&#34;&gt;&lt;em&gt;La Pira de Hades&lt;/em&gt;&lt;/a&gt;&#34;. Ahora tenemos un nuevo fichaje, &lt;em&gt;Pesqui&lt;/em&gt; de&lt;a href=&#34;http://www.urbanarte.es/&#34;&gt; Urbanarte&lt;/a&gt;, todo un crack, que va continuar con esta sección.&#xA;&lt;p&gt;Nos vemos en &amp;ldquo;&lt;em&gt;&lt;a href=&#34;http://www.cyberhades.com/category/la-pira-de-hades-2/&#34;&gt;La Pira de Hades&lt;/a&gt;&lt;/em&gt;&amp;rdquo;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Animaciones espectaculares usando HTML5 y CSS3</title>
+				<link>https://www.cyberhades.com/2013/07/05/animaciones-espectaculares-usando-html5-y-css3/</link>
+				<pubDate>Fri, 05 Jul 2013 11:56:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/05/animaciones-espectaculares-usando-html5-y-css3/</guid>
+				<description>&lt;p&gt;&lt;a class=&#34;vt-p&#34; title=&#34;hello-racer1 by CyberHades, on Flickr&#34; href=&#34;http://helloracer.com/webgl/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;hello-racer1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hello-racer1_9209234885_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Animación F1, click para verla&lt;/em&gt;&lt;/p&gt;&#xA;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/HTML5&#34;&gt;HTML5&lt;/a&gt; y &lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/CSS3#CSS3&#34;&gt;CSS3&lt;/a&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://threejs.org/examples/webgl_loader_utf8.html&#34;&gt;Hombre corriendo en 3D&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://holoduke.nl/3dbricks/&#34;&gt;3D Bricks&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://threejs.org/examples/misc_controls_pointerlock.html&#34;&gt;Cubes&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://threejs.org/examples/webgl_materials_bumpmap_skin.html&#34;&gt;Cara humana en HTML5&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.mrdoob.com/#/123/Water_Type&#34;&gt;Agua&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;y muchas más que puedes ver en &lt;a class=&#34;vt-p&#34; href=&#34;http://vivastart.com/html5-animations/&#34;&gt;este enlace&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Realmente increíbles.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Diseños de robots, naves espaciales, criaturas, aliens ... todo sci-fi</title>
+				<link>https://www.cyberhades.com/2013/04/27/disenos-de-robots-naves-espaciales-criaturas-aliens-todo-sci-fi/</link>
+				<pubDate>Sat, 27 Apr 2013 08:47:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/04/27/disenos-de-robots-naves-espaciales-criaturas-aliens-todo-sci-fi/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tucker_c_04_8685655924_o_opt.jpg&#34; title=&#34;tucker_c_04 by CyberHades, on Flickr&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tucker_c_04_8685655924_o_opt.jpg&#34; width=&#34;620&#34; height=&#34;253&#34; alt=&#34;tucker_c_04&#34;&gt;&lt;/a&gt;&#xA; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Genial web para tener en favoritos si te gusta dibujar o simplemente disfrutar viendo dibujos de naves espaciales, robots, aliens, armas futuristas, criaturas de todo tipo, tanques y vehículos, no te pierdas esta web:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://conceptships.blogspot.com.es/&#34;&gt;ConceptShips&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En ella verás las categorías en las que se divide y podrás deleitarte viendo impresionantes diseños como el que encabeza este post.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;No te lo pierdas (sobre todo si necesitas inspiración para por ejemplo un libro ó un juego de sci-fi), &lt;strong&gt;hay auténticas maravillas&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: ¿Qué es el diseño gráfico?</title>
+				<link>https://www.cyberhades.com/2013/03/29/er-docu-der-finde-que-es-el-diseno-grafico/</link>
+				<pubDate>Fri, 29 Mar 2013 10:00:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/29/er-docu-der-finde-que-es-el-diseno-grafico/</guid>
+				<description>&lt;iframe src=&#34;http://player.vimeo.com/video/52983676&#34; width=&#34;500&#34; height=&#34;281&#34; frameborder=&#34;0&#34; webkitAllowFullScreen mozallowfullscreen allowFullScreen&gt;&lt;/iframe&gt; &lt;p&gt;&lt;a href=&#34;http://vimeo.com/52983676&#34;&gt;¿Qué es el Diseño Gráfico?&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/user10710608&#34;&gt;Franco Monti&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vale, ahora que Apple le pague a Palm por copiar, empieza el espectáculo, bienvenidos al circo</title>
+				<link>https://www.cyberhades.com/2012/08/26/vale-ahora-que-apple-le-pague-a-palm-por-copiar-empieza-el-espectaculo-bienvenidos-al-circo/</link>
+				<pubDate>Sun, 26 Aug 2012 21:23:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/26/vale-ahora-que-apple-le-pague-a-palm-por-copiar-empieza-el-espectaculo-bienvenidos-al-circo/</guid>
+				<description>&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://words-in-gear.steampunkpublishing.com/?p=939&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/apple-vs-world_7866788354_o_opt.jpg&#34; alt=&#34;apple-vs-world&#34; width=&#34;500&#34; height=&#34;326&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(foto vista &lt;a class=&#34;vt-p&#34; href=&#34;http://words-in-gear.steampunkpublishing.com/?p=939&#34;&gt;aquí&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Estamos locos o qué?, antes de seguir os recomiendo (si no lo habéis leído) este post que escribí hace unos meses: &lt;em&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.cyberhades.com/2012/01/14/apple-antes-molabas/&#34;&gt;Apple, antes molabas&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Mientras &lt;del&gt;muchos&lt;/del&gt; algunos &lt;em&gt;fanboys&lt;/em&gt; de Apple aplauden con entusiasmo y alegría &lt;strong&gt; &lt;a class=&#34;vt-p&#34; href=&#34;http://www.engadget.com/2012/08/24/apple-v-samsung-decision/&#34;&gt;la decisión de multar a Samsung&lt;/a&gt; por supuestamente &#34;copiar&#34; un diseño&lt;/strong&gt; (&lt;em&gt;&amp;lt;sarcasmo on&amp;gt;&lt;/em&gt; algo que Apple nunca ha hecho ¿verdad? &lt;em&gt;&amp;lt;sarcasmo off&amp;gt;&lt;/em&gt;)  cabe recordar algunas cosas para refrescar la memoria y sobre todo, las consecuencias que esto puede tener para la industria informática.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

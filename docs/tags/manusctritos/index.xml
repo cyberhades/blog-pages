@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Manusctritos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/manusctritos/</link>
+		<description>Recent content in Manusctritos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 09 Aug 2009 13:48:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/manusctritos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Los manuscritos de Dijkstra</title>
+				<link>https://www.cyberhades.com/2009/08/09/los-manuscritos-dijkstra/</link>
+				<pubDate>Sun, 09 Aug 2009 13:48:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/09/los-manuscritos-dijkstra/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-7680  aligncenter&#34; title=&#34;EWDwww&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/EWDwww1-225x300.jpg&#34; alt=&#34;EWDwww&#34; width=&#34;225&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Edsger Wybe Dijkstra fue uno de los miembros más relevantes de la generación que asentó las bases de las ciencias de la computación. Si has estudiado la carrera de informática, seguro que has tenido que lidiar con su famoso algoritmo de recorrido de grafos. Y si no, pues lo mismo también te has topado con él.&#xA;En la &lt;a href=&#34;http://www.cs.utexas.edu/&#34;&gt;Universidad de Texas&lt;/a&gt;, tienen a disposición del público un &lt;a href=&#34;http://www.cs.utexas.edu/~EWD/welcome.html&#34;&gt;archivo&lt;/a&gt;, no con sólo sus manuscritos, sino también con entrevistas y charlas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

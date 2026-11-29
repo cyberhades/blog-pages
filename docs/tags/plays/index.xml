@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Plays on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/plays/</link>
+		<description>Recent content in Plays on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Feb 2009 02:21:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/plays/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Shakespeare</title>
+				<link>https://www.cyberhades.com/2009/02/11/shakespeare/</link>
+				<pubDate>Wed, 11 Feb 2009 02:21:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/11/shakespeare/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4452 aligncenter&#34; title=&#34;shakespeare9&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/shakespeare9.jpg&#34; alt=&#34;shakespeare9&#34; width=&#34;280&#34; height=&#34;257&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Curioso &lt;a href=&#34;http://www.cafeconleche.org/examples/shakespeare/&#34; target=&#34;_self&#34;&gt;link&lt;/a&gt; con el que me encontré el otro día, donde proporcionan todas la obras de Shakespeare en formato XML. A mi siempre me resulta muy interesante encontrar cualquier tipo de información en formato eléctronico, especialmente, como en este caso, un formato estándar. ¿Quién sabe si algún día necesitas añadir algo de Shakespeare en tu web o aplicación?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

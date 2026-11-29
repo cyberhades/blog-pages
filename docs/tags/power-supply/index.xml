@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Power Supply on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/power-supply/</link>
+		<description>Recent content in Power Supply on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Feb 2011 20:35:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/power-supply/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>DreamPlug</title>
+				<link>https://www.cyberhades.com/2011/02/03/dreamplug/</link>
+				<pubDate>Thu, 03 Feb 2011 20:35:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/03/dreamplug/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;dp_6.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dp_6jpg_5413476057_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dp_6jpg_5413476057_o_opt.jpg&#34; alt=&#34;dp_6.jpg&#34; width=&#34;500&#34; height=&#34;321&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Este es otro de esos ordenadores con el tamaño de una fuente de alimentación. Ya hemos hablado un par de veces de este tipo de máquinas &lt;a href=&#34;http://www.cyberhades.com/2009/02/25/linux-wall-wart/&#34;&gt;aquí&lt;/a&gt; o &lt;a href=&#34;http://www.cyberhades.com/2010/02/10/guruplug-server/&#34;&gt;aquí&lt;/a&gt;.&#xA;&lt;p&gt;En esta caso, éste tiene las siguientes características:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Marvell Sheeva core 1.2GHz speed&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Linux 2.6.3x Kernel&lt;/li&gt;&#xA;&#x9;&lt;li&gt;512MB 16bit DDR2-800 MHz&lt;/li&gt;&#xA;&#x9;&lt;li&gt;1 GB on board micros-SD for kernel and root file system&lt;/li&gt;&#xA;&#x9;&lt;li&gt;2 x Gigabit Ethernet 10/100/1000 Mbps&lt;/li&gt;&#xA;&#x9;&lt;li&gt;2 x USB 2.0 ports (Host)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;1 x eSATA 2.0 port -3Gbps SATAII&lt;/li&gt;&#xA;&#x9;&lt;li&gt;1 x SD socket for user expansion/application&lt;/li&gt;&#xA;&#x9;&lt;li&gt;WiFi 802.11 b/g&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Bluetooth BT2.1 + EDR&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Audio Interfaces&lt;/li&gt;&#xA;&#x9;&lt;li&gt; Headphone (analogue) out x 1&lt;/li&gt;&#xA;&#x9;&lt;li&gt; Fiber Optics (SP/DIF) out x 1&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Jtag and Uart connections for external module&lt;/li&gt;&#xA;&#x9;&lt;li&gt;5V3A DC power supply&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Y todo ello en una caja de: 110mm x 69.5mm x 48.5 mm.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.newit.co.uk/shop/proddetail.php?prod=DreamPlug&#34;&gt;Esta&lt;/a&gt; es la web oficial. Más información &lt;a href=&#34;http://www.thinq.co.uk/2011/2/1/new-it-announces-dreamplug-arm-box/&#34;&gt;aquí&lt;/a&gt;. Visto en &lt;a href=&#34;http://hardware.slashdot.org/story/11/02/01/2017219/DreamPlug-ARM-Box-Brings-Power-To-Plug-Computing?from=rss&amp;amp;utm_source=feedburner&amp;amp;utm_medium=feed&amp;amp;utm_campaign=Feed%3A+Slashdot%2Fslashdot+%28Slashdot%29&#34;&gt;Slashdot&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

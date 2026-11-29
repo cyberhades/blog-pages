@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hojas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hojas/</link>
+		<description>Recent content in Hojas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 17 Aug 2012 06:29:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hojas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Colección de plantillas sobre seguridad en aplicaciones web</title>
+				<link>https://www.cyberhades.com/2012/08/17/coleccion-de-plantillas-sobre-seguridad-en-aplicaciones-web/</link>
+				<pubDate>Fri, 17 Aug 2012 06:29:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/17/coleccion-de-plantillas-sobre-seguridad-en-aplicaciones-web/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ologopng_7798693154_o_opt.png&#34; alt=&#34;owasp&#34; /&gt;&#xA;&lt;p&gt;Ya todos conocemos el magnífico proyecto dedicado a la seguridad de aplicaciones web &lt;a href=&#34;https://www.owasp.org/index.php/Main_Page&#34;&gt;OWASP (The Open Source Web Application Project)&lt;/a&gt;. Si desarrollas aplicaciones web y no lo conoces o trabajas en el campo de seguridad y tienes que auditar aplicaciones web, ya estás tardando en añadirlo a tus favoritos.&lt;/p&gt;&#xA;&lt;p&gt;De entre muchas de las páginas e información que nos ofrece este wiki, &lt;a href=&#34;https://www.owasp.org/index.php/Cheat_Sheets&#34;&gt;esta página&lt;/a&gt; en concreto contiene una serie de plantillas sobre temas muy específicos con los que nos vamos a encontrar mientras desarrollamos nuetra aplicación. Además también tienen un par de referencias sobre la seguridad en móviles, más algunas otras que no están aún terminadas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Teensy on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/teensy/</link>
+		<description>Recent content in Teensy on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Jun 2013 04:02:15 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/teensy/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ataques por fuerza bruta en iOS con Teensy</title>
+				<link>https://www.cyberhades.com/2013/06/10/ataques-por-fuerza-bruta-en-ios-con-teensy/</link>
+				<pubDate>Mon, 10 Jun 2013 04:02:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/10/ataques-por-fuerza-bruta-en-ios-con-teensy/</guid>
+				<description>&lt;a title=&#34;DSC02750.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dsc02750jpg_9003320198_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;DSC02750.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dsc02750jpg_9003320198_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;343&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.pjrc.com/teensy/&#34;&gt;Teensy&lt;/a&gt; es un dispositivo USB programable, que entre otras cosas se puede usar para emular un teclado.&lt;/p&gt;&#xA;&lt;p&gt;Con un dispositivo Teensy 3.0, han conseguido poder hacer un ataque por fuerza bruta a la pantalla de restricción en iOS, concretamente en un iPad (parece ser que no se puede conectar un teclado externo a un iPhone). En dicha pantalla de restricción, cuando introduces el código PIN incorrectamente varias veces, el sistema inhabilita el teclado virtual, 1 minuto, 5 minutos, 15 minutos, etc por cada intento fallido, pero el problema o más bien vulnerabilidad surge cuando la entrada se hace por un teclado externo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

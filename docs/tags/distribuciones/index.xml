@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Distribuciones on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/distribuciones/</link>
+		<description>Recent content in Distribuciones on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 23 Nov 2012 04:44:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/distribuciones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Línea de tiempo de distribuciones GNU/Linux</title>
+				<link>https://www.cyberhades.com/2012/11/23/linea-de-tiempo-de-distribuciones-gnulinux/</link>
+				<pubDate>Fri, 23 Nov 2012 04:44:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/11/23/linea-de-tiempo-de-distribuciones-gnulinux/</guid>
+				<description>&lt;a title=&#34;Selection_006.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_8209367003_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_8209367003_o_opt.png&#34; alt=&#34;Selection_006.png&#34; width=&#34;500&#34; height=&#34;227&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://futurist.se/gldt/&#34;&gt;este blog&lt;/a&gt; he visto que mantienen un gráfico muy curioso con una línea de tiempo de todas las distribuciones GNU/Linux que existen. Podemos ver todas las distribuciones que descienden de las 3 principales: Debian, Slackware y Redhat. Hay algunas que no descienden de ninguna de estas tres directamente. El gráfico es un trabajo que constantemente se está actualizando, por lo que puedes ver que falta alguna distribución o alguna errata.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Linux Tycoon, juego de simulación para crear distribuciones Linux</title>
+				<link>https://www.cyberhades.com/2012/04/12/linux-tycoon-juego-de-simulacion-para-crear-distribuciones-linux/</link>
+				<pubDate>Thu, 12 Apr 2012 21:59:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/12/linux-tycoon-juego-de-simulacion-para-crear-distribuciones-linux/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lt-beta2_thumb_7071831807_o_opt.png&#34; alt=&#34;LT-Beta2_thumb&#34; width=&#34;616&#34; height=&#34;449&#34; /&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows, Linux y Mac (pronto en Android y iOS)&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;a href=&#34;http://lunduke.com/?p=2735&#34;&gt;Linux Tycoon&lt;/a&gt;&lt;/em&gt; es el primer &#34;&lt;em&gt;Linux Distribution Building Simulation Game&lt;/em&gt;&#34;, o sea, &lt;strong&gt;el primer juego de simulación para crear una distribución Linux&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;WTF!, pues sí un juego donde &lt;strong&gt;el objetivo es crear una distribución Linux al más estilo Ubuntu o Red Hat&lt;/strong&gt;. Tendrás que gestionar a tus programadores, contratarlos o buscar colaboradores, pensar bien tus decisiones sobre el software libre, etc e incluso &lt;strong&gt;podrás competir online con otros jugadores&lt;/strong&gt; a ver quién consigue la mejor y más famosa&lt;em&gt; Linux &#34;distro&#34;&lt;/em&gt; .&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

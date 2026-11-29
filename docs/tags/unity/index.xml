@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Unity on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/unity/</link>
+		<description>Recent content in Unity on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 03 Jun 2012 19:40:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/unity/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>De vuelta a Gnome</title>
+				<link>https://www.cyberhades.com/2012/06/03/de-vuelta-a-gnome/</link>
+				<pubDate>Sun, 03 Jun 2012 19:40:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/03/de-vuelta-a-gnome/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/workspace-1_005png_7329190466_o_opt.png&#34; alt=&#34;escritorio&#34; /&gt;&#xA;&lt;p&gt;Dos años después de haber estado usando mi querida Ubuntu 10.04 LTS, me decidí a actualizar a 12.04 LTS.&lt;/p&gt;&#xA;&lt;p&gt;Durante todo este periodo fue mucho el revuelo que se levantó cuando &lt;a href=&#34;http://www.canonical.com/news/unity-ubuntu-light-instant-web&#34;&gt;Canonical decidió crear Unity&lt;/a&gt; y dejar a un lado Gnome. Son muchos los que se quejaban. Cuestiones de gusto pensé.&lt;/p&gt;&#xA;&lt;p&gt;Después de instalar la flamante nueva versión de Ubuntu, era tiempo de adaptarla a mis necesidades. Al principio me sentí un poco perdido con Unity, pero la verdad es que me gustaba y me traía buenos recuerdos (Amiga rulez!) con el menú integrado, el escritorio muy limpio, cosa que me gusta, etc. Todo iba bien hasta que tocó configurar los 2 monitores.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

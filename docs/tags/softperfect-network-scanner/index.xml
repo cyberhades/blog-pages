@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Softperfect Network Scanner on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/softperfect-network-scanner/</link>
+		<description>Recent content in Softperfect Network Scanner on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 24 May 2009 12:00:27 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/softperfect-network-scanner/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SoftPerfect Network Scanner, otra herramienta para administradores</title>
+				<link>https://www.cyberhades.com/2009/05/24/softperfect-network-scanner-otra-herramienta-para-administradores/</link>
+				<pubDate>Sun, 24 May 2009 12:00:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/24/softperfect-network-scanner-otra-herramienta-para-administradores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6458  aligncenter&#34; title=&#34;softperfectnetworkscanner&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/softperfectnetworkscanner-300x107.png&#34; alt=&#34;softperfectnetworkscanner&#34; width=&#34;300&#34; height=&#34;107&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hemos probado muchos escáners de redes, pero este parece bastante interesante y merece la pena echarle un vistazo. Algunas diferencias con los demás son, muestra información sobre el S.O., ver recursos compartidos (y acceder), enviar &lt;a href=&#34;http://technet.microsoft.com/es-es/library/cc783479.aspx&#34;&gt;peticiones WMI&lt;/a&gt;, etc &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Es gratuito y puedes descargarlo desde &lt;a href=&#34;http://www.softperfect.com/products/networkscanner/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://4sysops.com/archives/free-softperfect-network-scanner-network-scanning-for-windows/&#34;&gt;4SsysOps&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

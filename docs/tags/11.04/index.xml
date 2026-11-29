@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>11.04 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/11.04/</link>
+		<description>Recent content in 11.04 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 30 Apr 2011 01:01:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/11.04/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ubuntu 11.04</title>
+				<link>https://www.cyberhades.com/2011/04/30/ubuntu-11-04/</link>
+				<pubDate>Sat, 30 Apr 2011 01:01:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/30/ubuntu-11-04/</guid>
+				<description>&lt;a title=&#34;ubuntu1104.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ubuntu1104jpg_5671058712_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ubuntu1104jpg_5671058712_o_opt.jpg&#34; alt=&#34;ubuntu1104.jpg&#34; width=&#34;500&#34; height=&#34;297&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya se encuentra disponible desde la web oficial la nueva &lt;a href=&#34;http://www.ubuntu.com/&#34;&gt;Ubuntu 11.04 Natty Narwhal&lt;/a&gt;.&#xA;Ubuntu es actualmente la distribución Linux más usada en el escritorio.&lt;/p&gt;&#xA;&lt;p&gt;En esta nueva versión caben destacar las siguientes novedades:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Se usa por defecto &lt;a href=&#34;http://unity.ubuntu.com/&#34;&gt;Unity&lt;/a&gt; en vez de Gnome, aunque si quieres usar Gnome puedes hacerlo desde la instalación. Supongo que una vez instalado también podrás hacerlo.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Se ha sustituido OpenOffice por &lt;a href=&#34;http://www.libreoffice.org/&#34;&gt;LibreOffice&lt;/a&gt;. Recordemos que después de la compra de Sun por parte de Oracle, se hizo un fork de este paquete ofimático llamadado LibreOffice.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;El reproductor multimedia por defecto ahora es Banshee en vez de Rythmbox.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Y por supuesto nuevas versiones del Kernel, Firefox, manejo de los espacios de escritorios (workspaces), etc.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Tienes varias formas de poder probar Ubuntu:&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ubuntu.com/download/ubuntu/download&#34;&gt;Desde un CD o memoria USB&lt;/a&gt;.&#xA;&lt;a href=&#34;http://www.ubuntu.com/download/ubuntu/windows-installer&#34;&gt; Ejecutándola desde Windows&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sig Wik on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sig-wik/</link>
+		<description>Recent content in Sig Wik on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 04 Jun 2009 20:24:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sig-wik/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sig Wik</title>
+				<link>https://www.cyberhades.com/2009/06/04/sig-wik/</link>
+				<pubDate>Thu, 04 Jun 2009 20:24:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/06/04/sig-wik/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6660 aligncenter&#34; title=&#34;sigwiki&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/06/sigwiki.gif&#34; alt=&#34;sigwiki&#34; width=&#34;79&#34; height=&#34;76&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Sig Wik es un wiki escrito en perl con la ayuda del shell. Y ustedes se preguntarán que tiene eso de especial. Pues esto:&lt;/p&gt;&#xA;&lt;pre&gt;#!/usr/bin/perl&#xA; use CGI&#39;:all&#39;;path_info=~/\w+/;$_=`grep -l $&amp;amp; *`.h1($&amp;amp;).escapeHTML$t=param(t)&#xA; ||`dd&amp;lt;$&amp;amp;`;open F,&#34;&amp;gt;$&amp;amp;&#34;;print F$t;s/htt\S+|([A-Z]\w+){2,}/a{href,$&amp;amp;},$&amp;amp;/eg;&#xA; print header,pre&#34;$_&amp;lt;form&amp;gt;&#34;,submit,textarea t,$t,9,70&lt;/pre&gt;&#xA;&lt;p&gt;¿Qué es esto? Pues el código fuente del wiki. 222 caracteres.&#xA;Si te pica la curiosidad y quieres probarlo, esto son los pasos a seguir:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Crea un subdirectorio /sig/ en tu cgi-bin.&lt;/li&gt;&#xA;&#x9;&lt;li&gt; Sube el script a tu subdirectorio (cgi-bin/sig/wik)&lt;/li&gt;&#xA;&#x9;&lt;li&gt; chmod 755 wik&lt;/li&gt;&#xA;&#x9;&lt;li&gt; chown nobody cgi-bin/sig para asegurarte de que el script tiene permiso de escritura en cgi-bin/sig&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Abre tu navegador /cgi-bin/sig/wik/HomePage&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Más información &lt;a href=&#34;http://c2.com/cgi/wiki?SigWik&#34;&gt;aquí&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Vimdeck on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/vimdeck/</link>
+		<description>Recent content in Vimdeck on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 29 Sep 2013 03:09:27 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/vimdeck/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Presentaciones en modo texto con Vim</title>
+				<link>https://www.cyberhades.com/2013/09/29/presentaciones-en-modo-texto-con-vim/</link>
+				<pubDate>Sun, 29 Sep 2013 03:09:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/09/29/presentaciones-en-modo-texto-con-vim/</guid>
+				<description>&lt;a title=&#34;demo4.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/demo4png_9991220363_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;demo4.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/demo4png_9991220363_o_opt.png&#34; width=&#34;500&#34; height=&#34;313&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esto es sólo apto para retro-geeks :). Si tienes que hacer una presentación muy geek y/o sobre algún tema retro, esto te va a gustar.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/tybenz/vimdeck&#34;&gt;Vimdeck&lt;/a&gt; es una utilidad que se acopla con Vim para generar presentaciones en modo texto. Recalcar que &lt;strong&gt;no es un plugin&lt;/strong&gt; para Vim.&lt;/p&gt;&#xA;&lt;p&gt;Vimdeck está escrito en Ruby y lo puedes instalar a través de &lt;em&gt;gem&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;gem install vimdeck&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esta herramienta espera un fichero escrito en formato &lt;a href=&#34;http://es.wikipedia.org/wiki/Markdown&#34;&gt;Markdown&lt;/a&gt; y a partir de éste genera una serie de ficheros, concretamente uno por cada diapositiva.&#xA;Además de esto, añade tres operaciones de teclado:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

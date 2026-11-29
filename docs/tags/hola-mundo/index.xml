@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hola Mundo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hola-mundo/</link>
+		<description>Recent content in Hola Mundo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 11 Aug 2012 18:52:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hola-mundo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El &#34;Hola Mundo&#34; del lenguaje Brainfuck</title>
+				<link>https://www.cyberhades.com/2012/08/11/el-hola-mundo-del-lenguaje-brainfuck/</link>
+				<pubDate>Sat, 11 Aug 2012 18:52:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/08/11/el-hola-mundo-del-lenguaje-brainfuck/</guid>
+				<description>&lt;p&gt;[sourcecode language=&amp;ldquo;c&amp;rdquo;]&#xA;++++++++++&#xA;[              Bucle para iniciar las memorias (se repite 10 veces)&#xA;&amp;gt;+++++++&amp;gt;++++++++++&amp;gt;+++++++++++&amp;gt;+++&amp;gt;+&amp;lt;&amp;lt;&amp;lt;&amp;lt;&amp;lt;-&#xA;70        100       110      30  10&#xA;]&#xA;&amp;gt;++.              imprime &amp;lsquo;H&amp;rsquo;   (72) 1&#xA;&amp;gt;&amp;gt;+.              imprime &amp;lsquo;o&amp;rsquo;  (111) 3&#xA;&amp;mdash;.                      &amp;rsquo;l&amp;rsquo;  (108) 3&#xA;&amp;lt;&amp;mdash;.                     &amp;lsquo;a&amp;rsquo;   (97) 2&#xA;&amp;gt;&amp;gt;++.                   espacio (32) 4&#xA;&amp;lt;+.                       &amp;rsquo;m&amp;rsquo;  (109) 3&#xA;++++++++.                 &amp;lsquo;u&amp;rsquo;  (117) 3&#xA;&amp;mdash;&amp;mdash;-.                  &amp;rsquo;n&amp;rsquo;  (110) 3&#xA;&amp;lt;+++.                     &amp;rsquo;d&amp;rsquo;  (100) 2&#xA;&amp;gt;+.                       &amp;lsquo;o&amp;rsquo;  (111) 3&#xA;&amp;gt;+.                       &amp;lsquo;!&amp;rsquo;   (33) 4&#xA;&amp;gt;.                        &amp;lsquo;\n&amp;rsquo; (10) 5&#xA;[/sourcecode]&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hello World! en diferentes lenguajes de programación</title>
+				<link>https://www.cyberhades.com/2009/12/29/hello-world-en-diferentes-lenguajes-de-programacion/</link>
+				<pubDate>Tue, 29 Dec 2009 12:22:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/29/hello-world-en-diferentes-lenguajes-de-programacion/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/hello_world.png&#34;&gt;&lt;img class=&#34;size-full wp-image-10933 aligncenter&#34; title=&#34;hello_world&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/hello_world.png&#34; alt=&#34;&#34; width=&#34;298&#34; height=&#34;226&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Hola_mundo&#34;&gt;Hello World! ó ¡Hola Mundo!&lt;/a&gt; es por tradición, &lt;strong&gt;el primer programa que escribes&lt;/strong&gt; cuando empiezas en un nuevo lenguaje de programación. Es bastante interesante ver este código ya que es lo mínimo que puedes escribir en el lenguaje que estes usando y hacerte una idea inicial de la &lt;strong&gt;sintaxis y estructura&lt;/strong&gt; del código.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puede ser tan sencillo como este en &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/BASIC&#34;&gt;BASIC&lt;/a&gt;&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;span style=&#34;color: #333399;&#34;&gt;&lt;strong&gt;PRINT &#34;Hello World&#34;&lt;/strong&gt;&lt;/span&gt;&lt;/pre&gt;&#xA;&lt;p&gt;O este un poco más complicado en Ensamblador &lt;strong&gt;8088 con &lt;a href=&#34;http://es.wikipedia.org/wiki/MASM&#34;&gt;masm&lt;/a&gt;&lt;/strong&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dev Phone on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dev-phone/</link>
+		<description>Recent content in Dev Phone on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 06 May 2009 02:47:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dev-phone/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Actualizando a Android 1.5</title>
+				<link>https://www.cyberhades.com/2009/05/06/actualizando-a-android-15/</link>
+				<pubDate>Wed, 06 May 2009 02:47:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/06/actualizando-a-android-15/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151 aligncenter&#34; title=&#34;android&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;A continuación voy a explicar los pasos que seguí para actualizar mi Android Dev Phone a la versión 1.5 de &lt;a href=&#34;http://developer.android.com/index.html&#34;&gt;Android&lt;/a&gt;. En general, según explica la &lt;a href=&#34;http://www.htc.com/www/support/android/adp.html&#34;&gt;página de HTC&lt;/a&gt;, hay 2 métodos de actualización.&lt;/p&gt;&#xA;&lt;p&gt;1.- Usando una imagen de recuperación.&#xA;2.- Usando comandos fastboot.&lt;/p&gt;&#xA;&lt;p&gt;Según la página oficial, el primero de los métodos es el más sencillo, por lo tanto es el que yo he sguido. Una última aclaración, el sistema que corre mi portatil es un &lt;a href=&#34;http://www.ubuntu.com/&#34;&gt;Ubuntu 9.04&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

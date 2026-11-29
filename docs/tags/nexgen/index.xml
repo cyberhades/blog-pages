@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>NexGen on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nexgen/</link>
+		<description>Recent content in NexGen on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 10 Apr 2012 03:05:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nexgen/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Base de datos abierta de procesadores</title>
+				<link>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</link>
+				<pubDate>Tue, 10 Apr 2012 03:05:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/10/base-de-datos-abierta-de-procesadores/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/amd-mobile-processor0-t-105005-13jpg_6916887080_o_opt.jpg&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es un magnífico proyecto el que hospeda la Universidad de Stanford para investigadores y apasionados de los microprocesadores llamado &lt;a href=&#34;http://cpudb.stanford.edu/&#34;&gt;CPU DB&lt;/a&gt;. El proyecto se basa principalmente en construir una base de datos abierta, con los datos no sólo actuales, sino también históricos sobre los microprocesadores comerciales. Perfecto para aquellos que quieran por ejemplo hacer un estudio sobre la tendencia de estos.&lt;/p&gt;&#xA;&lt;p&gt;Puedes visualizar los &lt;a href=&#34;http://cpudb.stanford.edu/visualize&#34;&gt;datos desde el navegador&lt;/a&gt; o bajártelos en un archivo &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.zip&#34;&gt;zip&lt;/a&gt; o &lt;a href=&#34;http://cpudb.stanford.edu/cpudb.1333574285.tar.gz&#34;&gt;tar.gz&lt;/a&gt;. El formato de los datos está en &lt;a href=&#34;http://es.wikipedia.org/wiki/CSV&#34;&gt;CSV&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

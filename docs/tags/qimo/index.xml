@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Qimo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/qimo/</link>
+		<description>Recent content in Qimo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 12 Apr 2009 05:30:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/qimo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Preparar un ordenador para niños con Qimo</title>
+				<link>https://www.cyberhades.com/2009/04/12/preparar-un-ordenador-para-ninos-con-qimo/</link>
+				<pubDate>Sun, 12 Apr 2009 05:30:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/12/preparar-un-ordenador-para-ninos-con-qimo/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5720  aligncenter&#34; title=&#34;quimo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/quimo-300x225.jpg&#34; alt=&#34;quimo&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;¿Necesitas configurar un ordenador para que lo puedan usar los niños sin muchas dificultades?, pues &lt;a href=&#34;http://www.qimo4kids.com/&#34;&gt;Qimo&lt;/a&gt; es la solución. Es una distribución Linux Ubuntu que puedes instalar o arrancar (live) desde un CD o un pendrive. En un ordenador muy simple con un procesador a 400Mhz, 256 Mb de RAM y 6Gb de disco duro funciona perfectamente.&lt;/p&gt;&#xA;&lt;p&gt;Incluye programas que están organizados en iconos grandes fáciles de usar. Entre estos programas puedes encontrar &lt;a href=&#34;http://es.wikipedia.org/wiki/Tux_Paint&#34;&gt;TuxPain&lt;/a&gt;t, &lt;a href=&#34;http://en.wikipedia.org/wiki/EToys_(Programming_Language)&#34;&gt;eToys&lt;/a&gt;, &lt;a href=&#34;http://en.wikipedia.org/wiki/Gcompris&#34;&gt;GCompris&lt;/a&gt;, etc &amp;hellip;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

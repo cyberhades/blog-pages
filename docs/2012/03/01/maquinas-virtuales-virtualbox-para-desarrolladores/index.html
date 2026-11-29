@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Máquinas Virtuales VirtualBox para desarrolladores | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Máquinas Virtuales VirtualBox para desarrolladores</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>2 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2012-03-01T19:33:55&#43;00:00">1 de marzo de 2012</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/virtualizacion/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Virtualizacion
+    </a>
+    
+    <a href="/categories/linux/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Linux
+    </a>
+    
+    <a href="/categories/programaci%C3%B3n/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Programación
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><a title="Virtualbox_logo.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/virtualbox_logojpg_6798249468_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/virtualbox_logojpg_6798249468_o_opt.jpg" alt="Virtualbox_logo.jpg" width="500" height="500" /></a>
+<p style="text-align: left;">Ya hemos hablado en otras ocasiones de sitios que compilan máquinas virtuales creadas (<a href="http://www.cyberhades.com/2011/08/08/maquinas-virtuales-para-virtualbox/">link</a>, <a href="http://www.cyberhades.com/2009/02/18/repositorio-de-imagenes-de-virtual-box/">link</a>) y listas para ser usadas con distintos sistemas operativos.</p>
+<p style="text-align: left;">Hoy os traemos <a href="http://www.oracle.com/technetwork/community/developer-vm/index.html">otro magnífico repositorio</a> de este tipo, pero esta vez las máquinas virtuales están pensadas para ser usadas como plataforma para el desarrollo de software y no sólo eso, sino que además son creadas por la propia <a href="http://www.oracle.com">Oracle</a>.</p>
+<p style="text-align: left;">En estos momentos diponemos de nueve sistemas:</p>
+<ul>
+	<li style="text-align: left;"><a href="http://www.oracle.com/technetwork/database/enterprise-edition/databaseappdev-vm-161299.html">Database App Development VM</a></li>
+<ul>
+	<li>Oracle Linux 5</li>
+	<li>Oracle Database 11g Release 2 Enterprise Edition</li>
+	<li>Oracle TimesTen In-Memory Database Cache</li>
+	<li>Oracle XML DB</li>
+	<li>Oracle SQL Developer</li>
+	<li>Oracle SQL Developer Data Modeler</li>
+	<li>Oracle Application Express 4.1</li>
+	<li>Oracle JDeveloper</li>
+	<li>Video chats with engineers and experts</li>
+</ul>
+	<li><a href="http://www.oracle.com/technetwork/middleware/weblogic/downloads/weblogic-developer-vm-303434.html">Enterprise Java Development VM</a></li>
+<ul>
+	<li>Oracle Linux 5, JDK 1.6 +</li>
+	<li>Oracle WebLogic Server 12.1.1</li>
+	<li>Oracle Coherence 3.7</li>
+	<li>Oracle TopLink 12.1.1</li>
+	<li>Hudson 2.2</li>
+	<li>Subversion 1.4.2</li>
+	<li>Maven 3.0.1</li>
+	<li>NetBeans IDE 7.1 RC2</li>
+	<li>Oracle Enterprise Pack for Eclipse 12.1.1 / Eclipse 3.7</li>
+	<li>Easter Egg: Bonus introductory labs for Coherence 3.7</li>
+</ul>
+	<li><a href="http://www.oracle.com/technetwork/server-storage/vm/template-1482544.html">Oracle VM Manager 3.0 VM</a></li>
+<ul>
+	<li>Oracle Linux 5 update 7 with the Unbreakable Enterprise Kernel (2.6.32)</li>
+	<li>Oracle VM Manager 3.0.3 demo installation</li>
+	<li>Oracle WebLogic Server 10.3</li>
+	<li>Oracle Database 11g Express Edition</li>
+</ul>
+	<li><a href="http://www.oracle.com/technetwork/middleware/weblogic/downloads/weblogic-developer-vm-303434.html">Solaris 11 Admin VM</a></li>
+<ul>
+	<li>Oracle Solaris 11 11/11</li>
+</ul>
+	<li><a href="http://www.oracle.com/technetwork/middleware/webcenter/portal/downloads/owcs-portalfw-vbox-284132.html">Oracle WebCenter Portal Framework 11g Hands-on VM</a></li>
+<ul>
+	<li>Oracle Linux 5</li>
+	<li>Oracle XE Universal Database 10.2.0.1</li>
+	<li>Oracle WebLogic Server 10.3.4.0</li>
+	<li>Oracle WebCenter Portal Framework 11gR1 PS3 (11.1.1.4.0)</li>
+	<li>Oracle JDeveloper 11.1.1.4</li>
+	<li>Oracle WebCenter Extension for JDeveloper (11.1.1.4.0)</li>
+</ul>
+	<li><a href="http://www.oracle.com/technetwork/middleware/tuxedo/downloads/index.html">Oracle Tuxedo Web Application Server Demo V</a></li>
+<ul>
+	<li>Oracle Linux 5.6</li>
+	<li>Oracle Tuxedo 11gR1 PS1 1 1(1.1.1.2.0)</li>
+	<li>Oracle SALT 11gR1 (11.1.1.2.2)</li>
+	<li>Oracle TSAM 11gR1 (11.1.1.2.0)</li>
+	<li>Oracle Database XE 10.2</li>
+	<li>PHP 5.3.6, xDebug extension</li>
+	<li>Apache HTTP Server 2.2.17</li>
+	<li>NetBeans PHP IDE 7.0 Beta</li>
+	<li>JDK 1.6 +</li>
+</ul>
+	<li><a href="http://www.oracle.com/technetwork/middleware/bi-foundation/obiee-samples-167534.html">Oracle Business Intelligence Enterprise Edition Plus VM</a></li>
+<ul>
+	<li>Oracle Database 11g Release 2</li>
+	<li>Oracle TimesTen</li>
+	<li>Essbase Server</li>
+	<li>Access Provisioning Services</li>
+	<li>OBIEE 11.1.1.5 with BI Composer configured SampleApp 10722</li>
+	<li>Oracle JDev</li>
+	<li>Oracle SQL Developer</li>
+	<li>Oracle Internet Directory</li>
+</ul>
+	<li><a href="http://www.oracle.com/technetwork/middleware/soasuite/learnmore/vmsoa-172279.html">SOA &amp; BPM Development VM</a></li>
+<ul>
+	<li>Oracle Linux 5</li>
+	<li>Oracle Database XE 10.2</li>
+	<li>Oracle WebLogic Server 10.3.3.0</li>
+	<li>Oracle SOA Suite 11g R1 PS2</li>
+	<li>Oracle BPM Suite 11g R1 PS2 (with bundle patch #1)</li>
+	<li>Oracle BAM 11g R1 PS2</li>
+	<li>Oracle B2B 11g R1 PS2</li>
+	<li>Oracle JDeveloper 11.1.1.3</li>
+</ul>
+	<li><a href="http://www.zend.com/en/products/server/virtualbox">Enterprise PHP Development VM (Provided and supported by Zend)</a></li>
+<ul>
+	<li>Oracle Linux 5.7</li>
+	<li>Zend Server 5.5</li>
+	<li>Oracle Database XE 11.2</li>
+</ul>
+</ul>
+&nbsp;</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/desarrollador/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Desarrollador
+      </a>
+        <a href="/tags/developer/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Developer
+      </a>
+        <a href="/tags/linux/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Linux
+      </a>
+        <a href="/tags/java/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Java
+      </a>
+        <a href="/tags/programador/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Programador
+      </a>
+        <a href="/tags/programmer/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Programmer
+      </a>
+        <a href="/tags/solaris/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Solaris
+      </a>
+        <a href="/tags/virtualbox/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Virtualbox
+      </a>
+        <a href="/tags/oracle/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Oracle
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

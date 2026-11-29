@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Documentation on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/documentation/</link>
+		<description>Recent content in Documentation on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 28 Jun 2010 03:05:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/documentation/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo sacarle el máximo partido a tu cuenta de Gmail</title>
+				<link>https://www.cyberhades.com/2010/06/28/como-sacarle-el-maximo-partido-a-tu-cuenta-de-gmail/</link>
+				<pubDate>Mon, 28 Jun 2010 03:05:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/28/como-sacarle-el-maximo-partido-a-tu-cuenta-de-gmail/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;gmail&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gmail_pdf_4740336315_o_opt.png&#34; alt=&#34;&#34; width=&#34;464&#34; height=&#34;230&#34; /&gt;&lt;/p&gt;&#xA;Si no eres usuario de Gmail, lo mismo esta entrada no te interesa o lo mismo que te hace cambiar de idea y crearte una cuenta en Gmail.&#xA;&lt;p&gt;En la web de &lt;a href=&#34;http://www.makeuseof.com/&#34;&gt;Makeuseof&lt;/a&gt; han publicado un &lt;a href=&#34;http://manuals.makeuseof.com.s3.amazonaws.com/gmail-guide.pdf&#34;&gt;documento PDF&lt;/a&gt; de 34 páginas, cuyo contenido copio a continuación:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;The history of Gmail and how it began&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Why you should choose Gmail over another email provider&lt;/li&gt;&#xA;&#x9;&lt;li&gt;How to use Gmail, manage and organize your emails&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Getting the most out of Gmail&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Instructions on how to use Gmail with other email providers&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Links to best Gmail tips and hacks.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Access Gmail on a mobile device&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Gmail Buzz&lt;/li&gt;&#xA;&#x9;&lt;li&gt;And much more…&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>El gobierno del Reino Unido libera documentación sobre OVNIs</title>
+				<link>https://www.cyberhades.com/2010/02/25/el-gobierno-del-reino-unido-libera-documentacion-sobre-ovnis/</link>
+				<pubDate>Thu, 25 Feb 2010 04:28:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/25/el-gobierno-del-reino-unido-libera-documentacion-sobre-ovnis/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12343  aligncenter&#34; title=&#34;ufos&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/ufos.jpg&#34; alt=&#34;&#34; width=&#34;622&#34; height=&#34;130&#34; /&gt;&lt;/p&gt;&#xA;En &lt;a href=&#34;http://ufos.nationalarchives.gov.uk/&#34;&gt;este enlace&lt;/a&gt; podemos acceder a varios ficheros (PDF) con documentación sobre casos relacionados sobre OVNIs ocurridos entre los años 1994 y 2000. Según comentan en dicha página, debido al tamaño de los documentos, recomiendan que antes de abrirlos los descargues a tu ordenador.</description>
+			</item>
+			<item>
+				<title>Documentación sobre los protocolos de Windows Server</title>
+				<link>https://www.cyberhades.com/2010/01/26/documentacion-sobre-los-protocolos-de-windows-server/</link>
+				<pubDate>Tue, 26 Jan 2010 05:24:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/26/documentacion-sobre-los-protocolos-de-windows-server/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-11680  aligncenter&#34; title=&#34;windows_server&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/windows_server.jpg&#34; alt=&#34;&#34; width=&#34;463&#34; height=&#34;404&#34; /&gt;&lt;/p&gt;&#xA;Pues eso mismo, desde &lt;a href=&#34;http://download.microsoft.com/download/a/e/6/ae6e4142-aa58-45c6-8dcf-a657e5900cd3/Windows_Server_Protocols.zip&#34;&gt;este&lt;/a&gt; enlace, Microsoft nos brinda un archivo comprimido .zip (148 MB) con un total de 163 ficheros PDF de documentación sobre los protocolos implementados en Windows Server.</description>
+			</item>
+	</channel>
+</rss>

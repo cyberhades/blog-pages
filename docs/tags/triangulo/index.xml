@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Triangulo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/triangulo/</link>
+		<description>Recent content in Triangulo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Jan 2012 05:31:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/triangulo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF #nullcon 2012: Programación 2</title>
+				<link>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-programacion-2/</link>
+				<pubDate>Mon, 30 Jan 2012 05:31:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-programacion-2/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;nullcon1.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En el segundo nivel de está categoría se nos pedía la suma los términos medios de las primeras 1337 del &lt;a href=&#34;http://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_Pascal&#34;&gt;triángulo de Pascal&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Pues nada vistazo a la wikipedia, problema conocido, seguro que alguien ha escrito el &lt;a href=&#34;http://en.literateprograms.org/Pascal&#39;s_Triangle_(Ruby)&#34;&gt;algoritmo en Ruby&lt;/a&gt;, lo bajo, lo modifico, quedándome de esta forma:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: ruby&#34;&gt;#!/usr/bin/env ruby&#xA;&#xA;def pascal(n)&#xA;  p=[1]&#xA;  sum = 0&#xA;  while(p.length&amp;lt;n)&#xA;#    puts p.join(&#34; &#34;)&#xA;    p.join(&#34; &#34;)&#xA;    p=Array.new(p.length+1) {|i| &#xA;      a=i0 ? p[i-1] : 0&#xA;      a+b&#xA;    }&#xA;    if p.length.odd?&#xA;      sum = sum + p[p.length()/2] &#xA;    end &#xA;  end&#xA;  return sum+1&#xA;end&#xA;&#xA;puts &#34;sum: &#34; + pascal(1337).to_s&lt;/pre&gt;&#xA;&lt;p&gt;Y cuyo resultado al ejecutarlo y por lo tanto nuestro flag:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Er docu der finde: El legado de Pitágoras</title>
+				<link>https://www.cyberhades.com/2011/07/15/er-docu-der-finde-el-legado-de-pitagoras/</link>
+				<pubDate>Fri, 15 Jul 2011 16:02:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/15/er-docu-der-finde-el-legado-de-pitagoras/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Parte 1/3&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;500&#34; height=&#34;330&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.megavideo.com/v/2R4R3TA45d054a71cc2a9186f4a3c3081506271f2&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.megavideo.com/v/2R4R3TA45d054a71cc2a9186f4a3c3081506271f2&#34; type=&#34;application/x-shockwave-flash&#34; allowfullscreen=&#34;true&#34; width=&#34;500&#34; height=&#34;330&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Parte 2/3&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;500&#34; height=&#34;330&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.megavideo.com/v/HCBW3QHS7e78dbb5fcc52480d2a0a295c79df65b2&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.megavideo.com/v/HCBW3QHS7e78dbb5fcc52480d2a0a295c79df65b2&#34; type=&#34;application/x-shockwave-flash&#34; allowfullscreen=&#34;true&#34; width=&#34;500&#34; height=&#34;330&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Parte 3/3&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;500&#34; height=&#34;330&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://www.megavideo.com/v/VUK9YINH8499981cde7c8acca3e0b54ff399ec982&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed src=&#34;http://www.megavideo.com/v/VUK9YINH8499981cde7c8acca3e0b54ff399ec982&#34; type=&#34;application/x-shockwave-flash&#34; allowfullscreen=&#34;true&#34; width=&#34;500&#34; height=&#34;330&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

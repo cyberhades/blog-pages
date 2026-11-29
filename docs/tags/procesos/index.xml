@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Procesos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/procesos/</link>
+		<description>Recent content in Procesos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Feb 2013 14:00:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/procesos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Manejando servicios con PowerShell</title>
+				<link>https://www.cyberhades.com/2013/02/02/manejando-servicios-con-powershell/</link>
+				<pubDate>Sat, 02 Feb 2013 14:00:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/02/manejando-servicios-con-powershell/</guid>
+				<description>&lt;img alt=&#34;Manage-Services-with-PowerShell-get-service&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/manage-services-with-powershell-get-service_8436440222_o_opt.png&#34; width=&#34;620&#34; height=&#34;490&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En la web de &lt;a href=&#34;http://4sysops.com&#34;&gt;4SysOps&lt;/a&gt;, han creado una serie de &lt;strong&gt;5 artículos en los cuales nos explican cómo controlar, visualizar y manejar los &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_service&#34;&gt;servicios&lt;/a&gt; de Windows&lt;/strong&gt; desde la consola &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_PowerShell&#34;&gt;PowerShell&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Puede que controlar los servicios desde una ventana de comandos como PowerShell te parezca muy complicado, pero en estos artículos nos muestran que no. La mayoría son comandos directos, sin utilizar ningún script (sí que usa&lt;a href=&#34;http://en.wikipedia.org/wiki/Pipeline_(computing)&#34;&gt;&lt;em&gt; pipes&lt;/em&gt;&lt;/a&gt;) , fáciles de entender.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>10 comandos útiles para manejar los procesos desde la consola Linux</title>
+				<link>https://www.cyberhades.com/2012/03/05/10-comandos-utiles-para-manejar-los-procesos-desde-la-consola-linux/</link>
+				<pubDate>Mon, 05 Mar 2012 17:00:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/05/10-comandos-utiles-para-manejar-los-procesos-desde-la-consola-linux/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;htop by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/htop_6809247908_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/htop_6809247908_o_opt.png&#34; alt=&#34;htop&#34; width=&#34;620&#34; height=&#34;352&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Comando &lt;strong&gt;htop&lt;/strong&gt;, imagen de &lt;a href=&#34;http://www.howtogeek.com/107217/how-to-manage-processes-from-the-linux-terminal-10-commands-you-need-to-know/&#34;&gt;HowToGeek&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Artículo de&lt;a href=&#34;http://www.howtogeek.com/107217/how-to-manage-processes-from-the-linux-terminal-10-commands-you-need-to-know/&#34;&gt; HTG&lt;/a&gt; &lt;strong&gt;donde nos muestran algunos de los comandos (seguro que los conocéis casi todos pero nunca viene mal recordarlos) para manejar los procesos desde la consola Linux&lt;/strong&gt;. Desde &#34;&lt;em&gt;matarlos&lt;/em&gt;&#34;, mostrarlos en pantalla o cambiar su nivel de prioridad son sólo algunas de las operaciones que puedes realizar con estos comandos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Voy a intentar  resumir y traducir el artículo:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>YAPM: ¿mejor que Process Explorer de SysInternals?</title>
+				<link>https://www.cyberhades.com/2010/03/06/yapm-%c2%bfmejor-que-process-explorer-de-sysinternals/</link>
+				<pubDate>Sat, 06 Mar 2010 11:25:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/06/yapm-%c2%bfmejor-que-process-explorer-de-sysinternals/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12558 aligncenter&#34; title=&#34;YetAnotherProcessMonitor&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/YetAnotherProcessMonitor.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;298&#34; /&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&#xA;&lt;p&gt;Todos conocemos el &lt;a href=&#34;http://www.cyberhades.com/2008/03/29/process-explorer-no-podras-vivir-sin-el-nunca-mas/&#34;&gt;Process Explorer de SysInternals &lt;/a&gt;(herramienta fundamental e imprescindible para analizar tu sistema), pues en &lt;a href=&#34;http://4sysops.com/archives/free-yapm-yet-another-remote-process-monitor/&#34;&gt;4SysOps&lt;/a&gt; nos comentan que &lt;a href=&#34;http://yaprocmon.sourceforge.net/&#34;&gt;YAPM &lt;/a&gt;(gratuito) incluso es mejor &amp;hellip; pero eso tienen que demostrarlo.&lt;/p&gt;&#xA;&lt;p&gt;Vamos a ver alguna de sus características:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Mejor diseño de los botones e interface&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Control de procesos en equipos remotos (vía &lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_Management_Instrumentation&#34;&gt;WMI &lt;/a&gt;ó servidor YAPM propio)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;No sólo podrás monitorizar procesos, también tareas, trabajos y servicios (task, jobs &amp;amp; services).&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Varios métodos de matar (kill) un proceso y sus hilos.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Ver dependencias, podrás ver las &lt;a href=&#34;http://es.wikipedia.org/wiki/Dll&#34;&gt;DLL&lt;/a&gt; de las que depende un proceso. Sólo funciona en Vista y XP, pero no en Windows 7.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Método avanzado de búsqueda.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Monitor de red integrado, ideal para saber qué procesos tiene alguna conexión establecida.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Yo de momento tengo los dos, pero me está gustando este &lt;strong&gt;YAPM&lt;/strong&gt;.&#xA;&lt;p&gt;Descárgalo de su web oficial &lt;a href=&#34;http://yaprocmon.sourceforge.net/&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

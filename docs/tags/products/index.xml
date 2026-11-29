@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Products on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/products/</link>
+		<description>Recent content in Products on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 27 Jan 2011 15:10:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/products/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>La tabla periódica de Google</title>
+				<link>https://www.cyberhades.com/2011/01/27/la-tabla-periodica-de-google/</link>
+				<pubDate>Thu, 27 Jan 2011 15:10:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/27/la-tabla-periodica-de-google/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;google_tabla_periodica.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/google_tabla_periodicapng_5392495299_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/google_tabla_periodicapng_5392495299_o_opt.png&#34; alt=&#34;google_tabla_periodica.png&#34; width=&#34;341&#34; height=&#34;365&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Google ha agrupado en forma de tabla periódica todas las APIs y productos para desarrolladores. Una idea genial. Sólo tienes que abrir este &lt;a href=&#34;http://code.google.com/more/table/&#34;&gt;enlace&lt;/a&gt; y hacer click sobre el &#34;elemento&#34; de dicha tabla que te interese.&#xA;&lt;p&gt;Very neat!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

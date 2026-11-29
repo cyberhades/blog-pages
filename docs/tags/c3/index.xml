@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>C3 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/c3/</link>
+		<description>Recent content in C3 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 30 Dec 2010 12:45:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/c3/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Video completo de la conferencia Console Hacking en el C3</title>
+				<link>https://www.cyberhades.com/2010/12/30/video-completo-de-la-conferencia-console-hacking-en-el-c3/</link>
+				<pubDate>Thu, 30 Dec 2010 12:45:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/30/video-completo-de-la-conferencia-console-hacking-en-el-c3/</guid>
+				<description>&lt;p&gt;Un grupo llamado &lt;strong&gt;&amp;rsquo;&lt;a href=&#34;http://fail0verflow.com/&#34;&gt;fail0verflow&lt;/a&gt;&lt;/strong&gt;&amp;quot; ha revelado &lt;a href=&#34;http://www.cyberhades.com/2010/12/28/27th-chaos-communication-congress-c3-en-berlin/&#34;&gt;en el C3 &lt;/a&gt;que &lt;strong&gt;ya tienen las claves privadas de la consola PS3&lt;/strong&gt;, por lo tanto ya podemos generar cualquier software y luego ejecutarlo. Además anunciaron que tienen una forma de&lt;strong&gt; hacer jailbreak a la PS3 sin necesidad de ningún usb u otro sistema externo (dongle)&lt;/strong&gt;. Todos estos exploits &lt;span style=&#34;text-decoration: underline;&#34;&gt;afectan incluso a la última versión del firmware, la v3.55&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Estos son los videos (en tres partes) de la conferencia:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>27th Chaos Communication Congress (C3) en Berlín</title>
+				<link>https://www.cyberhades.com/2010/12/28/27th-chaos-communication-congress-c3-en-berlin/</link>
+				<pubDate>Tue, 28 Dec 2010 00:41:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/28/27th-chaos-communication-congress-c3-en-berlin/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;27th-Chaos-Communication-Congress by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/27th-chaos-communication-congress_5298446270_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/27th-chaos-communication-congress_5298446270_o_opt.jpg&#34; alt=&#34;27th-Chaos-Communication-Congress&#34; width=&#34;394&#34; height=&#34;281&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Siempre he querido ir a este congreso, este año tampoco ha podido ser pero intentaré ir el próximo.&#xA;&lt;p&gt;Del &lt;strong&gt;27 al 30 de Diciembre&lt;/strong&gt; se celebra en Berlín el&lt;strong&gt; C3 &lt;/strong&gt;organizado por el mítico &lt;a href=&#34;http://es.wikipedia.org/wiki/Chaos_Computer_Club&#34;&gt;Chaos Computer Club&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://events.ccc.de/category/27c3/&#34;&gt;Web oficial&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://events.ccc.de/congress/2010/Fahrplan/index.en.html&#34;&gt;Lista de conferencias.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Más información en &lt;a href=&#34;http://www.securitybydefault.com/2010/12/comienza-el-27th-chaos-communication.html&#34;&gt;SecurityByDefault&lt;/a&gt; y estaremos atentos a todo el material que se vaya publicando.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

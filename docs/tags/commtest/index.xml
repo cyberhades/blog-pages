@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Commtest on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/commtest/</link>
+		<description>Recent content in Commtest on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 07 Apr 2011 11:40:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/commtest/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CommTest, aplicación gratuita para comprobar la velocidad de la red</title>
+				<link>https://www.cyberhades.com/2011/04/07/commtest-aplicacion-gratuita-para-comprobar-la-velocidad-de-la-red/</link>
+				<pubDate>Thu, 07 Apr 2011 11:40:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/07/commtest-aplicacion-gratuita-para-comprobar-la-velocidad-de-la-red/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Test_network_speed__ComTest_thumb by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/test_network_speed__comtest_thumb_5597754374_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/test_network_speed__comtest_thumb_5597754374_o_opt.png&#34; alt=&#34;Test_network_speed__ComTest_thumb&#34; width=&#34;441&#34; height=&#34;218&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Simple aplicación para &lt;strong&gt;medir la velocidad de la red entre dos ordenadores&lt;/strong&gt;. Sólo tienes que ejecutarla en cada uno de ellos (es portable)  y luego &lt;strong&gt;dar la IP de cada una &lt;/strong&gt;(ó el nombre de máquina en dominio). &lt;span style=&#34;text-decoration: underline;&#34;&gt;El puerto 65000 &lt;/span&gt;debe de estar abierto en el cortafuegos para poder realizar la prueba.&lt;/p&gt;&#xA;&lt;p&gt;Una vez conectado, empezará a enviar datos y nos dará la transferencia en KB/s y también la latencia.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

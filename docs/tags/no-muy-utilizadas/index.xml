@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>No Muy Utilizadas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/no-muy-utilizadas/</link>
+		<description>Recent content in No Muy Utilizadas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 31 Jul 2012 12:15:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/no-muy-utilizadas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Algunas instrucciones útiles de la línea de comandos en Windows que no se suelen utilizar</title>
+				<link>https://www.cyberhades.com/2012/07/31/algunas-instrucciones-utiles-de-la-linea-de-comandos-en-windows-que-no-se-suelen-utilizar/</link>
+				<pubDate>Tue, 31 Jul 2012 12:15:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/31/algunas-instrucciones-utiles-de-la-linea-de-comandos-en-windows-que-no-se-suelen-utilizar/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/10cmdtools4_7683368792_o_opt.gif&#34; alt=&#34;10cmdtools4&#34; width=&#34;638&#34; height=&#34;217&#34; /&gt;&#xA;&lt;p&gt;Entre &lt;a href=&#34;http://www.howtogeek.com/119386/5-windows-command-prompt-tricks-you-probably-dont-know/&#34;&gt;HowToGeek&lt;/a&gt; y algunos comandos de &lt;a href=&#34;http://www.watchingthenet.com/top-10-windows-command-prompt.html&#34;&gt;WatchingTheNet&lt;/a&gt; hemos recopilado estas &lt;strong&gt;instrucciones (y formas de utilizar) de la línea de comandos bastantes útiles&lt;/strong&gt; (y que realmente no utilizamos frecuentemente):&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;Enviar la salida de un comando al portapapeles:&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;[sourcecode languaje=&amp;ldquo;bash&amp;rdquo;]&#xA;ipconfig | clip&#xA;[/sourcecode]&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Abrir la línea de comandos desde una carpeta:&lt;/span&gt;&lt;/strong&gt;&#xA;Botón derecho sobre la carpeta y desde allí abrir línea de comandos:&#xA;&lt;a title=&#34;image243 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image243_7683368702_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/image243_7683368702_o_opt.png&#34; alt=&#34;image243&#34; width=&#34;500&#34; height=&#34;227&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;Historial de comandos ejecutados:&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

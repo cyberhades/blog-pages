@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Speed Up on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/speed-up/</link>
+		<description>Recent content in Speed Up on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 10 Jul 2009 21:15:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/speed-up/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Acelera el arranque de Firefox 3.5 en Windows</title>
+				<link>https://www.cyberhades.com/2009/07/10/acelera-el-arranque-de-firefox-35-en-windows/</link>
+				<pubDate>Fri, 10 Jul 2009 21:15:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/10/acelera-el-arranque-de-firefox-35-en-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6912  aligncenter&#34; title=&#34;firefox3_5cola&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/06/firefox3_5cola.jpg&#34; alt=&#34;firefox3_5cola&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Según leo en &lt;a href=&#34;http://lifehacker.com/5311669/speed-up-firefox-35-start+up-on-windows&#34;&gt;lifehacker&lt;/a&gt; cuando Firefox 3.5 arranca hace algún tipo de operación aleatoria con los datos temporales, históricos y documentos recientes. La razón parece estar relacionada con la seguridad de alguna manera. Aunque según parece este comportamiento ha sido &lt;a href=&#34;https://bugzilla.mozilla.org/show_bug.cgi?id=501605&#34;&gt;reportado como un error&lt;/a&gt;.&#xA;De cualquier manera y mientras que esto no se soluciona, borrando los datos de las siguientes carpetas, ayuda a reducir el tiempo de arranque:&#xA;C:\Documents and Settings*user*\Local Settings\History&#xA;C:\Documents and Settings*user*\Local Settings\Temporary Internet Files&#xA;C:\Documents and Settings*user*\My Recent Documents&#xA;C:\Documents and Settings*user*\Temp\&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

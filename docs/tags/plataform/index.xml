@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Plataform on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/plataform/</link>
+		<description>Recent content in Plataform on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 25 Mar 2010 16:53:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/plataform/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Póster del framework .NET</title>
+				<link>https://www.cyberhades.com/2010/03/25/poster-del-framework-net/</link>
+				<pubDate>Thu, 25 Mar 2010 16:53:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/25/poster-del-framework-net/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12959  aligncenter&#34; title=&#34;Microsoft-.NET-logo-white.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/Microsoft-.NET-logo-white.png.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;320&#34; /&gt;&lt;/p&gt;&#xA;Para aquellos que estéis inmersos en la programación bajo la plataforma .NET o tengáis intención de empezar con ella, aquí os dejo algunos enlaces a varios póster de referencia de distintas versiones de dicha plataforma:&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://abdulmoniem.files.wordpress.com/2010/03/dotnetfx20poster.jpg&#34;&gt;.NET 2.0&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://abdulmoniem.files.wordpress.com/2010/03/net35_namespaces_poster_lores.pdf&#34;&gt;.NET 3.5&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://abdulmoniem.files.wordpress.com/2010/03/pdc2008-netfx4.pdf&#34;&gt;.NET 3.5 SP1 + .NET 4.0&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://abdulmoniem.wordpress.com/2010/03/25/net-framework-posters/&#34;&gt;Enlace original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

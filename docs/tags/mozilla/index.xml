@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mozilla on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mozilla/</link>
+		<description>Recent content in Mozilla on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 21 Jun 2011 18:34:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mozilla/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Firefox 5 </title>
+				<link>https://www.cyberhades.com/2011/06/21/firefox-5/</link>
+				<pubDate>Tue, 21 Jun 2011 18:34:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/21/firefox-5/</guid>
+				<description>&lt;a title=&#34;firefox5.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox5jpg_5856727229_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/firefox5jpg_5856727229_o_opt.jpg&#34; alt=&#34;firefox5.jpg&#34; width=&#34;350&#34; height=&#34;316&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;3 meses después de que la fundación Mozilla liberar Firefox 4, ha liberado esta nueva quinta versión.&lt;/p&gt;&#xA;&lt;p&gt;En ésta podremos encontrar muchas mejoras tanto en temas de rendimiento como de estabilidad y seguridad.&lt;/p&gt;&#xA;&lt;p&gt;Entre muchas de sus novedades podemos encontrar:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Implementación de &lt;strong&gt;&lt;a href=&#34;https://developer.mozilla.org/en/CSS/CSS_animations&#34;&gt;animaciones con CSS3&lt;/a&gt;&lt;/strong&gt; con la que los programadores podrán crear aplicaciones mucho más ricas en lo que multimedia se refiere&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cambios en la API de programación&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Nuevos atributos y métodos&lt;/strong&gt; asociados a etiquetas &lt;strong&gt;HTML&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Soporte de &lt;strong&gt;UTF-7 y UTF-32&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;WebGL&lt;/strong&gt; evita la carga de texturas desde otros dominios que no sea el original&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Muchas &lt;strong&gt;mejoras en el Canvas&lt;/strong&gt;, así como en el &lt;strong&gt;DOM&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;No manda&lt;/strong&gt; en la cabecera el campo &lt;strong&gt;Keep-Alive&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Pool de conexiones&lt;/strong&gt; para reusar conexiones previas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mejora en el tratamiento del campo &lt;strong&gt;Content-Disposition&lt;/strong&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Mejoras en la &lt;strong&gt;&lt;a href=&#34;https://developer.mozilla.org/en/Using_the_Web_Console#The_console_object&#34;&gt;consola web&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;a href=&#34;http://hacks.mozilla.org/2011/06/firefox5/&#34;&gt;Entrada&lt;/a&gt; oficial del anuncio, dónde podréis encontrar más información.</description>
+			</item>
+			<item>
+				<title>Code Rush</title>
+				<link>https://www.cyberhades.com/2009/08/10/code-rush/</link>
+				<pubDate>Mon, 10 Aug 2009 12:19:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/10/code-rush/</guid>
+				<description>&lt;p&gt;&lt;object id=&#34;viddler&#34; classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;437&#34; height=&#34;271&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.viddler.com/simple_on_site/90571b61&#34; /&gt;&lt;param name=&#34;name&#34; value=&#34;viddler&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed id=&#34;viddler&#34; type=&#34;application/x-shockwave-flash&#34; width=&#34;437&#34; height=&#34;271&#34; src=&#34;http://www.viddler.com/simple_on_site/90571b61&#34; name=&#34;viddler&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Code Rush es un documental sobre Mozilla, que se grabó por los tiempos de Netscape y que muestra el proceso que les llevó a abrir el código fuente que fue heredado por Firefox.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los temas para Firefox 3.7 también en 3.5</title>
+				<link>https://www.cyberhades.com/2009/07/24/los-temas-para-firefox-3-7-tambien-en-3-5/</link>
+				<pubDate>Fri, 24 Jul 2009 18:47:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/24/los-temas-para-firefox-3-7-tambien-en-3-5/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7423 aligncenter&#34; title=&#34;firefox37themes&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/07/firefox37themes.jpg&#34; alt=&#34;firefox37themes&#34; width=&#34;448&#34; height=&#34;301&#34; /&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Foto LifeHacker&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para Firefox 3.7 el equipo de desarrolladores ha creado&lt;a href=&#34;http://lifehacker.com/5319301/mozilla-releases-initial-design-mockups-for-firefox-37&#34;&gt; mockup&lt;/a&gt;, un motor para crear temas. Mientras esperamos que salga Firefox 3.7, podemos ya ir viendo y probando estos fantásticos temas para nuestra &lt;a href=&#34;http://www.mozilla-europe.org/es/firefox/&#34;&gt;actual versión 3.5&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Sólo tenemos que habilitar &lt;a href=&#34;http://www.neowin.net/forum/index.php?showtopic=746714&#34;&gt;All-Glass Firefox extension&lt;/a&gt; para los efectos Aero, &lt;a href=&#34;https://addons.mozilla.org/en-US/firefox/addon/3895&#34;&gt;Personal Menu extension&lt;/a&gt; para ocultar la barra de menus y añadir el botón de herramientas (tool), el&lt;a href=&#34;https://addons.mozilla.org/en-US/firefox/addon/2108&#34;&gt; Stylish extension&lt;/a&gt; y luego llevar todos los temas mockup *.jar a la&lt;strong&gt; ventana de add-ons&lt;/strong&gt; para instalarlos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>10 características del nuevo FireFox 3.5</title>
+				<link>https://www.cyberhades.com/2009/06/20/10-caracteristicas-del-nuevo-firefox-35/</link>
+				<pubDate>Sat, 20 Jun 2009 22:26:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/06/20/10-caracteristicas-del-nuevo-firefox-35/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;img class=&#34;size-full wp-image-6912 aligncenter&#34; title=&#34;firefox3_5cola&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/06/firefox3_5cola.jpg&#34; alt=&#34;firefox3_5cola&#34; width=&#34;216&#34; height=&#34;215&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aún en fase de desarrollo, esta nueva versión &lt;span style=&#34;text-decoration: underline;&#34;&gt;traerá una serie de cambios muy interesantes&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #888888;&#34;&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;1&lt;/span&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;0. Restaurar ventanas cerradas.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;9. &amp;ldquo;Forget this site&amp;rdquo;, elimina la información de una dirección en concreto.&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;8. Desplazar pestañas, ahora podrás sacar una pestaña del navegador como si fuera otra ventana nueva.&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;span style=&#34;color: #ff9900;&#34;&gt;7. Mejoras en las sugerencias de la barra de navegación, para acelerar y completar lo que has escrito.&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

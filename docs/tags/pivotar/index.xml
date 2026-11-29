@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pivotar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pivotar/</link>
+		<description>Recent content in Pivotar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 26 Mar 2017 22:00:59 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pivotar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Técnicas de pivote para el Equipo Rojo</title>
+				<link>https://www.cyberhades.com/2017/03/26/tecnicas-pivote-atacantes/</link>
+				<pubDate>Sun, 26 Mar 2017 22:00:59 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/26/tecnicas-pivote-atacantes/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pivotingpng_33672660745_o_opt.png&#34; alt=&#34;Pivoting&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;El equipo rojo es el encargado de atacar la infraestructura objetivo. Aparte de la parte de recogida de información y demás, el primer reto es el penetrar en la red de alguna forma, ya sea aprovechando alguna vulnerabilidad en una aplicación web o algún otro sistema, a través de técnicas de ingeniería social, etc.&#xA;Una vez dentro el objetivo es comprometer la red llegando a los servidores que controlan la misma. Para ello, el atacante primero debe conocer y tener una buena visibilidad de la red en sí. La forma en que esto se lleva a cabo es &amp;ldquo;pivotando&amp;rdquo; o &amp;ldquo;moviéndose lateralmente&amp;rdquo;. Esto es, desde el sistema o sistemas que tenemos comprometidos, empezar a explorar la red e ir saltando y mapeando su infraestructura. Esta tarea puede ser más o menos fácil dependiendo de la arquitectura de dicha red: segmentación, cortafuegos, etc.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

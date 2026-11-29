@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>PhpMyAdmin on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/phpmyadmin/</link>
+		<description>Recent content in PhpMyAdmin on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2009 12:27:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/phpmyadmin/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>WampServer para crear tu servidor web</title>
+				<link>https://www.cyberhades.com/2009/12/22/wampserver-para-crear-tu-servidor-web/</link>
+				<pubDate>Tue, 22 Dec 2009 12:27:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/22/wampserver-para-crear-tu-servidor-web/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/WampServer.gif&#34;&gt;&lt;img class=&#34;size-full wp-image-10765 alignnone&#34; title=&#34;WampServer&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/WampServer.gif&#34; alt=&#34;&#34; width=&#34;281&#34; height=&#34;289&#34; /&gt;&lt;/a&gt;&lt;/p&gt; &lt;p style=&#34;text-align: justify;&#34;&gt;Esta es simplemente una opción de software frente a otros como Appserv pero ésta instalación es considerada mejor y más sencilla bajo windows. Tendrás Apache, PHP, MySQL y phpMyAdmin (gestor de base de datos) funcionando en tu equipo.&lt;/p&gt; &lt;p style=&#34;text-align: justify;&#34;&gt;En el proceso de instalación se crea una carpeta en tu disco duro, por defecto &lt;strong&gt;wamp \ www&lt;/strong&gt;, en la que se albergarán todos los archivos de tu sitio. Si quieres cambiar la ubicación de esta carpeta, puedes hacerlo desde la opción &lt;strong&gt;www directory&lt;/strong&gt; en los menús de configuración de &lt;strong&gt;WampServer&lt;/strong&gt;. Para acceder a tu sitio web sólo tienes que escribir en la barra de direcciones de tu navegador &lt;strong&gt;http://localhost&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

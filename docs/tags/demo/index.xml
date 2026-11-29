@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Demo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/demo/</link>
+		<description>Recent content in Demo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 26 Aug 2013 21:56:49 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/demo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Disponible el código fuente de la mítica demo &#34;Second Reality&#34; de Future Crew &#43; análisis del mismo</title>
+				<link>https://www.cyberhades.com/2013/08/26/disponible-el-codigo-fuente-de-la-mitica-demo-second-reality-de-future-crew-analisis-del-mismo/</link>
+				<pubDate>Mon, 26 Aug 2013 21:56:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/26/disponible-el-codigo-fuente-de-la-mitica-demo-second-reality-de-future-crew-analisis-del-mismo/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;Antes de empezar, vamos a deleitarnos otra vez con &lt;strong&gt;la mejor demostración gráfica de todos los tiempos&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;httpv://youtu.be/rFv7mHTf0nA&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Second_Reality&#34;&gt;Second Reality &lt;/a&gt;fue una &#34;&lt;a class=&#34;vt-p&#34; href=&#34;http://es.wikipedia.org/wiki/Demoscene&#34;&gt;&lt;em&gt;demo&lt;/em&gt;&lt;/a&gt;&#34; programada por &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Future_Crew&#34;&gt;Future Crew&lt;/a&gt; para la &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Assembly_demo_party&#34;&gt;demoparty &lt;/a&gt;&lt;strong&gt;Assembly 93&lt;/strong&gt;. Después de ganarla pasó a la posteridad por su gran calidad en la programación de efectos gráficos (no falta ni uno) y de la música.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues los chicos de &lt;em&gt;Future Crew&lt;/em&gt; &lt;strong&gt;han celebrado su 20 aniversario&lt;/strong&gt; de la forma que más nos gusta a los &lt;em&gt;geek&lt;/em&gt; como nosotros, &lt;strong&gt;publicando el código fuente original de la demo que puedes descargar &lt;a class=&#34;vt-p&#34; href=&#34;https://github.com/mtuomi/SecondReality&#34;&gt;aquí&lt;/a&gt; &lt;/strong&gt;(el código se publicó el 30 de Julio de este mismo año.). Aunque ya tiene algún tiempo (1993), es interesante analizar la forma en la cual crearon esos fantásticos efectos y aprender de ellos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hartverdrahtet: demostrando lo que pueden hacer 4Kb de código</title>
+				<link>https://www.cyberhades.com/2012/05/11/hartverdrahtet-demostrando-lo-que-pueden-hacer-4kb-de-codigo/</link>
+				<pubDate>Fri, 11 May 2012 18:35:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/11/hartverdrahtet-demostrando-lo-que-pueden-hacer-4kb-de-codigo/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;fractal by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fractal_7177458838_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fractal_7177458838_o_opt.jpg&#34; alt=&#34;fractal&#34; width=&#34;500&#34; height=&#34;279&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este vídeo es la ejecución del programa ganador de la competición PC 4Kb intro  de la party &lt;a href=&#34;http://revision-party.net/&#34;&gt;Revision 2012&lt;/a&gt;, llamado &lt;a href=&#34;http://www.pouet.net/prod.php?which=59086&#34;&gt;Hartverdrahtet&lt;/a&gt; (programado por &lt;em&gt;Akronyme Analogiker&lt;/em&gt;) y &lt;strong&gt;esta maravilla visual no ocupa más de 4096 bytes&lt;/strong&gt; (menos que un documento de Word vacío):&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;httpv://youtu.be/0w_xEUoK79o&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Utiliza &lt;strong&gt;una sola fórmula fractal&lt;/strong&gt; pero incluye efectos de movimiento de cámara. Además incluye música de fondo creada con &lt;a href=&#34;http://4klang.untergrund.net/&#34;&gt;4klang &lt;/a&gt;, un software sintetizador  de música especialmente diseñado para intros de 4 Kb. El código principal y todo el proceso de &#34;&lt;em&gt;shading&lt;/em&gt;&#34; está realizado (o mejor dicho &#34;ofuscado&#34;) con la herramienta &lt;a href=&#34;http://www.ctrl-alt-test.fr/?page_id=7&#34;&gt;Shader Minifier Tool&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CyberHades os desea ¡Feliz Navidad! (a lo retrogeek)</title>
+				<link>https://www.cyberhades.com/2011/12/24/cyberhades-os-desea-%c2%a1feliz-navidad-a-lo-retrogeek/</link>
+				<pubDate>Sat, 24 Dec 2011 11:00:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/24/cyberhades-os-desea-%c2%a1feliz-navidad-a-lo-retrogeek/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/d1cOI_8RnW8?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Ya casi es Navidad, así que nada mejor que una &lt;strong&gt;demo retro (1982) de nuestro querido Commodore 64 para celebrarlo&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.howtogeek.com/99641/download-the-commodore-64-christmas-demo-from-1982/&#34;&gt;HTG&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Unreal Engine 3: Samaritan Demo (espectacular) y algunos recursos de programación</title>
+				<link>https://www.cyberhades.com/2011/03/11/unreal-engine-3-samaritan-demo-espectacular-y-algunos-recursos-de-programacion/</link>
+				<pubDate>Fri, 11 Mar 2011 19:04:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/11/unreal-engine-3-samaritan-demo-espectacular-y-algunos-recursos-de-programacion/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=JuDNTFpshZg[/youtube]&lt;/p&gt;&#xA;&lt;p&gt;El motor gráfico &lt;a href=&#34;http://www.unrealengine.com/&#34;&gt;Unreal Engine 3&lt;/a&gt; se aunció hace unos días en el &lt;a href=&#34;http://www.gdconf.com/&#34;&gt;GDC 2011 &lt;/a&gt;por &lt;strong&gt;Epic Games&lt;/strong&gt;. &lt;/p&gt;&#xA;&lt;p&gt;Esta tecnología ya se usó en juegos como &lt;em&gt;Gears of War &lt;/em&gt;ó&lt;em&gt; Bioshock &lt;/em&gt;y viendo estos gráficos, la mejora es bastante espectacular.&lt;/p&gt;&#xA;&lt;p&gt;Puedes descargar el &lt;a href=&#34;http://es.wikipedia.org/wiki/Kit_de_desarrollo_de_software&#34;&gt;SDK&lt;/a&gt; Beta de Marzo desde &lt;a href=&#34;http://www.udk.com/news-beta-mar2011&#34;&gt;este enlace&lt;/a&gt; por si quieres hacer algunos pinitos en esto de los juegos en 3D. Si eres nuevo en usar esta tecnología, puedes empezar &lt;a href=&#34;http://udn.epicgames.com/Three/DevelopmentKitHome.html&#34;&gt;aquí &lt;/a&gt;y luego echar un vistazo a toda la documentación oficial &lt;a href=&#34;http://www.udk.com/documentation&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Agenda Circling Forth</title>
+				<link>https://www.cyberhades.com/2010/04/06/agenda-circling-forth/</link>
+				<pubDate>Tue, 06 Apr 2010 16:22:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/06/agenda-circling-forth/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://pouet.net/prod.php?which=54603&#34;&gt;Agenda Circling Forth&lt;/a&gt; es una demo creada por &lt;a href=&#34;http://www.fairlight.to/&#34;&gt;Fairlight&lt;/a&gt; y &lt;a href=&#34;http://www.cncd.fi/&#34;&gt;Carillon &amp;amp; Cyberiad&lt;/a&gt;, ganadora de la &lt;a href=&#34;http://pouet.net/party.php?which=450&amp;amp;when=2010&#34;&gt;BreakPoint 2010 party&lt;/a&gt; en la modalidad de PC Demo.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;436&#34; height=&#34;313&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/L5w7Gh7WBjw&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;rel=0&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;436&#34; height=&#34;313&#34; src=&#34;http://www.youtube.com/v/L5w7Gh7WBjw&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;rel=0&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://pouet.net/prod.php?which=54603&#34;&gt;Fuente&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nexus One, vídeos</title>
+				<link>https://www.cyberhades.com/2010/01/02/nexus-one-videos/</link>
+				<pubDate>Sat, 02 Jan 2010 04:17:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/02/nexus-one-videos/</guid>
+				<description>&lt;p&gt;Todo apunta a que el 5 de Enero, Google dará el pistoletazo de salida oficial para el ya conocido Nexus One, del que ya hablamos en su día en &lt;a href=&#34;http://www.cyberhades.com/2009/12/14/nexus-one/&#34;&gt;Cyberhades&lt;/a&gt;. Si tienes pensado en hacerte con uno o simplemente quieres verlo en acción aquí os dejo un par de vídeos. El primero es una impresionante demostración del poder de este terminal y del nuevo Android 2.1, es un vídeo 3D, que como verás no tiene desperdicio. El segundo es un tour por el sistema operativo. Y como también verás la velocidad con la que responde el teléfono a los eventos del usuario es igualmente impresionante.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Demo de Google Chrome OS </title>
+				<link>https://www.cyberhades.com/2009/11/21/demo-de-google-chrome-os/</link>
+				<pubDate>Sat, 21 Nov 2009 01:18:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/21/demo-de-google-chrome-os/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;480&#34; height=&#34;348&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/ANMrzw7JFzA&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;480&#34; height=&#34;348&#34; src=&#34;http://www.youtube.com/v/ANMrzw7JFzA&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Debris, demo espectacular de 177KB</title>
+				<link>https://www.cyberhades.com/2009/10/03/debris-demo-espectacular-de-177kb/</link>
+				<pubDate>Sat, 03 Oct 2009 19:00:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/03/debris-demo-espectacular-de-177kb/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;495&#34; height=&#34;358&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/v0Eg3dBnsHk&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;495&#34; height=&#34;358&#34; src=&#34;http://www.youtube.com/v/v0Eg3dBnsHk&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt; Alucinante &lt;a href=&#34;http://www.cyberhades.com/?s=demoscene&#34;&gt;demo&lt;/a&gt; (llamada &lt;strong&gt;Debris&lt;/strong&gt;) creada por el grupo &lt;a href=&#34;http://www.farb-rausch.com/&#34;&gt;farbrausch&lt;/a&gt; &lt;strong&gt; en 2007&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Tamaño exacto:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;179KB  (183.462 bytes)&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Puedes descargarla desde &lt;a href=&#34;http://www.scene.org/file_dl.php?url=ftp://ftp.scene.org/pub/parties/2007/breakpoint07/demo/fr-041_debris.zip&amp;amp;id=373930&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Esto sí que es arte y matemáticas juntas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Impresionante demo de 4K</title>
+				<link>https://www.cyberhades.com/2009/07/31/impresionante-demo-de-4k/</link>
+				<pubDate>Fri, 31 Jul 2009 13:16:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/31/impresionante-demo-de-4k/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;508&#34; height=&#34;295&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/_YWMGuh15nE&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;508&#34; height=&#34;295&#34; src=&#34;http://www.youtube.com/v/_YWMGuh15nE&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; &lt;strong&gt;Esto sí que es programación extrema&lt;/strong&gt;. Todo &lt;span style=&#34;text-decoration: underline;&#34;&gt;calculado y programado en tiempo real&lt;/span&gt;, podrás ver paisajes helados, agua, montañas e incluso música todo en &lt;strong&gt;&lt;span style=&#34;color: #ff0000;&#34;&gt;4 Kilobytes&lt;/span&gt;&lt;/strong&gt;. Realmente serán más ya que el código se descomprime en la &lt;strong&gt;RAM&lt;/strong&gt; antes de ejecutarse. Pero también es parte del arte de programar estas maravillas el habilitar o crear un buen algoritmo y de descompresión de datos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

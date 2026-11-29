@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Text on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/text/</link>
+		<description>Recent content in Text on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 31 Jul 2012 02:11:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/text/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Street View en modo texto</title>
+				<link>https://www.cyberhades.com/2012/07/31/street-view-en-modo-texto/</link>
+				<pubDate>Tue, 31 Jul 2012 02:11:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/31/street-view-en-modo-texto/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/originalpng_7680830280_o_opt.png&#34; alt=&#34;asciistreetview&#34; /&gt;&#xA;Para los curiosos, &lt;a href=&#34;http://tllabs.io/asciistreetview/&#34;&gt;aquí&lt;/a&gt; podéis navegar por &lt;a href=&#34;http://maps.google.com/help/maps/streetview/&#34;&gt;Google Street View&lt;/a&gt;, pero en modo texto. Tiene toda su gracia.&#xA;Necesitas un navegador moderno que soporte de &lt;a href=&#34;http://blog.chromium.org/2011/07/using-cross-domain-images-in-webgl-and.html&#34;&gt;texturas CORS&lt;/a&gt; (Chrome o Firefox 8 o superior lo soportan). La applicación está escrita en WebGL usando &lt;a href=&#34;http://www.clicktorelease.com/code/street/&#34;&gt;@thespite&#39;s Google Street View Panorama&lt;/a&gt; y &lt;a href=&#34;https://github.com/mrdoob/three.js&#34;&gt;three.js&lt;/a&gt;.&#xA;&lt;p&gt;&lt;a href=&#34;http://gizmodo.com/5930298/ascii+ized-google-street-view-is-a-beautiful-way-to-get-lost&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;&#xA;&lt;!-- #VIMPRESS_TAG# https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2012/07/vimpress_501730cd_mkd.txt vimpress_501730cd_mkd.txt --&gt;</description>
+			</item>
+			<item>
+				<title>Cómo hacer tu propia aventura de texto usando Python</title>
+				<link>https://www.cyberhades.com/2012/05/12/como-hacer-tu-propia-aventura-de-texto-usando-python/</link>
+				<pubDate>Sat, 12 May 2012 09:00:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/12/como-hacer-tu-propia-aventura-de-texto-usando-python/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;zork by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/zork_7178991582_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/zork_7178991582_o_opt.jpg&#34; alt=&#34;zork&#34; width=&#34;471&#34; height=&#34;463&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(El famoso juego &lt;a href=&#34;http://en.wikipedia.org/wiki/Zork&#34;&gt;Zork I&lt;/a&gt; en ejecución)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;... o cómo aprender Python creando una aventura de texto.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En principio puede parecer un poco extraño programar una aventura de texto en estos días con esos espectaculares juegos con gráficos 3D alucinantes. Pero si eres tan viejuno como yo, recordarás esa magia de los juegos de texto (también llamados &#34;&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Aventura_conversacional&#34;&gt;conversacionales&lt;/a&gt;&lt;/em&gt;&#34; ó &lt;a href=&#34;http://en.wikipedia.org/wiki/MUD&#34;&gt;MUDs&lt;/a&gt;) los cuales algunos tenían gráficos estáticos, pero &lt;strong&gt;otros eran puro texto y nada más&lt;/strong&gt;. Estos juegos se acercan mucho a los juegos de rol, donde la imaginación hace el trabajo en vez de la&lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Unidad_de_procesamiento_gr%C3%A1fico&#34;&gt; GPU&lt;/a&gt;&lt;/em&gt; ;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>19 años del mensaje de texto (Inforgrafía)</title>
+				<link>https://www.cyberhades.com/2012/02/16/19-anos-del-mensaje-de-texto-inforgrafia/</link>
+				<pubDate>Thu, 16 Feb 2012 17:11:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/16/19-anos-del-mensaje-de-texto-inforgrafia/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.tatango.com/blog/history-of-text-messaging-timeline-wide&#34; &gt;&lt;img src=&#34;http://www.tatango.com/blog/wp-content/uploads/2011/11/History-of-Text-Messaging-Timeline.png&#34; alt=&#34;History of Text Messaging Timeline&#34;&gt;&lt;/a&gt;&lt;br /&gt;Source:  &lt;a href=&#34;http://www.tatango.com&#34;  target=&#34;_blank&#34;&gt; Tatango SMS Marketing&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Aprende Vim de forma progresiva</title>
+				<link>https://www.cyberhades.com/2011/08/30/aprende-vim-de-forma-progresiva/</link>
+				<pubDate>Tue, 30 Aug 2011 05:12:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/30/aprende-vim-de-forma-progresiva/</guid>
+				<description>&lt;a title=&#34;success_vim.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/success_vimjpg_6095471724_o_opt.jpg&#34;&gt;&#xA;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/success_vimjpg_6095471724_o_opt.jpg&#34; alt=&#34;success_vim.jpg&#34; width=&#34;309&#34; height=&#34;339&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El único motivo por el que tengo &lt;a href=&#34;http://i.imgur.com/1c9y0.png&#34;&gt;este fondo de escritorio&lt;/a&gt;, es por los comandos de &lt;a href=&#34;http://www.vim.org/&#34;&gt;Vim&lt;/a&gt;. Yo era de la escuela de &lt;a href=&#34;http://www.gnu.org/software/emacs/&#34;&gt;Emacs&lt;/a&gt;, pero ahora cuando tengo que editar un fichero de texto de forma rápida uso &lt;a href=&#34;http://www.nano-editor.org/&#34;&gt;nano&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Pero no puedo dejar de reconocer que el editor de texto que todo administrador de sistemas *nix debe conocer es &lt;a href=&#34;http://es.wikipedia.org/wiki/Vi&#34;&gt;Vi&lt;/a&gt;, porque es el único que aparece en todos o casi todos por defecto.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Computer Adventure Games, el documental</title>
+				<link>https://www.cyberhades.com/2010/10/21/computer-adventure-games-el-documental/</link>
+				<pubDate>Thu, 21 Oct 2010 13:18:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/21/computer-adventure-games-el-documental/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;mainsel by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mainsel_5101559677_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mainsel_5101559677_o_opt.png&#34; alt=&#34;mainsel&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Con recursos como sonido, vídeo y capacidad de proceso muy limitados, salió a flote a principio de los 80s una industria totalmente nueva con la creación de juegos de aventuras en modo texto. Éstos eran como un libro viviente que usaban el procesador gráfico más potente del mundo: la mente humana.&#xA;&lt;p&gt;Estos juegos describían un lugar, una situación determinada y te daba varias opciones de que hacer y dependiendo de la decisión que tomaras la aventura iba cambiando y tomando otro rumbo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>UML mediante textos y frases</title>
+				<link>https://www.cyberhades.com/2009/09/01/uml-mediante-textos-y-frases/</link>
+				<pubDate>Tue, 01 Sep 2009 14:37:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/01/uml-mediante-textos-y-frases/</guid>
+				<description>&lt;p&gt;Leo en &lt;a href=&#34;http://www.astracanada.net&#34;&gt;astracanada&lt;/a&gt; un interesante &lt;a href=&#34;http://www.astracanada.net/2009/08/31/modelo-y-crea-diagramas-mediante-textos-y-frases/&#34;&gt;artículo&lt;/a&gt; sobre la generación de diagramas UML a través de textos y frases. En el artículo comentan sobre 2 herramientas distintas, &lt;a href=&#34;http://yuml.me/&#34;&gt;yUML&lt;/a&gt; que hace uso de la notación &lt;a href=&#34;http://sourceforge.net/apps/mediawiki/textuml/index.php?title=TextUML_Tutorial&#34;&gt;TextUML&lt;/a&gt; para la generación de dichos diagramas y diagrammr que genera los diagramas mediante la interpretación de frases.&lt;/p&gt;&#xA;&lt;p&gt;Ejemplo en yUML:&#xA;[Cliente]+1-&amp;gt;&lt;em&gt;[Pedido], [Pedido]-[note: No huelo mal :) {bg:cornsilk}]“/&amp;gt;&#xA;[Pedido]++1-items &amp;gt;&lt;/em&gt;[Item]&lt;/p&gt;&#xA;&lt;img class=&#34;aligncenter size-medium wp-image-8098&#34; title=&#34;yuml&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/yuml-300x97.png&#34; alt=&#34;yuml&#34; width=&#34;300&#34; height=&#34;97&#34; /&gt;&#xA;&lt;p&gt;Ejemplo en diagrammr:&#xA;&lt;img class=&#34;aligncenter size-medium wp-image-8099&#34; title=&#34;diagrammr&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/diagrammr-300x240.png&#34; alt=&#34;diagrammr&#34; width=&#34;300&#34; height=&#34;240&#34; /&gt;Sin duda alguna, un par de herramientas un tanto curiosas y creo que muy buenas desde al punto de vista didáctico, para introducir la generación de diagramas UML a principiantes.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

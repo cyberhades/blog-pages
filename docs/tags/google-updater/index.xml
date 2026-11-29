@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Google Updater on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/google-updater/</link>
+		<description>Recent content in Google Updater on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 14 Apr 2009 18:14:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/google-updater/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google libera el código de su programa instalador</title>
+				<link>https://www.cyberhades.com/2009/04/14/google-libera-el-codigo-de-su-programa-instalador/</link>
+				<pubDate>Tue, 14 Apr 2009 18:14:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/14/google-libera-el-codigo-de-su-programa-instalador/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5756  aligncenter&#34; title=&#34;google_install&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/google_install-300x223.jpg&#34; alt=&#34;google_install&#34; width=&#34;300&#34; height=&#34;223&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Para distribuir e instalar parches y actualizaciones de sus programas, Google utiliza Google Updater, un  software que funciona en background, como por ejemplo para actualzar Chrome, Google Earth y otras aplicaciones.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Google ha liberado el código fuente de esta herramienta (nombre en código Omaha), bajo licencia &lt;a href=&#34;http://www.opensource.org/licenses/apachepl-1.1.php&#34;&gt;Apache Open Software&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esta liberación del código es especialmente interesante, ya que distribuir actualizaciones al nivel que lo hace Google es muy crítico. Por lo que no viene mal analizar el código para poder crear nuestra propia distribución de parches y actualizaciones.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

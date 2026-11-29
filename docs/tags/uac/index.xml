@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>UAC on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/uac/</link>
+		<description>Recent content in UAC on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 Feb 2009 12:01:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/uac/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Steel Run As: habilita a usuarios derechos de administrador</title>
+				<link>https://www.cyberhades.com/2009/02/26/steel-run-as-habilita-a-usuarios-derechos-de-administrador/</link>
+				<pubDate>Thu, 26 Feb 2009 12:01:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/26/steel-run-as-habilita-a-usuarios-derechos-de-administrador/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-4735 aligncenter&#34; title=&#34;steelrunas1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/steelrunas1-300x284.png&#34; alt=&#34;steelrunas1&#34; width=&#34;300&#34; height=&#34;284&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;strong&gt;Microsoft&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Llevaba tiempo buscando algo parecido a esto y por fin he encontrado esta aplicación. Todo administrador tarde o temprano se enfrenta con el problema de habilitar temporalmente o puntualmente a un usuario para que pueda realizar una función de administrador o instalar algún programa / parche. No nos equivoquemos , nada es comparable al fantástico &#34;&lt;a href=&#34;http://es.wikipedia.org/wiki/Sudo&#34;&gt;sudo&lt;/a&gt;&#34; de Linux, pero esta aplicación nos puede ayudar bastante. Funciona de la siguiente manera, primero tenemos que rellenar todos los datos del administrador, el comando a ejecutar y un directorio. Steel Run As crea un fichero ejecutable que el usuario podrá ejecutar, con todos los privilegios del administrador (nota, si tienes la &lt;a href=&#34;http://en.wikipedia.org/wiki/User_Account_Control&#34;&gt;UAC&lt;/a&gt; habilitada en Vista, en XP no tendrás este problema, tendrás que elevarla, para saber como pulsa &lt;a href=&#34;http://4sysops.com/archives/vista%E2%80%99s-uac-8-ways-how-to-elevate-an-application-to-run-it-with-administrator-rights/&#34;&gt;aquí&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Dos vulnerabilidades en la UAC de Windows 7</title>
+				<link>https://www.cyberhades.com/2009/02/07/dos-vulnerabilidades-en-la-uac-de-windows-7/</link>
+				<pubDate>Sat, 07 Feb 2009 20:08:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/07/dos-vulnerabilidades-en-la-uac-de-windows-7/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34; alt=&#34;windows7.jpg&#34; width=&#34;226&#34; height=&#34;144&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Se ha probado que mediante software es posible deshabilitar la &lt;a href=&#34;http://es.wikipedia.org/w/index.php?title=Control_de_Cuentas_de_Usuario&amp;amp;action=edit&amp;amp;redlink=1&#34;&gt;UAC&lt;/a&gt; sin que el usuario se llegue a dar cuenta. &lt;a href=&#34;http://www.withinwindows.com/2009/01/30/malware-can-turn-off-uac-in-windows-7-by-design-says-microsoft&#34;&gt;Rafael Rivera &lt;/a&gt;ha escrito un programa en VBScript donde prueba que un malware puede deshabilitar la UAC, simplemente emulando la secuencia de entrada de teclado para hacerlo ... y esto es lo curioso del caso. Microsoft niega que esto sea un bug, ellos dicen que es más bien una característica del programa y que es dificil controlar este tipo de &#34;simulación&#34; de pulsación de teclas. ¿Estaremos llegando al punto de ver virus que reproduzcan la secuencia de teclas, para por ejemplo, desactivar nuestro Firewall o nuestro antivirus? ...&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

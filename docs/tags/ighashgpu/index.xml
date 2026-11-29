@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ighashgpu on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ighashgpu/</link>
+		<description>Recent content in Ighashgpu on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 02 Jun 2011 09:30:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ighashgpu/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>GPU Password Cracking en Windows</title>
+				<link>https://www.cyberhades.com/2011/06/02/gpu-password-cracking-en-windows/</link>
+				<pubDate>Thu, 02 Jun 2011 09:30:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/02/gpu-password-cracking-en-windows/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;pass-ig1 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pass-ig1_5788366076_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pass-ig1_5788366076_o_opt.jpg&#34; alt=&#34;pass-ig1&#34; width=&#34;507&#34; height=&#34;264&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Vamos a sacarle más partido a nuestra tarjeta gráfica que ya es hora ;) . &lt;a href=&#34;http://es.wikipedia.org/wiki/GPGPU&#34;&gt;GPGPU&lt;/a&gt; consiste en hacer cálculos con la tarjeta gráfica (&lt;a href=&#34;http://es.wikipedia.org/wiki/Graphics_Processing_Unit&#34;&gt;GPU&lt;/a&gt;) en vez de usar la CPU, ya que estas son más eficientes con cálculos en paralelo. El autor utiliza una aplicación para crackear contraseñas llamado &#34;&lt;a href=&#34;http://www.golubev.com/files/ighashgpu_v0.90.17.1.zip&#34;&gt;ighashgpu&lt;/a&gt;&#34;, desarrollada por &lt;a href=&#34;http://www.golubev.com/blog/&#34;&gt;Ivan Golubev&lt;/a&gt;, que &lt;strong&gt;funciona bajo línea de comandos y aprovecha la potencia de nuestra tarjeta gráfica &lt;/strong&gt;para sus cálculos (en concreto, el autor usa una ATI &lt;a href=&#34;http://www.amd.com/us/products/desktop/graphics/ati-radeon-hd-5000/hd-5770/Pages/ati-radeon-hd-5770-overview.aspx&#34;&gt;Radeon 5770&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

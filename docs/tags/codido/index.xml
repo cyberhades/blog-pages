@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Codido on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/codido/</link>
+		<description>Recent content in Codido on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 24 Jan 2009 08:00:49 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/codido/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Consejos para evitar ataques de código malicioso en GNU/Linux</title>
+				<link>https://www.cyberhades.com/2009/01/24/consejos-para-evitar-ataques-de-codigo-malicioso-en-gnulinux/</link>
+				<pubDate>Sat, 24 Jan 2009 08:00:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/24/consejos-para-evitar-ataques-de-codigo-malicioso-en-gnulinux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-502 aligncenter&#34; title=&#34;linux_tux&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/linux_tux-254x300.jpg&#34; alt=&#34;linux_tux&#34; width=&#34;254&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;De todos es sabido, que el tráfico de viruses en GNU/Linux es muy muy bajo. Esto no quita que nada pueda dañar nuestro sistema.&#xA;En &lt;a href=&#34;http://laptoplogic.com/resources/understanding-and-avoiding-malicious-code-attacks-in-linux&#34; target=&#34;_self&#34;&gt;Laptoplogic&lt;/a&gt; han publicado un artículo sobre algunas buenas prácticas para evitar ataques de código malicioso a nuestro sistema. Resumo a continuación los consejos que nos dan:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Nunca ejecutes un fichero script, a menos que entiendas lo que hace el código y confíes en la persona que te lo dio.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Si no estas seguro de lo que hace un comando, documéntate para ver si ha sido reportado como malicioso.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Si el comando tiene las letras &amp;lsquo;rm&amp;rsquo; probablemente va a borrar algo.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;No ejecutes nada como root. A menos que, como se indicó en el primer punto, sepas lo que estás ejecutando.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Miller on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/miller/</link>
+		<description>Recent content in Miller on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 23 Jul 2011 09:56:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/miller/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Grave fallo de seguridad en los Apple MacBook a través de la batería</title>
+				<link>https://www.cyberhades.com/2011/07/23/grave-fallo-de-seguridad-en-los-apple-macbook-a-traves-de-la-bateria/</link>
+				<pubDate>Sat, 23 Jul 2011 09:56:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/23/grave-fallo-de-seguridad-en-los-apple-macbook-a-traves-de-la-bateria/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;macbook-battery by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/macbook-battery_5966463558_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/macbook-battery_5966463558_o_opt.jpg&#34; alt=&#34;macbook-battery&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Actualización&lt;/strong&gt;&lt;/em&gt; (tuxotron): &lt;a href=&#34;http://www.accuvant.com/capability/accuvant-labs/security-research/featured-presentation&#34;&gt;Aquí&lt;/a&gt; tenéis todos los detalles.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El investigador de seguridad &lt;a href=&#34;http://en.wikipedia.org/wiki/Charlie_Miller_(security_researcher)&#34;&gt;Charlie Miller&lt;/a&gt; nos explica u&lt;strong&gt;na forma interesante de hack para el MacBook usando la batería&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El portátil tiene un circuito propio que se utiliza para monitorizar y reportar al OS el estado de la batería. En los MacBook,&lt;strong&gt; la baterías se envían con una contraseña por defecto&lt;/strong&gt;. Eso significa que &lt;strong&gt;el firmware de la batería se puede controlar para hacer muchas cosas, entre ellas destruirla usando algún tipo de malware&lt;/strong&gt; (ese circuito que tienen los MacBook, entre otras cosas controla que no se sobrecaliente o se sobrecarge, ya sabéis por donde voy ... ). Y ojo, &lt;strong&gt;si se instala, según Miller no se podría eliminar, anque reinstales el OS, el malware se podría almacenar en la batería, tendrías que cambiarla.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Entrevista a Charlie Miller</title>
+				<link>https://www.cyberhades.com/2009/08/13/entrevista-a-charlie-miller/</link>
+				<pubDate>Thu, 13 Aug 2009 10:42:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/13/entrevista-a-charlie-miller/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-744  aligncenter&#34; title=&#34;3g-iphone&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/3g-iphone-300x300.jpg&#34; alt=&#34;3g-iphone&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Y ustedes se preguntarán que quién es ese Charlie Miller. Pues este individuo es el que encontró el famoso bug en el servicio de SMS del iPhone.&#xA;&lt;a href=&#34;http://www.tomshardware.com/reviews/hacking-iphone-security,2384.html&#34;&gt;Aquí&lt;/a&gt; podéis ver la entrevista completa.&lt;/p&gt;&#xA;&lt;p&gt;Entre otras cosas comenta como descubrió el bug. Empezó a enviar SMS con los datos mal formados. Hasta que se dio cuenta del error. Parece ser que le puedes decir al iPhone, hey, te envío x bytes, pero despues no le mandas lo que espera, entonces la función que lee los datos devuelve -1 (error), lo cual se convierte en 0xffffffff, un número muy grande, lo que provoca una denegación de servicio.&#xA;También la anecdota, que durante la charla en la Defcon tuvo lugar. Por lo visto preguntó por un voluntario para ejecutar este ataque contra su iPhone durante la charla y este voluntario no recupero la conexión hasta horas después de que terminara la charla.&#xA;Comenta como mandaron los cientos de SMS para producir el ataque, usando un programa, desarrollado para el iPhone, que usa el modem del teléfono para enviar los mensajes, usando el protocolo TCP para enviar los datos, con lo cual tu compañía no lo cuenta como un mesaje.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El origen de la vida en la Tierra</title>
+				<link>https://www.cyberhades.com/2008/11/06/el-origen-de-la-vida-en-la-tierra/</link>
+				<pubDate>Thu, 06 Nov 2008 03:52:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/06/el-origen-de-la-vida-en-la-tierra/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/oparin38-small.jpg&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-2436&#34; title=&#34;oparin38-small&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/oparin38-small-197x300.jpg&#34; alt=&#34;&#34; width=&#34;197&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Con este título expuso &lt;a href=&#34;http://es.wikipedia.org/wiki/Aleksandr_Oparin&#34; target=&#34;_blank&#34;&gt;Alexandr Ivánovich Oparin&lt;/a&gt; su hipótesis con respecto al origen de la vida en este planeta. La hipótesis de Oparin comienza con el origen de La Tierra hace 4.600 millones de años, a continuación postula que la atmósfera existente en esos momentos era reductora, es decir, que era una atmósfera sin oxígeno en la que quizá había grandes concentraciones de metano (CH4), vapor de agua (H2O), amoníaco (NH3) y algo de hidrógeno (H2). Una atmosfera con esta composición debió promover la síntesis química.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

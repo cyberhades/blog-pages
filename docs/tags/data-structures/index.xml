@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Data Structures on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/data-structures/</link>
+		<description>Recent content in Data Structures on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Dec 2009 21:00:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/data-structures/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Estructuras de datos y algoritmos en Programación Orientada a Objetos</title>
+				<link>https://www.cyberhades.com/2009/12/05/estructuras-de-datos-y-algoritmos-en-programacion-orientada-a-objetos/</link>
+				<pubDate>Sat, 05 Dec 2009 21:00:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/05/estructuras-de-datos-y-algoritmos-en-programacion-orientada-a-objetos/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-10389&#34; title=&#34;graph&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/graph.png&#34; alt=&#34;graph&#34; width=&#34;400&#34; height=&#34;400&#34; /&gt;&#xA;&lt;p&gt;Bruno R. Preiss nos regala en su &lt;a href=&#34;http://www.brpreiss.com/&#34;&gt;web&lt;/a&gt; una serie de libros sobre estructuras de datos y algoritmos en la programación orientada a objectos. No sólo eso, sino que además ha dispuesto dicha información basada en distintos lenguajes de programación tales como: C++, Python, Java, Ruby y C#. Prácticamente los lenguajes más usados en el desarrollo de aplicaciones de alto nivel.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Estructuras de datos en Java</title>
+				<link>https://www.cyberhades.com/2009/04/23/estructuras-de-datos-en-java/</link>
+				<pubDate>Thu, 23 Apr 2009 12:44:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/23/estructuras-de-datos-en-java/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1931 aligncenter&#34; title=&#34;programming&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/programming.jpg&#34; alt=&#34;programming&#34; width=&#34;240&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html&#34; target=&#34;_self&#34;&gt;Aquí&lt;/a&gt; pódeis encontrar un libro muy interesante sobre estructuras de datos, su explicación teórica, aplicabilidad, ejemplos y su implementación en Java. Muy completo y gratuito.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

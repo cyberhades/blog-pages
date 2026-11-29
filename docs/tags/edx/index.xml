@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Edx on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/edx/</link>
+		<description>Recent content in Edx on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Jul 2016 16:29:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/edx/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Certificación Ciencia de datos de Microsoft</title>
+				<link>https://www.cyberhades.com/2016/07/15/certificacion-ciencia-de-datos-de-microsoft/</link>
+				<pubDate>Fri, 15 Jul 2016 16:29:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/07/15/certificacion-ciencia-de-datos-de-microsoft/</guid>
+				<description>&lt;a title=&#34;Microsoft-sign-Build-2016-2-930x620.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-sign-build-2016-2-930x620jpg_27709347483_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-sign-build-2016-2-930x620jpg_27709347483_o_opt.jpg&#34; alt=&#34;Microsoft-sign-Build-2016-2-930x620.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Microsoft a través de la plataforma &lt;a href=&#34;https://www.edx.org/&#34;&gt;edX&lt;/a&gt;, ha lanzado una certificación sobre ciencia de datos (&lt;a href=&#34;https://www.edx.org/microsoft-data-science-curriculum&#34;&gt;Data Science Curriculum from Microsoft&lt;/a&gt;). Dicha certificación está dividida en 4 unidades, y cada unidad en varios cursos (la unidad 4 es un proyecto), como puede verse a continuación:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Unit 1 - Fundamentals&lt;/strong&gt;&#xA;Course 1:      &lt;a href=&#34;https://edx.org/course/data-science-orientation-microsoft-dat101x-0&#34;&gt;Data Science Orientation&lt;/a&gt;&#xA;Course 2:      &lt;a href=&#34;https://www.edx.org/course/querying-transact-sql-microsoft-dat201x-3&#34;&gt;Querying Data with Transact-SQL&lt;/a&gt;&#xA;Course 3a:    &lt;a href=&#34;https://www.edx.org/course/analyzing-visualizing-data-excel-microsoft-dat206x-2&#34;&gt;Analyzing and Visualizing Data with Excel&lt;/a&gt;&#xA;Course 3b:    &lt;a href=&#34;https://www.edx.org/course/analyzing-visualizing-data-power-bi-microsoft-dat207x-2&#34;&gt;Analyzing and Visualizing Data with Power BI&lt;/a&gt;&#xA;Course 4:      &lt;a href=&#34;https://www.edx.org/course/statistical-thinking-data-science-columbiax-ds101x-0&#34;&gt;Statistical Thinking for Data Science and Analytics&lt;/a&gt; from Columbia University&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Currículo Open Source Society University</title>
+				<link>https://www.cyberhades.com/2015/10/13/curriculo-open-source-society-university/</link>
+				<pubDate>Tue, 13 Oct 2015 15:03:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/10/13/curriculo-open-source-society-university/</guid>
+				<description>&lt;a title=&#34;ossu.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ossupng_22146958151_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ossupng_22146958151_o_opt.png&#34; alt=&#34;ossu.png&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En Cyberhades creemos firmemente en la educación continúa, sobre todo en el campo en el que nos movemos: la tecnología.&lt;/p&gt;&#xA;&lt;p&gt;Si sigues el blog, sabrás que nos gustan publicar vídeos, material y clases que se ofrecen de forma gratuita, ya hemos hablado de &lt;a href=&#34;https://www.coursera.org/&#34;&gt;Coursera&lt;/a&gt;, &lt;a href=&#34;https://www.udacity.com&#34;&gt;Udacity&lt;/a&gt;, &lt;a href=&#34;http://ocw.mit.edu/&#34;&gt;MIT (OpenCourseWare)&lt;/a&gt;, etc, verdaderas joyas para el autodidacta.&lt;/p&gt;&#xA;&lt;p&gt;En sitios web como Coursera o Udacity, pusieron de moda la idea de &lt;a href=&#34;https://www.coursera.org/specializations&#34;&gt;Specializations&lt;/a&gt; o &lt;a href=&#34;https://www.udacity.com/nanodegree&#34;&gt;Nanodegrees&lt;/a&gt; respectivamente. Estos no son más que un currículo que agrupa una serie de clases ofrecidas por los mismos, con enfoque a un tema en particular.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

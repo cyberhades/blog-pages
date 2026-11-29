@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Appliances on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/appliances/</link>
+		<description>Recent content in Appliances on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 14 Mar 2009 18:30:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/appliances/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Las máquinas virtuales listas para usar de VMWare</title>
+				<link>https://www.cyberhades.com/2009/03/14/las-maquinas-virtuales-listas-para-usar-de-vmware/</link>
+				<pubDate>Sat, 14 Mar 2009 18:30:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/14/las-maquinas-virtuales-listas-para-usar-de-vmware/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-5130&#34; title=&#34;vmwareappli2&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/vmwareappli2.jpg&#34; alt=&#34;vmwareappli2&#34; width=&#34;448&#34; height=&#34;186&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Tomando unos &#34;quintitos&#34; el viernes pasado con mi colega NOP, estuvimos comentando este recurso impresionante que nos ofrece &lt;a href=&#34;http://www.vmware.com&#34;&gt;VMWare&lt;/a&gt;. Estos días he necesitado por circustancias del trabajo instalar algunas máquinas virtuales con Linux para realizar funciones concretas como &lt;a href=&#34;http://es.wikipedia.org/wiki/Ftp&#34;&gt;FTP&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Asterisk&#34;&gt;Asterisk&lt;/a&gt; (PBX, multiconferencia, etc), y alguna que otra cosilla más.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;VMWare ofrece una gran cantidad de máquinas virtuales ya preparadas y configuradas listas para ser usadas. El listado es alucinante, desde administración de redes, seguridad, Servidores Web, Bases de datos, etc ... y lo mejor de todo, ya están probadas y listas para funcionar.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

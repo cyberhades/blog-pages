@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Jib on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/jib/</link>
+		<description>Recent content in Jib on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 27 Aug 2018 16:47:48 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/jib/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Creando imágenes Docker para aplicaciones Java, sin Docker</title>
+				<link>https://www.cyberhades.com/2018/08/27/creando-imagenes-docker-para-aplicaciones-java-sin-docker/</link>
+				<pubDate>Mon, 27 Aug 2018 16:47:48 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2018/08/27/creando-imagenes-docker-para-aplicaciones-java-sin-docker/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/jib-build-docker-java-container-imagepng_44309207511_o_opt.png&#34; alt=&#34;Jib&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Jib*&lt;/center&gt;&#xA;&lt;p&gt;De la misma forma que un contenedor Docker no es más que un proceso Linux, una imagen Docker no es más que la suma de sus capas, dónde cada capa es un archivo &lt;em&gt;tar&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Dicho esto, por lo tanto crear una imagen Docker no es tan complejo como puede parecer, de hecho, no sólo no necesitas escribir tu fichero &lt;em&gt;Dockerfile&lt;/em&gt;, sino que ni si quiera necesitas tener Docker instalado.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

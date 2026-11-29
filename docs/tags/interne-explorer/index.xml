@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Interne Explorer on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/interne-explorer/</link>
+		<description>Recent content in Interne Explorer on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 04 Jul 2013 21:11:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/interne-explorer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Prueba tu aplicación web con distintas versiones de Internet Explorer</title>
+				<link>https://www.cyberhades.com/2013/07/04/prueba-tu-aplicacion-web-con-distintas-versiones-de-internet-explorer/</link>
+				<pubDate>Thu, 04 Jul 2013 21:11:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/04/prueba-tu-aplicacion-web-con-distintas-versiones-de-internet-explorer/</guid>
+				<description>&lt;a title=&#34;Screenshot from 2013-07-04 16:06:57.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2013-07-04-160657png_9211656666_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Screenshot from 2013-07-04 16:06:57.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/screenshot-from-2013-07-04-160657png_9211656666_o_opt.png&#34; width=&#34;500&#34; height=&#34;87&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los que hayamos creado alguna vez una aplicación web, sabemos el infierno en el que nos metemos cuando llega la hora de hacer que dicha aplicación se vea y funcione de la misma forma o casi en todos los navegadores, al menos en los más usados. Entre estos, sin duda alguna encuentra Internet Explorer. De hecho si te dedicas al desarrollo de aplicaciones web empresariales, quizás sea Internet Explorer el único navegador al que se le de soporte dentro de la organización. O simplemente si tu plataforma de desarrollo es alguna variante de *nix, Internet Explorer no está disponible. Por lo que tenemos que tirar de virtualización, Wine, o algo por el estilo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

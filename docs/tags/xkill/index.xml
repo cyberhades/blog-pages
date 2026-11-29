@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Xkill on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/xkill/</link>
+		<description>Recent content in Xkill on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 05 Mar 2012 17:00:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/xkill/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>10 comandos útiles para manejar los procesos desde la consola Linux</title>
+				<link>https://www.cyberhades.com/2012/03/05/10-comandos-utiles-para-manejar-los-procesos-desde-la-consola-linux/</link>
+				<pubDate>Mon, 05 Mar 2012 17:00:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/05/10-comandos-utiles-para-manejar-los-procesos-desde-la-consola-linux/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;htop by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/htop_6809247908_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/htop_6809247908_o_opt.png&#34; alt=&#34;htop&#34; width=&#34;620&#34; height=&#34;352&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Comando &lt;strong&gt;htop&lt;/strong&gt;, imagen de &lt;a href=&#34;http://www.howtogeek.com/107217/how-to-manage-processes-from-the-linux-terminal-10-commands-you-need-to-know/&#34;&gt;HowToGeek&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Artículo de&lt;a href=&#34;http://www.howtogeek.com/107217/how-to-manage-processes-from-the-linux-terminal-10-commands-you-need-to-know/&#34;&gt; HTG&lt;/a&gt; &lt;strong&gt;donde nos muestran algunos de los comandos (seguro que los conocéis casi todos pero nunca viene mal recordarlos) para manejar los procesos desde la consola Linux&lt;/strong&gt;. Desde &#34;&lt;em&gt;matarlos&lt;/em&gt;&#34;, mostrarlos en pantalla o cambiar su nivel de prioridad son sólo algunas de las operaciones que puedes realizar con estos comandos.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Voy a intentar  resumir y traducir el artículo:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

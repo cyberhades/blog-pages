@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Insertar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/insertar/</link>
+		<description>Recent content in Insertar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 30 Sep 2011 16:00:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/insertar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo imprimir tu logo en un código QR</title>
+				<link>https://www.cyberhades.com/2011/09/30/como-imprimir-tu-logo-en-un-codigo-qr/</link>
+				<pubDate>Fri, 30 Sep 2011 16:00:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/30/como-imprimir-tu-logo-en-un-codigo-qr/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://hackaday.com/2011/08/11/how-to-put-your-logo-in-a-qr-code/&#34;&gt;How-To sencillo de HackADay&lt;/a&gt; donde se explica cómo insertar el logo que quieras dentro de un &lt;strong&gt;código QR&lt;/strong&gt;, voy a intentar traducirlo y explicarlo un poco. En concreto para la &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_QR&#34;&gt;versión 6 de un código QR&lt;/a&gt;&lt;/strong&gt; (41 pixels alto y ancho). Estos códigos tienen esta plantilla base (sobre ella construimos el nuestro propio, echa un vistazo a la &lt;em&gt;ISO 18004&lt;/em&gt; donde están las especificaciones técnicas del código QR):&lt;/p&gt;&#xA;&lt;a title=&#34;blankbanner1 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blankbanner1_6197155157_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blankbanner1_6197155157_o_opt.png&#34; alt=&#34;blankbanner1&#34; width=&#34;450&#34; height=&#34;150&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;El color negro será siempre negro, los pixeles en blanco serán blancos, los rojos son zona donde no debes tocar y la parte gris es donde podemos hacer lo que queramos&lt;/strong&gt;. La línea discontinua de colores blanco/negro arriba y a la izquierda se llaman &#34;&lt;em&gt;timming pattern&lt;/em&gt;&#34; (patron de sincronización). Cada bit blanco/negro divide toda la cuadrícula en filas y columnas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La NASA y el BlackSEO</title>
+				<link>https://www.cyberhades.com/2011/05/07/la-nasa-y-el-blackseo/</link>
+				<pubDate>Sat, 07 May 2011 12:30:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/07/la-nasa-y-el-blackseo/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nasa1_5695745614_o_opt.jpgsizes/o/in/photostream/&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nasa1_5695745614_o_opt.jpg&#34; alt=&#34;Nasa1&#34; width=&#34;500&#34; height=&#34;291&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Nuestro amigo &lt;a href=&#34;http://www.elladodelmal.com&#34;&gt;Chema&lt;/a&gt; de &lt;a href=&#34;http://www.informatica64.com/&#34;&gt;Informatica64&lt;/a&gt; nos presenta hoy una parte de la charla de &lt;a href=&#34;https://www.informatica64.com/cursodeveranosalamanca/ponente_Enrique_Rando.html&#34;&gt;Enrique Rando&lt;/a&gt; en el &lt;a href=&#34;http://www.cyberhades.com/2011/05/05/asegurit-9-con-informatica64-y-microsoft-la-cabeza-en-las-nubes-los-pies-en-el-suelo/&#34;&gt;Asegú@IT 9&lt;/a&gt; en Málaga (nuestro colega &lt;strong&gt;okajey &lt;/strong&gt;estuvo rondando por allí).&lt;/p&gt;&#xA;&lt;p&gt;No te lo pierdas &lt;a href=&#34;http://www.elladodelmal.com/2011/05/la-nasa-va-ser-cerrada-por-la-ley-sinde.html&#34;&gt;aquí tienes el artículo&lt;/a&gt;, las &lt;strong&gt;&lt;a href=&#34;http://www.elladodelmal.com/2009/10/seo-para-gente-de-moral-relajada-i-de.html&#34;&gt;técnicas BlackSeo &lt;/a&gt;&lt;/strong&gt;llegan &lt;strong&gt;a acceder y colocar enlaces en las páginas web que nunca imaginarías&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Recuerda que puedes verle en &lt;a href=&#34;http://www.infosecura.com/&#34;&gt;Infosecura 2011 en Jerez &lt;/a&gt;el &lt;strong&gt;día 11 &lt;/strong&gt;de este mes.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

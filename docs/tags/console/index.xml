@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Console on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/console/</link>
+		<description>Recent content in Console on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Jan 2013 04:01:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/console/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Está muriendo la consola de vídeojuegos?</title>
+				<link>https://www.cyberhades.com/2013/01/25/esta-muriendo-la-consola-de-videojuegos/</link>
+				<pubDate>Fri, 25 Jan 2013 04:01:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/01/25/esta-muriendo-la-consola-de-videojuegos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;is-the-console-dying_large.jpg by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/is-the-console-dying_largejpg_8413266028_o_opt.jpg&#34;&gt;&lt;img alt=&#34;is-the-console-dying_large.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/is-the-console-dying_largejpg_8413266028_o_opt.jpg&#34; width=&#34;576&#34; height=&#34;2485&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;small&gt;Infographic Source: &lt;a href=&#34;http://visual.ly/console-dying&#34; rel=&#34;nofollow&#34;&gt;Visual.ly&lt;/a&gt;&lt;/small&gt;&#xA;&lt;small&gt;Photo Credit: &lt;a href=&#34;http://www.flickr.com/photos/36006949@N00/2536893598/&#34;&gt;DeclanTM&lt;/a&gt; via &lt;a href=&#34;http://compfight.com&#34;&gt;Compfight&lt;/a&gt; &lt;a href=&#34;http://creativecommons.org/licenses/by/2.0/&#34;&gt;cc&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.makeuseof.com/tag/infographic-is-the-console-dying/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Consulta la Wikipedia desde la línea de comandos a través de DNS</title>
+				<link>https://www.cyberhades.com/2011/02/22/consulta-la-wikipedia-desde-la-linea-de-comandos-a-traves-de-dns/</link>
+				<pubDate>Tue, 22 Feb 2011 06:26:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/22/consulta-la-wikipedia-desde-la-linea-de-comandos-a-traves-de-dns/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;wikipedia.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wikipediajpg_5467187086_o_opt.jpg&#34;&gt;&#xA;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wikipediajpg_5467187086_o_opt.jpg&#34; alt=&#34;wikipedia.jpg&#34; width=&#34;203&#34; height=&#34;249&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Como gran entusiasta de la línea comandos, este truco me gustó mucho:&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;dig +short txt.wp.dg.cx&lt;/pre&gt;&#xA;Nos devuelve el registro TXT de los servidores DNS de la &lt;a href=&#34;http://www.wikipedia.org/&#34;&gt;Wikipedia&lt;/a&gt;. Además del texto, también se incluye el link a la entrada del artículo. Por ejemplo:&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;$ dig +short txt hacking.wp.dg.cx&#xA;&#34;Hacking may refer to: A form of the verb hack, Computer security hacking where someone attempts to defeat or exploit the security capabilities of a computer system, A casual form of horse-riding, see Equestrianism, Illegal taxicab operation, The act of jo&#34; &#34;ke thievery, The name of a specific Erbherrschaft (hereditary Lordship), Raising a bird of prey in an artificial nest, A... http://a.vu/w:Hacking&#34;&lt;/pre&gt;&#xA;Para facilitarnos la vida podemos crearnos un script.&#xA;Otras opciones:&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;mwiki () { blah=`echo $@ | sed -e &#39;s/ /_/g&#39;`; dig +short txt $blah.wp.dg.cx; }&lt;/pre&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;mwiki() { dig +short txt &#34;$*&#34;.wp.dg.cx; }&lt;/pre&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;nslookup -q=txt .wp.dg.cx&lt;/pre&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;mwiki () { dig +short txt `echo $*|sed &#39;s|  *|_|g&#39;`.wp.dg.cx; }&lt;/pre&gt;&#xA;En todos los casos se usa el comando dig o nslookup, comandos típicos para hacer consultas a servidores DNS.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.commandlinefu.com/commands/view/2829/query-wikipedia-via-console-over-dns&#34;&gt;Enlace original&lt;/a&gt;. Visto &lt;a href=&#34;http://onethingwell.org/post/2858158431/wikipedia-cli&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Video completo de la conferencia Console Hacking en el C3</title>
+				<link>https://www.cyberhades.com/2010/12/30/video-completo-de-la-conferencia-console-hacking-en-el-c3/</link>
+				<pubDate>Thu, 30 Dec 2010 12:45:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/30/video-completo-de-la-conferencia-console-hacking-en-el-c3/</guid>
+				<description>&lt;p&gt;Un grupo llamado &lt;strong&gt;&amp;rsquo;&lt;a href=&#34;http://fail0verflow.com/&#34;&gt;fail0verflow&lt;/a&gt;&lt;/strong&gt;&amp;quot; ha revelado &lt;a href=&#34;http://www.cyberhades.com/2010/12/28/27th-chaos-communication-congress-c3-en-berlin/&#34;&gt;en el C3 &lt;/a&gt;que &lt;strong&gt;ya tienen las claves privadas de la consola PS3&lt;/strong&gt;, por lo tanto ya podemos generar cualquier software y luego ejecutarlo. Además anunciaron que tienen una forma de&lt;strong&gt; hacer jailbreak a la PS3 sin necesidad de ningún usb u otro sistema externo (dongle)&lt;/strong&gt;. Todos estos exploits &lt;span style=&#34;text-decoration: underline;&#34;&gt;afectan incluso a la última versión del firmware, la v3.55&lt;/span&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Estos son los videos (en tres partes) de la conferencia:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DreamPie, un nuevo concepto de consola para Python</title>
+				<link>https://www.cyberhades.com/2010/02/24/dreampie-un-nuevo-concepto-de-consola-para-python/</link>
+				<pubDate>Wed, 24 Feb 2010 03:47:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/24/dreampie-un-nuevo-concepto-de-consola-para-python/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/dreampie.png&#34;&gt;&lt;img class=&#34;size-full wp-image-12325  aligncenter&#34; title=&#34;dreampie&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/dreampie.png&#34; alt=&#34;&#34; width=&#34;380&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Como dice el título, DreamPie es un nuevo concepto de consola para Python y según define su &lt;a href=&#34;http://dreampie.sourceforge.net/&#34;&gt;web&lt;/a&gt;, una consola que pretende ser fiable y divertida.&#xA;&lt;p&gt;Entre sus características cuenta:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;La consola se divide en 2 partes, la parte dónde puedes introducir los comandos y otra dónde puedes ver histórico de los comandos que has ejecutado y sus resultados.&lt;/li&gt;&#xA;&lt;li&gt;Tiene una opción llamada &lt;em&gt;Copy Code only&lt;/em&gt; (copia sólo el código) que te permite copiar el código que has ejecutado y guardarlo en un fichero, previamente formateado.&lt;/li&gt;&#xA;&lt;li&gt;Auto completado de nombres de ficheros y atributos.&lt;/li&gt;&#xA;&lt;li&gt;Visualización de los parámetros de las funciones, así como su documentación.&lt;/li&gt;&#xA;&lt;li&gt;Te permite guardar el histórico completo en una fichero HTML para uso posterior.&lt;/li&gt;&#xA;&lt;li&gt;Tiene soporte de &lt;a href=&#34;http://matplotlib.sourceforge.net/&#34;&gt;matplotlib&lt;/a&gt;, el cual te permite dibujar gráficas.&lt;/li&gt;&#xA;&lt;li&gt;Soporta Python 2.5, 2.6 y 3.1, Jython 2.5 y IronPython 2.6.&lt;/li&gt;&#xA;&lt;li&gt;Funciona bajo Windows y Linux.&lt;/li&gt;&#xA;&lt;li&gt;Licencia GPL V3.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Odroid</title>
+				<link>https://www.cyberhades.com/2009/11/12/odroid/</link>
+				<pubDate>Thu, 12 Nov 2009 18:46:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/12/odroid/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-9732  aligncenter&#34; title=&#34;odroid&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/odroid-300x156.jpg&#34; alt=&#34;odroid&#34; width=&#34;300&#34; height=&#34;156&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.hardkernel.com/&#34;&gt;Odroid&lt;/a&gt; es una consola portátil que lleva instalado el magnífico sistema operativo &lt;a href=&#34;http://www.android.com/&#34;&gt;Android&lt;/a&gt; 2.0. Actualmente se encuentra sólo disponible para desarrolladores. Como Android no necesita presentación, os listo algunas de las &lt;a href=&#34;http://www.hardkernel.com/specifications.html&#34;&gt;características&lt;/a&gt; del aparato:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Un procesador ARM CortexA8 a &lt;strong&gt;833 Mhz&lt;/strong&gt; (el mismo que alberga el &lt;strong&gt;Iphone 3GS&lt;/strong&gt;).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;512 MB&lt;/strong&gt; de memoria &lt;strong&gt;RAM DDR2&lt;/strong&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Una generosa pantalla capacitiva de &lt;strong&gt;3,5 pulgadas&lt;/strong&gt; a &lt;strong&gt;320 x 480&lt;/strong&gt; pixeles.&lt;/li&gt;&#xA;&lt;li&gt;Salida &lt;strong&gt;HDMI&lt;/strong&gt; para reproducir video a &lt;strong&gt;720p&lt;/strong&gt; en una pantalla externa.&lt;/li&gt;&#xA;&lt;li&gt;Wi-Fi, Bluetooth, 3 pads direccionales digitales…&lt;/li&gt;&#xA;&lt;li&gt;Y todo esto por 320 dólares.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Lo que yo llamaría un iTouch Killer! Ahora sólo nos falta un reproductor de MP3 con Android y así también tendríamos un iPod Killer ;-)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>WPA on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wpa/</link>
+		<description>Recent content in WPA on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 Dec 2011 12:40:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wpa/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Rompiendo WPA en 10 horas (o menos)</title>
+				<link>https://www.cyberhades.com/2011/12/29/rompiendo-wpa-en-10-horas-o-menos/</link>
+				<pubDate>Thu, 29 Dec 2011 12:40:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/29/rompiendo-wpa-en-10-horas-o-menos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;Wireless-Internet-Security.jpg by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wireless-internet-securityjpg_6593502913_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wireless-internet-securityjpg_6593502913_o_opt.jpg&#34; alt=&#34;Wireless-Internet-Security.jpg&#34; width=&#34;400&#34; height=&#34;398&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;&lt;a href=&#34;http://techgenie.com/latest/how-to-choose-the-correct-wireless-security-mode/&#34;&gt;Web &lt;/a&gt;de la imágen&lt;/em&gt;&lt;/p&gt;&#xA;&lt;em&gt;&lt;strong&gt;Linux&lt;/strong&gt;&lt;/em&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Al menos eso dice el autor de esta aplicación llamada &#34;&lt;a href=&#34;http://www.tacnetsol.com/products/&#34;&gt;reaver&lt;/a&gt;&#34;, una herramienta para atacar puntos de acceso con &lt;a href=&#34;http://es.wikipedia.org/wiki/Wi-fi_protected_setup&#34;&gt;WPS.&lt;/a&gt; Se basa en obtener el pin del punto de acceso y luego realizar un &lt;strong&gt;ataque de fuerza bruta&lt;/strong&gt;. El el siguiente paso es la contraseña utilizada en &lt;a href=&#34;http://es.wikipedia.org/wiki/WPA2&#34;&gt;WPA/WPA2&lt;/a&gt;.&lt;/p&gt;&#xA;Su funcionamiento es muy sencillo:&#xA;&lt;pre class=&#34;brush: text&#34;&gt; # reaver -i mon0 -b 00:01:02:03:04:05&lt;/pre&gt;&#xA;&#34;&lt;em&gt;Reaver&lt;/em&gt;&#34; es una aplicación &lt;em&gt;open source&lt;/em&gt; aunque tiene otra versión comercial con más funciones.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.devttys0.com/2011/12/cracking-wpa-in-10-hours-or-less/&#34;&gt;Web del autor.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Más alpiste para el crackeo de redes inalámbricas</title>
+				<link>https://www.cyberhades.com/2010/10/20/mas-alpiste-para-el-crackeo-de-redes-inalambricas/</link>
+				<pubDate>Wed, 20 Oct 2010 21:05:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/20/mas-alpiste-para-el-crackeo-de-redes-inalambricas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;xb0k08 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xb0k08_5099892681_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xb0k08_5099892681_o_opt.jpg&#34; alt=&#34;xb0k08&#34; width=&#34;378&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;El contenido del documento en cuestión es el siguiente:&#xA;&lt;p&gt;About WEP&#xA;About WPA&#xA;Tools used to crack Wi-Fi&#xA;Things to know before cracking WPA/WEP&#xA;Cracking WEP Wesside-ng&#xA;Cracking WEP 0841&#xA;Cracking WEP Chop Chop&#xA;Cracking WPA with Airolib-ng &amp;amp; Cowpatty&#xA;Cracking WPA with A Dictionary&#xA;Things to remember when training&lt;/p&gt;&#xA;&lt;p&gt;Podéis descargar el documento desde &lt;a href=&#34;http://www.4shared.com/file/164165855/81721e82/Wireless_Encrypted_Networks.html&#34;&gt;aquí&lt;/a&gt; o desde &lt;a href=&#34;http://dl.dropbox.com/u/122298/Wireless%20Encrypted%20Networks.pdf&#34;&gt;aquí&lt;/a&gt; (este enlace es de los cómodos, como le gusta a nuestro amigo Newlog ;-))&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rompiendo claves WEP y WPA a golpe de ratón</title>
+				<link>https://www.cyberhades.com/2010/02/27/rompiendo-claves-wep-y-wpa-a-golpe-de-raton/</link>
+				<pubDate>Sat, 27 Feb 2010 04:06:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/27/rompiendo-claves-wep-y-wpa-a-golpe-de-raton/</guid>
+				<description>&lt;p&gt;La herramienta se llama &lt;a href=&#34;http://code.google.com/p/grimwepa/&#34;&gt;GRIM WEPA&lt;/a&gt;, está desarrollada en Java y preparada para ser instalada sobre &lt;a href=&#34;http://www.backtrack-linux.org/&#34;&gt;Backtrack 4&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Los pasos son tan sencillos como:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Poner tu tarjeta en modo monitor.&lt;/li&gt;&#xA;&lt;li&gt;Instalar GRIM WEPA, si no lo tienes instalado aún.&lt;/li&gt;&#xA;&lt;li&gt;Ejecutar dicho programa.&lt;/li&gt;&#xA;&lt;li&gt;Seleccionar to tarjeta, tu objetivo y el tipo de ataque.&lt;/li&gt;&#xA;&lt;li&gt;Y por supuesto esperar.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Esto no es ninguna técnica nueva que acelera al crackeo de las claves WEP o WPA, sino una interfaz gráfica que en varios clicks nos permite ejecutar dicho proceso.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Crackear WPA/WPA2</title>
+				<link>https://www.cyberhades.com/2009/01/22/crackear-wpawpa2/</link>
+				<pubDate>Thu, 22 Jan 2009 05:00:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/22/crackear-wpawpa2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/nmap0trinity.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/nmap0trinity.jpg&#34; alt=&#34;nmap0trinity.jpg&#34; width=&#34;304&#34; height=&#34;156&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Genial artículo de Alejandro Martín y &lt;a href=&#34;http://elladodelmal.blogspot.com&#34;&gt;Chema Alonso&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://elladodelmal.blogspot.com/2009/01/crackear-wpawpa2-psk-i-de-ii.html&#34;&gt;Crackear WPA/WPA2 Parte I de II&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://elladodelmal.blogspot.com/2009/01/crackear-wpawpa2-psk-ii-de-ii.html&#34;&gt;Crackear WPA/WPA2 Parte II de II&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Y ya sabes, para aprender a protegerte tienes que sabes con qué te enfrentas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como proteger tu WiFi del nuevo exploit WPA </title>
+				<link>https://www.cyberhades.com/2008/11/09/como-proteger-tu-wifi-del-nuevo-exploit-wpa/</link>
+				<pubDate>Sun, 09 Nov 2008 11:07:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/09/como-proteger-tu-wifi-del-nuevo-exploit-wpa/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/wifi_big.gif&#34;&gt;&lt;/a&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/wifi_big.gif&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/wifi.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2483  aligncenter&#34; title=&#34;wifi&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/wifi-300x296.jpg&#34; alt=&#34;&#34; width=&#34;174&#34; height=&#34;185&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; Un&lt;a href=&#34;http://www.cdc.informatik.tu-darmstadt.de/mitarbeiter/e_tews.html&#34;&gt; estudiante de doctorado &lt;/a&gt;ha encontrado un &lt;a href=&#34;http://es.wikipedia.org/wiki/Exploit&#34;&gt;exploit &lt;/a&gt;en el estándar Wifi &lt;a href=&#34;http://es.wikipedia.org/wiki/WPA&#34;&gt;WPA&lt;/a&gt; que permite el acceso total a una red WiFi protegida con dicho tipo de encriptación. El ataque se centra en romper el &lt;a href=&#34;http://es.wikipedia.org/wiki/TKIP&#34;&gt;TKIP&lt;/a&gt;, Temporary Key Intergrity &lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/wifi_big.gif&#34;&gt;&lt;/a&gt;Protocol, lo cual puede conseguir en 15 &lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/wifi_big.gif&#34;&gt;&lt;/a&gt;minutos. El ataque Twes/Beck se basa en otro ataque para romper el WEP, donde se &#34;esnifan&#34; paquetes de datos de la red, se modifica su &#34;&lt;a href=&#34;http://es.wikipedia.org/wiki/Checksum&#34;&gt;checksum&lt;/a&gt;&#34; y se envían de nuevo al punto de acceso para ver su resultado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Atacar WPA/WPA2 PSK, de Chema Alonso, parte 3 de 4</title>
+				<link>https://www.cyberhades.com/2008/08/05/atacar-wpawpa2-psk-de-chema-alonso-parte-3-de-4/</link>
+				<pubDate>Tue, 05 Aug 2008 18:32:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/08/05/atacar-wpawpa2-psk-de-chema-alonso-parte-3-de-4/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/fonera.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/fonera.jpg&#34; alt=&#34;fonera.jpg&#34; width=&#34;175&#34; height=&#34;206&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-iii-de-iv.html&#34;&gt;&#xA;&lt;a href=&#34;http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-iii-de-iv.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-iii-de-iv.html&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Atacar WPA/WPA2 PSK, de Chema Alonso, parte 2 de 4</title>
+				<link>https://www.cyberhades.com/2008/08/03/atacar-wpawpa2-psk-de-chema-alonso-parte-2-de-4/</link>
+				<pubDate>Sun, 03 Aug 2008 11:44:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/08/03/atacar-wpawpa2-psk-de-chema-alonso-parte-2-de-4/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/fonera.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/fonera.jpg&#34; alt=&#34;fonera.jpg&#34; width=&#34;227&#34; height=&#34;279&#34; /&gt;&lt;/a&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/fonera.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Vamos a por la segunda entrega de este magnífico tutorial de seguridad sobre redes WPA/WPA2 PSK de Chema Alonso y Alejandro Martín.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-ii-de-iv.html&#34;&gt;&#xA;&lt;a href=&#34;http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-ii-de-iv.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-ii-de-iv.html&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Atacar WPA/WPA2 PSK, de Chema Alonso, parte 1 de 4</title>
+				<link>https://www.cyberhades.com/2008/08/01/atacar-wpawpa2-psk-de-chema-alonso-parte-1-de-4/</link>
+				<pubDate>Fri, 01 Aug 2008 15:41:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/08/01/atacar-wpawpa2-psk-de-chema-alonso-parte-1-de-4/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/fonera.jpg&#34;&gt;&lt;/a&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/08/fonera.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-822&#34; title=&#34;fonera&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/08/fonera-225x300.jpg&#34; alt=&#34;&#34; width=&#34;225&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/fonera.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Vamos a hacer un seguimiento al fantástico tutorial de &lt;a href=&#34;http://elladodelmal.blogspot.com/&#34;&gt;Chema Alonso &lt;/a&gt;y Alejandro Martín sobre técnicas de ataque contra &lt;a href=&#34;http://es.wikipedia.org/wiki/Wi-Fi_Protected_Access&#34;&gt;WPA/WPA2 PSK&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-i-de-iv.html&#34;&gt;&#xA;&lt;a href=&#34;http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-i-de-iv.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://elladodelmal.blogspot.com/2008/08/atacar-wpawpa2-psk-parte-i-de-iv.html&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Iremos publicando los demás capítulos.&lt;/p&gt;&#xA;&lt;p&gt;Gracias Chema (y Alejandro).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

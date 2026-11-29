@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sin Baterias on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sin-baterias/</link>
+		<description>Recent content in Sin Baterias on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 21 Nov 2009 04:22:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sin-baterias/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mando a distancia sin pilas</title>
+				<link>https://www.cyberhades.com/2009/11/21/mando-a-distancia-sin-pilas/</link>
+				<pubDate>Sat, 21 Nov 2009 04:22:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/21/mando-a-distancia-sin-pilas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10029  aligncenter&#34; title=&#34;remote-with-no-batteries&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/remote-with-no-batteries.jpg&#34; alt=&#34;remote-with-no-batteries&#34; width=&#34;470&#34; height=&#34;386&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;No es que uno cambie muy a menudo las pilas del mando a distancia, pero si no tenemos que cambiar las pilas al mando, pues una cosa menos de la que preocuparnos.&lt;/p&gt;&#xA;&lt;p&gt;En la foto podemos ver el prototipo que NEC ha anunciado. La energía se produce con la vibración causada por la pulsación de los botones, cuando uno de los botones se pulsa, éste produce un mínima carga eléctrica suficiente para el funcionamiento del mando.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

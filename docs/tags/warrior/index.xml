@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Warrior on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/warrior/</link>
+		<description>Recent content in Warrior on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 29 Jul 2013 19:06:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/warrior/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aprende Ruby con Ruby Warrior</title>
+				<link>https://www.cyberhades.com/2013/07/29/aprende-ruby-con-ruby-warrior/</link>
+				<pubDate>Mon, 29 Jul 2013 19:06:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/29/aprende-ruby-con-ruby-warrior/</guid>
+				<description>&lt;a title=&#34;spartacus-421e492dbea28d8468b5af59080501e1.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/spartacus-421e492dbea28d8468b5af59080501e1png_9392755435_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;spartacus-421e492dbea28d8468b5af59080501e1.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/spartacus-421e492dbea28d8468b5af59080501e1png_9392755435_o_opt.png&#34; width=&#34;271&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Magnífica idea la de &lt;a href=&#34;https://www.bloc.io/ruby-warrior&#34;&gt;Ruby Warrior&lt;/a&gt;. Un juego web diseñado para aprender el &lt;a href=&#34;http://es.wikipedia.org/wiki/Ruby&#34;&gt;lenguaje de programación Ruby&lt;/a&gt; e inteligencia artificial. El objetivo es llevar a nuestro guerrero hasta los más alto de la torre para recuperar el rubí y hacer el máximo de puntos por el camino.&lt;/p&gt;&#xA;&lt;p&gt;El juego es una implementación web de la &lt;a href=&#34;https://github.com/ryanb/ruby-warrior&#34;&gt;versión original&lt;/a&gt; basada en la línea de comandos.&lt;/p&gt;&#xA;&lt;p&gt;A jugar se dijo! :)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

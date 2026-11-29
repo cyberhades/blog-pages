@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Alix 3d2 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/alix-3d2/</link>
+		<description>Recent content in Alix 3d2 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Mar 2009 20:00:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/alix-3d2/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mini Servidor Ecológico (desde SoyGeek)</title>
+				<link>https://www.cyberhades.com/2009/03/30/mini-servidor-ecologico-desde-soygeek/</link>
+				<pubDate>Mon, 30 Mar 2009 20:00:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/30/mini-servidor-ecologico-desde-soygeek/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5494  aligncenter&#34; title=&#34;alix3d21&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/alix3d21.jpg&#34; alt=&#34;alix3d21&#34; width=&#34;448&#34; height=&#34;269&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Desde la web de &lt;a href=&#34;http://www.soygeek.com/&#34;&gt;SoyGeek&lt;/a&gt;, se está explicando cómo montar un pequeño servidor &#34;ecológico&#34;, menor gasto, nada de ruido, etc. Lo más interesante es la solución que se ha tomado para instalarlo, y es usar una placa &lt;a href=&#34;http://www.pcengines.ch/alix3d2.htm&#34;&gt;Alix 3d2 &lt;/a&gt;de &lt;a href=&#34;http://www.pcengines.ch/&#34;&gt;pcEngines&lt;/a&gt; (echa un vistazo a toda la web ya que tiene productos muy interesantes):&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;color: #ffcc99;&#34;&gt;* CPU: 500 MHz AMD Geode LX800&#xA;* DRAM: 256 MB DDR DRAM&#xA;* Storage: CompactFlash socket&#xA;* Power: DC jack or passive POE, min. 7V to max. 20V&#xA;* Three LEDs&#xA;* Expansion: 2 miniPCI slots, LPC bus&#xA;* Connectivity: 1 Ethernet channel (Via VT6105M 10/100)&#xA;* I/O: DB9 serial port, dual USB &lt;/span&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Lo mejor de todo el precio, &lt;strong&gt;85€&lt;/strong&gt; la placa (con RAM incluida de 256Mb) y &lt;strong&gt;5€&lt;/strong&gt; la caja más la Compact Flash (ojo, no tiene VGA pero sí puerto serie, con lo que un cable de &lt;a href=&#34;http://es.wikipedia.org/wiki/Null-m%C3%B3dem&#34;&gt;modem nulo &lt;/a&gt;es necesario para saber que ocurre en el arranque) , que puedes encontrarlas ya de bastante capacidad por poco dinero.  Luego se ha instalado la versión &lt;a href=&#34;http://linux.voyage.hk/&#34;&gt;Voyage &lt;/a&gt;de Linux (basada en Debian).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

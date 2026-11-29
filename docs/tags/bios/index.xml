@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>BIOS on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bios/</link>
+		<description>Recent content in BIOS on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 19 Oct 2015 18:18:47 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bios/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Introducción a BIOS y SMM</title>
+				<link>https://www.cyberhades.com/2015/10/19/introduccion-a-bios-y-smm/</link>
+				<pubDate>Mon, 19 Oct 2015 18:18:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/10/19/introduccion-a-bios-y-smm/</guid>
+				<description>&lt;a title=&#34;droppedImage.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/droppedimagejpg_22319439981_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/droppedimagejpg_22319439981_o_opt.jpg&#34; alt=&#34;droppedImage.jpg&#34; width=&#34;500&#34; height=&#34;374&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://opensecuritytraining.info/&#34;&gt;OpenSecurityTraining&lt;/a&gt; ha liberado/actualizado el material de otra de sus magníficas clases. En este caso una clase de nivel avanzada llamada: &lt;em&gt;&lt;a href=&#34;http://opensecuritytraining.info/IntroBIOS.html&#34;&gt;Introduction to BIOS and SMM&lt;/a&gt; (System Management Mode)&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;La clase se recomienda que se tome en 2 ó 3 días. Los objetivos de la misma son:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Entender diferencias y similitudes entre UEFI y una BIOS regular.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Entender el entorno de arranque de BIOS/UEFI y cómo interactúan con la arquitectura del sistema.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo configurar BIOS/UEFI para maximizar la seguridad, y cómo los atacantes han saltado dichos mecanismos.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo SMM es inicializado y debe ser protegido.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo SMM puede ser usado para añadir nuevas capas de seguridad.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Cómo el chip de la BIOS debería protegerse apropiadamente y qué tipo de ataques se podrían llevar a cabo si éste no es protegido.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Aprender cómo hacer ingeniería inversa a módulos UEFI.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Aprender cómo investigar por tu cuenta en este campo.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;El material está disponible en PDF o PPTX (Powerpoint). Puedes acceder a las diapositivas de forma individual o &lt;a href=&#34;http://opensecuritytraining.info/IntroBIOS_files/IntroBIOS_AllSlides_10-14-2015.zip&#34;&gt;todo el material en ambos formatos&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>Si te gusta la informática, vas a adorar Halt and Catch Fire</title>
+				<link>https://www.cyberhades.com/2014/08/03/29134/</link>
+				<pubDate>Sun, 03 Aug 2014 23:48:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/08/03/29134/</guid>
+				<description>&lt;p&gt;&lt;a class=&#34;vt-p&#34; title=&#34;MV5BODA4MTA3MjQwMl5BMl5BanBnXkFtZTgwNzU1MDk3MTE@._V1_SX640_SY720_ by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mv5boda4mta3mjqwml5bml5banbnxkftztgwnzu1mdk3mte_v1_sx640_sy720__14635610718_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mv5boda4mta3mjqwml5bml5banbnxkftztgwnzu1mdk3mte_v1_sx640_sy720__14635610718_o_opt.jpg&#34; alt=&#34;MV5BODA4MTA3MjQwMl5BMl5BanBnXkFtZTgwNzU1MDk3MTE@._V1_SX640_SY720_&#34; width=&#34;436&#34; height=&#34;640&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si no has visto la serie &lt;a class=&#34;vt-p&#34; href=&#34;http://www.amctv.com/shows/halt-and-catch-fire&#34;&gt;&lt;strong&gt;Halt and Catch Fire&lt;/strong&gt;&lt;/a&gt;, &lt;strong&gt;deja todo lo que estés haciendo y busca la manera de verla, &lt;/strong&gt;te aseguro que no te arrepentirás.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Parte del argumento principal está basado en un hecho real, &lt;strong&gt;la ingeniería inversa realizada por los chicos de Compaq (Cardif en la serie) para clonar la BIOS del IBM PC &lt;/strong&gt;(&lt;a class=&#34;vt-p&#34; href=&#34;http://0xword.com/es/libros/31-libro-microhistorias-informatica.html&#34;&gt;en nuestro libro&lt;/a&gt; tenemos todo un capítulo dedicado a esta espectacular historia de la informática), hecho que fue la clave para la situación actual del mercado de ordenadores. Sí,sí, ese es el argumento ... ¿qué más necesitas?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Por fin la BIOS se actualiza con UEFI</title>
+				<link>https://www.cyberhades.com/2011/04/17/por-fin-la-bios-se-actualiza-con-uefi/</link>
+				<pubDate>Sun, 17 Apr 2011 12:30:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/17/por-fin-la-bios-se-actualiza-con-uefi/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/LLhzHPnM-2?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya era hora, después de 25 años, parece que &lt;strong&gt;las BIOS van a desaparecer tal y como las conocemos&lt;/strong&gt;. Arrancar un equipo y entrar en la BIOS es como viajar en el tiempo con MSDOS. No había ningún motivo por el cual mantener las BIOS actuales, es más,&lt;strong&gt; están muy limitadas respecto al hardware que luego administran&lt;/strong&gt;.&lt;/p&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>BIOS de arranque instantáneo</title>
+				<link>https://www.cyberhades.com/2009/09/26/bios-de-arranque-instantaneo/</link>
+				<pubDate>Sat, 26 Sep 2009 20:00:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/26/bios-de-arranque-instantaneo/</guid>
+				<description>&lt;p&gt;La compañía Phoenix ha presentado en la &lt;a href=&#34;http://www.intel.com/IDF/&#34;&gt;IDF 2009&lt;/a&gt; su primera BIOS de arranque instantáneo. Tal y como se puede ver en el siguiente vídeo, usando esta nueva tecnología basada en &lt;a href=&#34;http://www.uefi.org/home&#34;&gt;UEFI&lt;/a&gt;, arrancan un Windows 7 en 1 segundo. Wow!&lt;/p&gt;&#xA;&lt;p&gt;&lt;object id=&#34;viddler&#34; classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;437&#34; height=&#34;370&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.viddler.com/player/1afd549d/&#34; /&gt;&lt;param name=&#34;name&#34; value=&#34;viddler&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed id=&#34;viddler&#34; type=&#34;application/x-shockwave-flash&#34; width=&#34;437&#34; height=&#34;370&#34; src=&#34;http://www.viddler.com/player/1afd549d/&#34; name=&#34;viddler&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.engadget.com/2009/09/24/video-phoenix-instant-boot-bios-starts-loading-windows-in-under/&#34;&gt;Engadget&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Infectando la BIOS</title>
+				<link>https://www.cyberhades.com/2009/03/28/infectando-la-bios/</link>
+				<pubDate>Sat, 28 Mar 2009 08:00:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/28/infectando-la-bios/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5444  aligncenter&#34; title=&#34;phoenix_bios&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/phoenix_bios.jpg&#34; alt=&#34;phoenix_bios&#34; width=&#34;200&#34; height=&#34;182&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En la conferencia &lt;a href=&#34;http://cansecwest.com&#34;&gt;CanSecWest&lt;/a&gt; dos investigadores (Sacco y Ortega, &lt;a href=&#34;http://cansecwest.com/csw09/csw09-sacco-ortega.pdf&#34;&gt;aquí&lt;/a&gt; podéis bajaros el PDF con la charla) de &lt;a href=&#34;http://www.coresecurity.com/&#34;&gt;Core Security Technologies &lt;/a&gt;han hablado sobre métodos para infectar una BIOS con código persistente que sobrevive a reinicios y reflasheos. Demostraron un método para parchear una &lt;a href=&#34;http://es.wikipedia.org/wiki/BIOS&#34;&gt;BIOS&lt;/a&gt;  con unas pocas líneas de código que les daba el control total de la máquina. Funcionó perfectamente en en máquinas Windows, OpenBSD y otras ejecutándose bajo VMware.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

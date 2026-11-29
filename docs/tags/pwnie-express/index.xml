@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pwnie Express on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pwnie-express/</link>
+		<description>Recent content in Pwnie Express on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 13 Jun 2012 03:15:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pwnie-express/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Convierte tu Raspberry Pi en una auténtica plataforma de pen testing</title>
+				<link>https://www.cyberhades.com/2012/06/13/convierte-tu-raspberry-pi-en-una-autetica-plataforma-de-pen-testing/</link>
+				<pubDate>Wed, 13 Jun 2012 03:15:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/13/convierte-tu-raspberry-pi-en-una-autetica-plataforma-de-pen-testing/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tumblr_m5j1jhqids1r47pbwpng_7182123017_o_opt.png&#34; alt=&#34;pwnie&#34; /&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.pwnieexpress.com/&#34;&gt;Pwnie Express&lt;/a&gt;, una empresa especializada en crear dispositivos pequeños totalmente orientados a los profesionales de la seguridad, han liberado una distribución para Raspberry Pi cargadita de herramientas para los entusiastas de la seguridad. Dicha distribución ha sido bautizada como &lt;a href=&#34;http://blog.pwnieexpress.com/post/24967860602/raspberry-pwn-a-pentesting-release-for-the-raspberry&#34;&gt;Raspberry Pwn&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;La lista de herramientas que se incluyen en esta distribución es:&lt;/p&gt;&#xA;&lt;p&gt;SET&#xA;Fasttrack&#xA;kismet&#xA;aircrack-ng&#xA;nmap&#xA;dsniff&#xA;netcat&#xA;nikto&#xA;xprobe&#xA;scapy&#xA;wireshark&#xA;tcpdump&#xA;ettercap&#xA;hping3&#xA;medusa&#xA;macchanger&#xA;nbtscan&#xA;john&#xA;ptunnel&#xA;p0f&#xA;ngrep&#xA;tcpflow&#xA;openvpn&#xA;iodine&#xA;httptunnel&#xA;cryptcat&#xA;sipsak&#xA;yersinia&#xA;smbclient&#xA;sslsniff&#xA;tcptraceroute&#xA;pbnj&#xA;netdiscover&#xA;netmask&#xA;udptunnel&#xA;dnstracer&#xA;sslscan&#xA;medusa&#xA;ipcalc&#xA;dnswalk&#xA;socat&#xA;onesixtyone&#xA;tinyproxy&#xA;dmitry&#xA;fcrackzip&#xA;ssldump&#xA;fping&#xA;ike-scan&#xA;gpsd&#xA;darkstat&#xA;swaks&#xA;arping&#xA;tcpreplay&#xA;sipcrack&#xA;proxychains&#xA;proxytunnel&#xA;siege&#xA;sqlmap&#xA;wapiti&#xA;skipfish&#xA;w3af&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Buenas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/buenas/</link>
+		<description>Recent content in Buenas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 31 May 2012 03:21:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/buenas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Buenas prácticas sobre el desarrollo de aplicaciones seguras para móviles</title>
+				<link>https://www.cyberhades.com/2012/05/31/buenas-practicas-sobre-el-desarrollo-de-aplicaciones-seguras-para-moviles/</link>
+				<pubDate>Thu, 31 May 2012 03:21:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/31/buenas-practicas-sobre-el-desarrollo-de-aplicaciones-seguras-para-moviles/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mobileattack-web-2012png_7305658488_o_opt.png&#34; alt=&#34;bestpractices&#34; /&gt;&#xA;&lt;a href=&#34;https://viaforensics.com/&#34;&gt;Via Forensics&lt;/a&gt; ha liberado un extenso artículo con un conjunto de buenas prácticas que deberíamos seguir cuando desarrollamos una aplicación móvil. Aunque el documento está enfocado en Android y iOS, muchas de las prácticas que se describen son comunes a cualquier plataforma.&#xA;&lt;p&gt;El documento se titula en su versión original: &lt;a href=&#34;https://viaforensics.com/files/viaforensics-42-best-practices-secure-dev.pdf&#34;&gt;42+ Best Practices Secure mobile development for iOS and Android&lt;/a&gt; (PDF). En total contiene 49 prácticas a tener en cuenta. Por cada una de ellas nos explica brevemente el por qué de tenerla en cuenta.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bletchley on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bletchley/</link>
+		<description>Recent content in Bletchley on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 17 Aug 2013 17:03:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bletchley/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bletchley, conjunto de herramientas para el criptoanálisis</title>
+				<link>https://www.cyberhades.com/2013/08/17/bletchley-conjunto-de-herramientas-para-el-criptoanalisis/</link>
+				<pubDate>Sat, 17 Aug 2013 17:03:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/17/bletchley-conjunto-de-herramientas-para-el-criptoanalisis/</guid>
+				<description>&lt;a title=&#34;220px-Al-kindi-cryptanalysis.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/220px-al-kindi-cryptanalysispng_9532099636_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;220px-Al-kindi-cryptanalysis.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/220px-al-kindi-cryptanalysispng_9532099636_o_opt.png&#34; width=&#34;220&#34; height=&#34;221&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/&#34;&gt;Bletchley&lt;/a&gt; es un proyecto compuesto por varias herramientas y librerías que nos ayudan con la ardua tarea del criptoanálisis.&lt;/p&gt;&#xA;&lt;p&gt;En estos momentos contiene cinco utilidades (línea de comandos):&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#bletchley-analyze&#34;&gt;bletchley-analyze&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#bletchley-encode&#34;&gt;bletchley-encode&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#bletchley-decode&#34;&gt;bletchley-decode&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#bletchley-http2py&#34;&gt;bletchley-http2py&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#bletchley-nextrand&#34;&gt;bletchley-nextrand&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Y tres librerías:&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#blobtools&#34;&gt;blobtools&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#buffertools&#34;&gt;buffertools&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/bletchley/wiki/Overview#CBC&#34;&gt;CBC&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Haz click en los enlaces para obtener más información sobre cada una.&#xA;&lt;p&gt;Aunque dicho proyecto está escrito en Python, actualmente sólo funcionan en distribuciones Linux, *BSD and MacOS. Windows no está soportado en estos momentos, pero puede que en un futuro lo esté.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

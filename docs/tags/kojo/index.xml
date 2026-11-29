@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kojo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/kojo/</link>
+		<description>Recent content in Kojo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 21 Mar 2010 08:34:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/kojo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Scala para niños</title>
+				<link>https://www.cyberhades.com/2010/03/21/scala-para-ninos/</link>
+				<pubDate>Sun, 21 Mar 2010 08:34:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/21/scala-para-ninos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12869  aligncenter&#34; title=&#34;kojo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/kojo.png&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;179&#34; /&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.scala-lang.org/node/25&#34;&gt;Scala&lt;/a&gt; es una lenguaje de programación de esos que corren en una máquina virtual de Java, aunque también existe un compilador para .NET. Es un lenguaje tanto funcional como orientado a objetos.&#xA;&lt;p&gt;Pero en esto post no quiero hablar de Scala en sí, si no de Kojo.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.kogics.net/sf:kojo&#34;&gt;Kojo&lt;/a&gt; es un entorno de programación (IDE) diseñado para niños (y para mayores) que quieran aprender a programar. Está basado en Scala. Dispone de un constructor de geometría, algebra, así como una tortuga para dibujar tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Logo_%28inform%C3%A1tica%29&#34;&gt;Logo&lt;/a&gt;, etc. Al estar basado en Java, eso es todo lo que necesitas en tu sistema para poder usarlo. Eso sí, neceistas la versión 6.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

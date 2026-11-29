@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>REST on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rest/</link>
+		<description>Recent content in REST on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 03 Dec 2017 12:46:55 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rest/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tiredful, Una API Vulnerable</title>
+				<link>https://www.cyberhades.com/2017/12/03/tiredful-una-api-vulnerable/</link>
+				<pubDate>Sun, 03 Dec 2017 12:46:55 -0500</pubDate>
+				<guid>https://www.cyberhades.com/2017/12/03/tiredful-una-api-vulnerable/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tiredful-apijpg_38811571661_o_opt.jpg&#34; alt=&#34;Tiredful API&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Tiredful API*&lt;/center&gt;&#xA;&lt;p&gt;Cómo hemos dicho muchas veces, sin hacer no se aprende. Leer es un hábito que todos debemos desarrollar y cultivar, pero cuando hablamos de tecnología, si sólo lees y no pruebas, practicas, rompes, etc, no aprenderás mucho.&lt;/p&gt;&#xA;&lt;p&gt;Ya hemos publicado algunas entradas (&#xA;&lt;a href=&#34;https://www.cyberhades.com/tags/vulnerable/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   vulnerable&#xA;&lt;/a&gt;, &#xA;&lt;a href=&#34;https://www.cyberhades.com/tags/pentesting/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   pentesting&#xA;&lt;/a&gt;, etc) con aplicaciones vulnerables de forma intencionada para el beneficio del que desea practicar y aprender. En este caso os hablamos sobre otra de estas aplicaciones, aunque esta vez es una &#xA;&lt;a href=&#34;https://es.wikipedia.org/wiki/Transferencia_de_Estado_Representacional&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   &lt;em&gt;REST API&lt;/em&gt;&#xA;&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

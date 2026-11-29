@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Myeclpse on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/myeclpse/</link>
+		<description>Recent content in Myeclpse on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2009 03:50:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/myeclpse/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MyEclipse 8.0</title>
+				<link>https://www.cyberhades.com/2009/12/01/myeclipse-8-0/</link>
+				<pubDate>Tue, 01 Dec 2009 03:50:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/01/myeclipse-8-0/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10252  aligncenter&#34; title=&#34;myeclipse80&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/myeclipse80.jpg&#34; alt=&#34;myeclipse80&#34; width=&#34;256&#34; height=&#34;101&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hoy ha sido &lt;a href=&#34;http://www.genuitec.com/blog/?p=832&#34;&gt;publicada&lt;/a&gt; una nueva versión de MyEclipse 8.0. Para el que no lo conozca, MyEclipse es el IDE de desarrollo &lt;a href=&#34;http://www.eclipse.org/&#34;&gt;Eclipse&lt;/a&gt;, cargado con todo tipo de plugins. lo cual te permite empezar a trabajar desde el mismo momento que lo instalas. Si has usado Eclipse anteriormente sabrás de lo que hablo. Algunas veces el sistema de plugins de Eclipse puede ser un verdadero infierno.&lt;/p&gt;&#xA;&lt;p&gt;En esta nueva versión la anuncian como el primer depurador remoto del mundo para Internet Explorer, además de soporte nativo de WTP y mejoras tanto en Struts 2 como en UML 2. Otra apunte importante a tener en cuenta, es que esta versión viene montada sobre la última versión del IDE, 3.5.1.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

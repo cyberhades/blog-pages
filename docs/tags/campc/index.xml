@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>C&amp;amp;C on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/campc/</link>
+		<description>Recent content in C&amp;amp;C on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 28 Nov 2013 18:48:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/campc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>RAT open source</title>
+				<link>https://www.cyberhades.com/2013/11/28/rat-open-source/</link>
+				<pubDate>Thu, 28 Nov 2013 18:48:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/28/rat-open-source/</guid>
+				<description>&lt;a title=&#34;splinter.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/splinterpng_11104018645_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;splinter.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/splinterpng_11104018645_o_opt.png&#34; width=&#34;500&#34; height=&#34;296&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hay varias formas con las que nos podemos hacer con una botnet: comprar, alquilar, hacerte con la botnet tú mismo (¿robar?) o hacerte la tuya propia.&lt;/p&gt;&#xA;&lt;p&gt;Comprar o alquilar, si dispones del dinero y quieres hacer dicha inversión&amp;hellip; Hacerte con una botnet existente no es fácil y se requieren ciertos conocimientos técnicos, tiempo y paciencia. Y al hacerte tu propia botnet, pues más de lo mismo, conocimientos muy técnicos para construir la infraestructura y mucho tiempo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

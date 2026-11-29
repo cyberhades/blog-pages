@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Flappy Bird on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/flappy-bird/</link>
+		<description>Recent content in Flappy Bird on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 22 Nov 2015 23:10:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/flappy-bird/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Flappy Bird escrito en 90 líneas de código python</title>
+				<link>https://www.cyberhades.com/2015/11/22/flappy-bird-escrito-en-90-lineas-de-codigo-python/</link>
+				<pubDate>Sun, 22 Nov 2015 23:10:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/22/flappy-bird-escrito-en-90-lineas-de-codigo-python/</guid>
+				<description>&lt;a title=&#34;flappybird.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/flappybirdjpg_22827979957_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/flappybirdjpg_22827979957_o_opt.jpg&#34; alt=&#34;flappybird.jpg&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://es.wikipedia.org/wiki/Flappy_Bird&#34;&gt;Flappy Bird&lt;/a&gt; es un juego que no necesita presentación alguna, pero si te cojo con la guardia bajada, decirte que es un juego para móviles que se lanzó en mayo de 2013. A finales de enero del 2014 se convirtió en el juego más descargado de la iOS App Store. Según su autor el juego llegó a generar 50.000 dólares diarios en publicidad y ventas.&lt;/p&gt;&#xA;&lt;p&gt;El juego empezó a recibir críticas sobre su dificultad e incluso plagiarismo y su autor de forma sorprendente lo borró tanto de la App Store como de Google play.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

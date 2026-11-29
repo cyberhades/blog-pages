@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sim on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sim/</link>
+		<description>Recent content in Sim on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 19 May 2010 04:16:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sim/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Como usar la tarjeta MicroSIM del iPad en un iPhone</title>
+				<link>https://www.cyberhades.com/2010/05/19/como-usar-la-tarjeta-microsim-del-ipad-en-un-iphone/</link>
+				<pubDate>Wed, 19 May 2010 04:16:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/19/como-usar-la-tarjeta-microsim-del-ipad-en-un-iphone/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13838  aligncenter&#34; title=&#34;microsim-iphone-adapter-e1273843185455&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/microsim-iphone-adapter-e1273843185455.jpg&#34; alt=&#34;&#34; width=&#34;470&#34; height=&#34;314&#34; /&gt;&lt;/p&gt;&#xA;Esto es más o menos lo contrario de la &lt;a href=&#34;http://www.cyberhades.com/2010/05/17/como-convertir-una-tarjeta-sim-en-microsim/&#34;&gt;entrada&lt;/a&gt; que escribí el otro día. En este caso, sería usar la tarjeta MicroSIM del iPad en un iPhone, aunque aquí podríamos generalizar y decir cómo usar un tarjeta MicroSIM en un dispositivo que usa una SIM normal.&#xA;&lt;p&gt;La idea es crear un soporte del tamaño de una SIM, dónde podamos emplazar la MicroSIM. Aunque en el &lt;a href=&#34;http://hijinksinc.com/2010/05/14/using-a-micro-sim-in-an-iphone-3g/&#34;&gt;post&lt;/a&gt; va más allá y también nos muestra los pasos a seguir para hacerla funcionar en el terminal.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como convertir una tarjeta SIM en MicroSIM</title>
+				<link>https://www.cyberhades.com/2010/05/17/como-convertir-una-tarjeta-sim-en-microsim/</link>
+				<pubDate>Mon, 17 May 2010 03:03:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/17/como-convertir-una-tarjeta-sim-en-microsim/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13803  aligncenter&#34; title=&#34;IMG_0125&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/IMG_0125.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;225&#34; /&gt;&lt;/p&gt;&#xA;Siguiendo los pasos que se muestran en &lt;a href=&#34;http://www.johnbenson.net/How_to_Convert_a_SIM_to_a_MicroSIM_with_a_Meat_Cleaver/How_to_Convert_a_SIM_to_a_MicroSIM_with_a_Meat_Cleaver.html&#34;&gt;este enlace&lt;/a&gt;, no parece nada difícil de hacer. En principio esto no parece tener casos muy prácticos, a menos que dispongas de una tarjeta SIM normal y corriente y llegue a tus manos un dispositivo que usa 3G, pero en un país diferente, como es el caso del enlace en el que baso esta noticia.&#xA;&lt;p&gt;El individuo en sí, vive en Inglaterra y compró un iPad 3G, el cual tiene conexión 3G a través de AT&amp;amp;T, pero sólo en EEUU. La tarjeta SIM incorporada en el iPad es una MicroSIM.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

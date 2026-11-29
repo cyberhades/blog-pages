@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Underground on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/underground/</link>
+		<description>Recent content in Underground on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 17 Nov 2010 21:14:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/underground/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Phrack 67</title>
+				<link>https://www.cyberhades.com/2010/11/17/phrack-67/</link>
+				<pubDate>Wed, 17 Nov 2010 21:14:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/17/phrack-67/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;phrack-logo by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/phrack-logo_5182947548_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/phrack-logo_5182947548_o_opt.jpg&#34; alt=&#34;phrack-logo&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Calentita, calentita. Acaba de ser lanzado el último número, &lt;a href=&#34;http://www.phrack.org/archives/tgz/phrack67.tar.gz&#34;&gt;67&lt;/a&gt;, de esta &lt;a href=&#34;http://www.phrack.org/&#34;&gt;ezine&lt;/a&gt;. Considerada posiblemente la mejor revista underground.&#xA;&lt;p&gt;Aquí tenéis el índice de este número:&lt;/p&gt;&#xA;&lt;p&gt;Introduction&#xA;Phrack Prophile on Punk&#xA;Phrack World News&#xA;Loopback (is back)&#xA;How to make it in Prison&#xA;Kernel instrumentation using kprobes&#xA;ProFTPD with mod_sql pre-authentication, remote root heap overflow&#xA;The House Of Lore: Reloaded ptmalloc v2 &amp;amp; v3: Analysis &amp;amp; Corruption&#xA;A Eulogy For Format Strings&#xA;Dynamic Program Analysis And Software Exploitation&#xA;Exploiting Memory Corruptions in Fortran Programs Under Unix/VMS&#xA;Phrackerz: Two Tales&#xA;Scraps of notes on remote stack overflow exploitation&#xA;Notes Concerning The Security, Design and Administration of Siemens DCO-CS&#xA;Hacking the mind for fun and profit&#xA;International Scenes&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

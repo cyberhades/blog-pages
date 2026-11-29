@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Noop on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/noop/</link>
+		<description>Recent content in Noop on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Sep 2009 18:28:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/noop/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Noop</title>
+				<link>https://www.cyberhades.com/2009/09/17/noop/</link>
+				<pubDate>Thu, 17 Sep 2009 18:28:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/17/noop/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8419  aligncenter&#34; title=&#34;noop&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/noop.png&#34; alt=&#34;noop&#34; width=&#34;48&#34; height=&#34;48&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Según parece Google anunció en la &lt;a href=&#34;http://openjdk.java.net/projects/mlvm/jvmlangsummit/&#34;&gt;JVM Language Summit&lt;/a&gt;, que se celebró ayer en California, un nuevo lenguaje de programación que corre dentro de una máquina virtual de Java, llamado &lt;a href=&#34;http://code.google.com/p/noop/&#34;&gt;Noop&lt;/a&gt;. Según se puede leer en la página oficial, Noop, ofrece inyección de dependencias en el propio lenguaje, facilitará la comprobación de nuestro código, etc.&#xA;Podrás generar código Java a partir de tu programa escrito en Noop, ejecutarlo en un intérprete o generar directamente un fichero binario con bytecode de Java.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

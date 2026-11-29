@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>WP-UserOnline on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wp-useronline/</link>
+		<description>Recent content in WP-UserOnline on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 25 Nov 2009 14:30:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wp-useronline/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>WPTouch y WP-UserOnline de Wordpress</title>
+				<link>https://www.cyberhades.com/2009/11/25/wptouch-y-wp-useronline-de-wordpress/</link>
+				<pubDate>Wed, 25 Nov 2009 14:30:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/25/wptouch-y-wp-useronline-de-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10150 alignnone&#34; title=&#34;wptouch-admin&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/wptouch-admin.jpg&#34; alt=&#34;wptouch-admin&#34; width=&#34;450&#34; height=&#34;422&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;WPTouch&lt;/strong&gt; es un plugin con temas que facilitan la visualización de un blog de Wordpress desde móviles, algo que realizará de manera automática cuando detecte la llegada de un visitante desde un &lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;strong&gt;iPhone, iPod Touch o móviles basados en &lt;/strong&gt;&lt;strong&gt;Android&lt;/strong&gt;&lt;/span&gt;. Crea una versión “light” donde los contenidos JavaScript son eliminados, y donde el texto es ordenado y se le da un formato más uniforme. Tiene muchas opciones de diseño (logo, estructura) y da soporte nativo para Social Bookmarking, con enlaces a Delicious, Twitter, Digg, Technorati y otros. Sólo hay que ingresarlo en los plugins del blog, &#34;Agregar nuevo&#34; y que lo busque.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Actionscript on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/actionscript/</link>
+		<description>Recent content in Actionscript on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 11 Jun 2011 11:35:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/actionscript/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo hacer un Angry Birds, segunda parte</title>
+				<link>https://www.cyberhades.com/2011/06/11/como-hacer-un-angry-birds-segunda-parte/</link>
+				<pubDate>Sat, 11 Jun 2011 11:35:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/11/como-hacer-un-angry-birds-segunda-parte/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;ab2 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ab2_5820179749_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ab2_5820179749_o_opt.jpg&#34; alt=&#34;ab2&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya tenemos la&lt;a href=&#34;http://www.wildbunny.co.uk/blog/2011/06/07/how-to-make-angry-birds-part-2/&#34;&gt; segunda parte &lt;/a&gt;(y parece que es la última) de este espectacular tutorial de &lt;a href=&#34;http://www.wildbunny.co.uk/&#34;&gt;Paul Firth &lt;/a&gt;&lt;strong&gt;para crear un juego igual que Angry Birds&lt;/strong&gt;. Incluso ya puedes jugar, en &lt;strong&gt;artículo ya aparece el juego totalmente operativo&lt;/strong&gt; (con tres niveles) y la verdad es que se parece bastante. Ahora sería un buen momento incluso para comprar el código, lo malo es esta &lt;strong&gt;vez ha pasado de los 4,99 dólares a los 49,9 dólares&lt;/strong&gt;. Bueno, si realmente te interesa, es una buena manera de empezar a programar en Flash y crearte tus propios juegos. De todas formas, como el anterior,&lt;strong&gt; merece la pena leerlo sólo por la teoría.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>35 tutoriales de alto nivel para Actionscript </title>
+				<link>https://www.cyberhades.com/2010/10/10/35-tutoriales-de-alto-nivel-para-actionscript/</link>
+				<pubDate>Sun, 10 Oct 2010 23:40:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/10/35-tutoriales-de-alto-nivel-para-actionscript/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;Alto nivel, no por su dificultad si no por la calidad de estos. La gente de Creativefan ha buscado los mejores tutoriales para Flash y Actionscript. Algunos son para novatos y estan realizados con mucho sentido didáctico pero otros requieren de cierto nivel técnico previo. Sin excepción, todos tienen un &lt;strong&gt;&#34;paso a paso&#34;&lt;/strong&gt; muy bueno.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/flash-1-500x180_5065362218_o_opt.jpg&#34; alt=&#34;flash-1-500x180&#34; width=&#34;500&#34; height=&#34;180&#34; /&gt;&#xA;1.- &lt;a href=&#34;http://www.thetechlabs.com/xml/learn-how-to-create-flash-components-using-actionscript-30-xml-and-flickr-api/&#34; target=&#34;_blank&#34;&gt;Crea Componentes con XML, Action y &lt;strong&gt;Flickr&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;2.- &lt;a href=&#34;http://www.lukamaras.com/tutorials/menus-interfaces/cool-website-interface.php&#34; target=&#34;_blank&#34;&gt;Diseñar interfaz futurista&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;3.- &lt;a href=&#34;http://www.computerarts.co.uk/tutorials/new_media/create_dynamic_interface_elements&#34; target=&#34;_blank&#34;&gt;Elementos de interfaz dinámicos&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

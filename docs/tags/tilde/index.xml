@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tilde on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tilde/</link>
+		<description>Recent content in Tilde on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 12 Dec 2013 04:02:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tilde/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo el teclado definió el significado de ciertas teclas en UNIX</title>
+				<link>https://www.cyberhades.com/2013/12/12/como-el-teclado-definio-el-significado-de-ciertas-teclas-en-unix/</link>
+				<pubDate>Thu, 12 Dec 2013 04:02:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/12/como-el-teclado-definio-el-significado-de-ciertas-teclas-en-unix/</guid>
+				<description>&lt;a title=&#34;500px-KB_Terminal_ADM3A.svg.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/500px-kb_terminal_adm3asvgpng_11332407486_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;500px-KB_Terminal_ADM3A.svg.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/500px-kb_terminal_adm3asvgpng_11332407486_o_opt.png&#34; width=&#34;500&#34; height=&#34;162&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Muchos de vosotros usan a diario sistemas *NIX y seguramente todos sabéis que la tilde ~ indica el directorio &lt;em&gt;home&lt;/em&gt;, pero ¿alguna vez te has preguntado el por qué? ¿Y los que usáis Vi o Vim? ¿Os habéis preguntado por qué la tecla &lt;em&gt;Esc&lt;/em&gt; (Escape) es para cambiar los modos? ¿Y por qué las teclas &lt;em&gt;hjkl&lt;/em&gt; actúan como teclas de cursor para movernos por el texto?&lt;/p&gt;&#xA;&lt;p&gt;Las respuestas a esas preguntas se encuentran en el &lt;a href=&#34;http://en.wikipedia.org/wiki/ADM-3A&#34;&gt;terminal ADM-3A&lt;/a&gt;. En este terminal si os fijáis bien, en la parte superior derecha tiene la &lt;em&gt;Home&lt;/em&gt; y además esa tecla se usaba para escribir el símbolo ~. Luego si nos fijamos en las teclas &lt;em&gt;HJKL&lt;/em&gt;, vemos que éstas tienen las flechas que indican la dirección del movimiento del cursor, las teclas de cursor. Y finalmente si miráis en la parte derecha, la tecla &lt;em&gt;Esc&lt;/em&gt; está bastante cerca de la posición natural de las manos cuando estamos tecleando.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

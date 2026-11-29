@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>DSRC on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dsrc/</link>
+		<description>Recent content in DSRC on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 19 Feb 2009 05:10:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dsrc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Usando los coches como nodos de red</title>
+				<link>https://www.cyberhades.com/2009/02/19/usando-los-coches-como-nodos-de-red/</link>
+				<pubDate>Thu, 19 Feb 2009 05:10:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/19/usando-los-coches-como-nodos-de-red/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-4599  aligncenter&#34; title=&#34;connected_cars&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/connected_cars-300x158.jpg&#34; alt=&#34;connected_cars&#34; width=&#34;300&#34; height=&#34;158&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Un nuevo sistema de radio inventado en &lt;a href=&#34;http://www.itr.unisa.edu.au/&#34;&gt;Australia &lt;/a&gt;convierte a los coches en &lt;a href=&#34;http://es.wikipedia.org/wiki/Nodo_(inform%C3%A1tica)http://es.wikipedia.org/wiki/Nodo_(inform%C3%A1tica)&#34;&gt;nodo&lt;/a&gt;s de cualquier red y se llama &lt;a href=&#34;http://en.wikipedia.org/wiki/Dedicated_Short_Range_Communications&#34;&gt;DSRC&lt;/a&gt; (Dedicated Short Range Communications, desarrollado por &lt;a href=&#34;http://www.cohdawireless.com/&#34;&gt;&lt;span style=&#34;color: #cc0000;&#34;&gt;Cohda Wireless&lt;/span&gt;&lt;/a&gt;). Combina el GPS y WiFi, para hacer que los vehículos se comuniquen entre sí. Con este sistema, los coches se pueden convertir en nodos para una red WiFi ó &lt;a href=&#34;http://en.wikipedia.org/wiki/Hotspot_(Wi-Fi)&#34;&gt;WiFi hotspots&lt;/a&gt;, así que imagínate las enormes posibilidades que se abren usando esta tecnología (sobre todo en seguridad, ya que se podrían perfeccionar muchos de los sensores como proximidad entre coches, cambio de carril, congestión de tráfico, etc &amp;hellip;). Todo esto sin mencionar que tendríamos Internet prácticamente en cualquier lugar.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

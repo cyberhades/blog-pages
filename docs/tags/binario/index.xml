@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Binario on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/binario/</link>
+		<description>Recent content in Binario on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 03 Aug 2014 13:14:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/binario/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Gran colección de recursos enfocado al análisis del código binario</title>
+				<link>https://www.cyberhades.com/2014/08/03/gran-coleccion-de-recursos-enfocado-al-analisis-del-codigo-binario/</link>
+				<pubDate>Sun, 03 Aug 2014 13:14:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/08/03/gran-coleccion-de-recursos-enfocado-al-analisis-del-codigo-binario/</guid>
+				<description>&lt;a title=&#34;binary_analysis.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/binary_analysisjpg_14836967503_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/binary_analysisjpg_14836967503_o_opt.jpg&#34; alt=&#34;binary_analysis.jpg&#34; width=&#34;500&#34; height=&#34;282&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/REMath/literature_review&#34;&gt;REMath&lt;/a&gt; es un repositorio en Github que contiene una gran lista de recursos relacionados con el análisis de código binario o máquina.&lt;/p&gt;&#xA;&lt;p&gt;Dicha lista es bastante amplia, y contiene desde documentos académicos con lo último en investigaciones en este campo, hasta herramientas bien conocidas. Para que tengas una idea de lo que puedes encontrar en el mismo, os dejo las secciones en las que se divide la lista:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El &#34;Metasploit&#34; para investigadores de malware</title>
+				<link>https://www.cyberhades.com/2014/07/12/el-metasploit-para-investigadores-de-malware/</link>
+				<pubDate>Sat, 12 Jul 2014 19:29:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/12/el-metasploit-para-investigadores-de-malware/</guid>
+				<description>&lt;a title=&#34;viper.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/viperpng_14636521082_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/viperpng_14636521082_o_opt.png&#34; alt=&#34;viper.png&#34; width=&#34;500&#34; height=&#34;295&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://www.metasploit.com/&#34;&gt;metasploit&lt;/a&gt; para analistas o investigadores de malware, es una de las formas en las que &lt;a href=&#34;http://www.viper.li/&#34;&gt;Viper&lt;/a&gt; se define a sí mismo, de acuerdo con la &lt;a href=&#34;http://viper-framework.readthedocs.org/en/latest/&#34;&gt;documentación oficial&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Viper es una framework o marco de trabajo que facilita la organización y análisis binario de malware y exploits. Está orientado al investigador y/o analista de estos. Está escrito en Python y su interfaz en esta versión 1.0 es muy similar a la de metasploit y ofrece la posibilidad de extenderlo a través de plugins.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>No cON Name CTF Pre Quals: Access Level 3</title>
+				<link>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-3/</link>
+				<pubDate>Wed, 02 Oct 2013 16:00:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-3/</guid>
+				<description>&lt;a title=&#34;Selection_003.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_10051970623_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_003.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_10051970623_o_opt.png&#34; width=&#34;500&#34; height=&#34;63&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En este tercer y último reto nos enfrentamos a un fichero ELF. Este nivel fue el más fácil de los tres. Como veremos es súper sencillo.&lt;/p&gt;&#xA;&lt;p&gt;Una vez bajamos el &lt;a href=&#34;http://ctf.noconname.org/94999ecd63b3764ac334bcab4c4960d5/level.elf&#34;&gt;binario&lt;/a&gt;, lo primero es ejecutar &lt;em&gt;file&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;tuxotron@tuxotron-T530 ~/ctf/noconname2013quals $ file level.elf&#xA;level.elf: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked (uses shared libs), for GNU/Linux 2.6.24, BuildID[sha1]=0xb589d432799bf15343387fea63d4bdc00faa177c, not stripped&#xA;&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Está compilado con símbolos y demás. Esto nos facilitará mucho la vida. Lo siguiente fue pasarle el comando &lt;em&gt;strings&lt;/em&gt;, pero éste no arrojaba nada interesante.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Introducción al análisis de datos binario</title>
+				<link>https://www.cyberhades.com/2011/01/07/introduccion-al-analisis-de-datos-binario/</link>
+				<pubDate>Fri, 07 Jan 2011 02:11:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/07/introduccion-al-analisis-de-datos-binario/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/reverse_engineer.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-10169  aligncenter&#34; title=&#34;reverse_engineer&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/reverse_engineer.jpg&#34; alt=&#34;&#34; width=&#34;448&#34; height=&#34;336&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;The Binary Auditor es el título de un corto, pero conciso &lt;a href=&#34;http://www.binary-auditing.com/downloads/binary-auditing-beginners-guide.pdf&#34;&gt;documento&lt;/a&gt; escrito por Thorsten Schneider, dónde nos hace una introducción al análisis de ficheros o datos binario.&#xA;&lt;p&gt;Este caballero es dueño y señor de &lt;a href=&#34;http://www.binary-auditing.com/&#34;&gt;&#xA;&lt;a href=&#34;https://www.binary-auditing.com&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   www.binary-auditing.com&#xA;&lt;/a&gt;&lt;/a&gt; y &lt;a href=&#34;http://crackmes.de/&#34;&gt;crackmes.de&lt;/a&gt;. El documento consta de 22 páginas (21, la última está vacía) y el primer ejercicio trata sobre la identificación de las variables en el binario que analizamos.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.binary-auditing.com/beginners-guide/&#34;&gt;Entrada&lt;/a&gt; original.&#xA;&lt;a href=&#34;http://www.binary-auditing.com/downloads/latest.zip&#34;&gt;Fichero&lt;/a&gt; con los ejercicios.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Binary Flow: el nuevo reloj de TokyoFlash</title>
+				<link>https://www.cyberhades.com/2010/03/25/binary-flow-el-nuevo-reloj-de-tokyoflash/</link>
+				<pubDate>Thu, 25 Mar 2010 01:30:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/25/binary-flow-el-nuevo-reloj-de-tokyoflash/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12940 aligncenter&#34; title=&#34;500x_im-3&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/500x_im-3.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Me atrevería a decir que este es el reloj más raro y complicado de los que han presentado los tokioflash. El primero de la marca que utiliza tinta electrónica y un manual que rivaliza con el quijote. Cualquier informático que se precie sabe leer en binario pero tendrías que ser Sheldon de The Big Band Theory para realizar la traducción en un segundo... :-)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Instrucciones: se divide en 2 secciones, cada una con 3 partes, la primera sección corresponde a la hora: hora, decenas de minuto y unidades de minuto; y la segunda sección a la fecha: mes, decenas de día y unidades de día. Para facilitar marca con un punto las cifras 3 y 9, y si quieres hacerlo más complicado también se puede leer en binario.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>De matemáticas...</title>
+				<link>https://www.cyberhades.com/2009/12/29/de-matematicas/</link>
+				<pubDate>Tue, 29 Dec 2009 16:50:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/29/de-matematicas/</guid>
+				<description>&lt;p&gt;&lt;span style=&#34;color: #ff0000;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;strong&gt;- UN PROGRAMA HTML&amp;hellip;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/mathjax.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-10912&#34; title=&#34;mathjax&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/mathjax.jpg&#34; alt=&#34;&#34; width=&#34;360&#34; height=&#34;278&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;strong&gt;MathJax&lt;/strong&gt; una herramienta open source para representar ecuaciones matemáticas &lt;strong&gt;vía HTML&lt;/strong&gt;.&#xA;&lt;p&gt;Para webs de contenido científico existe también el LaTeX, que es el más utilizado y cuya alternativa es el MathCast. Está basado en Ajax y lo bueno es que se trata de una herramienta de código libre, cuyas &lt;strong&gt;API están disponibles para ser integradas en todo tipo de aplicaciones y servicios web&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tarta de cumpleaños en binario</title>
+				<link>https://www.cyberhades.com/2008/11/21/tarta-de-cumpleanos-en-binario/</link>
+				<pubDate>Fri, 21 Nov 2008 22:33:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/21/tarta-de-cumpleanos-en-binario/</guid>
+				<description>&lt;p&gt;Friki friki pero no puedo evitar ponerlo en blog, me ha encantado:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/tartafrkiki1.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-2675&#34; title=&#34;tartafrkiki1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/tartafrkiki1.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;Esta en concreto, 34 añitos Felicidades ;)&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Visto en:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;span style=&#34;color: #810081;&#34;&gt;&lt;a href=&#34;http://www.evilmadscientist.com/article.php/binarybday&#34;&gt;http://www.evilmadscientist.com/article.php/binarybday&lt;/a&gt;&lt;/span&gt;&lt;/span&gt;&lt;a href=&#34;http://www.evilmadscientist.com/&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/tartafrkiki.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

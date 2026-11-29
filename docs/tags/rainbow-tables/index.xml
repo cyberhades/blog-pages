@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rainbow Tables on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rainbow-tables/</link>
+		<description>Recent content in Rainbow Tables on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 Sep 2011 04:59:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rainbow-tables/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Encuentra mi hash</title>
+				<link>https://www.cyberhades.com/2011/09/29/encuentra-mi-hash/</link>
+				<pubDate>Thu, 29 Sep 2011 04:59:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/29/encuentra-mi-hash/</guid>
+				<description>&lt;a title=&#34;550px-Rainbow_table1.svg.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/550px-rainbow_table1svgpng_6194081246_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/550px-rainbow_table1svgpng_6194081246_o_opt.png&#34; alt=&#34;550px-Rainbow_table1.svg.png&#34; width=&#34;500&#34; height=&#34;193&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La única forma de &lt;em&gt;crackear &lt;/em&gt;un hash es a través de fuerza bruta. Como ya sabéis, un hash es el resultado de la aplicación de una función hash, valga la redundancia, aplicado a una entrada de datos. La particularidad de estas funciones es que no pueden ser invertidas, es decir, a partir un hash no podemos saber el valor original.&lt;/p&gt;&#xA;&lt;p&gt;Por lo tanto, como decía antes, la única forma de llegar al los datos originales es por fuerza bruta, pero eso no suele ser una opción por el coste en tiempo, a menos que el dato original sea muy corto o que sea una palabra común que puede ser fácilmente encontrada en un diccionario, lo que nos llevaría a lo que se conoce como ataques de diccionario, que no deja de ser un ataque por fuerza bruta.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Servicio online de búsqueda de hashes MD5</title>
+				<link>https://www.cyberhades.com/2010/03/27/servicio-online-de-busqueda-de-hashes-md5/</link>
+				<pubDate>Sat, 27 Mar 2010 03:49:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/27/servicio-online-de-busqueda-de-hashes-md5/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12979  aligncenter&#34; title=&#34;hash&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/hash.jpg&#34; alt=&#34;&#34; width=&#34;510&#34; height=&#34;383&#34; /&gt;&lt;/p&gt;&#xA;Un hash es la forma más común a la hora de guardar una contraseña en una base de datos. Por que es un mecanismo de cifrado de sólo un camino, lo que quiere decir que a través del hash no podemos averiguar la contraseña, a menos, que generemos los hashes para todas las contraseñas conocidas y los guardemos en algún medio que nos permita su búsqueda a posteriori, como una base de datos.&#xA;&lt;p&gt;Ya son muchos los servicios online que almacenan bases de datos gigantes con millones de hashes pregenerados, también conocidas como Rainbow Tables y de las que ya en cyberhades hemos hecho &lt;a href=&#34;http://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/&#34;&gt;referencia&lt;/a&gt; alguna vez.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Bájate las Rainbow Tables pre-generadas</title>
+				<link>https://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/</link>
+				<pubDate>Sat, 13 Mar 2010 04:54:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12714  aligncenter&#34; title=&#34;p2p-nodes&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/p2p-nodes.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;Muchos sabemos la importancia que han tomado las llamadas &lt;a href=&#34;http://en.wikipedia.org/wiki/Rainbow_table&#34;&gt;Rainbow Tables&lt;/a&gt; hoy en día, por como aceleran el proceso de &lt;span style=&#34;text-decoration: line-through;&#34;&gt;crackeo&lt;/span&gt; descifrado de códigos &lt;a href=&#34;http://es.wikipedia.org/wiki/Hash&#34;&gt;hash&lt;/a&gt;, normalmente &lt;a href=&#34;http://es.wikipedia.org/wiki/MD5&#34;&gt;MD5&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Secure_Hash_Algorithm&#34;&gt;SHA-1&lt;/a&gt;.&#xA;&lt;p&gt;En la página de &lt;a href=&#34;http://nomorecrypto.com/&#34;&gt;nomorecrypto.com&lt;/a&gt; han puesto en marcha un pequeño proyecto cuya idea es compartir dichas tablas a través de las redes &lt;a href=&#34;http://es.wikipedia.org/wiki/Peer-to-peer&#34;&gt;peer-to-peer&lt;/a&gt; o P2P. Actualmente disponen de 2 archivos &lt;a href=&#34;http://es.wikipedia.org/wiki/BitTorrent&#34;&gt;torrent&lt;/a&gt;. Uno de ellos es una tabla de 120Gb y el otro de 31Gb.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

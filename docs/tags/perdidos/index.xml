@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Perdidos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/perdidos/</link>
+		<description>Recent content in Perdidos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Feb 2014 11:00:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/perdidos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Datos robados o perdidos en 2013</title>
+				<link>https://www.cyberhades.com/2014/02/22/datos-robados-o-perdidos-en-2013/</link>
+				<pubDate>Sat, 22 Feb 2014 11:00:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/02/22/datos-robados-o-perdidos-en-2013/</guid>
+				<description>&lt;div class=&#39;visually_embed&#39;&gt;&lt;img class=&#39;visually_embed_infographic&#39; src=&#39;http://thumbnails.visually.netdna-cdn.com/data-records-lost-or-stolen-in-2013--breach-level-index_53037e6d4fc5a_w540.jpg&#39; alt=&#39;Data Breaches in 2013&#39; /&gt;&lt;div class=&#39;visually_embed_cycle&#39;&gt;Explore more &lt;a href=&#39;http://visual.ly&#39;&gt;infographics&lt;/a&gt; like this one on the web&#39;s largest information design community - &lt;a href=&#39;http://visual.ly&#39;&gt;Visually&lt;/a&gt;.&lt;/div&gt;&lt;script type=&#39;text/javascript&#39; src=&#39;http://a.visual.ly/api/embed/109293?width=540&#39; class=&#39;visually_embed_script&#39; id=&#39;visually_embed_script_109293&#39;&gt;&lt;/script&gt;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Simulando latencia y pérdida de paquetes en una red </title>
+				<link>https://www.cyberhades.com/2011/05/12/simulando-latencia-y-perdida-de-paquetes-en-una-red/</link>
+				<pubDate>Thu, 12 May 2011 18:39:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/12/simulando-latencia-y-perdida-de-paquetes-en-una-red/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/network_simulator_tmnetsim_5713064163_o_opt.pngsizes/l/in/photostream/&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/network_simulator_tmnetsim_5713064163_o_opt.png&#34; alt=&#34;Network_Simulator_TMnetSim&#34; width=&#34;500&#34; height=&#34;249&#34; /&gt;&lt;/a&gt;&#xA;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://tmurgent.com/Tools.aspx&#34;&gt;TMnetSim&lt;/a&gt; es una &lt;strong&gt;aplicación portable y gratuita que te permite simular estos problemas de latencia y paquetes perdidos&lt;/strong&gt; en tu laboratorio de pruebas y de esta forma poder encontrar las mejores soluciones para afrontarlos. Puedes lanzar la aplicación en un cliente ó un servidor, pero la configuración cambia en cada uno de los escenarios. Veamos un ejemplo.&lt;/p&gt;&#xA;&lt;p&gt;Si quieres probar una conexión &lt;a href=&#34;http://en.wikipedia.org/wiki/Remote_Desktop_Protocol&#34;&gt;RDP&lt;/a&gt; que funciona lenta, la instalaremos en el servidor y luego buscamos un puerto TCP libre, por ejemplo el&lt;strong&gt; 3390 &lt;/strong&gt;(es el que ha usado el autor del post original, &lt;strong&gt;mira la imágen que encabeza el post, contiene la configuración de este ejemplo&lt;/strong&gt;).  Luego configuramos el destino hacia el que la aplicación TMnetSim enviará los paquetes (si están en la misma máquina, puedes usar el localhost 127.0.0.1). El puerto RDP por defecto es el &lt;strong&gt;3389&lt;/strong&gt;, es el que tienes que configurar en la opción&lt;em&gt; Outbound Connection&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El Final de Lost ...</title>
+				<link>https://www.cyberhades.com/2010/05/29/el-final-de-lost/</link>
+				<pubDate>Sat, 29 May 2010 10:27:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/29/el-final-de-lost/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-14011 aligncenter&#34; title=&#34;lost&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/lost.jpg&#34; alt=&#34;&#34; width=&#34;292&#34; height=&#34;253&#34; /&gt;&lt;/p&gt;&#xA;Ojo SPOILERS, si no has visto aún el final, no leas nada de este artículo...&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;</description>
+			</item>
+			<item>
+				<title>La noche perdida ... en Cuatro, el último episodio de Lost esta noche</title>
+				<link>https://www.cyberhades.com/2010/05/23/la-noche-perdida-en-cuatro-el-ultimo-episodio-de-lost-esta-noche/</link>
+				<pubDate>Sun, 23 May 2010 13:24:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/23/la-noche-perdida-en-cuatro-el-ultimo-episodio-de-lost-esta-noche/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13942 aligncenter&#34; title=&#34;nocheperdida&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/nocheperdida.jpg&#34; alt=&#34;&#34; width=&#34;227&#34; height=&#34;320&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;Esta madrugada, a las 6:30 empieza el doble capítulo FINAL de Lost&lt;/span&gt;&lt;/strong&gt;. Aunque arrancará la programación a las 2:50 con un programa especial y luego se emitirán los capítulos 12, 13, 14, 15 y el 16 (a las 5:45).&lt;/p&gt;&#xA;Así que esta mañana toca poner el despertador un poco antes, yo no me lo pierdo.&#xA;&lt;p&gt;Cuatro: &lt;a href=&#34;http://blog.cuatro.com/perdidos/2010/05/el-final-de-perdidos-un-acontecimiento-historico-en-cuatro.html&#34;&gt;La noche perdida&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La subasta de Lost (Perdidos)</title>
+				<link>https://www.cyberhades.com/2010/05/15/la-subasta-de-lost-perdidos/</link>
+				<pubDate>Sat, 15 May 2010 09:59:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/15/la-subasta-de-lost-perdidos/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;Ya sabes que &lt;strong&gt;el día 23 de Mayo, Lost acaba&lt;/strong&gt;. Y para celebrarlo ya se está preparando la subasta de algunos objetos de la serie.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estos son algunos de ellos:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13770 aligncenter&#34; title=&#34;HugoNumeros&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/HugoNumeros.jpg&#34; alt=&#34;&#34; width=&#34;283&#34; height=&#34;345&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Boleto ganador de Hugo con los famosos números&lt;/em&gt;&lt;/p&gt;&#xA; &#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13771 aligncenter&#34; title=&#34;sillaLocke&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/sillaLocke.jpg&#34; alt=&#34;&#34; width=&#34;343&#34; height=&#34;336&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Silla de ruedas de Locke&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y la lista completa &lt;a href=&#34;http://www.profilesinhistory.com/items/lost-auction-preview&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://larryfire.wordpress.com/2010/05/14/lost-the-auction/&#34;&gt;TheFireWire&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Sabremos qué es la isla de Perdidos en el episodio 9</title>
+				<link>https://www.cyberhades.com/2010/03/06/sabremos-que-es-la-isla-de-perdidos-en-el-episodio-9/</link>
+				<pubDate>Sat, 06 Mar 2010 02:13:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/06/sabremos-que-es-la-isla-de-perdidos-en-el-episodio-9/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/IslaPerdidos.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12551   aligncenter&#34; title=&#34;IslaPerdidos&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/IslaPerdidos.jpg&#34; alt=&#34;&#34; width=&#34;296&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Según &lt;a href=&#34;http://uk.eonline.com/uberblog/watch_with_kristin/b169811_lost_redux_holy_kate_holy_sayid_holy.html&#34;&gt;Uberblog&lt;/a&gt; la isla se define con una palabra de cuatro letras (que contiene una &#34;o&#34;) y además &lt;strong&gt;todo el significado de la isla se revelará en el episodio 9&lt;/strong&gt; de esta temporada (estamos en el episodio 6, viene ahora el 7), en este episodio se habla de la historia del personaje &lt;a href=&#34;http://www.cuatro.com/perdidos/personajes/richard-alpert/&#34;&gt;Richard Alpert &lt;/a&gt;(el hombre que nunca envejece).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Yo no me creo nada ya de Perdidos ;) pero bueno, espero ansioso este episodio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cartografía de la Isla de Perdidos </title>
+				<link>https://www.cyberhades.com/2010/02/26/cartografia-de-la-isla-de-perdidos/</link>
+				<pubDate>Fri, 26 Feb 2010 11:30:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/26/cartografia-de-la-isla-de-perdidos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;img class=&#34;size-full wp-image-12364 aligncenter&#34; title=&#34;lostmap&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/lostmap1.jpg&#34; alt=&#34;&#34; width=&#34;295&#34; height=&#34;313&#34; /&gt;&lt;/p&gt;&#xA;Si estas como yo, perdido con &#34;&lt;a href=&#34;http://es.wikipedia.org/wiki/Lost&#34;&gt;Perdidos&lt;/a&gt;&#34; (&lt;strong&gt;Lost&lt;/strong&gt;), nada mejor que un buen mapa para por lo menos, saber donde se encuentran todas las ubicaciones que han ido apareciendo a lo largo de la serie.&#xA;&lt;p&gt;En&lt;a href=&#34;http://io9.com/5478540/the-cartograpic-wonders-of-lost-island&#34;&gt; io9 &lt;/a&gt;han publicado una artículo con &lt;strong&gt;diferentes mapas y localizaciones&lt;/strong&gt; de los lugares más característicos de la serie como &amp;ldquo;The Hatch&amp;rdquo;, todos sacados de&lt;a href=&#34;http://lostpedia.wikia.com/wiki/Main_Page&#34;&gt; Lostpedia&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lostpedia.wikia.com/wiki/Fan_maps&#34;&gt;Fan Maps&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lostmaplocations.blogspot.com/&#34;&gt;Lost Map Locations&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Preguntas sin respuestas de la Quinta Temporada de LOST</title>
+				<link>https://www.cyberhades.com/2010/01/30/preguntas-sin-respuestas-de-la-quinta-temporada-de-lost/</link>
+				<pubDate>Sat, 30 Jan 2010 14:28:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/30/preguntas-sin-respuestas-de-la-quinta-temporada-de-lost/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/lost-the-final-season-poster.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11767 aligncenter&#34; title=&#34;lost-the-final-season-poster&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/lost-the-final-season-poster.jpg&#34; alt=&#34;&#34; width=&#34;450&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya que estamos con &lt;a href=&#34;http://es.wikipedia.org/wiki/Lost&#34;&gt;LOST&lt;/a&gt; (&lt;span style=&#34;text-decoration: underline;&#34;&gt;el día 2 de Febrero empieza la sexta y última temporada&lt;/span&gt;), no os perdáis esta estupenda &lt;strong&gt;lista de preguntas sin respuestas de la quinta temporada que aún quedan en el aire&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;OJO otra vez CON LOS SPOILERS&lt;/strong&gt;, si no has visto la temporada quinta ni se te ocurra pulsar en el enlace:&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.carruseldeseries.com/2009/07/lost-preguntas-sin-respuesta-de-la.html&#34;&gt;Lost: Preguntas Sin Respuesta de la Quinta Temporada&lt;/a&gt;&#xA;&lt;p&gt;Queda mucho por definir aún ¿serán capaces de hacerlo antes del final de esta temporada? &amp;hellip; ya veremos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Los primeros 4 minutos de la nueva temporada de LOST</title>
+				<link>https://www.cyberhades.com/2010/01/30/los-primeros-4-minutos-de-la-nueva-temporada-de-lost/</link>
+				<pubDate>Sat, 30 Jan 2010 11:27:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/30/los-primeros-4-minutos-de-la-nueva-temporada-de-lost/</guid>
+				<description>&lt;p&gt; &lt;strong&gt;&lt;span style=&#34;color: #ff0000;&#34;&gt;AVISO:&lt;/span&gt;&lt;/strong&gt; &lt;strong&gt;pedazo de SPOILER&lt;/strong&gt; de los más grandes de la Historia si pulsas y no has visto las otras temporadas, estas avisado &amp;hellip; ;)&lt;/p&gt;&#xA;&lt;p&gt;No durará mucho en Youtube  pero mientras disfrútalo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;480&#34; height=&#34;346&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/ymj1hXgGDFM&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;480&#34; height=&#34;346&#34; src=&#34;http://www.youtube.com/v/ymj1hXgGDFM&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.microsiervos.com/archivo/peliculas-tv/cuato-primeros-minutos-sexta-temporada-lost.html&#34;&gt;Microsiervos&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lost, la 6ª temprorada comienza finalmente el 2 de febrero</title>
+				<link>https://www.cyberhades.com/2009/11/24/lost-la-6%c2%aa-temprorada-comienza-finalmente-el-2-de-febrero/</link>
+				<pubDate>Tue, 24 Nov 2009 15:25:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/24/lost-la-6%c2%aa-temprorada-comienza-finalmente-el-2-de-febrero/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-10118 aligncenter&#34; title=&#34;final-season (Small)&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/final-season-Small-300x187.jpg&#34; alt=&#34;final-season (Small)&#34; width=&#34;300&#34; height=&#34;187&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Finalmente, ayer anunció la cadena ABC que el primer capítulo de la 6ª temporada de LOST se emitirá el 2 de febrero. Por cierto, será un capítulo doble y irá después de un capítulo especial resumen de las 5 temporadas pasadas (vaya jaleo que van a liar, :))&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Según el calendario provisional colgado en &lt;a href=&#34;http://todoseries.com/series/lost-2-de-febrero-the-beginning-of-the-end-75517&#34; target=&#34;_blank&#34;&gt;todoseries.com&lt;/a&gt;, la serie podría terminar el 18 de mayo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

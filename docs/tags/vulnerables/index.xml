@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Vulnerables on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/vulnerables/</link>
+		<description>Recent content in Vulnerables on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 20 Jan 2016 04:20:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/vulnerables/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aplicaciones Android vulnerables</title>
+				<link>https://www.cyberhades.com/2016/01/20/aplicaciones-android-vulnerables/</link>
+				<pubDate>Wed, 20 Jan 2016 04:20:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/01/20/aplicaciones-android-vulnerables/</guid>
+				<description>&lt;a title=&#34;android_rev_eng.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_rev_engjpg_24466002056_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_rev_engjpg_24466002056_o_opt.jpg&#34; alt=&#34;android_rev_eng.jpg&#34; width=&#34;500&#34; height=&#34;268&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con anterioridad hemos publicado &lt;a href=&#34;http://www.cyberhades.com/?s=android+vulnerable&#34;&gt;algunas entradas&lt;/a&gt; hablando de ciertas aplicaciones Android intencionalmente vulnerables o de sitios web que entro otras cosas enlazan a aplicaciones de este índole.&lt;/p&gt;&#xA;&lt;p&gt;En esta entrada voy a recolectar algunos enlaces específicos a aplicaciones móviles vulnerables para Android:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://github.com/jackMannino/OWASP-GoatDroid-Project&#34;&gt;OWASP GoatDroid&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://code.google.com/p/dvaa/&#34;&gt;Damn Vulnerable Android App&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.mcafee.com/us/downloads/free-tools/hacme-bank-android.aspx&#34;&gt;Hacme Bank - Android v1.0&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://securitycompass.github.io/AndroidLabs/&#34;&gt;ExploitMe Mobile Android Labs&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://drive.google.com/folderview?id=0B7rtSe_PH_fTWDQ0RC1DeWVoVUE&amp;amp;usp=sharing&#34;&gt;Colección de aplicaciones aparecidas en conferencias y CTFs&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://play.google.com/store/apps/developer?id=DEFENDIO&#34;&gt;DEFENDIO&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://github.com/dineshshetty/Android-InsecureBankv2&#34;&gt;InsecureBankv2&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://labs.mwrinfosecurity.com/system/assets/380/original/sieve.apk&#34;&gt;Sieve&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.payatu.com/damn-insecure-and-vulnerable-app/&#34;&gt;DIVA (Damn insecure and vulnerable App)&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://carnal0wnage.attackresearch.com/2013/08/want-to-break-some-android-apps.html&#34;&gt;Otra colección de aplicaciones aparecidas en CTFs (carnal0wnage - un poco más antigua)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Aquí hay bastantes aplicaciones para jugar y aprender a hacer ingeniería inversa a aplicaciones móviles para Android.</description>
+			</item>
+			<item>
+				<title>Mejora tus habilidades de penetración... ¡web!</title>
+				<link>https://www.cyberhades.com/2013/10/22/mejora-tus-habilidades-de-penetracion-web/</link>
+				<pubDate>Tue, 22 Oct 2013 14:54:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/22/mejora-tus-habilidades-de-penetracion-web/</guid>
+				<description>&lt;a title=&#34;fd85b6c7ac4f544e2a9050c0f0aab217_330.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fd85b6c7ac4f544e2a9050c0f0aab217_330jpg_10422054793_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;fd85b6c7ac4f544e2a9050c0f0aab217_330.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fd85b6c7ac4f544e2a9050c0f0aab217_330jpg_10422054793_o_opt.jpg&#34; width=&#34;330&#34; height=&#34;325&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Al final, todas las aplicaciones web tienen la misma base y estructura. Todas están basada en peticiones &lt;em&gt;GET&lt;/em&gt; o &lt;em&gt;POST&lt;/em&gt; (&lt;em&gt;PUT&lt;/em&gt; y &lt;em&gt;DELETE&lt;/em&gt; en aplicaciones &lt;em&gt;REST&lt;/em&gt;) sobre &lt;em&gt;HTTP/S&lt;/em&gt;, procesado en el servidor, renderizado del código HTML devuelto por el servidor en el navegador, ejecución de javascript, manejo de cookies, etc.&lt;/p&gt;&#xA;&lt;p&gt;Esa es la base de cualquier aplicación web sin importar el lenguaje en el que está escrita y todo auditor de seguridad de aplicaciones web debe conocer y manejar dichos conceptos con soltura.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Despliega tu aplicación web vulnerable en la nube</title>
+				<link>https://www.cyberhades.com/2013/01/06/despliega-tu-aplicacion-web-vulnerable-en-la-nube/</link>
+				<pubDate>Sun, 06 Jan 2013 20:55:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/01/06/despliega-tu-aplicacion-web-vulnerable-en-la-nube/</guid>
+				<description>&lt;a title=&#34;index_top_right.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/index_top_rightpng_8354094095_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;index_top_right.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/index_top_rightpng_8354094095_o_opt.png&#34; width=&#34;286&#34; height=&#34;226&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cada vez vamos moviéndonos más hacia la nube nos guste o no. Como todo en la vida, tiene sus pros y sus contras.&lt;/p&gt;&#xA;&lt;p&gt;En esta ocasión os vamos a hablar de una plataforma llamada &lt;a href=&#34;https://hack.me/&#34;&gt;hack.me&lt;/a&gt;, que nos permite desplegar nuestras aplicaciones web vulnerables. La idea es crear una aplicación web con ciertas vulnerabilidades, subirlas al servidor y hacerlas públicas o no.&lt;/p&gt;&#xA;&lt;p&gt;Desarrollando aplicaciones vulnerables te ayudará a entender mejor dichas vulnerabilidades, por lo que al mismo tiempo te ayudará a comprender como evitar dichas vulnerabilidades y por lo tanto a escribir código seguro. Otra de las aplicaciones que vienen como anillo al dedo es para la enseñanza. Si enseñas alguna clase relacionada con el tema, siempre puedes crear tu propia aplicación, subirla a esta plataforma y usarla como herramienta para tus estudiantes.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

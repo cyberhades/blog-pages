@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Top 5 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/top-5/</link>
+		<description>Recent content in Top 5 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 24 Feb 2009 06:00:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/top-5/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Top 5 Live CD&#39;s</title>
+				<link>https://www.cyberhades.com/2009/02/24/top-5-live-cds/</link>
+				<pubDate>Tue, 24 Feb 2009 06:00:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/24/top-5-live-cds/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4668  aligncenter&#34; title=&#34;livecdsknoppix&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/livecdsknoppix.jpg&#34; alt=&#34;livecdsknoppix&#34; width=&#34;448&#34; height=&#34;298&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Los mejores 5 Live Cd&amp;rsquo;s según &lt;a href=&#34;http://lifehacker.com/5157811/five-best-live-cds?skyline=true&amp;amp;s=x&#34;&gt;LifeHacker&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.knopper.net/knoppix/index-en.html&#34;&gt;Knoppix&lt;/a&gt;: de los primeros en salir y usado frecuentemente para recuperar datos de discos dañados, basado en Linux.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ubcd4win.com/&#34;&gt;Ultimate Boot CD 4&lt;/a&gt;: crea un fantástico Live Cd desde la copia legal de tu Windows XP y Windows 2003 Server, donde sacará el boot y luego añadirá una gran colección de utilidades Windows (CCleaner, UltraVNC, utilidades de clonación de disco, etc &amp;hellip;)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

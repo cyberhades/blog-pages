@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Arte on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/arte/</link>
+		<description>Recent content in Arte on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 25 Nov 2015 13:11:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/arte/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El arte de la línea de comandos</title>
+				<link>https://www.cyberhades.com/2015/11/25/el-arte-de-la-linea-de-comandos/</link>
+				<pubDate>Wed, 25 Nov 2015 13:11:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/25/el-arte-de-la-linea-de-comandos/</guid>
+				<description>&lt;a title=&#34;780794572796342338.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/780794572796342338png_23272906866_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/780794572796342338png_23272906866_o_opt.png&#34; alt=&#34;780794572796342338.png&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy en día es crítico saber manejarse bien por el terminal, sobre todo si te dedicas a la administración de sistemas, &lt;em&gt;pentesting&lt;/em&gt;, o cualquier otra cosa que requiera el uso remoto de sistemas. Y yo como ya he dicho muchas veces, soy un gran aficionado al uso de la línea de comandos y por eso me gusta publicar este tipo de entradas.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/jlevy/the-art-of-command-line&#34;&gt;The Art of Command Line&lt;/a&gt; o traducido al español &lt;a href=&#34;https://github.com/jlevy/the-art-of-command-line/blob/master/README-es.md&#34;&gt;El Arte del Terminal&lt;/a&gt;, es una página que recolecta información sobre los fundamentos, trucos y comandos de uso común que nos pueden venir muy bien a la hora de sentarnos delante de nuestro terminal. Aunque el texto está enfocado a &lt;a href=&#34;https://www.gnu.org/software/bash/&#34;&gt;Bash&lt;/a&gt; y sistemas Linux (exceptuando un apartado específico para MacOS), los fundamentos y muchos de los comandos y trucos también serían aplicables a otro tipo de terminales.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Visita virtual al HackLab Metrix Create:Space de Seattle, Washington</title>
+				<link>https://www.cyberhades.com/2013/02/19/visita-virtual-al-hacklab-metrix-createspace-de-seattle-washington/</link>
+				<pubDate>Tue, 19 Feb 2013 09:30:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/19/visita-virtual-al-hacklab-metrix-createspace-de-seattle-washington/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;MatrixHackLab by CyberHades, on Flickr&#34; href=&#34;http://www.bohonus.com/hosted/metrix/&#34;&gt;&lt;img alt=&#34;MatrixHackLab&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/matrixhacklab_8486062835_o_opt.jpg&#34; width=&#34;620&#34; height=&#34;598&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Click para comenzar el tour virtual&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Impresionante el &lt;a href=&#34;http://metrixcreatespace.com/&#34;&gt;HackLab Metrix Create:Space&lt;/a&gt;&lt;/strong&gt;, tiene de todo, impresoras 3D, cortadora láser, todo tipo de componentes electrónicos, etc. &lt;a href=&#34;http://www.bohonus.com/hosted/metrix/&#34;&gt;Echa un vistazo a la visita virtual &lt;/a&gt;para deleitarte con este espacio para trabajar que más de uno quisiéramos en nuestras ciudad.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Siempre hemos soñado con tener de un lugar de reunión así (&lt;a href=&#34;http://es.wikipedia.org/wiki/Hacklab&#34;&gt;hacklab&lt;/a&gt;), si alguien se anima a crear uno en Valencia (o en cualquier punto de España) que cuente con nuestro apoyo incondicional.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Art Of Creative Coding</title>
+				<link>https://www.cyberhades.com/2013/01/07/the-art-of-creative-coding/</link>
+				<pubDate>Mon, 07 Jan 2013 16:25:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/01/07/the-art-of-creative-coding/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/eBV14-3LT-g?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Si este vídeo no te motiva a programar &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Está en inglés pero recuerda que puedes activar los subtítulos.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.microsiervos.com/archivo/ordenadores/codigo-creativo.html&#34;&gt;Microsiervos&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Arte espacial de los años 50</title>
+				<link>https://www.cyberhades.com/2012/06/29/arte-espacial-de-los-anos-50/</link>
+				<pubDate>Fri, 29 Jun 2012 12:00:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/29/arte-espacial-de-los-anos-50/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.darkroastedblend.com/2012/06/rare-wonderful-1950s-space-art.html&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/spaceart_7461544006_o_opt.jpg&#34; alt=&#34;SpaceArt&#34; width=&#34;291&#34; height=&#34;640&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Espectacular colección de&lt;strong&gt; ilustraciones tipo &amp;ldquo;&lt;a href=&#34;http://en.wikipedia.org/wiki/Pulp_magazine&#34;&gt;pulp&lt;/a&gt;&lt;/strong&gt;&amp;rdquo; como las que aparecían en la mítica revista &amp;ldquo;&lt;a href=&#34;http://en.wikipedia.org/wiki/Wonder_Stories&#34;&gt;&lt;em&gt;Thrilling Wonder Stories&lt;/em&gt;&lt;/a&gt;&amp;rdquo; sobre el espacio, planetas, naves espaciales, etc.&lt;/p&gt;&#xA;&lt;p&gt;Puedes verlo completo &lt;a href=&#34;http://www.darkroastedblend.com/2012/06/rare-wonderful-1950s-space-art.html&#34;&gt;aquí.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El nuevo arte: robotizado y programado</title>
+				<link>https://www.cyberhades.com/2011/11/24/el-nuevo-arte-robotizado-y-programado/</link>
+				<pubDate>Thu, 24 Nov 2011 17:01:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/24/el-nuevo-arte-robotizado-y-programado/</guid>
+				<description>&lt;p style=&#34;text-align: left;&#34;&gt;&lt;a title=&#34;01 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/01_6394339705_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/01_6394339705_o_opt.jpg&#34; alt=&#34;01&#34; width=&#34;468&#34; height=&#34;468&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Esta torre de seis metros está íntegramente construida con robots voladores. El ensamblaje consta de 1500 ladrillos de poliestireno y&lt;strong&gt; los robots están programados para interactuar entre ellos, calcular las medidas y averiguar la situación exacta en la que colocarán el siguiente ladrillo (X, Y y Z)&lt;/strong&gt;. Los artífices de la idea han sido los arquitectos suizos &lt;a href=&#34;http://www.gramaziokohler.com/&#34; target=&#34;_blank&#34;&gt;Gramazio &amp;amp; Kohler&lt;/a&gt; and &lt;a href=&#34;http://www.raffaello.name/&#34; target=&#34;_blank&#34;&gt;Raffaello D’Andrea&lt;/a&gt;. La exposición se realizará en el &lt;a href=&#34;http://www.frac-centre.fr/&#34; target=&#34;_blank&#34;&gt;FRAC Centre&lt;/a&gt; de Orleans, Francia, desde el 2 de Diciembre al 19 de Febrero de 2012.&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;02 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/02_6394339853_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/02_6394339853_o_opt.jpg&#34; alt=&#34;02&#34; width=&#34;468&#34; height=&#34;468&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Mandelbrot en alta resolución, programado en Python ofuscado</title>
+				<link>https://www.cyberhades.com/2011/10/03/mandelbrot-en-alta-resolucion-programado-en-python-ofuscado/</link>
+				<pubDate>Mon, 03 Oct 2011 23:12:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/03/mandelbrot-en-alta-resolucion-programado-en-python-ofuscado/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ofuscado_6209032748_o_opt.jpg&#34; alt=&#34;ofuscado&#34; width=&#34;331&#34; height=&#34;290&#34; /&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esto es dominio de la programación (el &lt;a href=&#34;http://es.wikipedia.org/wiki/Ofuscaci%C3%B3n&#34;&gt;código ofuscado&lt;/a&gt; es su máxima expresión), el código que encabeza este post es un &lt;a href=&#34;http://es.wikipedia.org/wiki/Python&#34;&gt;programa en Python&lt;/a&gt; &lt;strong&gt;para crear un &lt;a href=&#34;http://es.wikipedia.org/wiki/Fractal&#34;&gt;fractal&lt;/a&gt; tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Conjunto_de_Mandelbrot&#34;&gt;Mandelbrot&lt;/a&gt;&lt;/strong&gt; en alta resolución como este (click para verlo en alta resolución ):&lt;/p&gt;&#xA;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/m_6208519085_o_opt.jpgsizes/o/in/photostream/&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/m_6208519085_o_opt.jpg&#34; alt=&#34;M&#34; width=&#34;620&#34; height=&#34;407&#34; /&gt;&lt;/a&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;No necesita librerías externas&lt;/span&gt;, &lt;strong&gt;es puro Python&lt;/strong&gt;. Eso sí, sólo funciona en versiones menores o iguales a la 2.7, &lt;strong&gt;no funciona en Python 3&lt;/strong&gt;. El fichero de salida que tiene &lt;strong&gt;el dibujo está en formato bitmap (&lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_bitmap&#34;&gt;bmp&lt;/a&gt;)&lt;/strong&gt;, llamado &#34;&lt;em&gt;M.bmp&lt;/em&gt;&#34; con una resolución de &lt;em&gt;1500x1000 píxeles&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Un millón de años, de On Kawara</title>
+				<link>https://www.cyberhades.com/2011/08/24/un-millon-de-anos-de-on-kawara/</link>
+				<pubDate>Wed, 24 Aug 2011 13:22:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/24/un-millon-de-anos-de-on-kawara/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;KawaraOneMillionYearsMOMA by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kawaraonemillionyearsmoma_6075802011_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kawaraonemillionyearsmoma_6075802011_o_opt.jpg&#34; alt=&#34;KawaraOneMillionYearsMOMA&#34; width=&#34;620&#34; height=&#34;460&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Foto: CyberHades realizada en el MOMA de NY&lt;/em&gt;&lt;/p&gt;&#xA;El otro día vimos una entrada en nuestra querida &lt;a href=&#34;www.microsiervos.com&#34;&gt;Microsiervos&lt;/a&gt; sobre un libro &#34;&lt;a href=&#34;http://www.microsiervos.com/archivo/azar/09188-20097-32825-39527.html&#34;&gt;A Million Random Digits&lt;/a&gt;&#34; que nos recordó a otro libro (realmente es una colección de varios) que vimos en el &lt;a href=&#34;http://www.moma.org/collection/browse_results.php?criteria=O%3AAD%3AE%3A3030&amp;amp;page_number=8&amp;amp;template_id=1&amp;amp;sort_order=1&#34;&gt;MOMA de Nueva York&lt;/a&gt; hace unos días.&#xA;&lt;p&gt;Esta colección tiene dos partes de 10 volúmenes cada una y el artista es el misterioso &lt;a href=&#34;http://en.wikipedia.org/wiki/On_Kawara&#34;&gt;On Kawara&lt;/a&gt; (sabemos mucho de su obra y de su vida personal pero no sabemos cómo es ya que nunca ha dado una entrevista ni habla en público).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Siggraph 2011: Make It Home</title>
+				<link>https://www.cyberhades.com/2011/07/19/siggraph-2011-make-it-home/</link>
+				<pubDate>Tue, 19 Jul 2011 10:00:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/19/siggraph-2011-make-it-home/</guid>
+				<description>&lt;p&gt;&lt;object style=&#34;height: 370px; width: 620px;&#34; width=&#34;620&#34; height=&#34;370&#34; classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/_NGI7X717Nw?version=3&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;embed style=&#34;height: 370px; width: 620px;&#34; width=&#34;620&#34; height=&#34;370&#34; type=&#34;application/x-shockwave-flash&#34; src=&#34;http://www.youtube.com/v/_NGI7X717Nw?version=3&#34; allowFullScreen=&#34;true&#34; allowScriptAccess=&#34;always&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34; /&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.siggraph.org/s2011/&#34; target=&#34;_blank&#34;&gt;SIGGRAPH Vancouver 2011&lt;/a&gt; reunirá a miles de profesionales de campos tan diversos como &lt;strong&gt;ciencia, investigación, animación, arte, música, interactividad, videojuegos, educación y Web&lt;/strong&gt;; la industria de computación gráfica y las tecnologías interactivas se darán la mano en una exhibición de tres días de productos y servicios de estos mercados.&lt;/p&gt;&#xA;&lt;p&gt;El programa comienza con una serie de conferencias del domingo 7 de Agosto al jueves 11 de Agosto de 2011, las exhibiciones comenzarán el martes 9.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La evolución de Link (Zelda)</title>
+				<link>https://www.cyberhades.com/2011/07/01/la-evolucion-de-link-zelda/</link>
+				<pubDate>Fri, 01 Jul 2011 18:44:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/01/la-evolucion-de-link-zelda/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;linksevolution by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linksevolution_5891454360_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linksevolution_5891454360_o_opt.jpg&#34; alt=&#34;linksevolution&#34; width=&#34;453&#34; height=&#34;640&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en&lt;a href=&#34;http://www.geeksaresexy.net/2011/06/30/awesome-geek-art-the-legend-of-zelda-links-evolution-pic/&#34;&gt; GeeksAreSexy&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reutilizando los cartuchos de la NES</title>
+				<link>https://www.cyberhades.com/2011/04/23/reutilizando-los-cartuchos-de-la-nes/</link>
+				<pubDate>Sat, 23 Apr 2011 16:00:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/23/reutilizando-los-cartuchos-de-la-nes/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;NESArt by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nesart_5634456314_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nesart_5634456314_o_opt.jpg&#34; alt=&#34;NESArt&#34; width=&#34;386&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Espectaculares &lt;strong&gt;diseños de personajes creados con cartuchos de la NES&lt;/strong&gt;, no te los pierdas, visita este&lt;a href=&#34;http://squidkidsink.blogspot.com/2010/11/valley-dweller-dave-martis-zombie-warz.html&#34;&gt; enlace&lt;/a&gt; (aunque la web está lleno de ellos).&lt;/p&gt;&#xA;&lt;p&gt;Visto en&lt;a href=&#34;http://squidkidsink.blogspot.com/2010/11/valley-dweller-dave-martis-zombie-warz.html&#34;&gt; Squidkidsink&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

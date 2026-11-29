@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Windows Phone 7 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/windows-phone-7/</link>
+		<description>Recent content in Windows Phone 7 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Feb 2011 13:53:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/windows-phone-7/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vídeos sobre desarrollo de Windows Phone 7 para desarrolladores Android</title>
+				<link>https://www.cyberhades.com/2011/02/11/videos-sobre-desarrollo-de-windows-phone-7-para-desarrolladores-android/</link>
+				<pubDate>Fri, 11 Feb 2011 13:53:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/11/videos-sobre-desarrollo-de-windows-phone-7-para-desarrolladores-android/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;wp7_hello.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wp7_hellopng_5435598735_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wp7_hellopng_5435598735_o_opt.png&#34; alt=&#34;wp7_hello.png&#34; width=&#34;454&#34; height=&#34;289&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Bueno el título lo dice todo. En la siguiente lista podéis encontrar una serie de ocho vídeos que nos introducen distintos aspectos del desarrollo de aplicaciones para Windows Phone 7 haciendo énfasis en ciertas áreas para aquel con experiencia en el desarrollo de aplicaciones para Android.&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1947&#34;&gt;Windows Phone 7 for Android Developers: The User Interface&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1948&#34;&gt;Windows Phone 7 for Android Developers: Data&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1949&#34;&gt;Windows Phone 7 for Android Developers: Graphics&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1950&#34;&gt;Windows Phone 7 for Android Developers: Performance&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1923&#34;&gt;Why Windows Phone 7 for the iPhone &amp;amp; Android Developer&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1913&#34;&gt;How Do I: Migrate an Android Application to a Windows Phone 7 Application?&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1906&#34;&gt;Windows Phone 7 for Android Developers: Visual Studio 2010&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.msdev.com/Directory/Description.aspx?eventId=1904&#34;&gt;Windows Phone 7 for Android Developers: Java to C#&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Esta es la &lt;a href=&#34;http://www.msdev.com/Directory/SeriesDescription.aspx?CourseId=169&#34;&gt;página oficial&lt;/a&gt; del curso. Y &lt;a href=&#34;http://mobile.dzone.com/news/video-training-%E2%80%93-windows-phone&#34;&gt;aquí&lt;/a&gt; donde lo vi.</description>
+			</item>
+			<item>
+				<title>Multiboot Windows Phone 7 y Android</title>
+				<link>https://www.cyberhades.com/2011/01/27/multiboot-windows-phone-7-y-android/</link>
+				<pubDate>Thu, 27 Jan 2011 06:26:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/27/multiboot-windows-phone-7-y-android/</guid>
+				<description>&lt;p&gt;En este vídeo se muestra como podemos instalar Windows Phone 7 y Android en una misma SD card. En este caso sobre un HTC HD2 y poder arrancar un sistema u otro.&lt;/p&gt;&#xA;&lt;iframe title=&#34;YouTube video player&#34; class=&#34;youtube-player&#34; type=&#34;text/html&#34; width=&#34;480&#34; height=&#34;390&#34; src=&#34;http://www.youtube.com/embed/o0YI-SV4KiU?rel=0&#34; frameborder=&#34;0&#34; allowFullScreen&gt;&lt;/iframe&gt;&#xA;&lt;p&gt;Para más información puedes visitar &lt;a href=&#34;http://forum.xda-developers.com/showthread.php?t=913815&#34;&gt;este hilo&lt;/a&gt; en el foro de xda-developers.&lt;/p&gt;&#xA;&lt;p&gt;Visto &lt;a href=&#34;http://www.spotht.com/2011/01/dual-boot-wp7-and-android-on-your-htc.html&#34;&gt;aquí&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Programming Windows Phone 7, ebook gratuito</title>
+				<link>https://www.cyberhades.com/2010/10/29/programming-windows-phone-7-ebook-gratuito/</link>
+				<pubDate>Fri, 29 Oct 2010 16:24:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/29/programming-windows-phone-7-ebook-gratuito/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;programming_windows_phone_7 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/programming_windows_phone_7_5125647393_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/programming_windows_phone_7_5125647393_o_opt.jpg&#34; alt=&#34;programming_windows_phone_7&#34; width=&#34;388&#34; height=&#34;473&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Como diría nuestro querido Cybercaronte: Un libro imprescindible para &lt;a href=&#34;../?s=libros+gratuitos&#34;&gt;nuestra colección&lt;/a&gt; :-). Pues como dice el título, &lt;a href=&#34;http://blogs.msdn.com/b/microsoft_press/archive/2010/10/28/free-ebook-programming-windows-phone-7-by-charles-petzold.aspx&#34;&gt;Programming Windows Phone 7&lt;/a&gt; es un libro que te puedes &lt;a href=&#34;http://download.microsoft.com/download/5/0/A/50A39509-D015-410F-A8F2-A5511E5A988D/Microsoft_Press_ebook_Programming_Windows_Phone_7_PDF.pdf&#34;&gt;descargar&lt;/a&gt; (PDF) de forma totalmente gratuita desde la web de Microsoft. El libro ha sido escrito por el equipo de Windows Phone 7 para la comunidad de programadores.&#xA;&lt;p&gt;Las explicaciones del libro están basadas en C# junto a los frameworks &lt;a href=&#34;http://www.silverlight.net/&#34;&gt;Silverlight&lt;/a&gt; y &lt;a href=&#34;http://create.msdn.com/en-US/education/roadmap&#34;&gt;XNA 2D&lt;/a&gt;. Por cierto desde &lt;a href=&#34;http://download.microsoft.com/download/5/0/A/50A39509-D015-410F-A8F2-A5511E5A988D/Microsoft_Press_ebook_Programming_Windows_Phone_7_Sample_Code.zip&#34;&gt;aquí&lt;/a&gt; te puedes descargar el código fuente del libro.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Windows Phone 7, primeras imágenes y demostración</title>
+				<link>https://www.cyberhades.com/2010/10/11/windows-phone-7-primeras-imagenes-y-demostracion/</link>
+				<pubDate>Mon, 11 Oct 2010 08:20:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/11/windows-phone-7-primeras-imagenes-y-demostracion/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;474&#34; height=&#34;352&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/w657GBsW8_4?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;474&#34; height=&#34;352&#34; src=&#34;http://www.youtube.com/v/w657GBsW8_4?fs=1&amp;amp;hl=es_ES&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Desde luego no tiene mala pinta, pero la pregunta es&lt;strong&gt; ¿podrá competir con iPhone y Android?&lt;/strong&gt; &amp;hellip; ya veremos.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://www.edibleapple.com/anyone-else-unimpressed-with-windows-phone-7/&#34;&gt;EdibleApple&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

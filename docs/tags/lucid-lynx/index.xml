@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lucid Lynx on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lucid-lynx/</link>
+		<description>Recent content in Lucid Lynx on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 Apr 2010 18:35:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lucid-lynx/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ubuntu 10.04 Lucid Lynx </title>
+				<link>https://www.cyberhades.com/2010/04/29/ubuntu-10-04-lucid-lynx/</link>
+				<pubDate>Thu, 29 Apr 2010 18:35:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/29/ubuntu-10-04-lucid-lynx/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13530  aligncenter&#34; title=&#34;ubuntu&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/ubuntu.jpg&#34; alt=&#34;&#34; width=&#34;315&#34; height=&#34;119&#34; /&gt;&lt;/p&gt;&#xA;Hoy es el día en que se lanza la nueva versión de Ubuntu 10.04. De hecho, ya te la puedes descargar desde cualquiera de sus repositorios o mirrors. Aunque la página principal de Ubuntu todavía no refleja la noticia, he estado todo el día refrescando el listado de las imágenes y ya está disponible. Te la puedes descargar &lt;a href=&#34;http://releases.ubuntu.com/releases/10.04/&#34;&gt;desde aquí&lt;/a&gt;.</description>
+			</item>
+	</channel>
+</rss>

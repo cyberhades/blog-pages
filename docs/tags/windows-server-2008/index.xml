@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Windows Server 2008 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/windows-server-2008/</link>
+		<description>Recent content in Windows Server 2008 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 17 Jun 2012 19:59:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/windows-server-2008/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Todas las charlas TechEd 2012</title>
+				<link>https://www.cyberhades.com/2012/06/17/todas-las-charlas-teched-2012/</link>
+				<pubDate>Sun, 17 Jun 2012 19:59:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/17/todas-las-charlas-teched-2012/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.facebook.com/media/set/?set=a.10151626811303484.441053.52931888483&amp;amp;type=1&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/teched2012_7388308516_o_opt.jpg&#34; alt=&#34;TechEd2012&#34; width=&#34;610&#34; height=&#34;340&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Click en la imágen para ver más fotos del evento)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Más de 400 vídeos&lt;/strong&gt; de la conferencia &lt;a href=&#34;http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012?sort=rating&amp;amp;direction=asc#tab_sortBy_rating&#34;&gt;TechEd 2012&lt;/a&gt; celebrada entre el día 11 y 14 de Junio, donde se habla tanto de administración de sistemas como de programación, seguridad, etc, en sistemas &lt;em&gt;Microsoft&lt;/em&gt;. Perfecta para estar al tanto de lo último y sobre todo en el nuevo &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_8&#34;&gt;&lt;strong&gt;Windows 8&lt;/strong&gt;&lt;/a&gt; y &lt;a href=&#34;http://en.wikipedia.org/wiki/Windows_Server_2012&#34;&gt;&lt;strong&gt;Windows Server 2012&lt;/strong&gt;&lt;/a&gt;. Son muchas charlas y muy buenas, como esta &#34;&lt;a href=&#34;http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/SIA302&#34;&gt;Malware Hunting with the Sysinternals Tools&lt;/a&gt;&#34; o esta otra &#34;&lt;a href=&#34;http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/DEV319&#34;&gt;Visual Studio Tips &amp;amp; Tricks&lt;/a&gt;&#34;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

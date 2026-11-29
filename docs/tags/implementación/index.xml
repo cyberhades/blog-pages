@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Implementación on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/implementaci%C3%B3n/</link>
+		<description>Recent content in Implementación on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Oct 2012 11:37:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/implementaci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Matemáticas y programación</title>
+				<link>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</link>
+				<pubDate>Sun, 07 Oct 2012 11:37:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/07/matematicas-y-programacion/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cavernas_8062273155_o_opt.jpg&#34; alt=&#34;Cavernas&#34; width=&#34;526&#34; height=&#34;527&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Creación de una &#34;cueva&#34; usando un algoritmo explicado en el artículo llamado: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;Excelente blog llamado:&#xA;&lt;p id=&#34;site-title&#34;&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Math ∩ Programming&#34; href=&#34;http://jeremykun.wordpress.com/&#34; rel=&#34;home&#34;&gt;Math ∩ Programming&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En él puedes encontrar artículos donde explican primero &lt;strong&gt;conceptos y algoritmos matemáticos y luego  su respectiva implementación en un lenguaje de programación&lt;/strong&gt;.&lt;/p&gt;&#xA;Desde &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/09/16/trees-a-primer/&#34;&gt;árboles de decisión&lt;/a&gt; pasando teoría sobre el &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/PageRank&#34;&gt;Page Rank&lt;/a&gt; de Google y también con artículos curiosos como este llamado &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/03/15/learning-programming-zombies/&#34;&gt;Learning Programming-Finger Painting and Killing Zombies&lt;/a&gt;.&#xA;&lt;p&gt;Pero el que más me ha gustado es: &lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2012/07/29/the-cellular-automaton-method-for-cave-generation/&#34;&gt;The Cellular Automaton Method for Cave Generation&lt;/a&gt;. En él se explica cómo realizar cuevas para mazmorras de juegos de aventuras usando&lt;a class=&#34;vt-p&#34; href=&#34;http://jeremykun.wordpress.com/2011/06/29/conways-game-of-life/&#34;&gt; autómatas celulares&lt;/a&gt;. Genial.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Clippy (Clipo) ha vuelto para quedarse, como usarlo en tu página web, WTF!</title>
+				<link>https://www.cyberhades.com/2012/06/02/clippy-clipo-ha-vuelto-para-quedarse-como-usarlo-en-tu-pagina-web-wtf/</link>
+				<pubDate>Sat, 02 Jun 2012 08:46:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/06/02/clippy-clipo-ha-vuelto-para-quedarse-como-usarlo-en-tu-pagina-web-wtf/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;clipo by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/clipo_7319049456_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/clipo_7319049456_o_opt.jpg&#34; alt=&#34;clipo&#34; width=&#34;584&#34; height=&#34;161&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Seguro que echabas de menos a &lt;em&gt;Clippy&lt;/em&gt; (&lt;em&gt;Clipo&lt;/em&gt; en español), ese &#34;simpático&#34; clip llamado también &lt;a href=&#34;http://es.wikipedia.org/wiki/Ayudante_de_Office&#34;&gt;Microsoft Agent&lt;/a&gt; que aparecía en &lt;em&gt;Office 97&lt;/em&gt; (y que duró hasta el Office 2003) cuando, en teoría, lo necesitaba el usuario.  El pobre &lt;em&gt;Clipo&lt;/em&gt; fue machacado en su época por su &lt;strong&gt;habilidad de aparecer justo cuando menos lo necesitabas&lt;/strong&gt;, una de las parodias es &lt;a href=&#34;http://vigor.sourceforge.net/&#34;&gt;Vigor&lt;/a&gt;, un pluggin para &lt;em&gt;vi&lt;/em&gt; que incluía un asistente que era como &lt;em&gt;Clipo&lt;/em&gt;, un &lt;em&gt;clip&lt;/em&gt;. Lo que ocurre es que no ofrecía ayuda o la que ofrecía no era útil. Por ejemplo si querías &lt;a href=&#34;http://vigor.sourceforge.net/screenshots/&#34;&gt;mover el cursor a la izquierda&lt;/a&gt; para editar una palabra, aparecía este clip diciendo &#34;¿&lt;em&gt;estás seguro que quieres moverte a la izquierda&lt;/em&gt;?&#34; ;)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

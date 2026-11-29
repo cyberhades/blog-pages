@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Routers on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/routers/</link>
+		<description>Recent content in Routers on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 16 May 2009 16:59:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/routers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>D-Link añade captchas a sus routers</title>
+				<link>https://www.cyberhades.com/2009/05/16/d-link-anade-captchas-a-sus-routers/</link>
+				<pubDate>Sat, 16 May 2009 16:59:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/16/d-link-anade-captchas-a-sus-routers/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6310  aligncenter&#34; title=&#34;dlink-dgl4500&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/dlink-dgl4500-300x267.jpg&#34; alt=&#34;dlink-dgl4500&#34; width=&#34;300&#34; height=&#34;267&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ahora tendrás que añadir aparte de la contraseña de administrador para acceder al router, un &lt;a href=&#34;http://en.wikipedia.org/wiki/Captcha&#34;&gt;captcha&lt;/a&gt; para comprobar que realmente eres un humano y no un &lt;a href=&#34;http://es.wikipedia.org/wiki/Malware&#34;&gt;programa malware &lt;/a&gt;el que quiere acceder. La lista de contraseñas por defecto que tienen los routers &lt;a href=&#34;http://en.wikipedia.org/wiki/D-link&#34;&gt;D-Link &lt;/a&gt;son tan populares que muchos programas malware, com por ejemplo el troyano &lt;a href=&#34;http://en.wikipedia.org/wiki/Zlob_Trojan&#34;&gt;zlob&lt;/a&gt;, pueden logearse como si fueran el administrador del router y cambiar por ejemplo la configuración de las &lt;a href=&#34;http://es.wikipedia.org/wiki/DNS&#34;&gt;DNS&lt;/a&gt; (en CyberHades ya comentamos este tipo de ataque &lt;a href=&#34;http://www.cyberhades.com/2008/01/19/los-peligros-de-un-nuevo-posible-gusano-que-se-propague-por-wifi/&#34;&gt;aquí&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

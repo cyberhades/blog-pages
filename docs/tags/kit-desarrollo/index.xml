@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kit Desarrollo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/kit-desarrollo/</link>
+		<description>Recent content in Kit Desarrollo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 09 Feb 2010 04:35:42 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/kit-desarrollo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Amarino, conecta tu Android con Arduino</title>
+				<link>https://www.cyberhades.com/2010/02/09/amarino-conecta-tu-android-con-arduino/</link>
+				<pubDate>Tue, 09 Feb 2010 04:35:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/09/amarino-conecta-tu-android-con-arduino/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/android_arduino.png&#34;&gt;&lt;img class=&#34;size-full wp-image-11966  aligncenter&#34; title=&#34;android_arduino&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/android_arduino.png&#34; alt=&#34;&#34; width=&#34;280&#34; height=&#34;258&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://www.amarino-toolkit.net/index.html&#34;&gt;Amarino&lt;/a&gt; es un proyecto cuyo objetivo es la posibilidad de conectar un terminal que corra Android con los microcontroladores Arduino a través de bluetooth.&#xA;&lt;p&gt;¿Te imaginas las posibilidades que esto ofrece? Poder conectar tu terminal Android a algún dispositivo externo a través de Arduino, del cual ya hemos &lt;a href=&#34;http://www.cyberhades.com/?s=arduino&#34;&gt;hablado en Cyberhades&lt;/a&gt; en varias ocasiones.&lt;/p&gt;&#xA;&lt;p&gt;Todo lo que necesitas es:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Android 1.5 o 1.6 (el soporte para 2.0 está en camino).&lt;/li&gt;&#xA;&lt;li&gt;Una placa Arduino.&lt;/li&gt;&#xA;&lt;li&gt;Bluetooth para dicha placa.&lt;/li&gt;&#xA;&lt;li&gt;Los componentes electrónicos que requiera tu proyecto.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Sin duda un juguete para mentes más inquietas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

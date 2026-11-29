@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Guía para eliminar errores de sombras con LightScape 3.2 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Guía para eliminar errores de sombras con LightScape 3.2</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>5 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2010-10-22T15:45:46&#43;00:00">22 de octubre de 2010</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/dise%C3%B1o/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Diseño
+    </a>
+    
+    <a href="/categories/trucos/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Trucos
+    </a>
+    
+    <a href="/categories/recursos-inform%C3%A1tica/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Recursos Informática
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p style="text-align: center;"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_5056981631_o_opt.jpg" alt="lightscape" width="350" height="212" /></p>
+<p style="text-align: justify;">Algunos diseñadores, Gerardo Lucas, Noxxot, Rocío... me han preguntado a través de <a href="http://www.cyberhades.com/2009/08/12/lightscape-3-2-porque-para-muchos-de-nosotros-sigue-siendo-el-mejor/" target="_blank">un post</a> de este blog soluciones a los problemas que genera Lightscape con algunas caras y con booleanas o <span style="color: #ff6600;"><strong>elementos de formación avanzada como Primitivas Extendidas y Solevados</strong></span> usados para arquitectura o ingeniería de piezas. Lo primero que tengo que decir es que a pesar de haber estado un año y medio trabajando-estudiando esta herramienta de la mano de Autodesk los problemas que esta posee son exasperantes ya que cuando aparece un error de radiosidad se suele atajar recurriendo a la imaginación, al engaño y al efecto óptico :-) Estas técnicas son fruto del ensayo-error en mi trabajo y de las clases con mis alumnos. No son perfectas ya que no existe manual alguno de este tema pero si alguien sabe algún truco más estaré encantado de publicarlo o rectificarlo. Intentaré utilizar un lenguaje sencillo alejándome de los tecnicismo que en estos casos no suelen ayudar en nada.</p>
+<p style="text-align: center;"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sombras_lightscape_5086097872_o_opt.jpg" alt="sombras_lightscape" width="400" height="250" /></p>
+<p style="text-align: center;"><span style="text-decoration: underline;">Un ejemplo del problema "Fuga de sombras"</span></p>
+<p style="text-align: justify;">Lo primero que he de decir es que Lightscape es un programa-plugin (si se me permite esta expresión) de 3D Studio y no de Autocad. Cualquier intento de importar una escena desde Autocad a Lightscape sin pasar por 3D Studio generará muchos problemas, incluyendo la fuga de sombras. Esto es debido a que <span style="color: #ff6600;"><strong>el sistema de colocación de las normales de las caras en los polígonos que hace Autocad es incompatible con Lightscape.</strong></span> Si un plano, por ejemplo un rectángulo, esta constituido por dos caras, estas caras forman una diagonal-unión que no es entendido por Lightscape y si se exporta directamente aparecerá una sombra en esa diagonal como se puede apreciar en la imagen superior.</p>
+<p style="text-align: justify;"><strong><strong><span style="color: #ff0000;"> </span></strong> </strong>La normal de una cara es su parte visible o hacia donde "mira", hablando en llano, también es la zona texturizable. Detrás de ella no hay nada y si le dieramos la vuelta sería transparente.  En Max, por defecto, esto no ocurre ya que automáticamente genera caras "visibles" por ambos lados. <span style="color: #ff6600;"><strong>Para Lightscape una zona transparente en una cara es un bucle de fotones (error de radiosidad) a no ser que se especifique como "Entrada de fotones", opening o ventana. </strong></span>En cualquiera de los casos todo se soluciona volteando las normales en Max y orientándolas correctamente.</p>
+<p style="text-align: justify;"></p>
+<p style="text-align: justify;"><span style="text-decoration: underline;"><strong>Consejos para evitar estos errores:</strong></span></p>
+<p style="text-align: justify;"></p>
+<p style="text-align: justify;"><strong><span style="color: #ff0000;">♣</span></strong><strong> <span style="text-decoration: underline;">1.- Un sistema infográfico basado en radiosidad es aquel que utiliza cada herramienta para un fin:</span></strong></p>
+<p style="text-align: justify;"><strong>→ </strong>Autocad para el levantamiento de los bloques por caras. Aquí la exactitud debe ser máxima para que Lightscape posteriormente no de problemas.</p>
+<p style="text-align: justify;"><strong> → </strong>3D Studio para la importación del bloque de Autocad, para incluir elementos de biblioteca (coches, árboles, jarrones) y finalizar la escena exportándola como *.lp</p>
+<p style="text-align: justify;"><strong>→ </strong>Lightscape para el cálculo de radiosidad (*.ls) y darle salida como imagen o video.</p>
+<p style="text-align: justify;"><strong><span style="color: #ff0000;"><strong>♣</strong></span> <span style="text-decoration: underline;">2.- De esta forma las extrusiones no son un problema:</span></strong></p>
+<p style="text-align: center;"><a title="lightscape_1 by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_1_5102997667_o_opt.jpg" target="_blank"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_1_5102997667_o_opt.jpg" alt="lightscape_1" width="71" height="320" /></a></p>
+<p style="text-align: justify;"><strong><span style="color: #ff0000;"><strong><strong>♣</strong></strong></span> <span style="text-decoration: underline;">3.- Huir en la medida de lo posible de las booleanas</span></strong>: ya que generan errores aleatorios e inexplicables. Cuantas menos caras a unir mejor (una ventana = 8 caras, una puerta= 6 caras) <strong><span style="color: #ff6600;">Si las booleanas son muy complejas y si alguno de los elementos (A y/o B) tienen muchas caras generará errores de luz y los fotones no rebotarán en ellas quedandose "a oscuras".</span></strong> Siempre que se hacen booleanas suele quedarse alguna normal mirando en dirección contraria a la cámara.</p>
+<p style="text-align: justify;"><strong><span style="color: #ff0000;"><strong><strong>♣</strong></strong></span> <span style="text-decoration: underline;">4.- Las uniones deben ser exactas:</span></strong> cualquier exceso de medida natural o incisión de una cara en otra generará errores de sombras en un 90% de las ocasiones. Esto también es aplicable a los elementos de decoración, <strong><span style="color: #ff6600;">la pata de una silla jamás podrá atravesar la polilinea del suelo ni quedarse flotando sobre ella, aunque sea por unos milímetros. </span></strong>De esta forma también se hace una escena límpia, ordenada y con muy poco peso. Hay que tener en cuenta que la radiosidad de Lightscape afecta a las caras que se ven y a las que no.</p>
+<p style="text-align: center;"><a title="lightscape_3 by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_3_5104723164_o_opt.jpg" target="_blank"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_3_5104723164_o_opt.jpg" alt="lightscape_3" width="232" height="309" /></a></p>
+<p style="text-align: center;"><span style="text-decoration: underline;">Vista lateral</span></p>
+<p style="text-align: center;"><a title="lightscape_4 by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_4_5104156241_o_opt.jpg" target="_blank"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_4_5104156241_o_opt.jpg" alt="lightscape_4" width="288" height="227" /></a></p>
+<p style="text-align: center;"><span style="text-decoration: underline;">Vista superior</span></p>
+<p style="text-align: center;"><a title="lightscape_6 by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_6_5104181759_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_6_5104181759_o_opt.jpg" alt="lightscape_6" width="62" height="288" /></a></p>
+<p style="text-align: center;"><span style="text-decoration: underline;">Menú de solevado para rodapié</span></p>
+<p style="text-align: justify;"><strong><span style="color: #ff0000;"><strong><strong>♣</strong></strong></span> <span style="text-decoration: underline;">5.- Los Solevados (molduras o capiteles) tampoco deben ser un problema si se hacen así:
+</span></strong></p>
+<p style="text-align: center;"><a title="lightscape_5 by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_5_5104166049_o_opt.jpg" target="_blank"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_5_5104166049_o_opt.jpg" alt="lightscape_5" width="140" height="350" /></a><strong><span style="color: #ff0000;"><strong><strong> </strong></strong></span></strong></p>
+<p style="text-align: justify;"><strong><span style="color: #ff0000;"><strong><strong>♣</strong></strong></span> <span style="text-decoration: underline;">5.- Texturas. Utilizar siempre el blanco en "Color de objeto":</span> </strong>Sin motivo aparente <strong><span style="color: #ff6600;">algunos objetos de la escena realizarán una refracción de fotones con el color asignado de base.</span></strong> Siempre será mejor que esa refracción problemática sea blanca a que sea roja. Os podéis encontrar una mesa emitiendo fotones rojos a una pared cercana cuando le da un rayo directo. Otras recomendaciones son:</p>
+<p style="text-align: justify;">→ Las persianas de lustre, nivel especular y debilitar deberán de colocarse en valor 0.</p>
+<p style="text-align: justify;">→<span style="color: #ff6600;"> <strong>No se pueden utilizar "Reflexión", "Refracción" y "Nivel especular" en una textura ya que son incompatibles. </strong></span></p>
+<p style="text-align: justify;">→ 2 lados activado con Blinn.</p>
+→ La difusa y especular deben ser totálmente blancas, excepto para los colores planos.
+<p>→ La autoiluminación con color activado y en negro.</p>
+<p>→ La opacidad a 100.</p>
+<p>→ En el caso de que solo fuera un color plano sería identico excepto por que en difusa llevaría el RGB correspondiente y no llevaría mapa en Color Difuso.</p>
+<p style="text-align: center;"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_7_5104798364_o_opt.jpg" alt="lightscape_7" width="334" height="203" /></p>
+<p style="text-align: justify;">Y para finalizar... Como podéis ver para trabajar con Lightscape hay que ser meticuloso hasta la saciedad:</p>
+<p style="text-align: justify;"><strong>→ </strong>Hay que renombrarlo todo (aunque tengas mil objetos en escena) para después texturizar o localizar un problema.</p>
+<p style="text-align: justify;"><strong>→ </strong>Hay que utilizar las medidas reales, tanto en distacias arquitectónicas como la en altura y anchura de objetos de la escena.</p>
+<p style="text-align: justify;"><strong>→ </strong>El sistema para texturizar es casi inexistente y desconcertante. Texturiza en Max y después aplica un poco de imaginación en los problemas de repetición de matrices... una pista... Photoshop :lol:</p>
+<p style="text-align: justify;"><strong>→ </strong><strong><span style="color: #ff6600;">Agrupa subobjetos cuyo material sea el mismo y pertenezcan al mismo objeto</span></strong>, por ejemplo: en una ventana es conveniente agrupar el aluminio del marco y las ventanas y después agrupar el cristal de esas ventanas. De esta manera será más sencillo trabajar ya que tendrás solo dos elementos cuando lo exportes a Lightscape, uno el aluminio y otro el cristal.</p></article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/autocad/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Autocad
+      </a>
+        <a href="/tags/cara/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Cara
+      </a>
+        <a href="/tags/booleana/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Booleana
+      </a>
+        <a href="/tags/solevado/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Solevado
+      </a>
+        <a href="/tags/solevados/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Solevados
+      </a>
+        <a href="/tags/booleanas/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Booleanas
+      </a>
+        <a href="/tags/primitivas-extendidas/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Primitivas Extendidas
+      </a>
+        <a href="/tags/fuga-de-sombras/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Fuga De Sombras
+      </a>
+        <a href="/tags/error-sombras/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Error Sombras
+      </a>
+        <a href="/tags/normal/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Normal
+      </a>
+        <a href="/tags/caras/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Caras
+      </a>
+        <a href="/tags/foton/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Foton
+      </a>
+        <a href="/tags/fotones/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Fotones
+      </a>
+        <a href="/tags/lp/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Lp
+      </a>
+        <a href="/tags/ls/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Ls
+      </a>
+        <a href="/tags/texturizar/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Texturizar
+      </a>
+        <a href="/tags/refracci%C3%B3n/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Refracción
+      </a>
+        <a href="/tags/zgizmo/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Zgizmo
+      </a>
+        <a href="/tags/tutorial/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Tutorial
+      </a>
+        <a href="/tags/windows-7/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Windows 7
+      </a>
+        <a href="/tags/tutoriales/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Tutoriales
+      </a>
+        <a href="/tags/gu%C3%ADa/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Guía
+      </a>
+        <a href="/tags/windows-xp/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Windows XP
+      </a>
+        <a href="/tags/lightscape/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Lightscape
+      </a>
+        <a href="/tags/radiosidad/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Radiosidad
+      </a>
+        <a href="/tags/autodesk/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Autodesk
+      </a>
+        <a href="/tags/3d-studio-max/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        3D Studio Max
+      </a>
+        <a href="/tags/opening/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Opening
+      </a>
+        <a href="/tags/reflexi%C3%B3n/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Reflexión
+      </a>
+        <a href="/tags/dise%C3%B1o-gr%C3%A1fico/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Diseño Gráfico
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Another World on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/another-world/</link>
+		<description>Recent content in Another World on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 23 Dec 2011 19:12:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/another-world/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Revisión del código de Another World</title>
+				<link>https://www.cyberhades.com/2011/12/23/revision-del-codigo-de-another-world/</link>
+				<pubDate>Fri, 23 Dec 2011 19:12:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/12/23/revision-del-codigo-de-another-world/</guid>
+				<description>&lt;a title=&#34;anotherWorldArchitecture_opcode2.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/anotherworldarchitecture_opcode2png_6560211223_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/anotherworldarchitecture_opcode2png_6560211223_o_opt.png&#34; alt=&#34;anotherWorldArchitecture_opcode2.png&#34; width=&#34;500&#34; height=&#34;335&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Recuerdo ese juego de mi época del Amiga, pero la verdad es que no jugué con él. Para ser honestos, no me gusta jugar, pero si que me impresiona toda la ingeniería que hay detrás de un juego, como es el caso de &lt;a href=&#34;http://es.wikipedia.org/wiki/Another_World&#34;&gt;Antoher World&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Es impresionante ver como, un juego del año 91 estaba basado en una máquina virtual, lo cual hacía la portabilidad del juego en sí muy flexible. Para que te hagas una idea, esto es en lo que se basa Java o la plataforma .NET. Java sin ir más lejos hizo su aparición en 1995, es decir, 4 años más tarde que este juego.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

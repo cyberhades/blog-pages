@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Por Defecto on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/por-defecto/</link>
+		<description>Recent content in Por Defecto on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 23 Jul 2011 09:56:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/por-defecto/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Grave fallo de seguridad en los Apple MacBook a través de la batería</title>
+				<link>https://www.cyberhades.com/2011/07/23/grave-fallo-de-seguridad-en-los-apple-macbook-a-traves-de-la-bateria/</link>
+				<pubDate>Sat, 23 Jul 2011 09:56:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/23/grave-fallo-de-seguridad-en-los-apple-macbook-a-traves-de-la-bateria/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;macbook-battery by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/macbook-battery_5966463558_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/macbook-battery_5966463558_o_opt.jpg&#34; alt=&#34;macbook-battery&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&lt;strong&gt;Actualización&lt;/strong&gt;&lt;/em&gt; (tuxotron): &lt;a href=&#34;http://www.accuvant.com/capability/accuvant-labs/security-research/featured-presentation&#34;&gt;Aquí&lt;/a&gt; tenéis todos los detalles.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El investigador de seguridad &lt;a href=&#34;http://en.wikipedia.org/wiki/Charlie_Miller_(security_researcher)&#34;&gt;Charlie Miller&lt;/a&gt; nos explica u&lt;strong&gt;na forma interesante de hack para el MacBook usando la batería&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El portátil tiene un circuito propio que se utiliza para monitorizar y reportar al OS el estado de la batería. En los MacBook,&lt;strong&gt; la baterías se envían con una contraseña por defecto&lt;/strong&gt;. Eso significa que &lt;strong&gt;el firmware de la batería se puede controlar para hacer muchas cosas, entre ellas destruirla usando algún tipo de malware&lt;/strong&gt; (ese circuito que tienen los MacBook, entre otras cosas controla que no se sobrecaliente o se sobrecarge, ya sabéis por donde voy ... ). Y ojo, &lt;strong&gt;si se instala, según Miller no se podría eliminar, anque reinstales el OS, el malware se podría almacenar en la batería, tendrías que cambiarla.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CarWhisperer, herramienta para acceder a un manos libres bluetooth</title>
+				<link>https://www.cyberhades.com/2010/04/20/carwhisperer-herramienta-para-acceder-un-manos-libres-bluetooth/</link>
+				<pubDate>Tue, 20 Apr 2010 07:55:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/20/carwhisperer-herramienta-para-acceder-un-manos-libres-bluetooth/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-13419&#34; title=&#34;carwhisperer&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/carwhisperer.jpg&#34; alt=&#34;&#34; width=&#34;302&#34; height=&#34;448&#34; /&gt;&lt;/p&gt;&#xA;&lt;strong&gt;&lt;em&gt;Linux&lt;/em&gt;&lt;/strong&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El proyecto &lt;strong&gt;&lt;a href=&#34;http://trifinite.org/trifinite_stuff_carwhisperer.html&#34;&gt;carwhisperer&lt;/a&gt;&lt;/strong&gt;, según indican en su web, está diseñado para &lt;strong&gt;sensibilizar&lt;/strong&gt; a los fabricantes de kits manos libres para coches y otros dispositivos &lt;a href=&#34;http://es.wikipedia.org/wiki/Bluetooth&#34;&gt;bluetooth&lt;/a&gt;, &lt;strong&gt;sobre&lt;/strong&gt; &lt;strong&gt;el problema de tener contraseñas predefinidas en estos aparatos&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este software usa &lt;a href=&#34;http://es.wikipedia.org/wiki/Exploit&#34;&gt;exploits&lt;/a&gt; diseñados para acceder a los dipositivos de manos libres que están en modo de búsqueda de conexiones (prácticamente todos). Este programa escanéa y conecta con ellos utilizando una base de datos con los &lt;strong&gt;PIN&lt;/strong&gt; más comunes (&#39;&lt;em&gt;0000&lt;/em&gt;&#39; ó &lt;em&gt;&#39;1234&lt;/em&gt;&#39;) usados por los principales fabricantes. Una vez conectado, este software &lt;span style=&#34;text-decoration: underline;&#34;&gt;se podría usar por ejemplo, para escuchar (o grabar) una conversación que transcurre en una oficina desde la calle (o el piso de enfrente)&lt;/span&gt;. Una vez conectado, podrías también enviar audio al mismo dispositivo manos libres (hablarías incluso con el conductor o la persona que lleva el manos libres), con la confusión que eso podría crear. Todo este sistema se podría perfeccionar aún más usando una antena direccional lo cual ampliaría el rango de escucha.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

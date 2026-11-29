@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dispositivos Moviles on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dispositivos-moviles/</link>
+		<description>Recent content in Dispositivos Moviles on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 01 Dec 2013 03:34:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dispositivos-moviles/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fortificación de sistemas Android e iOS</title>
+				<link>https://www.cyberhades.com/2013/12/01/fortificacion-de-sistemas-android-e-ios/</link>
+				<pubDate>Sun, 01 Dec 2013 03:34:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/12/01/fortificacion-de-sistemas-android-e-ios/</guid>
+				<description>&lt;a title=&#34;images.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_11143493196_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;images.jpeg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_11143493196_o_opt.jpg&#34; width=&#34;318&#34; height=&#34;159&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Desde la &lt;a href=&#34;https://wikis.utexas.edu&#34;&gt;wiki&lt;/a&gt; de la Universidad de Texas, nos brindan con una &lt;a href=&#34;https://wikis.utexas.edu/display/ISO/Handheld+Hardening+Checklists&#34;&gt;lista de recomendaciones&lt;/a&gt; a tener en consideración para asegurar o fortificar sistemas Android y iOS.&lt;/p&gt;&#xA;&lt;p&gt;Ambas listas están basada en las recomendaciones ofrecidas por el &lt;a href=&#34;http://benchmarks.cisecurity.org/downloads/benchmarks/&#34;&gt;Center Internet Security (CIS)&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Las listas se presentan en forma de tablas, donde la primera columna (Step) indica el orden a seguir, la segunda es dónde iremos marcando si hemos ejecutado dicha recomendación, la tercera nos indica el número de referencia asignado por el CIS en caso que éste exista, la siguiente columna UT Note, contiene un enlace a información adicional (esta información es específica al laboratorio de la universidad en sí, pero eso no quiere decir que te sea útil) y por último, las últimas dos columnas Cat I y Cat II/III, de nuevo, esta es una &lt;a href=&#34;http://security.utexas.edu/policies/data_classification.html&#34;&gt;clasificación interna&lt;/a&gt; de la universidad dónde definen la política de clasificación de la información. De cualquier forma, estas dos columnas definen el tipo de información que el sistema contiene y cuanto más delicada sea ésta, más seguridad deberías aplicar al sistema.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

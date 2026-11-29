@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Yum on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/yum/</link>
+		<description>Recent content in Yum on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 11 Mar 2012 04:04:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/yum/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>404: Not found... actualizando CentOS</title>
+				<link>https://www.cyberhades.com/2012/03/11/404-not-found-actualizando-centos/</link>
+				<pubDate>Sun, 11 Mar 2012 04:04:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/11/404-not-found-actualizando-centos/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/centospng_6825129380_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/centospng_6825129380_o_opt.png&#34; alt=&#34;&#34; /&gt;&#xA;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Actualizando (yum update) uno de mis sistemas CentOS, concretamente la version 2.8 final, me encontré con la siguiente sorpresa:&#xA;&amp;hellip;&#xA;&amp;hellip;&#xA;[Errno 14] HTTP Error 404: Not Found&#xA;Trying other mirror.&#xA;&#xA;&lt;a href=&#34;http://mirrors.servercentral.net/fedora/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://mirrors.servercentral.net/fedora/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#xA;&lt;/a&gt;: [Errno 14] HTTP Error 404: Not Found&#xA;Trying other mirror.&#xA;&#xA;&lt;a href=&#34;http://mirror.us.leaseweb.net/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://mirror.us.leaseweb.net/epel/5/x86_64/repodata/19ea432764ca3358a389a5fc5216f47b7b4f6c29-filelists.sqlite.bz2&#xA;&lt;/a&gt;: [Errno 14] HTTP Error 404: Not Found&#xA;Trying other mirror.&#xA;&amp;hellip;&#xA;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;La solución pasó por limpiar la información que yum guarda sobre los paquetes y su destino remote, básciamente la cache de yum. El comando en concreto:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

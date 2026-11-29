@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Cardkey on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cardkey/</link>
+		<description>Recent content in Cardkey on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Mar 2011 07:47:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cardkey/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Caribou, abriendo puertas con llaves de tarjeta desde el móvil</title>
+				<link>https://www.cyberhades.com/2011/03/18/caribou-abriendo-puertas-con-llaves-de-tarjeta-desde-tu-movil/</link>
+				<pubDate>Fri, 18 Mar 2011 07:47:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/18/caribou-abriendo-puertas-con-llaves-de-tarjeta-desde-tu-movil/</guid>
+				<description>&lt;a title=&#34;caribou.gif, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/caribougif_5536449670_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/caribougif_5536449670_o_opt.gif&#34; alt=&#34;caribou.gif&#34; width=&#34;326&#34; height=&#34;487&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hay sistemas de llaves de tarjetas instalados en puertas, como las los hoteles, que no sólo nos permita la entrada deslizando la tarjeta por el lector, sino usando otras tecnologías inalámbricas.&lt;/p&gt;&#xA;&lt;p&gt;En el caso que nos concierna, el sistema usado en el vídeo de demostración ofrece una interfaz IP.&lt;/p&gt;&#xA;&lt;p&gt;Caribou es una aplicación, que dada una IP y un puerto, usando un algoritmo por fuerza bruta es capaz de abrir las puertas dónde se encuentran instalados estos sistemas de llave por tarjeta.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

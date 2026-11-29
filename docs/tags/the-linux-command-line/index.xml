@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>The Linux Command Line on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/the-linux-command-line/</link>
+		<description>Recent content in The Linux Command Line on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 14 Jul 2013 18:00:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/the-linux-command-line/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Linux command line, PDF gratuito</title>
+				<link>https://www.cyberhades.com/2013/07/14/the-linux-command-line-pdf-gratuito/</link>
+				<pubDate>Sun, 14 Jul 2013 18:00:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/14/the-linux-command-line-pdf-gratuito/</guid>
+				<description>&lt;a title=&#34;linuxcommandline.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linuxcommandlinepng_9283488467_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;linuxcommandline.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/linuxcommandlinepng_9283488467_o_opt.png&#34; width=&#34;378&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://linuxcommand.org/tlcl.php&#34;&gt;The Linux command line&lt;/a&gt; es un libro totalmente orientado a enseñarnos a usar la línea de comandos en sistemas Linux. Éste recoge el contenido de &lt;a href=&#34;http://linuxcommand.org/&#34;&gt;linuxcommand.org&lt;/a&gt;, pero en mayor detalle. Toca desde temas básicos, hasta temas más avanzados como la programación de scripts.&lt;/p&gt;&#xA;&lt;p&gt;El libro está publicado por la prestigiosa editorial &lt;a href=&#34;http://nostarch.com/tlcl.htm&#34;&gt;no startch press&lt;/a&gt;, desde donde puedes comprarlo, pero el autor ha liberado una versión totalmente gratuita en formato PDF con licencia &lt;a href=&#34;http://creativecommons.org/licenses/by-nc-nd/3.0/&#34;&gt;Creative Commons&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

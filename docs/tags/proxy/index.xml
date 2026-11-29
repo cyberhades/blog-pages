@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Proxy on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/proxy/</link>
+		<description>Recent content in Proxy on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 23 Nov 2012 22:06:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/proxy/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>VPN para pobres</title>
+				<link>https://www.cyberhades.com/2012/11/23/vpn-para-pobres/</link>
+				<pubDate>Fri, 23 Nov 2012 22:06:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/11/23/vpn-para-pobres/</guid>
+				<description>&lt;a title=&#34;blog1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blog1jpg_8212236178_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/blog1jpg_8212236178_o_opt.jpg&#34; alt=&#34;blog1.jpg&#34; width=&#34;500&#34; height=&#34;103&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Con el título que encabezo esta entrada es como se define la herramienta de la que os voy a hablar &lt;a href=&#34;https://github.com/apenwarr/sshuttle&#34;&gt;sshuttle&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Sshuttle es un proxy transparente que actúa como una VPN para pobres. Esto es porque Sshuttle no es, ni ofrece las posibilidades de una VPN. Lo que nos permite es enrutar el tráfico TCP y peticiones DNS a través de un túnel usando SSH. Esto nos puede venir muy bien cuando usamos una red pública, por motivos de seguridad. Una forma muy fácil de enrutar nuestro tráfico TCP es usando un proxy SOCKS con un simple comando: sss -Dpuerto servidor_ssh. El problema de este método es que el tráfico DNS, es decir, las peticiones que hacemos para resolver las IPs no van por el túnel y pueden ser fácilmente esnifadas y manipuladas. Además, cuando usamos un proxy SOCKS, tenemos que explícitamente cambiar la configuración de nuestro navegador para que use nuestro proxy. Es un paso más que tenemos que llevar a cabo y si usamos dos navegadores distintos tendríamos que hacer lo mismo en el segundo navegador, es decir, tenemos que configurar todos los programas que queramos que usen dicho proxy.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ClarkConnect, gateway y servidor todo en uno</title>
+				<link>https://www.cyberhades.com/2009/05/25/clarckconnect-gateway-y-servidor-todo-en-uno/</link>
+				<pubDate>Mon, 25 May 2009 15:00:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/25/clarckconnect-gateway-y-servidor-todo-en-uno/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6499  aligncenter&#34; title=&#34;logoclack1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/logoclack1.gif&#34; alt=&#34;logoclack1&#34; width=&#34;190&#34; height=&#34;70&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Buscando algunas soluciones globales en &lt;strong&gt;Linux&lt;/strong&gt; para ejercer de &lt;a href=&#34;http://es.wikipedia.org/wiki/Gateway_(inform%C3%A1tica)&#34;&gt;gateway&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Proxy&#34;&gt;proxy&lt;/a&gt;, etc ... hemos probado muchos, como por ejemplo el fantástico &lt;a href=&#34;http://es.wikipedia.org/wiki/IPCop&#34;&gt;ipCop&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Mikrotik&#34;&gt;Mikrotik&lt;/a&gt; y el no menos genial &lt;a href=&#34;http://en.wikipedia.org/wiki/SmoothWall&#34;&gt;SmoothWall&lt;/a&gt;. Al final hemos encontrado una solución bastante buena ya que en una misma instalación puedes tener un &lt;strong&gt;servidor de correo&lt;/strong&gt;, &lt;strong&gt;servidor web&lt;/strong&gt;, &lt;strong&gt;backup&lt;/strong&gt;, &lt;strong&gt;servidor de ficheros&lt;/strong&gt;, &lt;strong&gt;antivirus&lt;/strong&gt;, &lt;strong&gt;antispam &lt;/strong&gt;... y un largo etc. todo en uno. Si no quieres pelearte creando tu propia distribución desde cero , jugar con las &lt;a href=&#34;http://en.wikipedia.org/wiki/Iptables&#34;&gt;iptables&lt;/a&gt; o con el &lt;a href=&#34;http://en.wikipedia.org/wiki/Samba_(software)&#34;&gt;Samba&lt;/a&gt;, esta puede ser la solución.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

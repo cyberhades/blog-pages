@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Flash Drive on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/flash-drive/</link>
+		<description>Recent content in Flash Drive on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 01 Jul 2011 21:38:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/flash-drive/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Crea un dispositivo USB arrancable con Windows 7 desde la línea de comandos de Windows</title>
+				<link>https://www.cyberhades.com/2011/07/01/crea-un-dispositivo-usb-arrancable-con-windows-7-desde-la-linea-de-comandos-de-windows/</link>
+				<pubDate>Fri, 01 Jul 2011 21:38:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/01/crea-un-dispositivo-usb-arrancable-con-windows-7-desde-la-linea-de-comandos-de-windows/</guid>
+				<description>&lt;a title=&#34;Microsoft-USB-Windows-7-installer-neo.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-usb-windows-7-installer-neojpg_5891093625_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft-usb-windows-7-installer-neojpg_5891093625_o_opt.jpg&#34; alt=&#34;Microsoft-USB-Windows-7-installer-neo.jpg&#34; width=&#34;450&#34; height=&#34;290&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si en vez de cargar con un DVD de Windows 7, prefieres llevar el sistema en un lápiz o dispositivo USB, esto son los pasos que puedes seguir:&lt;/p&gt;&#xA;&lt;p&gt;Lo primero, necesitas:&lt;/p&gt;&#xA;&lt;p&gt;DVD de Windows 7&#xA;Dispositivo USB de al menos 4GB&#xA;Estar en un Windows Vista o 7&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Nota: siguiendo estas instrucciones borrarás todo el contenido del dispositivo USB, así tienes algo que te interese en él, haz una copia de seguridad.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

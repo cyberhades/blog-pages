@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Captcha on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/captcha/</link>
+		<description>Recent content in Captcha on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 08 Mar 2011 11:45:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/captcha/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Captchas para los más listos de la clase</title>
+				<link>https://www.cyberhades.com/2011/03/08/captchas-para-los-mas-listos-de-la-clase/</link>
+				<pubDate>Tue, 08 Mar 2011 11:45:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/08/captchas-para-los-mas-listos-de-la-clase/</guid>
+				<description>&lt;p&gt;Muy curioso &lt;a href=&#34;http://latimesblogs.latimes.com/technology/2011/03/web-security-against-hackers-and-spammers-advanced-math-captcha.html&#34;&gt;este artículo&lt;/a&gt; del LA Times, donde la gente de &lt;a href=&#34;http://www.irb.hr/en/geninfo/&#34; target=&#34;_self&#34;&gt;Ruđer Bošković Institute&lt;/a&gt; (Croacia) hace uso de las matemáticas para asegurarse que el registro en su servicio &lt;a href=&#34;http://random.irb.hr/signup.php&#34; target=&#34;_self&#34;&gt;Quantum Random Bit Generator&lt;/a&gt; es hecho por una persona y no una máquina, robot, etc. Lo que conocemos como &lt;a href=&#34;http://es.wikipedia.org/wiki/Captcha&#34;&gt;Captcha&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Este el ejemplo que podemos ver en el artículo original:&lt;/p&gt;&#xA;&lt;a title=&#34;6a00d8341c630a53ef014e5fa2fa26970c-pi, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/6a00d8341c630a53ef014e5fa2fa26970c-pi_5508237634_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/6a00d8341c630a53ef014e5fa2fa26970c-pi_5508237634_o_opt.jpg&#34; alt=&#34;6a00d8341c630a53ef014e5fa2fa26970c-pi&#34; width=&#34;424&#34; height=&#34;247&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;O este es el que me salió a mi:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a title=&#34;captcha_maths.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captcha_mathspng_5507643697_o_opt.png&#34;&gt; &lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/captcha_mathspng_5507643697_o_opt.png&#34; alt=&#34;captcha_maths.png&#34; width=&#34;455&#34; height=&#34;238&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>D-Link añade captchas a sus routers</title>
+				<link>https://www.cyberhades.com/2009/05/16/d-link-anade-captchas-a-sus-routers/</link>
+				<pubDate>Sat, 16 May 2009 16:59:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/16/d-link-anade-captchas-a-sus-routers/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-6310  aligncenter&#34; title=&#34;dlink-dgl4500&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/dlink-dgl4500-300x267.jpg&#34; alt=&#34;dlink-dgl4500&#34; width=&#34;300&#34; height=&#34;267&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ahora tendrás que añadir aparte de la contraseña de administrador para acceder al router, un &lt;a href=&#34;http://en.wikipedia.org/wiki/Captcha&#34;&gt;captcha&lt;/a&gt; para comprobar que realmente eres un humano y no un &lt;a href=&#34;http://es.wikipedia.org/wiki/Malware&#34;&gt;programa malware &lt;/a&gt;el que quiere acceder. La lista de contraseñas por defecto que tienen los routers &lt;a href=&#34;http://en.wikipedia.org/wiki/D-link&#34;&gt;D-Link &lt;/a&gt;son tan populares que muchos programas malware, com por ejemplo el troyano &lt;a href=&#34;http://en.wikipedia.org/wiki/Zlob_Trojan&#34;&gt;zlob&lt;/a&gt;, pueden logearse como si fueran el administrador del router y cambiar por ejemplo la configuración de las &lt;a href=&#34;http://es.wikipedia.org/wiki/DNS&#34;&gt;DNS&lt;/a&gt; (en CyberHades ya comentamos este tipo de ataque &lt;a href=&#34;http://www.cyberhades.com/2008/01/19/los-peligros-de-un-nuevo-posible-gusano-que-se-propague-por-wifi/&#34;&gt;aquí&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Analizando código fuente JavaScript para decodificar Captchas</title>
+				<link>https://www.cyberhades.com/2009/02/01/analizando-codigo-fuente-javascript-para-decodificar-captchas/</link>
+				<pubDate>Sun, 01 Feb 2009 00:42:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/01/analizando-codigo-fuente-javascript-para-decodificar-captchas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4285  aligncenter&#34; title=&#34;captcha&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/captcha.jpg&#34; alt=&#34;captcha&#34; width=&#34;219&#34; height=&#34;35&#34; /&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Siguiendo el hilo del &lt;a href=&#34;http://www.cyberhades.com/2009/01/27/javascript-y-redes-neuronales/&#34;&gt;post creado por nuestro colega tuxotron&lt;/a&gt;, vamos a ver cómo funciona un programa en &lt;a href=&#34;http://es.wikipedia.org/wiki/Javascript&#34;&gt;JavaScript&lt;/a&gt; para pasar el test de un &lt;a href=&#34;http://es.wikipedia.org/wiki/Captcha&#34;&gt;Captcha&lt;/a&gt;, en concreto para&lt;a href=&#34;http://www.megaupload.com&#34;&gt; Megaupload&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Nuestro interés está por encima de pasar o no el test del Megaupload, radica en la compleja estructura del programa y el objetivo final del mismo, que no es otro que emular al ser humano a la hora de analizar una imágen.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

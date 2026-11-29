@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Distribución on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/distribuci%C3%B3n/</link>
+		<description>Recent content in Distribución on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 11 Aug 2015 21:50:55 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/distribuci%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kali Linux 2.0</title>
+				<link>https://www.cyberhades.com/2015/08/11/kali-linux-2-0/</link>
+				<pubDate>Tue, 11 Aug 2015 21:50:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/08/11/kali-linux-2-0/</guid>
+				<description>&lt;a title=&#34;kali-linux-2-0-released.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kali-linux-2-0-releasedpng_20308039870_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kali-linux-2-0-releasedpng_20308039870_o_opt.png&#34; alt=&#34;kali-linux-2-0-released.png&#34; width=&#34;500&#34; height=&#34;178&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy ha sido lanzada la nueva versión de &lt;a href=&#34;https://www.kali.org/&#34;&gt;Kali Linux&lt;/a&gt;. Este es sin duda el sistema más usado en auditorias de seguridad. No necesita presentación alguna y todas sus &lt;a href=&#34;https://www.kali.org/releases/kali-linux-20-released/&#34;&gt;novedades las podéis encontrar en su blog oficial&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Las diferentes imágenes de descarga las tenéis &lt;a href=&#34;http://cdimage.kali.org/kali-2.0/&#34;&gt;aquí&lt;/a&gt;, aunque se recomienda el uso de &lt;a href=&#34;https://www.kali.org/downloads/&#34;&gt;torrents&lt;/a&gt; para no saturar el servidor.&lt;/p&gt;&#xA;&lt;p&gt;Aquí os dejo el vídeo de presentación:&lt;/p&gt;&#xA;&lt;iframe src=&#34;https://player.vimeo.com/video/132329259&#34; width=&#34;500&#34; height=&#34;281&#34; frameborder=&#34;0&#34; allowfullscreen=&#34;allowfullscreen&#34;&gt;&lt;/iframe&gt;</description>
+			</item>
+			<item>
+				<title>Cómo crear tu propia distribución Ubuntu</title>
+				<link>https://www.cyberhades.com/2010/07/17/como-crear-tu-propia-distribucion-ubuntu/</link>
+				<pubDate>Sat, 17 Jul 2010 01:11:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/17/como-crear-tu-propia-distribucion-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;reconstructor by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/reconstructor_4800003979_o_opt.png&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/reconstructor_4800003979_o_opt.png&#34; alt=&#34;reconstructor&#34; width=&#34;439&#34; height=&#34;254&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Con &lt;a href=&#34;https://build.reconstructor.org/&#34;&gt;Reconstructor&lt;/a&gt; &lt;strong&gt;podrás seleccionar las aplicaciones y paquetes que quieras para tu distribución Ubuntu&lt;/strong&gt; y algunos otros ajustes para personalizarlo.&#xA;&lt;p&gt;En &lt;a href=&#34;http://lifehacker.com/5588211/how-to-create-your-own-customized-ubuntu-live-cd&#34;&gt;LifeHacker &lt;/a&gt;te explican paso a paso cómo crearla.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Caja de Herramientas de Seguridad en Linux</title>
+				<link>https://www.cyberhades.com/2009/12/25/caja-de-herramientas-de-seguridad-en-linux/</link>
+				<pubDate>Fri, 25 Dec 2009 18:21:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/25/caja-de-herramientas-de-seguridad-en-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-none   aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/linux_tux.jpg&#34; alt=&#34;linux_tux.jpg&#34; width=&#34;101&#34; height=&#34;136&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En nuestra web favorita de seguridad, &lt;a href=&#34;http://www.securitybydefault.com/&#34;&gt;Security By Default&lt;/a&gt;, nos han preparado &lt;strong&gt;dos tutoriales&lt;/strong&gt; sobre herramientas de seguridad para nuestras auditorías de seguridad. Ya sabemos que &lt;a href=&#34;http://www.securitybydefault.com/2009/10/livecds-de-seguridad-informatica.html&#34;&gt;existen multitud de distribuciones Linux de seguridad&lt;/a&gt;, pero en estos tutoriales nos explican cómo crear una sola distribución con todas las herramientas necesarias.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Imprescindible:&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.securitybydefault.com/2009/12/armandonos-para-el-ataque-1-de-2.html&#34;&gt;Armándonos para el ataque, Parte 1&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.securitybydefault.com/2009/12/armandonos-para-el-ataque-2-de-2_17.html&#34;&gt;Armándonos para el ataque, Parte 2&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ClarkConnect, gateway y servidor todo en uno</title>
+				<link>https://www.cyberhades.com/2009/05/25/clarckconnect-gateway-y-servidor-todo-en-uno/</link>
+				<pubDate>Mon, 25 May 2009 15:00:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/25/clarckconnect-gateway-y-servidor-todo-en-uno/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6499  aligncenter&#34; title=&#34;logoclack1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/logoclack1.gif&#34; alt=&#34;logoclack1&#34; width=&#34;190&#34; height=&#34;70&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Buscando algunas soluciones globales en &lt;strong&gt;Linux&lt;/strong&gt; para ejercer de &lt;a href=&#34;http://es.wikipedia.org/wiki/Gateway_(inform%C3%A1tica)&#34;&gt;gateway&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Proxy&#34;&gt;proxy&lt;/a&gt;, etc ... hemos probado muchos, como por ejemplo el fantástico &lt;a href=&#34;http://es.wikipedia.org/wiki/IPCop&#34;&gt;ipCop&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Mikrotik&#34;&gt;Mikrotik&lt;/a&gt; y el no menos genial &lt;a href=&#34;http://en.wikipedia.org/wiki/SmoothWall&#34;&gt;SmoothWall&lt;/a&gt;. Al final hemos encontrado una solución bastante buena ya que en una misma instalación puedes tener un &lt;strong&gt;servidor de correo&lt;/strong&gt;, &lt;strong&gt;servidor web&lt;/strong&gt;, &lt;strong&gt;backup&lt;/strong&gt;, &lt;strong&gt;servidor de ficheros&lt;/strong&gt;, &lt;strong&gt;antivirus&lt;/strong&gt;, &lt;strong&gt;antispam &lt;/strong&gt;... y un largo etc. todo en uno. Si no quieres pelearte creando tu propia distribución desde cero , jugar con las &lt;a href=&#34;http://en.wikipedia.org/wiki/Iptables&#34;&gt;iptables&lt;/a&gt; o con el &lt;a href=&#34;http://en.wikipedia.org/wiki/Samba_(software)&#34;&gt;Samba&lt;/a&gt;, esta puede ser la solución.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Construye tu propia distribución de linux</title>
+				<link>https://www.cyberhades.com/2009/04/13/construye-tu-propia-distribucion-de-linux/</link>
+				<pubDate>Mon, 13 Apr 2009 18:33:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/13/construye-tu-propia-distribucion-de-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-5745 aligncenter&#34; title=&#34;revisor&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/revisor.jpg&#34; alt=&#34;revisor&#34; width=&#34;306&#34; height=&#34;240&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.pcplus.co.uk/node/3020&#34; target=&#34;_self&#34;&gt;PC Plus &lt;/a&gt;ofrecen un artículo muy interesante de como construir tu propia distribución de Linux. No sólo te permita personalizarla, si no que tambien es capaz de crearte una ISO para usarla como LiveCD o desde tu USB drive. El software que usan se llama Revisor y parece ser que está pensado para Fedora. Tiene una pinta muy buena y parece muy sencillo de usar.&lt;/p&gt;&#xA;&lt;p&gt;Si eres usuario de SuSE pues también estás de suerte, ya lago parecdio sacaron los de Novel llamado &lt;a href=&#34;http://www.susestudio.com/&#34; target=&#34;_self&#34;&gt;SUSE Studio&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Super Ubuntu, distribución con extras</title>
+				<link>https://www.cyberhades.com/2009/01/08/super-ubuntu-distribucion-con-extras/</link>
+				<pubDate>Thu, 08 Jan 2009 09:00:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/08/super-ubuntu-distribucion-con-extras/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center   aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34; alt=&#34;ubuntu-logo.gif&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Super Ubuntu&lt;/strong&gt; simplemente añade varios extras interesantes a la versión actual de Ubuntu, como por ejemplo codecs multimedia, plugins (flash, java, etc &amp;hellip;), aplicaciones extras, actualizaciones y mucho más que puedes ver &lt;a href=&#34;http://hacktolive.org/wiki/Super_Ubuntu_features&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Está bastante actualizado y puedes descargarte toda la distribución en un ISO.&lt;/p&gt;&#xA;&lt;p&gt;Página de &lt;a href=&#34;http://hacktolive.org/wiki/Super_Ubuntu&#34;&gt;Super Ubuntu&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/5123360/super-ubuntu-rolls-multimedia-and-helpful-extras-into-ubuntu&#34;&gt;&#xA;&lt;a href=&#34;http://lifehacker.com/5123360/super-ubuntu-rolls-multimedia-and-helpful-extras-into-ubuntu&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://lifehacker.com/5123360/super-ubuntu-rolls-multimedia-and-helpful-extras-into-ubuntu&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fedora 10 ya está disponible</title>
+				<link>https://www.cyberhades.com/2008/11/26/fedora-10-ya-esta-disponible/</link>
+				<pubDate>Wed, 26 Nov 2008 22:15:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/26/fedora-10-ya-esta-disponible/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/f10release.png&#34;&gt;&lt;img class=&#34;size-full wp-image-2768  aligncenter&#34; title=&#34;f10release&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/f10release.png&#34; alt=&#34;&#34; width=&#34;200&#34; height=&#34;100&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Una de nuestras distribuciones favoritas de Linux, &lt;a href=&#34;http://es.wikipedia.org/wiki/Fedora_(distribuci%C3%B3n_Linux)&#34;&gt;Fedora&lt;/a&gt;,  ya ha publicado su versión 10. Si quieres saber todas las nuevas características de esta fantástica distribución pulsa en este enlace para verlas (en español):&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://docs.fedoraproject.org/release-notes/f10/es/&#34;&gt;&#xA;&lt;a href=&#34;http://docs.fedoraproject.org/release-notes/f10/es/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://docs.fedoraproject.org/release-notes/f10/es/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para descargarlo:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://fedoraproject.org/en/get-fedora&#34;&gt;&#xA;&lt;a href=&#34;http://fedoraproject.org/en/get-fedora&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://fedoraproject.org/en/get-fedora&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Distribuciones de Linux en un usb, las mejores opciones</title>
+				<link>https://www.cyberhades.com/2008/11/01/distribuciones-de-linux-en-un-usb-las-mejores-opciones/</link>
+				<pubDate>Sat, 01 Nov 2008 22:11:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/11/01/distribuciones-de-linux-en-un-usb-las-mejores-opciones/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Windows y Linux&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Con el programa &lt;a href=&#34;http://unetbootin.sourceforge.net/&#34;&gt;UNetbootin&lt;/a&gt; puedes crear una distribución Linux en un pendrive y arrancarla desde cualquier equipo que te lo permita desde el usb. Este programa tiene una gran lista de distribuciones que puedes descargar e instalar, pero es demasiado extensa y algunas son mejores que otras. &lt;/p&gt;&#xA;&lt;p&gt;Desde &lt;a href=&#34;http://lifehacker.com/&#34;&gt;LifeHacke&lt;/a&gt;r han hecho &lt;a href=&#34;http://lifehacker.com/5069054/&#34;&gt;esta lista &lt;/a&gt;de algunas de las más destacadas, de las cuales en CyberHades nos quedamos con estas dos:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.puppylinux.org/&#34;&gt;Puppy Linux 4.1&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

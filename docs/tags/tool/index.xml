@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tool on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tool/</link>
+		<description>Recent content in Tool on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 09 May 2014 18:15:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tool/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Analizando la actividad de tu sistema Linux</title>
+				<link>https://www.cyberhades.com/2014/05/09/analizando-la-actividad-de-tu-sistema-linux/</link>
+				<pubDate>Fri, 09 May 2014 18:15:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/05/09/analizando-la-actividad-de-tu-sistema-linux/</guid>
+				<description>&lt;a title=&#34;Sysdig.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sysdigjpg_13959349128_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sysdigjpg_13959349128_o_opt.jpg&#34; alt=&#34;Sysdig.jpg&#34; width=&#34;450&#34; height=&#34;450&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Puedes tener muchas razones por las que quieras monitorizar el comportamiento o actividad de un sistema, ya sean por razones de seguridad, rendimiento, etc.&lt;/p&gt;&#xA;&lt;p&gt;Actualmente, en los sistemas basados en el núcleo de Linux tienes un buen puñado de utilidades que te permiten llevar a cabo esta tarea, pero en esta entrada quiero hablar sobre una que yo particularmente no conocía llamada: &lt;a href=&#34;http://www.sysdig.org/&#34;&gt;sysdig&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Sysdig es una herramienta open source que nos permite guardar el estado y actividad del sistema y más tarde filtrar y analizar. Según la propia web de Sysdig, es una mezcla de strace + tcpdump + lsof + funcionalidad extra con la ayuda de un poco de &lt;a href=&#34;http://www.lua.org/&#34;&gt;Lua&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Modifica el registro de Windows desde Ubuntu</title>
+				<link>https://www.cyberhades.com/2010/07/18/modifica-el-registro-de-windows-desde-ubuntu/</link>
+				<pubDate>Sun, 18 Jul 2010 04:04:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/18/modifica-el-registro-de-windows-desde-ubuntu/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft_linux_windows_penguin_4803763986_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;Linux - windows&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/microsoft_linux_windows_penguin_4803763986_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;320&#34; height=&#34;376&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Quizás el uso más extendido de las utilidades para modificar el registro de Windows desde un sistema Linux, sea para cambiar la contraseña de algún usuario, normalmente la del administrador. Para esta tarea varias distribuciones en formato LiveCD o incluso en discos de 3,5&#34;, pero no conocía está utilidad llamada &lt;strong&gt;chntpw&lt;/strong&gt;, que no sólo nos permite cambiar la contraseña de un usuario, sino que nos permite modificar cualquier clave del registro. La instalación como siempre:&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;sudo aptitude install chntpw&lt;/pre&gt;&#xA;Aquí copio algunos ejemplos del &lt;a href=&#34;http://ubuntuforums.org/showthread.php?t=1527985&#34;&gt;foro de Ubuntu&lt;/a&gt;:&#xA;&lt;p&gt;Editar el registro:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ubun-student </title>
+				<link>https://www.cyberhades.com/2009/12/10/ubun-student/</link>
+				<pubDate>Thu, 10 Dec 2009 12:51:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/10/ubun-student/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10515  aligncenter&#34; title=&#34;ubunstudentlogo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/ubunstudentlogo.png&#34; alt=&#34;ubunstudentlogo&#34; width=&#34;150&#34; height=&#34;100&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://launchpad.net/ubun-student&#34;&gt;Ubun-student&lt;/a&gt; es una pequeña herramienta que te facilita mucho las cosas a la hora de trabajar con un sistema operativo Ubuntu Linux. Sin duda alguna, los más novatos lo van a agradecer.&lt;/p&gt;&#xA;&lt;p&gt;Esta herramienta te hará la vida más fácil a la hora de instalar aplicaciones, configurar el sistema, trabajar con los repositorios de aplicaciones, etc. Y si ya eres un experto con Ubuntu, esta es la herramienta perfecta para recomendarle a aquellos que quieren iniciarse en Linux.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>RegExr</title>
+				<link>https://www.cyberhades.com/2009/12/08/regexr/</link>
+				<pubDate>Tue, 08 Dec 2009 16:25:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/08/regexr/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10432  aligncenter&#34; title=&#34;Regular-Expressions-with-RegExr&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/Regular-Expressions-with-RegExr.jpg&#34; alt=&#34;Regular-Expressions-with-RegExr&#34; width=&#34;455&#34; height=&#34;312&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Las expresiones regulares son una de esas cosas que no uso a diario y que cuando las necesito pues nunca me acuerdo del significado de los patrones y siempre tengo que ir a la documentación, no importa como de simple es el patrón que necesito.&lt;/p&gt;&#xA;&lt;p&gt;RegExr es una de esas utilidades que siempre tienes que tener a mano. Es una herramienta que te ayuda a definir en tiempo real el patrón de búsqueda. Hay dos versiones disponibles, una &lt;a href=&#34;http://gskinner.com/RegExr/desktop/&#34;&gt;versión instalable&lt;/a&gt; en tu escritorio y la otra &lt;a href=&#34;http://gskinner.com/RegExr/&#34;&gt;online&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

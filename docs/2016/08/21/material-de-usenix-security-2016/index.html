@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Material de USENIX Security 2016 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Material de USENIX Security 2016</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>5 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2016-08-21T14:43:04&#43;00:00">21 de agosto de 2016</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/seguridad/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Seguridad
+    </a>
+    
+    <a href="/categories/hacking/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hacking
+    </a>
+    
+    <a href="/categories/conferencia/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Conferencia
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><a title="usenix2016.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/usenix2016png_29053057381_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/usenix2016png_29053057381_o_opt.png" alt="usenix2016.png" width="500" height="104" /></a>
+<p>Otra de las conferencias referentes sobre seguridad, <a href="https://www.usenix.org/conference/usenixsecurity16/">USENIX Security 2016</a>, ha publicado el material presentado:</p>
+<ul>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/razavi">Flip Feng Shui: Hammering a Needle in the Software Stack</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_razavi.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/xiao">One Bit Flips, One Cloud Flops: Cross-VM Row Hammer Attacks and Privilege Escalation</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_xiao.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_xiao.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/song">PIkit: A New Kernel-Independent Processor-Interconnect Rootkit</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_song.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_song.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/almeida">Verifying Constant-Time Implementations</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_almeida.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/rane">Secure, Precise, and Fast Floating-Point Operations on x86 Processors</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_rane.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_rane.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/vasudevan">überSpark: Enforcing Verifiable Object Abstractions for Automated Compositional Security Analysis of a Hypervisor</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_vasudevan.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/goktas">Undermining Information Hiding (and What to Do about It)</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_goktas.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/oikonomopoulos">Poking Holes in Information Hiding</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_oikonomopoulos.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/maisuradze">What Cannot Be Read, Cannot Be Leveraged? Revisiting Assumptions of JIT-ROP Defenses</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_maisuradze.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_maisuradze.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/wheeler">zxcvbn: Low-Budget Password Strength Estimation</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_wheeler.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_wheeler.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/melicher">Fast, Lean, and Accurate: Modeling Password Guessability Using Neural Networks</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_melicher.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_melicher.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/dechand">An Empirical Study of Textual Key-Fingerprint Representations</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_dechand.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/cao">Off-Path TCP Exploits: Global Rate Limit Considered Dangerous</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_cao.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/nakibly">Website-Targeted False Content Injection by Network Operators</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_nakibly.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/du">The Ever-Changing Labyrinth: A Large-Scale Analysis of Wildcard DNS Powered Blackhat SEO</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_du.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_du.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/plohmann">A Comprehensive Measurement Study of Domain Generating Malware</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_plohmann.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/kogias">Enhancing Bitcoin Security and Performance with Strong Consistency via Collective Signing</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_kokoris-kogias.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_sliodes_kogias.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/rindal">Faster Malicious 2-Party Secure Computation with Online/Offline Dual Execution</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_rindal.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_rindal.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/biryukov">Egalitarian Computing</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_biryukov.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/alkim">Post-quantum Key Exchange—A New Hope</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_alkim.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/jana">Automatically Detecting Error Handling Bugs Using Error Specifications</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_jana.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/yun">APISan: Sanitizing API Usages through Semantic Cross-Checking</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_yun.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/torres-arias">On Omitting Commits and Committing Omissions: Preventing Git Metadata Tampering That (Re)introduces Software Vulnerabilities</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_torres-arias.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/angel">Defending against Malicious Peripherals with Cinch</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_angel.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_angel.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tian">Making USB Great Again with USBFILTER</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_tian.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_tian.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/stefano">Micro-Virtualization Memory Tracing to Detect and Prevent Spraying Attacks</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_cristalli.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/goethem">Request and Conquer: Exposing Cross-Origin Resource Size</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_van-goethem.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/kohlbrenner">Trusted Browsers for Uncertain Times</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_kohlbrenner.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/bashir">Tracing Information Flows Between Ad Exchanges Using Retargeted Ads</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_bashir.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_bashir.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/xu">Virtual U: Defeating Face Liveness Detection by Building Virtual Models from Your Public Photos</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_xu.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_xu.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/carlini">Hidden Voice Commands</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_carlini.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_carlini.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/fernandes">FlowFence: Practical Data Protection for Emerging IoT Application Frameworks</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_fernandes.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/lipp">ARMageddon: Cache Attacks on Mobile Devices</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_lipp.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_lipp.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/pessl">DRAMA: Exploiting DRAM Addressing for Cross-CPU Attacks</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_pessl.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_pessl.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/andriesse">An In-Depth Analysis of Disassembly on Full-Scale x86/x64 Binaries</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_andriesse.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_andriesse.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tramer">Stealing Machine Learning Models via Prediction APIs</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_tramer.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_tramer.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/ohrimenko">Oblivious Multi-Party Machine Learning on Trusted Processors</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_ohrimenko.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/elnikety">Thoth: Comprehensive Policy Compliance in Data Retrieval Systems</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_elnikety.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_elnikety.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/garman">Dancing on the Lip of the Volcano: Chosen Ciphertext Attacks on Apple iMessage</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garman.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/vanhoef">Predicting, Decrypting, and Abusing WPA2/802.11 Group Keys</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_vanhoef.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/aviram">DROWN: Breaking TLS Using SSLv2</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_aviram.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_aviram.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/zhang">All Your Queries Are Belong to Us: The Power of File-Injection Attacks on Searchable Encryption</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_zhang.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_zhang.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/thomas">Investigating Commercial Pay-Per-Install and the Distribution of Unwanted Software</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_thomas.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/kotzias">Measuring PUP Prevalence and PUP Distribution through Pay-Per-Install Services</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_kotzias.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_kotzias.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/kharaz">UNVEIL: A Large-Scale, Automated Approach to Detecting Ransomware</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_kharraz.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_kharaz_0.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/nelms">Towards Measuring and Mitigating Social Engineering Software Download Attacks</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_nelms.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_nelms.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/caselli">Specification Mining for Intrusion Detection in Networked Control Systems</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_caselli.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_caselli.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/bartos">Optimized Invariant Representation of Network Traffic for Detecting Unseen Malware Variants</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_bartos.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_bartos.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/dowling">Authenticated Network Time Synchronization</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_dowling.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/raj">fTPM: A Software-Only Implementation of a TPM Chip</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_raj.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/costan">Sanctum: Minimal Hardware Extensions for Strong Software Isolation</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_costan.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_costan.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/strackx">Ariadne: A Minimal Approach to State Continuity</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_strackx.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/svenda">The Million-Key Question—Investigating the Origins of RSA Public Keys</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_svenda.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_svenda.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/cho">Fingerprinting Electronic Control Units for Vehicle Intrusion Detection</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_cho.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_cho.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/garcia">Lock It and Still Lose It —on the (In)Security of Automotive Remote Keyless Entry Systems</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garcia.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/jia">OblivP2P: An Oblivious Peer-to-Peer Content Sharing System</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_jia.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/reaves">AuthLoop: End-to-End Cryptographic Authentication for Telephony over Voice Channels</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_reaves.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/gong">You Are Who You Know and How You Behave: Attribute Inference Attacks via Users' Social Friends and Behaviors</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_gong.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/lerner">Internet Jones and the Raiders of the Lost Trackers: An Archaeological Study of Web Tracking from 1996 to 2016</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_lerner.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/stock">Hey, You Have a Problem: On the Feasibility of Large-Scale Web Vulnerability Notification</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_stock.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_stock.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/li">You've Got Vulnerability: Exploring Effective Vulnerability Notifications</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_li.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/armknecht">Mirror: Enabling Proofs of Data Replication and Retrievability in the Cloud</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_armknecht.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/giacomelli">ZKBoo: Faster Zero-Knowledge for Boolean Circuits</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_giacomelli.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/zhu">The Cut-and-Choose Game and Its Application to Cryptographic Protocols</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_zhu.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_zhu.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/backes_android">On Demystifying the Android Application Framework: Re-Visiting Android Permission Specification Analysis</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_backes-android.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_backes_251.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/nadkarni">Practical DIFC Enforcement on Android</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_nadkarni.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_nadkarni.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/saltaformaggio">Screen after Previous Screens: Spatial-Temporal Recreation of Android App Displays from Memory Images</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_saltaformaggio.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/aafer">Harvesting Inconsistent Security Configurations in Custom Android ROMs via Differential Analysis</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_aafer.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/winter">Identifying and Characterizing Sybils in the Tor Network</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_winter.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_winter.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/hayes">k-fingerprinting: A Robust Scalable Website Fingerprinting Technique</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_hayes.pdf">PDF</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/fawaz">Protecting Privacy of BLE Device Users</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_fawaz.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_fawaz.pdf">Slides</a></li>
+ 	<li><a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/backes_epigenetics">Privacy in Epigenetics: Temporal Linkability of MicroRNA Expression Profiles</a> - <a href="https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_backes-privacy.pdf">PDF</a> - <a href="https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_backes_254.pdf">Slides</a></li>
+</ul></article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/hacking/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Hacking
+      </a>
+        <a href="/tags/seguridad/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Seguridad
+      </a>
+        <a href="/tags/security/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Security
+      </a>
+        <a href="/tags/conferencia/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Conferencia
+      </a>
+        <a href="/tags/usenix-2016/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Usenix 2016
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

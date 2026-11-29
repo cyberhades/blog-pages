@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hoje De Calculo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hoje-de-calculo/</link>
+		<description>Recent content in Hoje De Calculo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 22 Nov 2013 17:26:48 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hoje-de-calculo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Implementación de AES en una hoja de cálculo</title>
+				<link>https://www.cyberhades.com/2013/11/22/implementacion-de-aes-en-una-hoja-de-calculo/</link>
+				<pubDate>Fri, 22 Nov 2013 17:26:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/11/22/implementacion-de-aes-en-una-hoja-de-calculo/</guid>
+				<description>&lt;a title=&#34;aes128-internals-screenshot.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/aes128-internals-screenshotpng_10995962824_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;aes128-internals-screenshot.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/aes128-internals-screenshotpng_10995962824_o_opt.png&#34; width=&#34;500&#34; height=&#34;461&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si la criptografía ya es complicada entenderla de por sí, aún más complicado es explicarla. Por lo que cuantos más herramientas de &amp;ldquo;uso común&amp;rdquo; podamos usar para su estudio mejor que mejor.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://nayuki.eigenstate.org/&#34;&gt;Nayuki Minase&lt;/a&gt;, usando una &lt;a href=&#34;http://nayuki.eigenstate.org/page/aes-cipher-internals-in-excel&#34;&gt;hoja de cálculo&lt;/a&gt; ha sido capaz de implementar el algoritmo de &lt;a href=&#34;http://es.wikipedia.org/wiki/Advanced_Encryption_Standard&#34;&gt;cifrado AES&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Dicha implementación soporta claves de 128, 192 y 256 bit. En la hoja de cálculo podemos ver los cálculos realizados en cada pasada (fases). Modificando las celdas de la cadena y clave, vemos como la hoja se actualiza mostrando el resultado final, así como los valores en cada fase.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

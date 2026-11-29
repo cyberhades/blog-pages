@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AGC on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/agc/</link>
+		<description>Recent content in AGC on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 02 Sep 2008 01:43:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/agc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo construir un clon del sistema de guía por ordenador de las misiones Apolo</title>
+				<link>https://www.cyberhades.com/2008/09/02/como-construir-un-clon-del-sistema-de-guia-por-ordenador-de-las-misiones-apolo/</link>
+				<pubDate>Tue, 02 Sep 2008 01:43:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/09/02/como-construir-un-clon-del-sistema-de-guia-por-ordenador-de-las-misiones-apolo/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/alessandro11.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-1210&#34; title=&#34;alessandro11&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/alessandro11-300x224.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;224&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Al hilo del anterior post sobre las misiones Apolo, he visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.hackaday.com/2008/08/31/apollo-guidance-computer-clone/&#34;&gt;&#xA;&lt;a href=&#34;http://www.hackaday.com/2008/08/31/apollo-guidance-computer-clone/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.hackaday.com/2008/08/31/apollo-guidance-computer-clone/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;cómo fabricar un ordenador exactamente igual al usado como sistema de guía en las misiones ó &lt;a href=&#34;http://en.wikipedia.org/wiki/Apollo_Guidance_Computer&#34;&gt;AGC&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En este enlace encontrarás toda la información sobre el proyecto:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://klabs.org/history/build_agc/&#34;&gt;&#xA;&lt;a href=&#34;http://klabs.org/history/build_agc/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://klabs.org/history/build_agc/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.ibiblio.org/apollo/Pultorak.html&#34;&gt;&#xA;&lt;a href=&#34;http://www.ibiblio.org/apollo/Pultorak.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.ibiblio.org/apollo/Pultorak.html&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Sólo un dato, tardó 4 años en hacerlo &amp;hellip;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Clean Code on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/clean-code/</link>
+		<description>Recent content in Clean Code on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 09 Jun 2013 13:00:36 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/clean-code/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Plantilla con consejos para escribir código limpio</title>
+				<link>https://www.cyberhades.com/2013/06/09/plantilla-con-consejos-para-escribir-codigo-limpio/</link>
+				<pubDate>Sun, 09 Jun 2013 13:00:36 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/09/plantilla-con-consejos-para-escribir-codigo-limpio/</guid>
+				<description>&lt;a title=&#34;clean_code_wtf.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/clean_code_wtfjpg_8989687623_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;clean_code_wtf.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/clean_code_wtfjpg_8989687623_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;438&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El escribir código fuente limpio y bien estructurado es crucial en el desarrollo de una aplicación y sobre todo en su mantenimiento.&lt;/p&gt;&#xA;&lt;p&gt;En esta &lt;a href=&#34;http://www.planetgeek.ch/wp-content/uploads/2013/06/Clean-Code-V2.1.pdf&#34;&gt;plantilla (PDF)&lt;/a&gt; podemos encontrar cuatro páginas llenas de QUE y QUE NO hacer a la hora de diseñar e implementar nuestra aplicación.&lt;/p&gt;&#xA;&lt;p&gt;Está dividida en cuatro secciones:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Código limpio&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Diseño de paquetes y clases&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Desarrollo dirigido por tests&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Desarrollo dirigido por tests de aceptación&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Si te dedicas al desarrollo de software te recomendaría que le echases un vistazo porque este llena de buenos consejos.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.planetgeek.ch/2013/06/05/clean-code-cheat-sheet/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Level 3 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/level-3/</link>
+		<description>Recent content in Level 3 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 02 Oct 2013 16:00:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/level-3/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>No cON Name CTF Pre Quals: Access Level 3</title>
+				<link>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-3/</link>
+				<pubDate>Wed, 02 Oct 2013 16:00:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/02/no-con-name-ctf-pre-quals-access-level-3/</guid>
+				<description>&lt;a title=&#34;Selection_003.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_10051970623_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_003.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_003png_10051970623_o_opt.png&#34; width=&#34;500&#34; height=&#34;63&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En este tercer y último reto nos enfrentamos a un fichero ELF. Este nivel fue el más fácil de los tres. Como veremos es súper sencillo.&lt;/p&gt;&#xA;&lt;p&gt;Una vez bajamos el &lt;a href=&#34;http://ctf.noconname.org/94999ecd63b3764ac334bcab4c4960d5/level.elf&#34;&gt;binario&lt;/a&gt;, lo primero es ejecutar &lt;em&gt;file&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;tuxotron@tuxotron-T530 ~/ctf/noconname2013quals $ file level.elf&#xA;level.elf: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked (uses shared libs), for GNU/Linux 2.6.24, BuildID[sha1]=0xb589d432799bf15343387fea63d4bdc00faa177c, not stripped&#xA;&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;Está compilado con símbolos y demás. Esto nos facilitará mucho la vida. Lo siguiente fue pasarle el comando &lt;em&gt;strings&lt;/em&gt;, pero éste no arrojaba nada interesante.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Critografia on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/critografia/</link>
+		<description>Recent content in Critografia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 16 Nov 2015 13:24:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/critografia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Retos de programación sobre criptografía</title>
+				<link>https://www.cyberhades.com/2015/11/16/retos-de-programacion-sobre-criptografia/</link>
+				<pubDate>Mon, 16 Nov 2015 13:24:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/16/retos-de-programacion-sobre-criptografia/</guid>
+				<description>&lt;a title=&#34;crypto_logo.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/crypto_logopng_22669007279_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/crypto_logopng_22669007279_o_opt.png&#34; alt=&#34;crypto_logo.png&#34; width=&#34;500&#34; height=&#34;231&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta entrada no vamos a hablar de los &lt;a href=&#34;http://cryptopals.com/&#34;&gt;retos de matasano&lt;/a&gt;, aunque lo acabo de hacer :), sino de otra web: &lt;a href=&#34;https://id0-rsa.pub/&#34;&gt;id0-rsa.pub&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Ésta, está en la misma onda que matasano, alberga una serie de retos orientados a la criptografía que tenemos que resolver con programación. Son retos enfocados al aprendizaje de la criptografía aplicada, por lo que no se necesitan conocimientos previos sobre dicho tema, pero sí se necesitan conocimientos de programación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

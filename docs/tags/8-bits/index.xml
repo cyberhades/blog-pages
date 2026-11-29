@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>8 Bits on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/8-bits/</link>
+		<description>Recent content in 8 Bits on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Nov 2015 04:24:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/8-bits/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Desarrollo de juegos para NES</title>
+				<link>https://www.cyberhades.com/2015/11/11/desarrollo-de-juegos-para-nes/</link>
+				<pubDate>Wed, 11 Nov 2015 04:24:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/11/11/desarrollo-de-juegos-para-nes/</guid>
+				<description>&lt;a title=&#34;nes_game_development.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nes_game_developmentpng_22745611080_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nes_game_developmentpng_22745611080_o_opt.png&#34; alt=&#34;nes_game_development.png&#34; width=&#34;500&#34; height=&#34;495&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los sistemas de 8-bits siempre me han llamado la atención, entre otras cosas porque resultan muy fácil de entender en comparación con arquitecturas actuales y porque, no sé, tienen su encanto.&lt;/p&gt;&#xA;&lt;p&gt;Como ya he dicho muchas veces, no hay nada mejor que aprender jugando, o en este caso creando un juego. Este es el material de un curso sobre el desarrollo de juegos para la consola de vídeo juegos más exitosa de su época (mediados - finales de los 80s), la &lt;a href=&#34;https://es.wikipedia.org/wiki/Nintendo_Entertainment_System&#34;&gt;NES de Nintendo&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Colección de libros (retro) sobre programación de juegos</title>
+				<link>https://www.cyberhades.com/2015/06/15/coleccion-de-libros-retro-sobre-programacion-de-juegos/</link>
+				<pubDate>Mon, 15 Jun 2015 19:22:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/06/15/coleccion-de-libros-retro-sobre-programacion-de-juegos/</guid>
+				<description>&lt;a title=&#34;libros_retro.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/libros_retropng_18214836274_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/libros_retropng_18214836274_o_opt.png&#34; alt=&#34;libros_retro.png&#34; width=&#34;500&#34; height=&#34;409&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Allá por los 80s hubo una serie de libros de la editorial Usborne enfocados a la programación aplicada a vídeo juegos para ordenadores de 8 bits: ZX Spectrum, ZX81, VIC 20, Apple, Pet, TRS-80, BBC, etc&lt;/p&gt;&#xA;&lt;p&gt;Dichos libros contenían el código fuente completo del juego, más explicación del mismo, como jugar y explicación de las rutinas del código que eran más relevantes.&lt;/p&gt;&#xA;&lt;p&gt;En su mayor parte el código fuente estaba escrito en Basic, pero uno de los libros está totalmente enfocado a aprender ensamblador y código máquina. Los libros a penas llegan a las 50 páginas y después de haber ojeado algunos de ellos, tienen una pinta muy buena y se ven muy educativos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Simulador de ensamblador de 8 bits</title>
+				<link>https://www.cyberhades.com/2014/03/28/simulador-de-ensamblador-de-8-bits/</link>
+				<pubDate>Fri, 28 Mar 2014 18:07:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/03/28/simulador-de-ensamblador-de-8-bits/</guid>
+				<description>&lt;a title=&#34;8bitsimulator.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/8bitsimulatorpng_13470461874_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;8bitsimulator.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/8bitsimulatorpng_13470461874_o_opt.png&#34; width=&#34;500&#34; height=&#34;271&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esta es otra pequeña joyita con la que me he topado y que a alguno le traerá buenos recuerdos del pasado.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://schweigi.github.io/assembler-simulator/&#34;&gt;Simple 8-bit Assembler Simulator&lt;/a&gt; es pues eso, un simulador de ensamblador de 8 bits. Está basado en NASM, provee una sintaxis simplificada y emula el funcionamiento de un procesador x86. La CPU obviamente es de 8 bits y además disponemos de un mapa de memoria de 256 bytes, así como de 4 registros de propósito general. Las instrucciones y los operadores ocupan 1 byte.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ordenador de 8 bits con 16 núcleos, DUO Mega</title>
+				<link>https://www.cyberhades.com/2013/06/29/ordenador-de-8-bits-con-16-nucleos-duo-mega/</link>
+				<pubDate>Sat, 29 Jun 2013 12:36:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/29/ordenador-de-8-bits-con-16-nucleos-duo-mega/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/S_zfjmukIGM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Este es el sueño para todos los que adoramos los ordenadores retro. Un ordenador de varios núcleos de 8 bits para que cualquiera pueda hacerlo en casa.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;DUO Mega&lt;/strong&gt; es un ordenador &lt;a href=&#34;http://es.wikipedia.org/wiki/Multinucleo&#34;&gt;&lt;em&gt;multicore&lt;/em&gt;&lt;/a&gt; (16) de 8 bits, que utiliza &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Microcontrolador&#34;&gt;microcontroladores&lt;/a&gt; &lt;a href=&#34;http://www.atmel.com/devices/atmega328.aspx&#34;&gt;ATMega 328&lt;/a&gt;&lt;/strong&gt; (realmente baratos en el mercado, no más de 2 dólares y medio la unidad).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Google Maps 8bits</title>
+				<link>https://www.cyberhades.com/2012/04/01/google-maps-8bits/</link>
+				<pubDate>Sun, 01 Apr 2012 10:49:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/01/google-maps-8bits/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/rznYifPHxDg?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Genial, feliz &lt;a href=&#34;http://es.wikipedia.org/wiki/Pescado_de_abril&#34;&gt;April fool&amp;rsquo;s day&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El Señor de los Pixels</title>
+				<link>https://www.cyberhades.com/2011/07/19/el-senor-de-los-pixels/</link>
+				<pubDate>Tue, 19 Jul 2011 13:00:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/19/el-senor-de-los-pixels/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img-mm_lord_of_the_pixel_5952462148_o_opt.pngsizes/o/in/photostream/&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/img-mm_lord_of_the_pixel_5952462148_o_opt.png&#34; alt=&#34;img-mm_lord_of_the_pixel&#34; width=&#34;500&#34; height=&#34;1024&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todos los personajes de &lt;strong&gt;El Señor de los Anillos&lt;/strong&gt; en pixeles al más puro estilo retro. Pulsa en la imagen para contemplarla en todo su esplendor.&lt;/p&gt;&#xA;Visto en &lt;a href=&#34;http://howtocarveroastunicorn.blogspot.com/&#34;&gt;HTCARU&lt;/a&gt;.&#xA;&lt;p&gt; &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Todos los personajes de &#34;Regreso al Futuro&#34; en 8 bits</title>
+				<link>https://www.cyberhades.com/2011/04/18/todos-los-personajes-de-regreso-al-futuro-en-8-bits/</link>
+				<pubDate>Mon, 18 Apr 2011 12:28:42 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/18/todos-los-personajes-de-regreso-al-futuro-en-8-bits/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/backtothefuture8bits_5630210861_o_opt.pngsizes/l/in/photostream/&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/backtothefuture8bits_5630210861_o_opt.png&#34; alt=&#34;Backtothefuture8bits&#34; width=&#34;251&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;Click en la imágen para verla más grande.&lt;/p&gt;&#xA;Visto en&lt;a href=&#34;http://8bits.dotk.fr/2011/04/17/retour-vers-le-future-la-trilogie-en-pixel-art/&#34;&gt; 8bits&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>A little bit world ...</title>
+				<link>https://www.cyberhades.com/2011/03/26/a-little-bit-world/</link>
+				<pubDate>Sat, 26 Mar 2011 11:10:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/26/a-little-bit-world/</guid>
+				<description>&lt;p&gt;[youtube]http://www.youtube.com/watch?v=QRfPo-MKuPA[/youtube]&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p&gt;Fantástico.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://8bits.dotk.fr/2011/03/25/a-little-bit-world/&#34;&gt;8bits&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>8BITS - 2011 Sundance Film Festival (Corto) </title>
+				<link>https://www.cyberhades.com/2011/01/24/8bits-2011-sundance-film-festival-corto/</link>
+				<pubDate>Mon, 24 Jan 2011 05:51:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/24/8bits-2011-sundance-film-festival-corto/</guid>
+				<description>&lt;iframe title=&#34;YouTube video player&#34; class=&#34;youtube-player&#34; type=&#34;text/html&#34; width=&#34;560&#34; height=&#34;345&#34; src=&#34;http://www.youtube.com/embed/a-kSKVa8Tfc?rel=0&#34; frameborder=&#34;0&#34; allowFullScreen&gt;&lt;/iframe&gt;</description>
+			</item>
+			<item>
+				<title>Diseñando y construyendo un ordenador de 8 bits desde cero</title>
+				<link>https://www.cyberhades.com/2010/12/16/disenando-y-construyendo-un-ordenador-de-8-bits-desde-cero/</link>
+				<pubDate>Thu, 16 Dec 2010 15:30:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/16/disenando-y-construyendo-un-ordenador-de-8-bits-desde-cero/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;454&#34; height=&#34;347&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/3Dd1y3rbPck?fs=1&amp;amp;hl=es_ES&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;454&#34; height=&#34;347&#34; src=&#34;http://www.youtube.com/v/3Dd1y3rbPck?fs=1&amp;amp;hl=es_ES&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.msarnoff.org/&#34;&gt;Matt Sarnoff&lt;/a&gt; es el diseñador de este completo&lt;strong&gt; ordenador de 8 bits&lt;/strong&gt;. No es sólo el hardware, también el kernel y las librerías.&lt;/p&gt;&#xA;&lt;p&gt;Algunos datos, la CPU es un &lt;a href=&#34;http://es.wikipedia.org/wiki/Motorola_6809&#34;&gt;Motorola 6809&lt;/a&gt;,  usa un chip de video&lt;strong&gt; TMS9918&lt;/strong&gt; y un YM2149 para sonido (este chip se usó en el Atari ST). &lt;strong&gt;Tiene 512KB de RAM y una velocidad de 2MHZ&lt;/strong&gt;. Los programas se leen y se almacenan desde una Compactflash.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

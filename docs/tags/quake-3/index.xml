@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Quake 3 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/quake-3/</link>
+		<description>Recent content in Quake 3 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 01 Jul 2012 14:46:53 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/quake-3/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Revisión del código fuente de Quake 3</title>
+				<link>https://www.cyberhades.com/2012/07/01/revision-del-codigo-fuente-de-quake-3/</link>
+				<pubDate>Sun, 01 Jul 2012 14:46:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/01/revision-del-codigo-fuente-de-quake-3/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/quake3_iconjpg_7479022964_o_opt.jpg&#34; alt=&#34;quake3&#34; /&gt;&#xA;&lt;p&gt;Mucho de nosotros ya conocemos la magnífica web &lt;a href=&#34;http://fabiensanglard.net&#34;&gt;fabiensanglard.net&lt;/a&gt;, sin ir más lejos Cybercaronte &lt;a href=&#34;http://www.cyberhades.com/2012/06/09/el-codigo-fuente-de-doom-3-analizado-a-fondo/&#34;&gt;hizo referencia&lt;/a&gt; a la misma recientemente por una entrada dónde analizaban el código fuente de Doom 3.&lt;/p&gt;&#xA;&lt;p&gt;En esta ocasión le toca el turno a Quake 3. Esta vez nos deleitan con otra gran revisión dividida en 5 partes:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake3/index.php&#34;&gt;Part 1&lt;/a&gt; : Architecture.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake3/renderer.php&#34;&gt;Part 2&lt;/a&gt; : New dualcore renderer with material based shaders (built over OpenGL Fixed Pipeline).&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake3/network.php&#34;&gt;Part 3&lt;/a&gt; : New Network model based on snapshots.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake3/qvm.php&#34;&gt;Part 4&lt;/a&gt; : New Virtual Machines playing an essential part in the engine, combining Quake1&#xA;portability/security with Quake2 speed.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://fabiensanglard.net/quake3/a.i.php&#34;&gt;Part 5&lt;/a&gt; : New Artificial Intelligence for the bots.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Si te interesan este tipo de entradas no dudes en echarle un vistazo a las anteriores: &lt;a href=&#34;http://fabiensanglard.net/doomIphone/index.php&#34;&gt;Doom&lt;/a&gt;, &lt;a href=&#34;http://fabiensanglard.net/doomIphone/doomClassicRenderer.php&#34;&gt;Doom Iphone&lt;/a&gt;, &lt;a href=&#34;http://fabiensanglard.net/quakeSource/index.php&#34;&gt;Quake1&lt;/a&gt;, &lt;a href=&#34;http://fabiensanglard.net/quake2/index.php&#34;&gt;Quake2&lt;/a&gt;, &lt;a href=&#34;http://fabiensanglard.net/wolf3d/index.php&#34;&gt;Wolfenstein iPhone&lt;/a&gt; y &lt;a href=&#34;http://fabiensanglard.net/doom3/index.php&#34;&gt;Doom3&lt;/a&gt;.&#xA;&lt;!-- #VIMPRESS_TAG# https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2012/07/vimpress_4ff054d3_mkd.txt vimpress_4ff054d3_mkd.txt --&gt;</description>
+			</item>
+	</channel>
+</rss>

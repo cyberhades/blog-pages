@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Indexar on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/indexar/</link>
+		<description>Recent content in Indexar on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Mar 2013 17:00:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/indexar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo funciona la búsqueda (Google)</title>
+				<link>https://www.cyberhades.com/2013/03/02/como-funciona-la-busqueda-google/</link>
+				<pubDate>Sat, 02 Mar 2013 17:00:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/02/como-funciona-la-busqueda-google/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.google.com/insidesearch/howsearchworks/thestory/&#34;&gt;&lt;img alt=&#34;HowSearchWorks&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/howsearchworks_8519042149_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;339&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Interesante animación donde &lt;strong&gt;&lt;em&gt;Google&lt;/em&gt; nos explica paso por paso cómo funciona el sistema de búsqueda en Internet&lt;/strong&gt;, desde algoritmos, &lt;a href=&#34;http://es.wikipedia.org/wiki/Ara%C3%B1a_web&#34;&gt;crawlers&lt;/a&gt;, etc. No es muy técnica pero sí que sirve para visualizar la complejidad y el funcionamiento de las búsquedas.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Web &lt;a href=&#34;http://www.google.com/insidesearch/howsearchworks/thestory/&#34;&gt;Inside Search&lt;/a&gt; de Google, aquí encontraréis apartados sobre &lt;a href=&#34;http://www.google.com/insidesearch/howsearchworks/algorithms.html&#34;&gt;Algoritmos&lt;/a&gt;,&lt;a href=&#34;http://www.google.com/insidesearch/howsearchworks/fighting-spam.html&#34;&gt; Spam&lt;/a&gt;, &lt;a href=&#34;http://www.google.com/insidesearch/howsearchworks/crawling-indexing.html&#34;&gt;Rastreo e indexación&lt;/a&gt;, etc.&lt;/p&gt;&#xA;Visto en&lt;a href=&#34;http://news.ycombinator.com/&#34;&gt; HackerNews.&lt;/a&gt;</description>
+			</item>
+	</channel>
+</rss>

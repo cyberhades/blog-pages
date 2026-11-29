@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gny on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gny/</link>
+		<description>Recent content in Gny on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Nov 2011 15:59:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gny/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Go Null Yourself 6</title>
+				<link>https://www.cyberhades.com/2011/11/29/go-null-yourself-6/</link>
+				<pubDate>Tue, 29 Nov 2011 15:59:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/29/go-null-yourself-6/</guid>
+				<description>&lt;a title=&#34;logo.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/logojpg_6425159793_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/logojpg_6425159793_o_opt.jpg&#34; alt=&#34;logo.jpg&#34; width=&#34;300&#34; height=&#34;170&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La revista sobre seguridad &lt;a href=&#34;www.GoNullYourself.org&#34;&gt;Go Null Yourself&lt;/a&gt; ha lanzado un nuevo número, el 6. El índice de este ejemplar es el siguiente:&lt;/p&gt;&#xA;&lt;pre&gt;0x01 Introduction&#xA;0x02 Editorials&#xA;0x03 Floating Point Numbers Suck                                 dan&#xA;0x04 duper&#39;s Code Corner                                       duper&#xA;0x05 How Skynet Works: An Intro to Neural Networks     elchupathingy&#xA;0x06 Defeating NX/DEP With return-to-libc and ROP              storm&#xA;0x07 A New Kind of Google Mining                       Shadytel, Inc&#xA;0x08 Stupid Shell Tricks                                    teh crew&#xA;0x09 An Introduction to Number Theory                            dan&#xA;0x0a Information Security Careers Cheatsheet               Dan Guido&#xA;0x0b Interview with Dan Rosenberg (bliss)                   teh crew&#xA;0x0c Et Cetera, Etc.                                        teh crew&lt;/pre&gt;&#xA;&lt;p&gt;Puedes acceder al contenido de la misma desde &lt;a href=&#34;http://gonullyourself.org/zine/GNY%20Zine,%20Issue%206.txt&#34;&gt;aquí&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

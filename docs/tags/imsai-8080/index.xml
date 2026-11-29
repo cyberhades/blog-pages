@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IMSAI 8080 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/imsai-8080/</link>
+		<description>Recent content in IMSAI 8080 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 31 Aug 2009 08:00:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/imsai-8080/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Emulando un Altair 8080 (también llamado IMSAI 8080)</title>
+				<link>https://www.cyberhades.com/2009/08/31/emulando-un-altair-8080-tambien-llamado-imsai-8080/</link>
+				<pubDate>Mon, 31 Aug 2009 08:00:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/31/emulando-un-altair-8080-tambien-llamado-imsai-8080/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8082 aligncenter&#34; title=&#34;imsai&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/imsai.jpg&#34; alt=&#34;imsai&#34; width=&#34;246&#34; height=&#34;100&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Linux&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;A lo mejor no te suena este modelo de ordenador, pero si te acuerdas de la película &#34;&lt;a href=&#34;http://es.wikipedia.org/wiki/Juegos_de_guerra&#34;&gt;Juegos de Guerra (WarGames)&lt;/a&gt;&#34;, este es el ordenador que usaba &lt;strong&gt;David&lt;/strong&gt; para jugar las partidas con la &lt;strong&gt;WOPR&lt;/strong&gt; (hemos hablado de él &lt;a href=&#34;http://www.cyberhades.com/2008/10/09/el-imsai-8080-el-de-juegos-de-guerra/&#34;&gt;aquí&lt;/a&gt; en CyberHades).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8083 aligncenter&#34; title=&#34;wargames_imsai&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/wargames_imsai.jpg&#34; alt=&#34;wargames_imsai&#34; width=&#34;287&#34; height=&#34;216&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Pues en la fantástica web &lt;a href=&#34;http://techtinkering.com&#34;&gt;TechTinkering&lt;/a&gt; (imprescindible para retrogeeks) nos explican paso a paso la instalación de un emulador totalmente operativo usando el &lt;a href=&#34;http://www.unix4fun.org/z80pack/&#34;&gt;Z80Pack&lt;/a&gt; para&lt;strong&gt; Linux&lt;/strong&gt;. Este &lt;a href=&#34;http://es.wikipedia.org/wiki/IMSAI_8080&#34;&gt;IMSAI&lt;/a&gt; usaba el sistema operativo &lt;a href=&#34;http://es.wikipedia.org/wiki/CP/M&#34;&gt;CP/M&lt;/a&gt; y llevaba un &lt;a href=&#34;http://es.wikipedia.org/wiki/Intel_8080&#34;&gt;Intel 8080&lt;/a&gt;. Además nos ofrecen enlaces donde descargar toda la documentación sobre este ordenador.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El IMSAI 8080, el de &#34;Juegos de Guerra&#34;</title>
+				<link>https://www.cyberhades.com/2008/10/09/el-imsai-8080-el-de-juegos-de-guerra/</link>
+				<pubDate>Thu, 09 Oct 2008 12:01:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/09/el-imsai-8080-el-de-juegos-de-guerra/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/imsai.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-1871&#34; title=&#34;imsai&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/imsai-300x172.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;172&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;A raiz del artículo anterior sobre &lt;a href=&#34;http://www.cyberhades.com/?p=1860&#34;&gt;los PC&amp;rsquo;s más buscados&lt;/a&gt;, he visto que el ordenador que usaba David (&lt;a href=&#34;http://es.wikipedia.org/wiki/Matthew_Broderick&#34;&gt;Matthew Broderick)&lt;/a&gt; para &amp;ldquo;hackear&amp;rdquo; a la W.O.P.R. era un &lt;a href=&#34;http://es.wikipedia.org/wiki/IMSAI_8080&#34;&gt;IMSAI 8080&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/imsaiwargames.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-1872  aligncenter&#34; title=&#34;imsaiwargames&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/imsaiwargames-300x213.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;213&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Juegos_de_guerra&#34;&gt;Juegos de Guerra&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Puedes ver también&lt;a href=&#34;http://www.cyberhades.com/?p=127&#34;&gt; nuestra lista de hackers &lt;/a&gt;más famosos en las películas y en la realidad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Donde Está Wally on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/donde-est%C3%A1-wally/</link>
+		<description>Recent content in Donde Está Wally on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 20 Jan 2012 18:45:05 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/donde-est%C3%A1-wally/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Buscando a Wally usando Mathematica</title>
+				<link>https://www.cyberhades.com/2012/01/20/buscando-a-wally-usando-mathematica/</link>
+				<pubDate>Fri, 20 Jan 2012 18:45:05 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/20/buscando-a-wally-usando-mathematica/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;wally2 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wally2_6731688503_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wally2_6731688503_o_opt.jpg&#34; alt=&#34;wally2&#34; width=&#34;500&#34; height=&#34;375&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En la fantástica web de &lt;a href=&#34;http://www.codigogeek.com/2012/01/20/se-puede-encontrar-a-wally-con-mathematica/&#34;&gt;CódigoGeek&lt;/a&gt;, hemos visto esta entrada donde hablan de &lt;strong&gt;cómo &lt;a href=&#34;http://es.wikipedia.org/wiki/%C2%BFD%C3%B3nde_est%C3%A1_Wally%3F&#34;&gt;encontrar a Wally&lt;/a&gt; usando un programa realizado para el conocido &lt;a href=&#34;http://es.wikipedia.org/wiki/Mathematica&#34;&gt;Mathematica&lt;/a&gt; de &lt;a href=&#34;http://www.wolfram.com/mathematica/&#34;&gt;Wolfram&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todo empieza en &lt;a href=&#34;http://stackoverflow.com/questions/8479058/how-do-i-find-waldo-with-mathematica&#34;&gt;StackOverflow&lt;/a&gt;, y luego en el &lt;a href=&#34;http://gaussianos.com/encuentra-a-wally-con-mathematica-pero-solo-a-veces/&#34;&gt;blog matemáticos Gaussianos&lt;/a&gt; aparece el siguiente código como una posible solución (el lenguaje usado por Mathematica es propio,&lt;a href=&#34;http://library.wolfram.com/infocenter/MathSource/5216/&#34;&gt; aquí &lt;/a&gt;tienes un manual&lt;strong&gt; pdf&lt;/strong&gt; para aprender a programar en Mathematica):&lt;/p&gt;&#xA;&amp;nbsp;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt;waldo = Import[&#34;http://www.findwaldo.com/fankit/graphics/IntlManOfLiterature&#xA;/Scenes/DepartmentStore.jpg&#34;];&#xA;&lt;p&gt;red = Fold[ImageSubtract, #[[1]], Rest[#]] &amp;amp;@ColorSeparate[waldo];&lt;/p&gt;&#xA;&lt;p&gt;corr = ImageCorrelate[red,Image@Join[ConstantArray[1, {2, 4}], ConstantArray[0, {2, 4}]],NormalizedSquaredEuclideanDistance];&lt;/p&gt;&#xA;&lt;p&gt;pos = Dilation[ColorNegate[Binarize[corr, .12]], DiskMatrix[30]];&lt;/p&gt;&#xA;&lt;p&gt;found = ImageMultiply[waldo, ImageAdd[ColorConvert[pos, &amp;ldquo;GrayLevel&amp;rdquo;], .5]]&lt;/pre&gt;</description>
+			</item>
+	</channel>
+</rss>

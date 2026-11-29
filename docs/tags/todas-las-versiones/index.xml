@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Todas Las Versiones on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/todas-las-versiones/</link>
+		<description>Recent content in Todas Las Versiones on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 13 Mar 2012 22:16:04 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/todas-las-versiones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Zero day: exploit crítico que afecta al RDP de Windows (todas las versiones)</title>
+				<link>https://www.cyberhades.com/2012/03/13/zero-day-exploit-critico-que-afecta-al-rdp-de-windows-todas-las-versiones/</link>
+				<pubDate>Tue, 13 Mar 2012 22:16:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/13/zero-day-exploit-critico-que-afecta-al-rdp-de-windows-todas-las-versiones/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/remote_assistance_dialog_6980242661_o_opt.png&#34; alt=&#34;remote_assistance_dialog&#34; width=&#34;426&#34; height=&#34;474&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Antes de nada, si administras (o utilizas) equipos con Windows (&lt;strong&gt;cualquier versión&lt;/strong&gt;),&lt;strong&gt; bájate esta actualización de Microsoft &lt;a href=&#34;http://technet.microsoft.com/en-us/security/bulletin/ms12-020&#34;&gt;MS12-020&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Avisan de una vulnerabilidad de ejecución de código en el protocolo &lt;em&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Remote_Desktop_Protocol&#34;&gt;RDP&lt;/a&gt;. &lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Este es parte del texto del boletín:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;em&gt;&#34;Una vulnerabilidad de ejecución de código existe en la manera en la que RDP accede a un objeto en memoria que ha sido inicializado de forma impropia o eliminado. Un atacante el cual pudiera explotar esta vulnerabilidad  podría ejecutar código en el equipo atacado. Podría entonces instalar programas, ver, cambiar o borrar datos, crear nuevas cuentas, etc.&#34;&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

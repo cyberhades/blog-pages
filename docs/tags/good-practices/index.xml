@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Good Practices on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/good-practices/</link>
+		<description>Recent content in Good Practices on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Mar 2013 02:08:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/good-practices/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo perder peso en el navegador</title>
+				<link>https://www.cyberhades.com/2013/03/15/como-perder-peso-en-el-navegador/</link>
+				<pubDate>Fri, 15 Mar 2013 02:08:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/15/como-perder-peso-en-el-navegador/</guid>
+				<description>&lt;a title=&#34;superman.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/supermanpng_8557748533_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;superman.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/supermanpng_8557748533_o_opt.png&#34; width=&#34;320&#34; height=&#34;393&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;El rendimiento de una aplicación web es fundamental. Al usuario no le gusta esperar y cada vez que acceda a tu aplicación web y se mueva por ella, quiere que sea amigable, de utilidad obviamente y por supuesto que sea rápida. Por ahí afuera puedes encontrar cientos o miles de sitios con trucos y buenas prácticas para hacer que tu sitio web responda lo más rápido posible.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

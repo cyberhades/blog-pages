@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Codigo De Barras on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/codigo-de-barras/</link>
+		<description>Recent content in Codigo De Barras on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 08 Feb 2010 13:49:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/codigo-de-barras/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Llévate una página web de tu ordenador a tu móvil</title>
+				<link>https://www.cyberhades.com/2010/02/08/llevate-una-pagina-web-de-tu-ordenador-a-tu-movil/</link>
+				<pubDate>Mon, 08 Feb 2010 13:49:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/08/llevate-una-pagina-web-de-tu-ordenador-a-tu-movil/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-11948  aligncenter&#34; title=&#34;bookmarkQR&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/bookmarkQR.jpg&#34; alt=&#34;&#34; width=&#34;276&#34; height=&#34;207&#34; /&gt;&lt;/p&gt;&#xA;Supongamos que estas visitando una página web, por ejemplo esta misma y quieres abrir la misma página en tu terminal Android ¿Cómo lo haces?&#xA;&lt;p&gt;Evidentemente puedes escribir la URL de la página en tu móvil, pero las URLs de la mayoría de las páginas son enormes e incluso muchas veces ilegibles.&lt;/p&gt;&#xA;&lt;p&gt;Te mandas un email a la cuenta que tienes configurada en el móvil. Miras el correo y pinchas sobre el enlace. Mejor que antes, pero todavía sigue siendo un poco pesado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Leyendo códigos de barra</title>
+				<link>https://www.cyberhades.com/2009/11/27/10182/</link>
+				<pubDate>Fri, 27 Nov 2009 17:06:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/27/10182/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-10184  aligncenter&#34; title=&#34;cyberhasdes_codigo_barras&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/cyberhasdes_codigo_barras-300x47.png&#34; alt=&#34;cyberhasdes_codigo_barras&#34; width=&#34;300&#34; height=&#34;47&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como mucho de ustedes sabrán, códigos de barras hay de varios tipos. Tenemos los lineales y los bi-dimensionales. Dentro de estas dos categorías tenemos varios tipos: EAN, Code 128, Code 39, etc. En la &lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_de_barras&#34;&gt;wikipedia&lt;/a&gt; tenéis más información sobre cada tipo.&lt;/p&gt;&#xA;&lt;p&gt;En esta entrada voy a intentar explicar como leer un código de barras del tipo Code 39 con tus propios ojos.&lt;/p&gt;&#xA;&lt;p&gt;El tipo &lt;a href=&#34;http://es.wikipedia.org/wiki/Code_39&#34;&gt;Code 39&lt;/a&gt; pertenece a la categoría lineal. De esos con barritas blancas y negras. Para simplificar nuestro ejemplo, trabajaremos sólo con números, aunque estos códigos también soportan caracteres alfanuméricos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

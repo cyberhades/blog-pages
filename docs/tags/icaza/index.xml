@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Icaza on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/icaza/</link>
+		<description>Recent content in Icaza on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 04 Dec 2009 14:31:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/icaza/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mono 2.5 para Android</title>
+				<link>https://www.cyberhades.com/2009/12/04/mono-2-5-para-android/</link>
+				<pubDate>Fri, 04 Dec 2009 14:31:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/04/mono-2-5-para-android/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151  aligncenter&#34; title=&#34;android&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si tienes un terminal con Android y programas en C# o Mono directamente, este noticia que interesa, ya que hace un par de días se liberó la versión 2.5 de Mono para Android.y si no dispones de un terminal, siempre puedes programar en el emulador.&lt;/p&gt;&#xA;&lt;p&gt;Desde &lt;a href=&#34;http://github.com/koush/androidmono&#34;&gt;aquí&lt;/a&gt; puedes acceder al proyecto y sus instrucciones de instalación.&lt;/p&gt;&#xA;&lt;p&gt;Visto &lt;a href=&#34;http://www.koushikdutta.com/2009/12/mono-25-for-android-released.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

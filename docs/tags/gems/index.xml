@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gems on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gems/</link>
+		<description>Recent content in Gems on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 13 May 2011 19:31:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gems/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Actualizando RubyGems en Ubuntu</title>
+				<link>https://www.cyberhades.com/2011/05/13/actualizando-rubygems-en-ubuntu/</link>
+				<pubDate>Fri, 13 May 2011 19:31:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/13/actualizando-rubygems-en-ubuntu/</guid>
+				<description>&lt;a title=&#34;rubygems.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubygemspng_5716583986_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubygemspng_5716583986_o_opt.png&#34; alt=&#34;rubygems.png&#34; width=&#34;256&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hoy necesitaba instalar una pequeña aplicación a través de rubygems, pero cuando ejecuté el comando:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ sudo gem i XXXX --source http://XXXX.org&#xA;ERROR:  Error installing XXXX:&#xA;XXXX requires RubyGems version &amp;gt;= 1.3.6&lt;/pre&gt;&#xA;&lt;p&gt;Crap! ¿Qué versión tengo?&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ gem --version&#xA;1.3.5&lt;/pre&gt;&#xA;&lt;p&gt;Bueno, gem tiene un parámetro para actualizar:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;tuxotron@tuxotron-laptop:~$ gem update --system&#xA;ERROR:  While executing gem ... (RuntimeError)&#xA;gem update --system is disabled on Debian. RubyGems can be updated using the official Debian repositories by aptitude or apt-get.&lt;/pre&gt;&#xA;&lt;p&gt;Bueno que estaba. Vamos a probar con los pasos descritos en &lt;a href=&#34;http://thisworked.com/content/2009/03/update-ruby-gems-ubuntu&#34;&gt;esta entrada&lt;/a&gt;:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

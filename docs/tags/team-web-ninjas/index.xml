@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Team Web Ninjas on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/team-web-ninjas/</link>
+		<description>Recent content in Team Web Ninjas on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 18 Jun 2011 15:43:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/team-web-ninjas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿LulzSec al descubierto?</title>
+				<link>https://www.cyberhades.com/2011/06/18/%c2%bflulzsec-al-descubierto/</link>
+				<pubDate>Sat, 18 Jun 2011 15:43:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/18/%c2%bflulzsec-al-descubierto/</guid>
+				<description>&lt;a title=&#34;downlulzsec.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/downlulzsecpng_5845375762_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/downlulzsecpng_5845375762_o_opt.png&#34; alt=&#34;downlulzsec.png&#34; width=&#34;320&#34; height=&#34;239&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Son muchas las &lt;a href=&#34;http://lulzsecurity.com/releases/&#34;&gt;noticias&lt;/a&gt; sobre esta grupo &lt;a href=&#34;http://lulzsecurity.com&#34;&gt;LulzSec&lt;/a&gt;, que últimamente hemos visto. El problema es que no siempre llueve a gusto de todos y como dijo alguien: dónde las dan las toman.&lt;/p&gt;&#xA;&lt;p&gt;Un grupo llamado &lt;a href=&#34;http://www.blogger.com/profile/14312866277864849063&#34;&gt;Team Web Ninjas&lt;/a&gt;, ha creado un blog llamado &lt;a href=&#34;http://lulzsecexposed.blogspot.com/&#34;&gt;LulzSec Exposed&lt;/a&gt; dónde dan todo tipo de detalles de los integrantes de LulzSec.&lt;/p&gt;&#xA;&lt;p&gt;El eslogan de estos ninjas: If LulzSec can expose security holes, We can expose their holes, How about this for LULZ?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

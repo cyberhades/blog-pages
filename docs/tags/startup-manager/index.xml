@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Startup Manager on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/startup-manager/</link>
+		<description>Recent content in Startup Manager on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 17 Feb 2010 06:00:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/startup-manager/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Modificar el orden de arranque en Ubuntu con Grub 2</title>
+				<link>https://www.cyberhades.com/2010/02/17/modificar-el-orden-de-arranque-en-ubuntu-con-grub-2/</link>
+				<pubDate>Wed, 17 Feb 2010 06:00:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/17/modificar-el-orden-de-arranque-en-ubuntu-con-grub-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/Startupmanager.png&#34;&gt;&lt;img class=&#34;size-full wp-image-12172 aligncenter&#34; title=&#34;Startupmanager&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/Startupmanager.png&#34; alt=&#34;&#34; width=&#34;352&#34; height=&#34;324&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;em&gt;Linux&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si como yo, tienes instalados &lt;strong&gt;varios Sistemas Operativos&lt;/strong&gt; en tu equipo (XP, Vista y Linux por ejemplo), seguro que has tenido que pelearte tarde o temprano con &lt;strong&gt;Grub&lt;/strong&gt;, &lt;a href=&#34;http://www.ubuntu-es.org/node/15321&#34;&gt;modificando el fichero &lt;/a&gt;&lt;strong&gt;/boot/grub/menu.lst&lt;/strong&gt; para jugar con el orden de arranque y otros parámetros. Pero ahora con &lt;a href=&#34;http://osluvi.uvigo.es/osluvi/index.php/es/archivo-de-noticias/58-software/113-grub-2-en-ubuntu-910-karmic-koala.html&#34;&gt;Grub 2&lt;/a&gt;, es más complicado hacerlo desde la línea de comandos. Pero tenemos una solución muy sencilla, existe una aplicación que nos facilita todo el trabajo, &lt;a href=&#34;http://www.guia-ubuntu.org/index.php?title=StartUp_Manager&#34;&gt;StartUp Manager&lt;/a&gt;. Puedes cambiar parámetros de seguridad, aspecto, orden y más opciones avanzadas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

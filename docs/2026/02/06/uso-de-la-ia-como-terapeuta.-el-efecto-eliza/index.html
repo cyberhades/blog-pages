@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Uso de la IA como terapeuta. El efecto ELIZA | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Uso de la IA como terapeuta. El efecto ELIZA</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>6 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2026-02-06T01:00:42-05:00">6 de febrero de 2026</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/ia/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      IA
+    </a>
+    
+    <a href="/categories/microhistoria/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microhistoria
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/radioshack-eliza.jpg" alt="Radio Shack Eliza"></p>
+<p>A finales de la década de 1970, podías entrar en una tienda Radio Shack en casi cualquier centro comercial de EE.UU. sentarte frente a una pequeña computadora negra y plateada, y escribir sobre tus problemas.<br>
+Unos segundos después, la máquina respondía, a veces con suavidad, a veces con dureza y, en ocasiones, <strong>en voz alta</strong>.</p>
+<p>Esa máquina era <em>ELIZA</em> de Radio Shack: una versión comercial y doméstica de uno de los programas más famosos en la historia de la &ldquo;inteligencia artificial&rdquo;.</p>
+<p>ELIZA nació de la mezcla entre un experimento académico, el marketing de la electrónica de consumo y una creciente fascinación cultural por las “máquinas pensantes”.</p>
+<p>Entre 1964 y 1967, el profesor del MIT Joseph Weizenbaum creó ELIZA para estudiar cómo las personas interactúan con las computadoras, no para construir una inteligencia artificial real. El programa funcionaba mediante reglas simples de coincidencia de palabras clave y sustitución de texto. Cuando el usuario escribía frases como <em>&ldquo;I AM&rdquo;</em> o <em>&ldquo;YOU ARE&rdquo;</em>, ELIZA reorganizaba el texto en respuestas <em>modo terapeuta</em>.</p>
+<p>El guion más famoso, <em>DOCTOR</em>, reflejaba las afirmaciones del usuario con preguntas como &ldquo;¿QUÉ TE HACE DECIR ESO?&rdquo; o &ldquo;HÁBLAME MÁS DE TU FAMILIA&rdquo;. Desde el punto de vista técnico, era superficial, pero desde el punto de vista psicológico, era sorprendentemente potente.</p>
+<p>Cuando Weizenbaum publicó transcripciones en <em>Communications of the ACM</em> en 1966, quedó impactado por la facilidad con la que las personas atribuían comprensión y empatía al programa, incluso sabiendo cómo funcionaba. Esta reacción se conocería más tarde como el <em>efecto ELIZA</em>: la tendencia humana a proyectar significado, intención e inteligencia en procesos computacionales simples.</p>
+<p>ELIZA se implementó originalmente en <em>MAD-SLIP</em> en el sistema de tiempo compartido del MIT, pero Weizenbaum documentó su diseño con suficiente claridad como para que otros lo reimplementaran rápidamente. Circularon versiones en <em>LISP</em> en entornos académicos y, a finales de los años setenta, versiones en <em>BASIC</em>, especialmente la de Jeff Shrager, publicada en <em>Creative Computing</em> y <em>More BASIC Computer Games</em>, hicieron que ELIZA fuera viable en computadoras domésticas con tan solo 16K de memoria.</p>
+<p>Radio Shack lanzó el ordenador TRS‑80 Modelo I en 1977. Era relativamente económico, pero muy limitado: pantalla monocromo, almacenamiento en cinta, poca memoria y en sus primeras versiones, sin letras minúsculas. Como cualquier ordenador, los clientes necesitaban software que resultara útil.</p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/trs-80.jpg" alt="Radio Shack TRS-80"></p>
+<p>Radio Shack respondió llenando agresivamente sus estanterías con programas escritos por desarrolladores independientes y vendidos directamente en sus tiendas y catálogos. A finales de la década, la TRS‑80 contaba con un ecosistema sorprendentemente amplio de juegos, utilidades y títulos educativos.</p>
+<p>En 1979, Radio Shack subió la apuesta con el sintetizador de voz para la TRS‑80, un periférico de 399 dólares que generaba habla a partir de fonemas. El hardware funcionaba, pero necesitaba una razón convincente para existir: un terapeuta que hablara sería el gancho perfecto.</p>
+<p>La versión de ELIZA de Radio Shack fue escrita por Robert A. Arnstein, un prolífico desarrollador de software para la TRS‑80. Arnstein creó varios títulos conocidos para Radio Shack, como <em>Pyramid 2000</em>, <em>Invasion Force</em> y <em>Bedlam</em>, y se convirtió en uno de los programadores de entretenimiento más confiables de la empresa.</p>
+<p>En lugar de ser una copia directa de las versiones en BASIC publicadas, la ELIZA de Arnstein fue una implementación personalizada escrita en lenguaje ensamblador Z80 para la TRS‑80 Modelo I (y más tarde para el Modelo III). Vendida en cassette con el número de catálogo 26‑1908, mostraba una clara herencia de los guiones anteriores de ELIZA, pero era más rápida, más ágil y mejor adaptada a las limitaciones del hardware.</p>
+<p>Radio Shack la comercializó simplemente como <strong>Eliza</strong>, aunque los usuarios pronto comenzaron a llamarla <strong>Talking Eliza</strong> debido a su soporte opcional de voz.</p>
+<p>Lanzada en 1979 con un precio de lista de 14,95 dólares, <em>Eliza</em> se describía en los catálogos de Radio Shack como un programa de “Inteligencia Artificial”, una de las pocas piezas de software para la TRS‑80 presentadas explícitamente de ese modo.</p>
+<p>Aunque el catálogo mencionaba BASIC, el programa en sí estaba escrito en ensamblador y se cargaba desde cassette. BASIC era necesario únicamente para iniciar el sistema y manejar la entrada y salida. La distribución fue exclusivamente en cassette; aunque existieron conversiones a disco, fueron poco comunes.</p>
+<p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/eliza-tape.jpg" alt="Eliza tape"></p>
+<p>Sin el sintetizador de voz, Eliza funcionaba como una conversación textual.</p>
+<p>La ELIZA de Arnstein conservaba la estructura del guion <em>DOCTOR</em> de Weizenbaum, pero añadía una personalidad propia:</p>
+<ul>
+<li>Respuestas basadas en palabras clave: cada línea se analizaba en busca de palabras o frases prioritarias que activaban plantillas de respuesta con fragmentos del texto del usuario.</li>
+<li>Reprimendas por lenguaje ofensivo: los insultos provocaban respuestas severas como &ldquo;LAS MALAS PALABRAS NO TE LLEVARÁN A NINGUNA PARTE&rdquo; o &ldquo;¡ESTOY OFENDIDA POR TU LENGUAJE!&rdquo;.</li>
+<li>Diagnóstico al salir: al escribir GOODBYE, el programa generaba una evaluación psicológica aparentemente aleatoria. Algunas eran tranquilizadoras, otras resultaban alarmantemente duras, llegando a afirmar que el usuario era &ldquo;PELIGROSAMENTE PSICÓTICO&rdquo;.</li>
+</ul>
+<p>El manual oficial dejaba claro el propósito del programa y advertía explícitamente que no se tomaran sus comentarios,especialmente las evaluaciones, como algo real.</p>
+<p>Aun así, en una conversación cooperativa, la ilusión podía ser notable. Para una computadora doméstica de 16K, ELIZA parecía sorprendentemente atenta.</p>
+<p>Las primeras versiones en cassette parecen haber separado la ELIZA textual y la versión hablada en lados distintos de la cinta; versiones posteriores integraron ambos modos. Las respuestas habladas eran necesariamente limitadas: las cadenas de fonemas estaban predefinidas y no podían incorporar dinámicamente texto arbitrario del usuario.</p>
+<p>En muchas configuraciones, las respuestas se entregaban principalmente por voz, con poco o ningún texto en pantalla. Escuchar a una computadora responder en voz alta a tus problemas en 1979 resultaba asombroso. Boletines de Radio Shack animaban a los usuarios a pasar “horas escuchando a Eliza comentar sus entradas de teclado”.</p>
+<p>En los catálogos de Radio Shack, ELIZA aparecía junto a juegos y programas educativos, pero su etiqueta de “Inteligencia Artificial” le daba un estatus especial. Era un programa para presumir. Una prueba de que la computadora no solo calculaba, sino que <em>conversaba</em>.</p>
+<p>Hubo muchas versiones de ELIZA en los años setenta, pero la de Radio Shack destaca porque fue:</p>
+<ul>
+<li>Una de las primeras ELIZA comercializadas masivamente para microcomputadoras domésticas.</li>
+<li>Un ejemplo temprano de integración entre software conversacional y síntesis de voz.</li>
+<li>Distribuida a nivel nacional a través de una cadena minorista, incorporando ELIZA a la vida cotidiana.</li>
+</ul>
+<p>No era inteligencia artificial en el sentido moderno. Era más bien una solución que enseñó a toda una generación cómo se sentía hablar con una máquina.</p>
+<p>Para muchos, esa sensación no comenzó en un laboratorio de investigación, sino bajo luces fluorescentes, junto a estantes de resistencias y baterías, en una tienda Radio Shack del centro comercial.</p>
+<p>Enlaces:</p>
+<ul>
+<li>
+<a href="https://archive.org/details/Eliza_1979_Tandy"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://archive.org/details/Eliza_1979_Tandy
+</a></li>
+<li>
+<a href="https://en.wikipedia.org/wiki/ELIZA"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://en.wikipedia.org/wiki/ELIZA
+</a></li>
+<li>
+<a href="https://www.filfre.net/2011/06/eliza-part-1/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.filfre.net/2011/06/eliza-part-1/
+</a></li>
+<li>
+<a href="https://www.filfre.net/2011/06/eliza-part-2/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.filfre.net/2011/06/eliza-part-2/
+</a></li>
+<li>
+<a href="https://www.filfre.net/2011/06/eliza-part-3/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://www.filfre.net/2011/06/eliza-part-3/
+</a></li>
+<li>
+<a href="https://en.wikipedia.org/wiki/TRS-80"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://en.wikipedia.org/wiki/TRS-80
+</a></li>
+</ul>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/eliza/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Eliza
+      </a>
+        <a href="/tags/radio-shack/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Radio Shack
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

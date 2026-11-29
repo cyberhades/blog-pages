@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Screencasts on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/screencasts/</link>
+		<description>Recent content in Screencasts on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 05 Apr 2010 16:12:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/screencasts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vídeo tutoriales de Vim</title>
+				<link>https://www.cyberhades.com/2010/04/05/video-tutoriales-de-vim/</link>
+				<pubDate>Mon, 05 Apr 2010 16:12:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/05/video-tutoriales-de-vim/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13154  aligncenter&#34; title=&#34;vim_header&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/vim_header.gif&#34; alt=&#34;&#34; width=&#34;180&#34; height=&#34;45&#34; /&gt;&lt;/p&gt;&#xA;Dentro de la parcela de los editores de texto en sistemas Linux, podemos encontrar aquellos que se decantan por &lt;a href=&#34;http://www.gnu.org/software/emacs/&#34;&gt;Emacs&lt;/a&gt; y aquellos que prefieren &lt;a href=&#34;http://www.vim.org/&#34;&gt;Vim&lt;/a&gt;.&#xA;&lt;p&gt;Una de las grandes ventajas de Vim es que viene instalado en prácticamente cualquier sistema operativo *nix, por lo tanto conocer el uso de este editor es una gran ventaja, ya que nunca te cogerá en fuera de juego si tienes que editar algún fichero del sistema y todo lo que dispones es de una consola de texto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

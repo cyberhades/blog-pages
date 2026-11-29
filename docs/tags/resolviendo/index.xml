@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Resolviendo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/resolviendo/</link>
+		<description>Recent content in Resolviendo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 16 Feb 2010 05:30:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/resolviendo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El robot más rápido del mundo resolviendo el Cubo de Rubik</title>
+				<link>https://www.cyberhades.com/2010/02/16/el-robot-mas-rapido-del-mundo-resolviendo-el-cubo-de-rubik/</link>
+				<pubDate>Tue, 16 Feb 2010 05:30:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/16/el-robot-mas-rapido-del-mundo-resolviendo-el-cubo-de-rubik/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;451&#34; height=&#34;313&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/eaRcWB3jwMo&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;451&#34; height=&#34;313&#34; src=&#34;http://www.youtube.com/v/eaRcWB3jwMo&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya hemos visto &lt;a href=&#34;http://www.cyberhades.com/2009/09/16/robots-resolviendo-el-cubo-de-rubik/&#34;&gt;algunos robots &lt;/a&gt;resolviendo el&lt;a href=&#34;http://es.wikipedia.org/wiki/Cubo_Rubik&#34;&gt; Cubo de Rubik&lt;/a&gt;, &lt;strong&gt;pero este es especialmente alucinante&lt;/strong&gt;. Por dos razones, la primera es que lo &lt;strong&gt;resuelve cualquier cubo de 3x3x3 (no importa cómo esté desornado) en menos de 12 segundos&lt;/strong&gt;. Y la segunda, &lt;strong&gt;está hecho íntegramente de piezas de &lt;a href=&#34;http://es.wikipedia.org/wiki/Lego_Mindstorms&#34;&gt;LEGO MindStorm&lt;/a&gt;&lt;/strong&gt;. Por esto último, se llama &lt;em&gt;&lt;strong&gt;CubeStormer&lt;/strong&gt;&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://www.geeksaresexy.net/2010/02/15/cubestormer-robot-solves-heavily-scrambled-rubiks-cube-in-seconds/&#34;&gt;GeeksAreSexy&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Resolviendo Sudokus</title>
+				<link>https://www.cyberhades.com/2009/02/13/resolviendo-sudokus/</link>
+				<pubDate>Fri, 13 Feb 2009 21:00:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/13/resolviendo-sudokus/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4509 aligncenter&#34; title=&#34;sudoku&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/sudoku.png&#34; alt=&#34;sudoku&#34; width=&#34;314&#34; height=&#34;314&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hace un par de años tuve que hacer una práctica, donde, dado un soduko, tenías que escribir un algoritmo que diera la solución. El lenguaje que tenía que usar era Java y por supuesto para resolver el sudoku tenía que decidir qué algoritmo usar, de acuerdo con la teoría, estudio del costa, etc. Cuando lo terminé anda que no estaba yo orgulloso, de esas veces que programas algo basándote extrictamene en la teoría de algoritmia, etc. Pues bien en este &lt;a href=&#34;http://dev.juokaz.com/mysql/solving-soduku-with-only-mysql&#34; target=&#34;_self&#34;&gt;post&lt;/a&gt; puedes encontrar una solución bastante peculiar. ¿El lenuaje usado? SQL!!! Sobre una base de datos de MySQL. En la teoría, dicha solución se puede exportar a cualquier base de datos.&#xA;Una solución más que curiosa.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

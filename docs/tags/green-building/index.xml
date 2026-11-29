@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Green Building on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/green-building/</link>
+		<description>Recent content in Green Building on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 02 May 2012 03:40:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/green-building/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MIT y su tetris</title>
+				<link>https://www.cyberhades.com/2012/05/02/mit-y-su-tetris/</link>
+				<pubDate>Wed, 02 May 2012 03:40:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/02/mit-y-su-tetris/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;DSC_1324_1-190x300.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dsc_1324_1-190x300jpg_6988081866_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dsc_1324_1-190x300jpg_6988081866_o_opt.jpg&#34; alt=&#34;DSC_1324_1-190x300.jpg&#34; width=&#34;190&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;Hacer un par de semanas muchos sitios web se hicieron eco de la hazaña de un grupo de hackers del MIT que hicieron el juego del tetris sobre el Green Building, un edificio de 30x90 metros. Dicho edificio está compuesto de 153 ventanas (153 pixeles), formando una pantalla de 24x76 metros con 17x9 ventanas/pixeles, convirtiendo a ésta en la segunda pantalla más grande de los EEUU.Por lo visto el obstáculo más complicado fue el de iluminar la ventana de forma que no molestara al ocupante de la habitación de la misma. Cada ventana mide 2.5x1.8 metros y fueron equipadas con placas de LED personalizadas, controladas inalámbricamente.Con el diseño ya terminado los ya todo era ponerse manos a la obra y les llevó 2 meses completos sin descanso trabajando desde las 10pm a las 5am.El software fue escrito en Java y está disponible en &lt;a href=&#34;https://github.com/mitrisdev/d54&#34;&gt;Github&lt;/a&gt;.Aquí podéis ver un vídeo del juego en acción:&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/IAIPUGO1iko?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;a href=&#34;http://bostinno.com/2012/04/21/mit-completes-the-holy-grail-of-hacks-turning-the-green-building-into-a-game-of-tetris-slideshow/#ss__139833_1_0__ss&#34;&gt;Aquí&lt;/a&gt; podéis ver más imágenes.Más información &lt;a href=&#34;http://tech.mit.edu/V132/N22/tetris.html&#34;&gt;aquí&lt;/a&gt;.Visto en &lt;a href=&#34;http://hardware.slashdot.org/story/12/05/01/1957219/mit-tetris-hack-source-code-released&#34;&gt;Slashdot&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

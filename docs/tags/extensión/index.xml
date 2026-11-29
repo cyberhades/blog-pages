@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Extensión on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/extensi%C3%B3n/</link>
+		<description>Recent content in Extensión on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 14 Oct 2011 03:44:30 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/extensi%C3%B3n/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Control remoto de escritorio con Chromoting</title>
+				<link>https://www.cyberhades.com/2011/10/14/control-remoto-de-escritorio-con-chromoting/</link>
+				<pubDate>Fri, 14 Oct 2011 03:44:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/14/control-remoto-de-escritorio-con-chromoting/</guid>
+				<description>&lt;a title=&#34;unnamed.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/unnamedpng_6242489040_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/unnamedpng_6242489040_o_opt.png&#34; alt=&#34;unnamed.png&#34; width=&#34;400&#34; height=&#34;275&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://chrome.google.com/webstore/detail/gbchcmhmhahfdphkhkmpfmihenigjmpp&#34;&gt;Chromoting&lt;/a&gt; es una extensión para &lt;a href=&#34;http://www.google.com/chrome&#34;&gt;Google Chrome&lt;/a&gt; desarrollada por la propia &lt;a href=&#34;http://www.google.com/&#34;&gt;Google&lt;/a&gt; y como el título indica, nos permite el controlar remotamente el escritorio del sistema en el que corra, con la previa autorización del usuario. Nada nuevo bajo el sol si no fuera porque corre como parte del navegador y por lo tanto podrás controlar remotamente cualquier sistema donde corra Chrome: Windows, Linux, Mac o Chromebooks.&lt;/p&gt;&#xA;&lt;p&gt;Por supuesto es en versión BETA, sí con mayúsculas  tal y como la describe Google.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Robo de sesiones web a golpe de ratón</title>
+				<link>https://www.cyberhades.com/2010/10/25/robo-de-sesiones-web-a-golpe-de-raton/</link>
+				<pubDate>Mon, 25 Oct 2010 13:42:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/25/robo-de-sesiones-web-a-golpe-de-raton/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;session-hijacking-thumb-450x345-11201 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/session-hijacking-thumb-450x345-11201_5114300404_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/session-hijacking-thumb-450x345-11201_5114300404_o_opt.jpg&#34; alt=&#34;session-hijacking-thumb-450x345-11201&#34; width=&#34;450&#34; height=&#34;345&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;En la &lt;a href=&#34;http://sandiego.toorcon.org/&#34;&gt;ToorCon 12&lt;/a&gt;, conferencia sobre hacking y seguridad celebrada en San Diego, California el pasado 22-24 de Octubre, se presentó un proyecto llamado &#34;&lt;a href=&#34;http://github.com/codebutler/firesheep&#34;&gt;Firesheep&lt;/a&gt;&#34;. Éste es una extensión para Firefox, que nos permite el robo o secuestro de sesiones web en redes inalámbricas. Según la presentación de los autores de este proyecto, el problema es que muchos sitios usan SSL para la autentificación sólo, es decir, cuando mandas tu nombre de usuario y contraseña. Y una vez te hayas autenticado, recibes una cookie que es lo que usas para continuar autentificado en dicho sitio y aquí es dónde se encuentra el problema, dicha cookie no es encriptada o envuelta en SSL.&#xA;&lt;p&gt;Lo que esta extensión hace es precisamente eso, esnifar la red en busca de dichas cookies. Firesheep no conoce el formato/nombre de todas las cookies de cada sitio, por eso sólo funciona con algunos sitios. Puedes ver dichos sitios en esta &lt;a href=&#34;http://github.com/codebutler/firesheep/wiki/Handlers&#34;&gt;lista&lt;/a&gt;. Una de las cosas buenas de esta extensión es que permite ser extendida a través de javascript, así que tú mismo puedes definir una web con su cookie para que también busque dicha cookie entre el tráfico esnifado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Malware en extensiones de Firefox</title>
+				<link>https://www.cyberhades.com/2010/02/06/malware-en-extensiones-de-firefox/</link>
+				<pubDate>Sat, 06 Feb 2010 14:52:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/06/malware-en-extensiones-de-firefox/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-9703  aligncenter&#34; title=&#34;malware&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34; alt=&#34;&#34; width=&#34;272&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Mozilla&lt;a href=&#34;http://blog.mozilla.com/addons/2010/02/04/please-read-security-issue-on-amo/&#34;&gt; ha anunciado en su blog oficial&lt;/a&gt; sobre al menos 2 extensiones o plugins donde se han detectado código malicioso.&#xA;&lt;p&gt;Concretamente, estas dos extensiones son Sothink Video Downloader 4.0 y Master Filer. En ambos casos, según parece el objetivo son usuarios de Windows, por lo que usuarios de otros sistemas no se verían afectados.&lt;/p&gt;&#xA;&lt;p&gt;Sothink Video Downloader estaría infectado con el troyano Win32.LdPinch.gen (versiones posteriores a la 4.0 no están infectadas) y en el caso de Master Filer con Win32.Bifrose.32.Bifrose. Mozilla ya deshabilitado ambos plugins del repositorio de plugins.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tutorial para hacer una extensión de Twitter para Chrome</title>
+				<link>https://www.cyberhades.com/2009/09/09/tutorial-para-hacer-una-extension-de-twitter-para-chrome/</link>
+				<pubDate>Wed, 09 Sep 2009 05:00:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/09/tutorial-para-hacer-una-extension-de-twitter-para-chrome/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-8217&#34; title=&#34;load_after&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/load_after.gif&#34; alt=&#34;load_after&#34; width=&#34;487&#34; height=&#34;313&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En &lt;a href=&#34;http://arstechnica.com/&#34;&gt;ArsTechnica&lt;/a&gt; nos enseñan a &lt;span style=&#34;text-decoration: underline;&#34;&gt;crear nuestra primera extensión para Chrome&lt;/span&gt; ,donde aprenderemos a incrustar una barra de herramientas con un cliente  de Twitter directamente en el navegador.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Las extensiones en Chrome están creadas en &lt;strong&gt;HTML y Javascript&lt;/strong&gt;, esto es una gran ventaja ya que son los lenguajes más utilizados en la web. Además para acceder a todas las funcionalidades del navegador (ventanas, pestañas, favoritos ...) , se realiza a través de una &lt;a href=&#34;http://es.wikipedia.org/wiki/Interfaz_de_programaci%C3%B3n_de_aplicaciones&#34;&gt;API&lt;/a&gt; hecha en &lt;strong&gt;JavaScript&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IV Entrega</title>
+				<link>https://www.cyberhades.com/2009/03/02/iv-entrega/</link>
+				<pubDate>Mon, 02 Mar 2009 11:55:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/02/iv-entrega/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4692 aligncenter&#34; title=&#34;wcifrado00&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/wcifrado00.jpg&#34; alt=&#34;wcifrado00&#34; width=&#34;250&#34; height=&#34;154&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.kriptopolis.org&#34; target=&#34;_self&#34;&gt;Kriptópolis&lt;/a&gt; nos deleitan con una &lt;a href=&#34;http://www.kriptopolis.org/emails-cifrados-en-windows-4&#34; target=&#34;_self&#34;&gt;nueva entrega&lt;/a&gt; más del pequeño tutorial sobre la instalación y uso de GnuPG en Windows, para el cifrado de correos electrónicos. Y ya van cuatro. Ya en &lt;a href=&#34;http://www.cyberhades.com/2009/02/24/cifrado-de-emails/&#34; target=&#34;_self&#34;&gt;Cyberhades&lt;/a&gt; hablamos de las entregas anteriores. Perdón por la tardanza del aviso, ya que esta última entrega se publicó hace un par de días, pero es que he estado sin conexión desde entonces, que dicho sea de paso me ha venido muy bien para descansar y renovar las neuronas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>LogDigger</title>
+				<link>https://www.cyberhades.com/2009/02/12/logdigger/</link>
+				<pubDate>Thu, 12 Feb 2009 13:00:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/12/logdigger/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4079 aligncenter&#34; title=&#34;firefoxlogo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/firefoxlogo.jpg&#34; alt=&#34;firefoxlogo&#34; width=&#34;180&#34; height=&#34;178&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Si eres programador Java y desarrollas sobre Firefox, esta extensión te puede interesar.&#xA;&lt;a href=&#34;http://logdigger.com/&#34; target=&#34;_self&#34;&gt;LogDigger&lt;/a&gt; es una extensión para Firefox y Firebug que recoje los mensajes de log de Log4j de peticiones de URL y los escribe en la consola de salida de Firebug.&#xA;LogDigger es gratis, tanto para uso personal como profesional.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TrackMeNot</title>
+				<link>https://www.cyberhades.com/2009/02/03/trackmenot/</link>
+				<pubDate>Tue, 03 Feb 2009 09:00:49 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/03/trackmenot/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4079 aligncenter&#34; title=&#34;firefoxlogo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/firefoxlogo.jpg&#34; alt=&#34;firefoxlogo&#34; width=&#34;180&#34; height=&#34;178&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.mrl.nyu.edu/~dhowe/trackmenot/&#34; target=&#34;_self&#34;&gt;TrackMeNot&lt;/a&gt; es una extensión para Firefox que te ayuda a que los buscadores no creen un perfil sobre ti. Para ello no usa encriptación ni nada parecido, sino que lo que hace es que periódicamente lanza consultas aleatorias, con lo que consigue camuflar las búsquedas reales del usuario con consultas basura. De esta forma, el buscador creará un perfil tuyo, pero incorrecto. Actualmente soporta AOL, Yahoo!, Google y MSN.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Zotero</title>
+				<link>https://www.cyberhades.com/2009/01/22/zotero/</link>
+				<pubDate>Thu, 22 Jan 2009 18:00:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/22/zotero/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4079 aligncenter&#34; title=&#34;firefoxlogo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/firefoxlogo.jpg&#34; alt=&#34;firefoxlogo&#34; width=&#34;180&#34; height=&#34;178&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Zotero es una extensión para Firefox que te ayuda a recolectar información y automaticamente te guarda con tus notas el enlace desde el cual has recogido dicha información. Una de las características que ofrece es integración con MS Word y OpenOffice.org, así como WordPress. También es capaz de almacenar PDFs, imágenes, enlaces y páginas web completas.&#xA;Esta extensión es ideal para investigadores.&lt;/p&gt;&#xA;&lt;p&gt;Extensión para Firefox:&#xA;&lt;a href=&#34;https://addons.mozilla.org/en-US/firefox/addon/3504&#34;&gt;&#xA;&lt;a href=&#34;https://addons.mozilla.org/en-US/firefox/addon/3504&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   https://addons.mozilla.org/en-US/firefox/addon/3504&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>TrId, aplicación para identificar extensiones de fichero desconocidas</title>
+				<link>https://www.cyberhades.com/2008/06/18/trid-aplicacion-para-identificar-extensiones-de-fichero-desconocidas/</link>
+				<pubDate>Wed, 18 Jun 2008 22:07:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/06/18/trid-aplicacion-para-identificar-extensiones-de-fichero-desconocidas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;reflect&#34; src=&#34;http://farm4.static.flickr.com/3279/2590960058_570fdfe8c5.jpg?v=0&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;146&#34; /&gt;&lt;/p&gt;&#xA;Visto en:&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/396353/trid-identifies-files-with-unknown-extensions&#34;&gt;&#xA;&lt;a href=&#34;http://lifehacker.com/396353/trid-identifies-files-with-unknown-extensions&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://lifehacker.com/396353/trid-identifies-files-with-unknown-extensions&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aplicación que te identifica la extensión y además añade un porcentaje cuando no hay un 100% de posibilidades de identificarlo.&lt;/p&gt;&#xA;&lt;p&gt;Bastante útil.&lt;/p&gt;&#xA;&lt;p&gt;Puedes bajarlo desde:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://mark0.net/soft-trid-e.html&#34;&gt;&#xA;&lt;a href=&#34;http://mark0.net/soft-trid-e.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://mark0.net/soft-trid-e.html&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt; Y desde la Web, puedes identificar ficheros con:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.fileinfo.net/&#34;&gt;&#xA;&lt;a href=&#34;http://www.fileinfo.net/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.fileinfo.net/&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

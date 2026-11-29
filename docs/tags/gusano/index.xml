@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gusano on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gusano/</link>
+		<description>Recent content in Gusano on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 30 Mar 2012 10:41:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gusano/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Er docu der finde: Guerreros cibernéticos</title>
+				<link>https://www.cyberhades.com/2012/03/30/er-docu-der-finde-guerreros-ciberneticos/</link>
+				<pubDate>Fri, 30 Mar 2012 10:41:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/30/er-docu-der-finde-guerreros-ciberneticos/</guid>
+				<description>&lt;p&gt;A principios de semana publicamos este mismo documental, pero en inglés y sin subtítulos, por lo que para el que no se lleve bien con el inglés, como dicen en mi tierra, es como tener un tío en Graná, ni tiene tío ni tiene ná. Pero gracias a un comentario que nos dejó &lt;strong&gt;Dongash&lt;/strong&gt;, aquí tenéis una versión de dicho documental subtitulado en español.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object width=&#34;640&#34; height=&#34;385&#34; id=&#34;lsplayer&#34; classid=&#34;clsid:D27CDB6E-AE6D-11cf-96B8-444553540000&#34;&gt;&lt;param name=&#34;movie&#34; value=&#34;http://cdn.livestream.com/grid/LSPlayer.swf?channel=iguanarock&amp;amp;clip=flv_a37f9099-b1ff-427b-9db2-7664ea2cd341&amp;amp;color=0xe7e7e7&amp;amp;autoPlay=false&amp;amp;mute=false&amp;amp;iconColorOver=0x888888&amp;amp;iconColor=0x777777&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34;&gt;&lt;/param&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34;&gt;&lt;/param&gt;&lt;embed name=&#34;lsplayer&#34; wmode=&#34;transparent&#34; src=&#34;http://cdn.livestream.com/grid/LSPlayer.swf?channel=iguanarock&amp;amp;clip=flv_a37f9099-b1ff-427b-9db2-7664ea2cd341&amp;amp;color=0xe7e7e7&amp;amp;autoPlay=false&amp;amp;mute=false&amp;amp;iconColorOver=0x888888&amp;amp;iconColor=0x777777&#34; width=&#34;640&#34; height=&#34;385&#34; allowScriptAccess=&#34;always&#34; allowFullScreen=&#34;true&#34; type=&#34;application/x-shockwave-flash&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;div style=&#34;font-size: 11px;padding-top:10px;text-align:center;width:640px&#34;&gt;&lt;a href=&#34;http://www.livestream.com/iguanarock?utm_source=lsplayer&amp;amp;utm_medium=embed&amp;amp;utm_campaign=footerlinks&#34; title=&#34;Watch iguanarock&#34;&gt;iguanarock&lt;/a&gt; on livestream.com. &lt;a href=&#34;http://www.livestream.com/?utm_source=lsplayer&amp;amp;utm_medium=embed&amp;amp;utm_campaign=footerlinks&#34; title=&#34;Broadcast Live Free&#34;&gt;Broadcast Live Free&lt;/a&gt;&lt;/div&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Actualización falsa para Windows</title>
+				<link>https://www.cyberhades.com/2011/01/04/actualizacion-falsa-para-windows/</link>
+				<pubDate>Tue, 04 Jan 2011 15:16:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/04/actualizacion-falsa-para-windows/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;fake-ms-update by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fake-ms-update_5323920708_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fake-ms-update_5323920708_o_opt.jpg&#34; alt=&#34;fake-ms-update&#34; width=&#34;498&#34; height=&#34;475&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Parece ser que se está extendiendo un email suplantando a Microsoft en el cual dice que tienes que actualizar tu Windows. En dicho email también se adjunta un fichero .zip con el supuesto parche, el cual obviamente no es ningún parche, sino un gusano.&#xA;&lt;p&gt;Ni que decir tiene que Microsoft nunca manda ningún tipo de actualización por correo electrónico. Así que ojito!&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://nakedsecurity.sophos.com/2011/01/04/fake-microsoft-update-spreads-worm/?utm_source=feedburner&amp;amp;utm_medium=feed&amp;amp;utm_campaign=Feed%3A+nakedsecurity+%28Naked+Security+-+Sophos%29&#34;&gt;Fuente&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Análisis de Malware en 5 pasos</title>
+				<link>https://www.cyberhades.com/2010/01/19/analisis-de-malware-en-5-pasos/</link>
+				<pubDate>Tue, 19 Jan 2010 21:19:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/19/analisis-de-malware-en-5-pasos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-9703  aligncenter&#34; title=&#34;malware&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/malware.jpg&#34; alt=&#34;&#34; width=&#34;272&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Muy de vez en cuando me da por juguetear con este tipo de cosas y dice el refrán, el que juega con fuego se acaba quemando, así para no quemarnos, vamos a ver como poder analizar Malware de forma segura en 5 sencillos pasos.&#xA;&lt;p&gt;&lt;strong&gt;Paso 1.- Prepara tu laboratorio de análisis, ya sea físico o virtual. &lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hoy en con el avance en la virtualización de sistemas, prácticamente no necesitamos un laboratorio físico. Las ventajas de los sistemas virtuales son muy claras sobre la de los físicos. Menos maquinaria, menos calor en la habitación, menos broncas de mami o papi: niño este mes hemos pagado un ojo de la cara de luz, como la próxima factura sea igual o peor, te corto todos los cables&amp;hellip;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nuevo gusano para iPhone. Y van dos.</title>
+				<link>https://www.cyberhades.com/2009/11/24/nuevo-gusano-para-iphone-y-van-dos/</link>
+				<pubDate>Tue, 24 Nov 2009 12:20:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/24/nuevo-gusano-para-iphone-y-van-dos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-10113&#34; title=&#34;iphone04&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/iphone04.jpg&#34; alt=&#34;iphone04&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Hace muy poco nuestro amigo tuxotron colgaba la noticia del &lt;a href=&#34;http://www.cyberhades.com/2009/11/09/primer-gusano-para-iphone/&#34; target=&#34;_blank&#34;&gt;primer gusano para el iphone&lt;/a&gt; y nos reíamos porque aparecía Rick Astley y no Megan Fox. El caso es que el tema está que arde y acaba de aparecer otro (hace algunas horas) y este no es para guasa. Conocido como &lt;strong&gt;Duh o ikee.B&lt;/strong&gt; &lt;strong&gt;afecta igualmente a &lt;span style=&#34;color: #ff0000;&#34;&gt;iPhones con jailbreak y SSS que no han cambiado la contraseña por def&lt;span style=&#34;color: #ff0000;&#34;&gt;ecto&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span style=&#34;color: #ff0000;&#34;&gt;.&lt;/span&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Primer gusano para iPhone</title>
+				<link>https://www.cyberhades.com/2009/11/09/primer-gusano-para-iphone/</link>
+				<pubDate>Mon, 09 Nov 2009 10:21:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/09/primer-gusano-para-iphone/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9629  aligncenter&#34; title=&#34;ikee-iphone-wallpaper&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/ikee-iphone-wallpaper.jpg&#34; alt=&#34;ikee-iphone-wallpaper&#34; width=&#34;348&#34; height=&#34;508&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Desde Ausralia, están reportando los usuarios de iPhone lo que se podría considerar el primer gusano para este dispositivo. El gusano no aprovecha ninguna vulnerabilidad del sistema para llevar a cabo su cometido, que en este caso no es más que cambiar la imagen de escritorio por una de Rick Astley. De lo que se aprovecha el gusano es de la dejadez de los usuarios, que después de haber roto la protección del teléfono (jailbreak) e instalado OpenSSH, no se preocuparon de cambiar la clave por defecto. Así que el gusano simplemente busca a través de la red 3G los terminales que tienen corriendo SSH e intenta conectarse usando las credenciales por defecto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>PowerShell ISE on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/powershell-ise/</link>
+		<description>Recent content in PowerShell ISE on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 20 Feb 2009 10:30:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/powershell-ise/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Windows PowerShell ISE, entorno gráfico para PowerShell</title>
+				<link>https://www.cyberhades.com/2009/02/20/windows-powershell-ise-entorno-grafico-para-powershell/</link>
+				<pubDate>Fri, 20 Feb 2009 10:30:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/20/windows-powershell-ise-entorno-grafico-para-powershell/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-4607  aligncenter&#34; title=&#34;powershellise2&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/powershellise2-300x265.jpg&#34; alt=&#34;powershellise2&#34; width=&#34;300&#34; height=&#34;265&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Fantástico, &lt;a onclick=&#34;return enlarge(&#39;http://4sysops.com/wp-content/plugins/zap_imgpop/&#39;,&#39;http://4sysops.com/wp-content/uploads/2009/02/powershellise2.png&#39;,&#39;&#39;,event,300,75)&#34; href=&#34;http://4sysops.com/wp-content/uploads/2009/02/powershellise2.png&#34;&gt;&lt;/a&gt; &lt;a href=&#34;http://es.wikipedia.org/wiki/Windows_PowerShell&#34;&gt;PowerShell&lt;/a&gt; ISE (Integrated Scripting Environment) o PowerShell Gráfico para los amigos. Tienes dos paneles donde puedes ver en uno la salida del comando que has introducido en el otro, y también existe un tercero para crear scripts. Recuerda que ahora, las versiones de Windows 7 y Windows 2008 Server sólo llevaran este &lt;a href=&#34;http://es.wikipedia.org/wiki/L%C3%ADnea_de_comandos&#34;&gt;shell&lt;/a&gt;, así que ya podemos ir olvidándonos de nuestro querido/odiado MSDOS.  &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si quieres hacer programas bajo PowerShell, te recomendamos mejor las &lt;a href=&#34;http://4sysops.com/archives/powergui-create-powershell-scripts-with-a-gui/&#34;&gt;PowerGUI&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

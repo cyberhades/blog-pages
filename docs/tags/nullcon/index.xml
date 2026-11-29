@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Nullcon on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nullcon/</link>
+		<description>Recent content in Nullcon on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Feb 2012 04:09:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nullcon/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CTF #nullcon 2012: Análisis Forense 2</title>
+				<link>https://www.cyberhades.com/2012/02/06/ctf-nullcon-2012-analisis-forense-2/</link>
+				<pubDate>Mon, 06 Feb 2012 04:09:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/06/ctf-nullcon-2012-analisis-forense-2/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;nullcon1.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En este reto nos dan un documento word (&lt;a href=&#34;http://www.nullcon.net//challenge/data/Passport_Number.doc&#34;&gt;Passport_Number.doc&lt;/a&gt;) y nos piden que encontremos un número de pasaporte que anda oculto dentro de dicho documento.&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: bash&#34;&gt;tuxotron@tuxotron-laptop:~/temp/nullcon$ file Passport_Number.doc &#xA;Passport_Number.doc: CDF V2 Document, Little Endian, Os: Windows, Version 6.1, Code page: 1252, Author: Me, Template: Normal.dotm, Last Saved By: Me, Revision Number: 2, Name of Creating Application: Microsoft Office Word, Create Time/Date: Sat Dec 31 18:38:00 2011, Last Saved Time/Date: Sat Dec 31 18:38:00 2011, Number of Pages: 1, Number of Words: 4, Number of Characters: 27, Security: 0&lt;/pre&gt;&#xA;&lt;p&gt;El comando &lt;em&gt;file&lt;/em&gt; nos dice que es un fichero Microsoft Word. Cuando lo abrimos nos encontramos con esto:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Análisis Forense 1</title>
+				<link>https://www.cyberhades.com/2012/02/05/ctf-nullcon-2012-analisis-forense-1/</link>
+				<pubDate>Sun, 05 Feb 2012 05:20:53 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/05/ctf-nullcon-2012-analisis-forense-1/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En el primer nivel de esta categoría lo que nos dan es un archivo &lt;a href=&#34;http://es.wikipedia.org/wiki/RAR&#34;&gt;RAR&lt;/a&gt; y nos piden encontrar el código oculto.&lt;/p&gt;&#xA;&lt;p&gt;Cuando descomprimimos el archivo, nos encontramos con un fichero .wav. Lo abrimos con un reproductor de audio y escuchamos música, pero de vez en cuando por uno de los canales se escucha un pequeño corte.&lt;/p&gt;&#xA;&lt;p&gt;Echemos mano de Audacity y abramos dicho fichero. Nos encontramos con:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Crypto 2</title>
+				<link>https://www.cyberhades.com/2012/02/03/ctf-nullcon-2012-crypto-2/</link>
+				<pubDate>Fri, 03 Feb 2012 03:23:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/03/ctf-nullcon-2012-crypto-2/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta prueba nos daban un enlace (&#xA;&lt;a href=&#34;http://www.nullcon.net//challenge/data/shhhkoinahihai&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.nullcon.net//challenge/data/shhhkoinahihai&#xA;&lt;/a&gt;). Cuando abrías dicho enlace no se veía nada, todo blanco y lo mismo si miramos el código fuente de la página.&lt;/p&gt;&#xA;&lt;p&gt;Nos bajamos el fichero, lo abrimos con un editor de textos y nada, todo blanco, pero sí que te podías mover por el contenido del fichero.&#xA;Pero si lo abrimos con un editor hexadecimal:&lt;/p&gt;&#xA;&lt;a title=&#34;Selection_001.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6809737317_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6809737317_o_opt.png&#34; alt=&#34;Selection_001.png&#34; width=&#34;500&#34; height=&#34;243&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Vemos que lo que contiene son el carácter 20h (espacio) y el 09h (tabulador). Mi primera idea fue convertir los tabuladores en guiones y los espacios en puntos, para así tener algún tipo de &lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3digo_morse&#34;&gt;código morse&lt;/a&gt;, pero no me llevó a ningún sitio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Crypto 1</title>
+				<link>https://www.cyberhades.com/2012/02/03/ctf-nullcon-2012-crypto-1/</link>
+				<pubDate>Fri, 03 Feb 2012 01:00:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/03/ctf-nullcon-2012-crypto-1/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En la primera prueba sobre criptografía nos dan una cadena de texto cifrada, cuyo texto en claro en nuestro flag.&lt;/p&gt;&#xA;&lt;p&gt;El texto era el siguiente:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: text&#34;&gt;Oexjwok -333 lauiljt bwxylexk hilyruik krbf lk yfi frzlx jekbeqaexi bwzqwxixy. ofiui yfi QB blx kixj lx iaibyueb kfwbs yfuwrgf yfi sitcwluj eh yfi frzlx jwik kwziyfexg yfly jwik xwy qailki Oexjwok, 2 Ceaa Glyik&lt;/pre&gt;&#xA;&lt;p&gt;Para esta prueba, al menos cuando yo empecé a hacerla, teníamos una pista: &lt;strong&gt;poiuy&lt;/strong&gt; y además si miramos el código de la página, vemos:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Ingeniería inversa 1</title>
+				<link>https://www.cyberhades.com/2012/02/02/ctf-nullcon-2012-ingenieria-inversa-1/</link>
+				<pubDate>Thu, 02 Feb 2012 03:36:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/02/ctf-nullcon-2012-ingenieria-inversa-1/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Esta prueba consistía pues en lo típico, nos dan un binario y busca el flag. :/&lt;/p&gt;&#xA;&lt;p&gt;Voy a intentar explicar lo que hice, pero como no estoy seguro si se va a entender muy bien, ya verás porque lo digo, también he grabado un pequeño vídeo de demostración.&lt;/p&gt;&#xA;&lt;p&gt;El binario que nos dan después de ejecutar el prólogo (file y strings :) ), vemos que es un binario de Windows.&#xA;Cuando lo ejecutamos, vemos que abre al menú de inicio, run (ejecutar) y escribe: wmplayer.exe y lo ejecuta, es decir, que también manda la tecla intro (enter).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Web 5</title>
+				<link>https://www.cyberhades.com/2012/02/01/ctf-nullcon-2012-web-5/</link>
+				<pubDate>Wed, 01 Feb 2012 05:22:30 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/01/ctf-nullcon-2012-web-5/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En la quinta y última prueba de esta categoría nos encontramos con:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Do You Have What IT Takes&#xA;to Break into the&#xA;World&amp;rsquo;s Most Secure Login System?&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;El sistema más seguro del Login del mundo.&#xA;Cuando vamos a la página de Login nos encontramos con:&lt;/p&gt;&#xA;&lt;a title=&#34;Selection_004.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_6799433391_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_004png_6799433391_o_opt.png&#34; alt=&#34;Selection_004.png&#34; width=&#34;500&#34; height=&#34;337&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Y aunque en esta prueba no nos dan ninguna pista en el código de la página, si que nos la dan en el nombre de la &amp;ldquo;empresa&amp;rdquo; que creó esta pantalla de Login: MERASEQUEL. Automáticamente asumí de que se trataba de una inyección de SQL.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Web 4</title>
+				<link>https://www.cyberhades.com/2012/02/01/ctf-nullcon-2012-web-4/</link>
+				<pubDate>Wed, 01 Feb 2012 05:04:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/01/ctf-nullcon-2012-web-4/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta prueba hice el primo por un buen rato. La pregunta que nos hacían:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Can You Get Me all the Data?&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Y nos daban un par de enlaces 2007 (&#xA;&lt;a href=&#34;http://www.nullcon.net//challenge/wlevel-4-data.asp?input=2007&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.nullcon.net//challenge/wlevel-4-data.asp?input=2007&#xA;&lt;/a&gt;) y 2002 (&#xA;&lt;a href=&#34;http://www.nullcon.net//challenge/wlevel-4-data.asp?input=2002&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.nullcon.net//challenge/wlevel-4-data.asp?input=2002&#xA;&lt;/a&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Si pulsamos sobre el 2007 nos aparece:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;DR. A.P.J. Abdul Kalam 25 July 2002 TO 25 July 2007&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Volvemos atrás y pulsamos sobre 2002&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Shri K. R. Narayanan 25 July 1997 TO 25 July 2002 &lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Web 3</title>
+				<link>https://www.cyberhades.com/2012/01/31/ctf-nullcon-2012-web-3/</link>
+				<pubDate>Tue, 31 Jan 2012 04:36:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/31/ctf-nullcon-2012-web-3/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En este nivel, además de una página para introducir el flag, se nos presentan otras dos páginas más: un para hacer login y la otra para registrarte.&lt;/p&gt;&#xA;&lt;p&gt;En la página de login, se nos pide lo típico un nombre de usuario y una contraseña. Como no tenemos ninguna cuenta, vayamos a crearnos una.&lt;/p&gt;&#xA;&lt;a title=&#34;Selection_001.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6793442975_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6793442975_o_opt.png&#34; alt=&#34;Selection_001.png&#34; width=&#34;500&#34; height=&#34;368&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Una vez introducimos la información y nos registramos, como de costumbre (esto lo hacía cada vez que ejecutaba alguna acción) miramos el código de la página web y nos encontramos con esto:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Web 2</title>
+				<link>https://www.cyberhades.com/2012/01/31/ctf-nullcon-2012-web-2/</link>
+				<pubDate>Tue, 31 Jan 2012 04:15:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/31/ctf-nullcon-2012-web-2/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En la segunda prueba nos encontramos con esto:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Can you redirect ME to hackim.null.co.in?&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Donde ME apunta a &lt;strong&gt;&#xA;&lt;a href=&#34;http://www.nullcon.net//challenge/wlevel-2-proc.asp?page=index.asp&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.nullcon.net//challenge/wlevel-2-proc.asp?page=index.asp&#xA;&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como de costumbre y mirando el código fuente de la página, nos encontramos con una pista:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: html&#34;&gt;&#xA;&lt;!-- 2616 --&gt;&#xA;&lt;/pre&gt;&#xA;&lt;p&gt;Aunque la pista en si no me decía mucho, después de buscar en Google algo como: web security 2616, salían muchas referencias al &lt;a href=&#34;http://www.ietf.org/rfc/rfc2616.txt&#34;&gt;RFC 2616&lt;/a&gt;. ¿ok? Tampoco me daba mucha información. Luego por el irc daban la pista: split 2616. Eso es algo más.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Web 1</title>
+				<link>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-web-1/</link>
+				<pubDate>Mon, 30 Jan 2012 21:00:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/30/ctf-nullcon-2012-web-1/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Bueno empecemos con las pruebas Web. La primera prueba con la que nos encontramos nos pregunta:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Can you view the bytes in password.asp from Me?&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Donde, &lt;strong&gt;Me&lt;/strong&gt; es un enalace a &#xA;&lt;a href=&#34;http://www.nullcon.net//challenge/wlevel-1-proc.asp?input=test.txt&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.nullcon.net//challenge/wlevel-1-proc.asp?input=test.txt&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Después de jugar un rato con el parámetro input, por el irc dieron una pista a la que hacía referencia al nombre que organizaba el evento: nullcon. Así que el resto de mis pruebas las basé en la inyección del carácter nulo (%00) en el url. Y después de poner dicho carácter en varios lugares, dí con esta url que nos pasaba de nivel:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

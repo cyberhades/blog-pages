@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MathCast on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/mathcast/</link>
+		<description>Recent content in MathCast on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Dec 2009 16:50:31 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/mathcast/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>De matemáticas...</title>
+				<link>https://www.cyberhades.com/2009/12/29/de-matematicas/</link>
+				<pubDate>Tue, 29 Dec 2009 16:50:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/29/de-matematicas/</guid>
+				<description>&lt;p&gt;&lt;span style=&#34;color: #ff0000;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;strong&gt;- UN PROGRAMA HTML&amp;hellip;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/mathjax.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-10912&#34; title=&#34;mathjax&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/mathjax.jpg&#34; alt=&#34;&#34; width=&#34;360&#34; height=&#34;278&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;strong&gt;MathJax&lt;/strong&gt; una herramienta open source para representar ecuaciones matemáticas &lt;strong&gt;vía HTML&lt;/strong&gt;.&#xA;&lt;p&gt;Para webs de contenido científico existe también el LaTeX, que es el más utilizado y cuya alternativa es el MathCast. Está basado en Ajax y lo bueno es que se trata de una herramienta de código libre, cuyas &lt;strong&gt;API están disponibles para ser integradas en todo tipo de aplicaciones y servicios web&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

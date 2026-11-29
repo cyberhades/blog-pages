@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Service on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/service/</link>
+		<description>Recent content in Service on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 Jun 2010 01:54:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/service/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Reinicia los servicios de tu Windows desde un sistema Linux</title>
+				<link>https://www.cyberhades.com/2010/06/30/reinicia-los-servicios-de-tu-windows-desde-un-sistema-linux/</link>
+				<pubDate>Wed, 30 Jun 2010 01:54:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/30/reinicia-los-servicios-de-tu-windows-desde-un-sistema-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;commandline fu&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/500x_sshot-2010-06-29-1-14-59-33_4747045867_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;155&#34; /&gt;&lt;/p&gt;&#xA;Los administradores de sistemas y/o redes, normalmente trabajan con distintos sistemas operativos. Hoy en día en cualquier red empresarial, sobre todo en la parte de servidores, te vas a encontrar con una variedad importante de sistemas. Desde Windows a todo tipo de sistemas *NIX.&#xA;&lt;p&gt;Esta simple línea de comandos que os dejo a continuación nos permitirá para y arrancar servicios Windows desde un terminal Linux.&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;net rpc -I ADDRESS -U USERNAME%PASSWORD service {stop|start} SVCNAME&lt;/pre&gt;&#xA;&lt;p&gt;Todo lo que necesitas es tener instalado samba en tu Linux. (Ubuntu, debian&amp;hellip;)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Servicio online de búsqueda de hashes MD5</title>
+				<link>https://www.cyberhades.com/2010/03/27/servicio-online-de-busqueda-de-hashes-md5/</link>
+				<pubDate>Sat, 27 Mar 2010 03:49:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/27/servicio-online-de-busqueda-de-hashes-md5/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12979  aligncenter&#34; title=&#34;hash&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/hash.jpg&#34; alt=&#34;&#34; width=&#34;510&#34; height=&#34;383&#34; /&gt;&lt;/p&gt;&#xA;Un hash es la forma más común a la hora de guardar una contraseña en una base de datos. Por que es un mecanismo de cifrado de sólo un camino, lo que quiere decir que a través del hash no podemos averiguar la contraseña, a menos, que generemos los hashes para todas las contraseñas conocidas y los guardemos en algún medio que nos permita su búsqueda a posteriori, como una base de datos.&#xA;&lt;p&gt;Ya son muchos los servicios online que almacenan bases de datos gigantes con millones de hashes pregenerados, también conocidas como Rainbow Tables y de las que ya en cyberhades hemos hecho &lt;a href=&#34;http://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/&#34;&gt;referencia&lt;/a&gt; alguna vez.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evita sorpresas por exceso de velocidad</title>
+				<link>https://www.cyberhades.com/2010/03/14/evita-sorpresas-por-exceso-de-velocidad/</link>
+				<pubDate>Sun, 14 Mar 2010 05:11:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/14/evita-sorpresas-por-exceso-de-velocidad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img src=&#34;file:///tmp/moz-screenshot.png&#34; alt=&#34;&#34; /&gt;&lt;img class=&#34;size-full wp-image-12741  aligncenter&#34; title=&#34;spain_radars&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/spain_radars1.png&#34; alt=&#34;&#34; width=&#34;408&#34; height=&#34;350&#34; /&gt;&lt;/p&gt;&#xA;Tal y como está la economía hoy en día y el tema de los puntos, lo que menos queremos es recibir ninguna cartita de tráfico por exceso de velocidad. Aunque contra &lt;a href=&#34;http://www.cyberhades.com/2010/03/05/guille-los-nuevos-radares-inteligentes/&#34;&gt;los nuevos radares&lt;/a&gt; hay poco que hacer.&#xA;&lt;p&gt;Pero con respecto a los radares de velocidad sin inteligencia artificial, sí que podemos hacer algo, por ejemplo marcar en nuestro GPS dónde se encuentran dichos radares. Pero caramba, cada vez que hagamos un viaje tenemos que planear la ruta y buscar los radares que se encuentren en nuestra ruta. Un poco pesado ¿no?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

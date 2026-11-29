@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Íntegramente on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/%C3%ADntegramente/</link>
+		<description>Recent content in Íntegramente on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 19 Jan 2012 18:44:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/%C3%ADntegramente/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Juego creado íntegramente en CSS</title>
+				<link>https://www.cyberhades.com/2012/01/19/juego-creado-integramente-en-css/</link>
+				<pubDate>Thu, 19 Jan 2012 18:44:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/19/juego-creado-integramente-en-css/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://jsrun.it/GeckoTang/4rXg/&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/juegocss_6726509673_o_opt.jpg&#34; alt=&#34;JuegoCSS&#34; width=&#34;338&#34; height=&#34;393&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Este sencillo juego que puedes ver aquí, está creado íntegramente en &lt;a href=&#34;http://es.wikipedia.org/wiki/Hojas_de_estilo_en_cascada&#34;&gt;CSS&lt;/a&gt; (no hay javascript). Puedes echarle un &lt;a href=&#34;view-source:http://jsrun.it/GeckoTang/4rXg/&#34;&gt;vistazo al código&lt;/a&gt; (enlace al código con &lt;em&gt;Chrome&lt;/em&gt;) y verás que es cierto. Podríamos catalogar este programa de &lt;strong&gt;programación CSS extrema&lt;/strong&gt;, ya que el sistema de funcionamiento es bastante ingenioso. Por ejemplo, las imágenes utilizadas para los elementos gráficos, están incorporadas en formato&lt;a href=&#34;http://es.wikipedia.org/wiki/Png&#34;&gt; png&lt;/a&gt; y codificados en&lt;a href=&#34;http://es.wikipedia.org/wiki/Base64&#34;&gt; base64&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Un código fuente muy interesante para echarle un vistazo y aprender un poco más sobre CSS.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

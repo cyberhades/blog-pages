@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>OpenStreetMap on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/openstreetmap/</link>
+		<description>Recent content in OpenStreetMap on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 26 Mar 2010 10:37:29 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/openstreetmap/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenStreetMap, el mapa en &#34;abierto&#34;</title>
+				<link>https://www.cyberhades.com/2010/03/26/openstreetmap-el-mapa-en-abierto/</link>
+				<pubDate>Fri, 26 Mar 2010 10:37:29 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/26/openstreetmap-el-mapa-en-abierto/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-12976&#34; title=&#34;mapa&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/mapa.jpg&#34; alt=&#34;&#34; width=&#34;500&#34; height=&#34;338&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Encuentras zonas de googlemaps que no estan definidas y te gustaría cambiarlas... pues esta es tu solución. &lt;a href=&#34;http://www.openstreetmap.org/&#34; target=&#34;_blank&#34;&gt;OpenStreetMap.org&lt;/a&gt; es un wikimapa muy sencillo de utilizar. Con solo registarte puedes editar el mapa y actualizar la zona donde vives o que mejor conozcas. Puedes exportar imagenes, realizar trazados de gps o crear tu diario de viaje y contar como vas actualizando, poco a poco, tu mundo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

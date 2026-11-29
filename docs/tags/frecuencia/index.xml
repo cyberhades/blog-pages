@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Frecuencia on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/frecuencia/</link>
+		<description>Recent content in Frecuencia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 26 Jun 2016 12:49:23 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/frecuencia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo robar datos de un ordenador utilizando el sonido del ventilador</title>
+				<link>https://www.cyberhades.com/2016/06/26/como-robar-datos-de-un-ordenador-utilizando-el-sonido-del-ventilador/</link>
+				<pubDate>Sun, 26 Jun 2016 12:49:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/06/26/como-robar-datos-de-un-ordenador-utilizando-el-sonido-del-ventilador/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&#xA;&lt;a title=&#34;Fans&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fans_27882243926_o_opt.jpgin/dateposted-public/&#34; data-flickr-embed=&#34;true&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fans_27882243926_o_opt.jpg&#34; alt=&#34;Fans&#34; width=&#34;640&#34; height=&#34;306&#34; /&gt;&lt;/a&gt;&lt;script src=&#34;//embedr.flickr.com/assets/client-code.js&#34; async=&#34;&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&#xA;  Foto: &lt;a href=&#34;http://www.techworm.net/2016/06/now-fan-noise-can-used-steal-data-air-gapped-computers.html&#34;&gt;TechWorm&lt;/a&gt;&#xA;&lt;p&gt;Pues sí, hasta ahora hemos visto muchos métodos no convencionales para acceder a la información de un ordenador totalmente aislado sin conexión a red (en inglés, &amp;ldquo;&lt;em&gt;air-gapped&lt;/em&gt;&amp;rdquo;). Por ejemplo, a través de técnicas con cámaras térmicas, electromagnetismo, etc.  Pues ahora investigadores de la &lt;em&gt;&lt;strong&gt;Universidad Ben-Gurion of the Negev&lt;/strong&gt;&lt;/em&gt; han descubierto un nuevo método acústico para poder extraer información de un ordenador utilizando el ruido generado por los ventiladores. Para extraer la información sólo necesitan un teléfono móvil o un ordenador equipado con un micrófono.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Como construir un inhibidor de teléfonos móviles casero</title>
+				<link>https://www.cyberhades.com/2012/07/04/como-construir-un-inhibidor-de-telefonos-moviles-casero/</link>
+				<pubDate>Wed, 04 Jul 2012 09:30:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/07/04/como-construir-un-inhibidor-de-telefonos-moviles-casero/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/battery-and-power-switch_7497231632_o_opt.jpg&#34; alt=&#34;Battery-and-power-switch&#34; width=&#34;620&#34; height=&#34;460&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Desde&lt;a href=&#34;http://howto.wired.com/wiki/&#34;&gt; Wired&lt;/a&gt;, nos enseñan &lt;a href=&#34;http://howto.wired.com/wiki/Build_Homemade_Cell_Phone_Jammer&#34;&gt;este tutorial&lt;/a&gt; para construir tu propio&lt;strong&gt; inhibidor casero para teléfonos móviles&lt;/strong&gt; usando un &lt;em&gt;reloj &lt;a href=&#34;http://es.wikipedia.org/wiki/Oscilador&#34;&gt;oscilador&lt;/a&gt;&lt;/em&gt; a &lt;em&gt;45MHz&lt;/em&gt; para generar el ruido y trabajando con el sistema&lt;a href=&#34;http://es.wikipedia.org/wiki/Bandas_de_frecuencia_GSM&#34;&gt; &lt;em&gt;GSM800&lt;/em&gt; &lt;/a&gt;, se consigue bloquear las señales móviles con una potencia de 15-16 &lt;a href=&#34;http://es.wikipedia.org/wiki/DBm&#34;&gt;dBm&lt;/a&gt; (con dos antenas &lt;a href=&#34;http://es.wikipedia.org/wiki/RF&#34;&gt;RF&lt;/a&gt;).&lt;/p&gt;&#xA;Un esquema bastante sencillo como puedes ver aquí &lt;em&gt;(click para ampliar)&lt;/em&gt;:&#xA;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cell-phone-jammer-scheme_7497231218_o_opt.jpgsizes/o/in/photostream/&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cell-phone-jammer-scheme_7497231218_o_opt.jpg&#34; alt=&#34;Cell-phone-jammer-scheme&#34; width=&#34;620&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Este es el acabado final del proyecto:&lt;/p&gt;&#xA;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cell-phone-jammer-prepared_7497231402_o_opt.jpg&#34; alt=&#34;Cell-phone-jammer-prepared&#34; width=&#34;620&#34; height=&#34;342&#34; /&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://blog.jammer-store.com/2011/06/how-to-make-your-cell-phone-jammer-diy-guide/&#34;&gt;este enlace&lt;/a&gt; tienes más proyectos (algunos usando kits de montaje).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

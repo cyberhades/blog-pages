@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>ISA Firewall on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/isa-firewall/</link>
+		<description>Recent content in ISA Firewall on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 02 Dec 2008 05:00:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/isa-firewall/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>TMG Firewall, el sustituto de ISA Firewall de Microsoft</title>
+				<link>https://www.cyberhades.com/2008/12/02/tmg-firewall-el-sustituto-de-isa-firewall-de-microsoft/</link>
+				<pubDate>Tue, 02 Dec 2008 05:00:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/02/tmg-firewall-el-sustituto-de-isa-firewall-de-microsoft/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/isatmg.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2859  aligncenter&#34; title=&#34;isatmg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/isatmg-300x223.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;223&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://en.wikipedia.org/wiki/ISA_Server#Microsoft_Forefront_Threat_Management_Gateway_.28TMG.29&#34;&gt;ForeFront TMG Firewall &lt;/a&gt;es el nuevo nombre de la suite de seguridad de Microsoft, ya que la marca ISA parece que ya ha desaparecido. Este nuevo firewall reune las mismas características que el ISA pero unificando el cortafuegos con un sistema anti-malware (antivirus y antispam) integradas en el mismo producto.  Estará integrado como parte de la distribución de Windows Server 2008 EBS, &lt;a href=&#34;http://www.microsoft.com/ebs/en/us/default.aspx&#34;&gt;Essential Bussines Server&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Webcast del lanzamiento:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

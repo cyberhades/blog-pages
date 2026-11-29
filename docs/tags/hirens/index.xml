@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hiren&#39;s on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/hirens/</link>
+		<description>Recent content in Hiren&#39;s on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Mar 2009 17:16:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/hirens/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hiren&#39;s Boot desde USB</title>
+				<link>https://www.cyberhades.com/2009/03/30/hirens-boot-desde-usb/</link>
+				<pubDate>Mon, 30 Mar 2009 17:16:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/30/hirens-boot-desde-usb/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/hirens.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-5475&#34; title=&#34;hirens&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/03/hirens.jpg&#34; alt=&#34;hirens&#34; width=&#34;289&#34; height=&#34;216&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Nueva forma de crear una memoria USB bootable con &lt;a href=&#34;http://www.hiren.info/pages/bootcd&#34;&gt;Hiren&amp;rsquo;s Boot CD&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Para ello necesitamos disponer de la última versión (la 9.8, &lt;span style=&#34;text-decoration: underline;&#34;&gt;este nuevo método no funciona con versiones anteriores a la 9.7&lt;/span&gt;) que incluye archivos para parchear el teclado a diferentes idiomas, y de una herramienta para extraer la imagen y poder así crear directamente la USB autoarrancable.&lt;/p&gt;&#xA;&lt;p&gt;Los pasos los podemos encontrar en la &lt;a href=&#34;http://www.hiren.info/pages/bootcd-on-usb-disk&#34;&gt;web de Hiren&amp;rsquo;s&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

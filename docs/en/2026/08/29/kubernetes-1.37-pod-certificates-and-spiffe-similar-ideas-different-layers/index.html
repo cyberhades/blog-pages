@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="en"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Kubernetes 1.37 Pod Certificates and SPIFFE: Similar ideas, different layers | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/en/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Home</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Sections</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Books</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Spanish Posts</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Kubernetes 1.37 Pod Certificates and SPIFFE: Similar ideas, different layers</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>6 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2026-08-29T01:00:42-05:00">August 29, 2026</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/en/categories/spiffe/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Spiffe
+    </a>
+    
+    <a href="/en/categories/kubernetes/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Kubernetes
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/k8s-spiffe-header.png" alt="K8s-certs-spiffe"></p>
+<p>Kubernetes 1.37 introduced two features that immediately caught my attention: <strong>Pod Certificates and ClusterTrustBundles</strong>. (
+<a href="https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles/
+</a>)</p>
+<p>If you are familiar with SPIFFE and SPIRE, some of this will sound surprisingly familiar. Short-lived certificates for workloads, automatic certificate rotation, istribution of trusted CA certificates&hellip;</p>
+<p>First thing that came to my mind was whether Kubernetes is starting to build its own version of SPIFFE. There is definitely overlap, but the two systems are solving different layers of the workload identity problem.</p>
+<p>The simplest way I have found to think about it is:</p>
+<p><strong>Kubernetes 1.37 provides native infrastructure for issuing certificates to pods and distributing trust. SPIFFE defines a portable workload identity system, while SPIRE is an implementation of that system.</strong></p>
+<p>That distinction becomes clearer once we look at what each system actually does.</p>
+<h2 id="what-kubernetes-137-introduces">What Kubernetes 1.37 Introduces</h2>
+<p>Kubernetes has had certificate APIs for a long time, but Pod Certificates provide a much cleaner mechanism specifically designed for workloads.</p>
+<ul>
+<li>Natively Integrated X.509 Issuance: The system builds X.509 certificate issuance for TLS and mutual TLS (mTLS) directly into core Kubernetes.</li>
+<li>Proof-of-Possession Credentials: Rather than relying strictly on service account JWTs, Pod Certificates utilize asymmetric cryptographic signatures (such as RSA or ECDSA).</li>
+<li>Pluggable and Flexible Signer Interface: While service account JWTs only offer a single standardized format, Pod Certificates provide common Kubelet-managed machinery paired with a pluggable interface.</li>
+<li>Automated Key Generation and Delivery: Once a pod is scheduled, Kubelet automatically generates private keys on behalf of the workload and submits a PodCertificateRequest to the assigned signer.</li>
+<li>Built-in Certificate and Trust Rotation: Dynamic rotation is natively handled. Kubelet periodically re-requests certificates before they expire and rewrites them to the pod&rsquo;s filesystem, requiring workloads to monitor changes using polling or inotify.</li>
+<li>Credential Bundles to Prevent Race Conditions: Kubelet can write the private key and certificate chain into a single file (a credential bundle). This prevents potential race conditions that applications might encounter when reading separate private key and certificate files in the middle of a rotation cycle.</li>
+<li>Unified Trust Distribution: Through Cluster Trust Bundles, Kubelet queries matching cluster trust anchors, dynamically consolidates and stably reorders them, and writes them to the container filesystem.</li>
+<li>Enhanced Node-Level Security: Rather than relying on individual signers or application code, security checks like node isolation are built directly into the kube-apiserver via the node restriction admission plugin, ensuring a compromised node cannot request certificates for pods scheduled elsewhere.</li>
+</ul>
+<p>Pretty much, a pod can request a certificate from a configured certificate signer. The kubelet generates the private key, submits a <code>PodCertificateRequest</code>, receives the signed certificate, and makes the certificate and private key available to the pod through a projected volume.</p>
+<h2 id="what-spiffe-and-spire-provide">What SPIFFE and SPIRE Provide</h2>
+<p>SPIFFE—the <strong>Secure Production Identity Framework for Everyone</strong>—approaches the problem from a slightly different direction. SPIFFE starts by defining what a workload identity looks like.</p>
+<p>That identity is represented by a SPIFFE ID:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>spiffe://example.org/payments/backend
+</span></span></code></pre></div><p>SPIFFE then defines credentials called <strong>SVIDs—SPIFFE Verifiable Identity Documents</strong>—that allow a workload to prove that identity.</p>
+<p>One common form is an X.509 certificate called an X509-SVID. JWT-SVID is also supported.</p>
+<p>SPIRE is an implementation of the SPIFFE specifications. It performs functions such as workload and node attestation, issuing SVIDs, rotating credentials, and distributing trust bundles.</p>
+<p>A simplified SPIRE architecture looks like this:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>                 SPIRE Server
+</span></span><span style="display:flex;"><span>                      │
+</span></span><span style="display:flex;"><span>                Identity Policy
+</span></span><span style="display:flex;"><span>                      │
+</span></span><span style="display:flex;"><span>                 Trust Bundle
+</span></span><span style="display:flex;"><span>                      │
+</span></span><span style="display:flex;"><span>                      ▼
+</span></span><span style="display:flex;"><span>                 SPIRE Agent
+</span></span><span style="display:flex;"><span>                      │
+</span></span><span style="display:flex;"><span>              Workload Attestation
+</span></span><span style="display:flex;"><span>                      │
+</span></span><span style="display:flex;"><span>                      ▼
+</span></span><span style="display:flex;"><span>                Workload API
+</span></span><span style="display:flex;"><span>                      │
+</span></span><span style="display:flex;"><span>             ┌────────┴────────┐
+</span></span><span style="display:flex;"><span>             │                 │
+</span></span><span style="display:flex;"><span>         X509-SVID        Trust Bundle
+</span></span><span style="display:flex;"><span>             │                 │
+</span></span><span style="display:flex;"><span>             └────────┬────────┘
+</span></span><span style="display:flex;"><span>                      ▼
+</span></span><span style="display:flex;"><span>                   Workload
+</span></span></code></pre></div><p>Looking at these two architectures side by side, the overlap becomes obvious.</p>
+<h2 id="where-kubernetes-and-spiffe-overlap">Where Kubernetes and SPIFFE Overlap</h2>
+<p>Both systems recognize the same fundamental problem: workloads need a secure way to establish their identity without relying on long-lived secrets. Both can provide short-lived X.509 certificates, support automatic credential rotation, provide mechanisms for distributing the CA certificates workloads need to establish trust, and both can ultimately support mutual TLS between workloads.</p>
+<p>At a high level, they can look remarkably similar:</p>
+<table>
+	<thead>
+			<tr>
+					<th>Capability</th>
+					<th>Kubernetes 1.37</th>
+					<th>SPIFFE/SPIRE</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Short-lived X.509 certificates</td>
+					<td>Yes</td>
+					<td>Yes</td>
+			</tr>
+			<tr>
+					<td>Automatic certificate rotation</td>
+					<td>Yes</td>
+					<td>Yes</td>
+			</tr>
+			<tr>
+					<td>Private key managed locally</td>
+					<td>Yes</td>
+					<td>Yes</td>
+			</tr>
+			<tr>
+					<td>Trust-bundle distribution</td>
+					<td>ClusterTrustBundle</td>
+					<td>SPIFFE Bundle</td>
+			</tr>
+			<tr>
+					<td>Workload authentication</td>
+					<td>Yes</td>
+					<td>Yes</td>
+			</tr>
+			<tr>
+					<td>mTLS support</td>
+					<td>Yes</td>
+					<td>Yes</td>
+			</tr>
+	</tbody>
+</table>
+<p>This is the area where Kubernetes has moved much closer to functionality traditionally associated with workload identity systems, but the similarities start to disappear once we move beyond certificate lifecycle management.</p>
+<h2 id="where-they-dont-overlap">Where They Don&rsquo;t Overlap</h2>
+<p>The biggest difference is that <strong>SPIFFE defines identity semantics. Kubernetes does not.</strong></p>
+<p>Kubernetes provides a mechanism for requesting a certificate, but it deliberately leaves much of the meaning of that certificate to the signer.</p>
+<p>A signer could issue:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>CN=payments-backend
+</span></span></code></pre></div><p>or:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>DNS:backend.payments.svc.cluster.local
+</span></span></code></pre></div><p>or:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>URI:spiffe://example.org/payments/backend
+</span></span></code></pre></div><p>All three are possible approaches.</p>
+<p>SPIFFE, on the other hand, explicitly defines the workload identity:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>URI:spiffe://example.org/payments/backend
+</span></span></code></pre></div><p>That identity can remain meaningful regardless of how or where the workload happens to run.</p>
+<p><strong>Kubernetes Pod Certificates are Kubernetes-specific.</strong></p>
+<p>SPIFFE is not.</p>
+<p>SPIFFE identities can represent workloads running on:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>Kubernetes
+</span></span><span style="display:flex;"><span>Virtual machines
+</span></span><span style="display:flex;"><span>Bare metal
+</span></span><span style="display:flex;"><span>Cloud platforms
+</span></span><span style="display:flex;"><span>Edge systems
+</span></span></code></pre></div><p>That makes SPIFFE useful as an identity layer across heterogeneous infrastructure. Kubernetes Pod Certificates naturally stop at the Kubernetes boundary.</p>
+<h2 id="attestation">Attestation</h2>
+<p>SPIRE also has an explicit concept of <strong>attestation</strong>.</p>
+<p>Before issuing an identity, SPIRE determines which node or workload it is dealing with and maps characteristics of that workload to identity policy.</p>
+<p>For example, a workload might be identified using selectors associated with its Kubernetes namespace, ServiceAccount, pod metadata, operating-system attributes, or other runtime information.</p>
+<p>That process answers a deeper question than simply:</p>
+<blockquote>
+<p>Can this pod obtain a certificate?</p>
+</blockquote>
+<p>It attempts to answer:</p>
+<blockquote>
+<p>Which workload is this, and which SPIFFE identity should it receive?</p>
+</blockquote>
+<p>Kubernetes provides strong information about pods and ServiceAccounts that a certificate signer can use to make similar policy decisions, but Kubernetes Pod Certificates themselves don&rsquo;t define a general-purpose workload attestation framework comparable to SPIFFE/SPIRE.</p>
+<h2 id="federation">Federation</h2>
+<p>SPIFFE also defines a model for establishing trust between different <strong>trust domains</strong>.</p>
+<p>For example:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>spiffe://production.example.com
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>            ↕
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>spiffe://partner.example.net
+</span></span></code></pre></div><p>Those environments can exchange trust bundles and establish policies for authenticating identities belonging to another trust domain.</p>
+<p>Kubernetes ClusterTrustBundles provide the mechanism needed to distribute CA certificates, which is an important building block, but Kubernetes doesn&rsquo;t define the broader identity or federation semantics around those trust relationships.</p>
+<h2 id="final-thoughts">Final thoughts</h2>
+<p>Although the overlap exists, SPIFFE is solving a broader problem.</p>
+<p><strong>Kubernetes Pod Certificates answer: How does this pod securely obtain and rotate a certificate?</strong></p>
+<p><strong>SPIFFE answers: What is the identity of this workload, and how can that identity be understood consistently across infrastructure?</strong></p>
+<p>According to the original 
+<a href="https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   article
+</a>:</p>
+<pre tabindex="0"><code>In the fullness of time, I expect Kubernetes to offer at least two built-in certificate providers:
+
+    * One that issues server TLS certificates for the DNS names used by Kubernetes services.
+    * One that offers SPIFFE client certificates, filling the same role that service account JWTs fill today
+</code></pre></article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/en/tags/x509/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        X509
+      </a>
+        <a href="/en/tags/certificates/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Certificates
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> and <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

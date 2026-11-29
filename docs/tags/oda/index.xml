@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Oda on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/oda/</link>
+		<description>Recent content in Oda on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Jan 2013 05:25:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/oda/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Desensamblador online</title>
+				<link>https://www.cyberhades.com/2013/01/17/desensamblador-online/</link>
+				<pubDate>Thu, 17 Jan 2013 05:25:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/01/17/desensamblador-online/</guid>
+				<description>&lt;a title=&#34;oda_screen.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/oda_screenpng_8387814063_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;oda_screen.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/oda_screenpng_8387814063_o_opt.png&#34; width=&#34;500&#34; height=&#34;374&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Alguna vez podríamos vernos en la situación de tener que analizar y/o desensamblar un fichero binario. Idealmente tendríamos nuestro equipo con nosotros y todas las herramientas que necesitamos para analizar dicho fichero, pero como la mayoría de nosotros creemos en Murphy, siempre es bueno el tener un plan B.&lt;/p&gt;&#xA;&lt;p&gt;Incluso teniendo nuestro equipo, puede ser que el binario con el nos tenemos que enfrentar sea de una arquitectura distinta a las que reconoce nuestro desensamblador. Así tener acceso a un desensamblador online no sería ninguna mala idea.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

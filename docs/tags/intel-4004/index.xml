@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Intel 4004 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/intel-4004/</link>
+		<description>Recent content in Intel 4004 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 11 Jan 2009 12:00:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/intel-4004/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Análisis al Intel 4004</title>
+				<link>https://www.cyberhades.com/2009/01/11/analisis-al-intel-4004/</link>
+				<pubDate>Sun, 11 Jan 2009 12:00:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/01/11/analisis-al-intel-4004/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-3769  aligncenter&#34; title=&#34;i4004-2nands-1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/01/i4004-2nands-1.jpg&#34; alt=&#34;i4004-2nands-1&#34; width=&#34;448&#34; height=&#34;326&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://es.wikipedia.org/wiki/4004&#34;&gt;Intel 4004 &lt;/a&gt;fue el primer &lt;a href=&#34;http://es.wikipedia.org/wiki/Microprocesador&#34;&gt;microprocesador&lt;/a&gt; fabricado en masa y ampliamente utilizado. Hay dos diferencias fundamentales con los microprocesadores actuales: la primera es que sólo usaban un tipo de &lt;a href=&#34;http://es.wikipedia.org/wiki/Transistor&#34;&gt;transistor&lt;/a&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/MOSFET&#34;&gt;PMOS&lt;/a&gt; o &lt;a href=&#34;http://es.wikipedia.org/wiki/Nmos&#34;&gt;NMOS&lt;/a&gt;) y que cada &lt;a href=&#34;http://es.wikipedia.org/wiki/Puerta_logica&#34;&gt;puerta lógica &lt;/a&gt;se construía de forma de diferente a otra en función del espacio físico disponible (no había un diseño homogéneo).&lt;/p&gt;&#xA;&lt;p&gt;Siempre es interesante ver el funcionamiento de estos microprocesadores pioneros en la computación para aprender cómo funcionaban y ver la evolución a los nuevos microprocesadores de la actualidad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

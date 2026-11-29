@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Relés on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rel%C3%A9s/</link>
+		<description>Recent content in Relés on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Dec 2008 14:00:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rel%C3%A9s/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Trabajando con relés</title>
+				<link>https://www.cyberhades.com/2008/12/07/trabajando-con-reles/</link>
+				<pubDate>Sun, 07 Dec 2008 14:00:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/12/07/trabajando-con-reles/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/rele.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-2956  aligncenter&#34; title=&#34;rele&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/rele-300x234.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;234&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Los &lt;a href=&#34;http://es.wikipedia.org/wiki/Rel%C3%A9&#34;&gt;relés&lt;/a&gt; son una parte fundamental de la electrónica (sobre todo la de potencia) ya que actuán como interruptores electromagnéticos que pueden controlar un circuito de salida de mucha más potencia que el circuito de entrada. Es decir, puedes por ejemplo, controlar unas luces de una casa desde un ordenador, cuando la el voltaje de la salida del ordenadores es de unos 5v y el del circuito de las luces de 220v.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

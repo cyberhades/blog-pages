@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Live Cd on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/live-cd/</link>
+		<description>Recent content in Live Cd on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 16 Oct 2012 19:40:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/live-cd/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo acceder a un ordenador con Mac OS X y otro con Windows (y también la forma de evitarlo)</title>
+				<link>https://www.cyberhades.com/2012/10/16/como-acceder-a-un-ordenador-con-mac-osx-y-otro-con-windows-y-tambien-la-forma-evitarlo/</link>
+				<pubDate>Tue, 16 Oct 2012 19:40:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/16/como-acceder-a-un-ordenador-con-mac-osx-y-otro-con-windows-y-tambien-la-forma-evitarlo/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xlarge_8094564352_o_opt.jpg&#34; alt=&#34;xlarge&#34; width=&#34;620&#34; height=&#34;340&#34; /&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Estos dos excelentes artículos son de &lt;a class=&#34;vt-p&#34; href=&#34;http://lifehacker.com/&#34;&gt;LifeHacker&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://lifehacker.com/5681710/how-to-break-into-a-mac-and-prevent-it-from-happening-to-you?tag=evil-week&#34;&gt;How to Break Into a Mac (and prevent it from happening to you)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://lifehacker.com/5674972/how-to-break-into-a-windows-pc-and-prevent-it-from-happening-to-you?tag=evil-week&#34;&gt;How to Break Into a Windows PC (and prevent it from happening to you)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En el caso de acceder a un Mac, se basa en tener el CD de instalación del Mac OSX  y otra  usando arranque en modo &#34;&lt;em&gt;single-user&lt;/em&gt;&#34; (Command+S en el arranque)  . Luego nos explica cómo evitar estas dos situaciones de riesgo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Android LiveCD</title>
+				<link>https://www.cyberhades.com/2009/07/10/android-livecd/</link>
+				<pubDate>Fri, 10 Jul 2009 17:59:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/10/android-livecd/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6151  aligncenter&#34; title=&#34;android&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/android.png&#34; alt=&#34;android&#34; width=&#34;232&#34; height=&#34;172&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como os podréis imaginar, Android LiveCD no es más que eso, una live cd con Android para aquellos que quieran probarlo desde sus equipos. También podéis usar la imagen desde &lt;a href=&#34;http://www.google.com/aclk?sa=l&amp;amp;ai=CfF4Ha3NXSsKDDZGYNJbcoJ0EsKbrX_ynmrQL9JK4DQgAEAEgtlQoAlDbq4D5A2DJtoqJiKSAEKAB88eT_wPIAQGqBBxP0Fzuk7mN4Ys5LMh4QZwZPPStqLVpnql1J27A&amp;amp;sig=AGiWqtyp19HQDQMf_gyLOrNSgqqgcE2Z4Q&amp;amp;q=http://info.vmware.com/content/GLP_VMwareVirtualizationProducts%3Furlcode%3DPaidSearch_Google_AMER-US_AMER-US_VI_Hero_VMware_Search_VMwareVirtualizationProducts%26src%3DPaidSearch_Google_AMER-US_AMER-US_VI_Hero_VMware_Search_VMwareVirtualizationProducts%26ossrc%3DPaidSearch_Google_AMER-US_AMER-US_VI_Hero_VMware_Search_VMwareVirtualizationProducts%26CMP%3DKNC-google%26HBX_OU%3D50%26HBX_PK%3DVMwareVirtualizationProducts&#34;&gt;VMWare &lt;/a&gt;o &lt;a href=&#34;http://www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt;, o sea, que no tenéis que quemar ningún cd y reiniciar vuestro ordenador.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://code.google.com/p/live-android/wiki/howtouse&#34;&gt;Aquí&lt;/a&gt; tenéis los pasos a seguir.&#xA;Una pequeña nota para aquellos usuarios de Windows, para unir los trozos de la imagen también podéis usar copy /b fichero1+fichero2+.. fichero.iso&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fedora 9, tu escritorio Linux en un disco usb</title>
+				<link>https://www.cyberhades.com/2008/05/24/fedora-9-tu-escritorio-linux-en-un-disco-usb/</link>
+				<pubDate>Sat, 24 May 2008 12:34:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/05/24/fedora-9-tu-escritorio-linux-en-un-disco-usb/</guid>
+				<description>&lt;img class=&#34;center&#34; style=&#34;display: block; float: none;&#34; src=&#34;http://lifehacker.com/assets/resources/2008/05/liveusb1.jpg&#34; alt=&#34;&#34; width=&#34;419&#34; height=&#34;194&#34; /&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/391067/fedora-9-puts-your-desktop-on-a-usb-drive&#34;&gt;&#xA;&lt;a href=&#34;http://lifehacker.com/391067/fedora-9-puts-your-desktop-on-a-usb-drive&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://lifehacker.com/391067/fedora-9-puts-your-desktop-on-a-usb-drive&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya sabemos que existen muchas aplicaciones que permiten crear discos usb que arranca con una edición &amp;ldquo;live&amp;rdquo; tanto de Linux como de XP.&lt;/p&gt;&#xA;&lt;p&gt;La razón de comentar esta versión de Fedora es básicamente porque es una de las que más nos gustan (junto con Ubuntu) y porque esta opción viene ya incluida como una opción más a la hora de instalarlo. De todas formas en este enlace puedes encontrar directamente la aplicación que lo realiza &amp;ldquo;Fedora&amp;rsquo;s live usb-creator&amp;rdquo; (desde Windows)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

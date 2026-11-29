@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Modelo B on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/modelo-b/</link>
+		<description>Recent content in Modelo B on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Dec 2015 03:51:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/modelo-b/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Batería portable Lumsing, compañera perfecta para tu Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2015/12/11/bateria-portable-lumsing-companera-perfecta-para-tu-raspberry-pi/</link>
+				<pubDate>Fri, 11 Dec 2015 03:51:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/12/11/bateria-portable-lumsing-companera-perfecta-para-tu-raspberry-pi/</guid>
+				<description>&lt;a title=&#34;20151204_133518.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151204_133518jpg_23665327195_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/20151204_133518jpg_23665327195_o_opt.jpg&#34; alt=&#34;20151204_133518.jpg&#34; width=&#34;424&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Los que seguís el blog, ya habréis leído sobre varios &lt;a href=&#34;http://www.cyberhades.com/category/cyberlab/&#34;&gt;proyectos&lt;/a&gt; que hemos hecho usando Raspberry Pi. Concretamente, con el último proyecto que publicamos, ese del &lt;a href=&#34;http://www.cyberhades.com/2015/04/21/termometro-para-barbacoa-ahumador-horno-con-raspberry-pi/&#34;&gt;termómetro usando un par térmico&lt;/a&gt;, cuando me lo llevé a casa de un amigo para usarlo, nos encontramos con un problema: la alimentación. Este amigo mío tenía la barbacoa en el patio de la casa en el cual no había un enchufe cerca, con lo que tuvimos que hacer malabares, además de encontrar un alargador de corriente para finalmente poder usarlo. En ese momento empecé a masticar la idea de conectarle una batería externa al Raspberry Pi. La pregunta del millón: ¿Cuánta autonomía tendría?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

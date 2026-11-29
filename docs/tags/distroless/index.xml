@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Distroless on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/distroless/</link>
+		<description>Recent content in Distroless on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 20 Aug 2018 19:32:47 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/distroless/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Imágenes Docker Sin Sistema</title>
+				<link>https://www.cyberhades.com/2018/08/20/im%C3%A1genes-docker-sin-sistema/</link>
+				<pubDate>Mon, 20 Aug 2018 19:32:47 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2018/08/20/im%C3%A1genes-docker-sin-sistema/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dockerpng_42356444750_o_opt.png&#34; alt=&#34;Docker&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Docker*&lt;/center&gt;&#xA;&lt;p&gt;Una de las buenas prácticas a la hora de crear imágenes en Docker es hacer que estas sean lo más pequeñsa, en tamaño, posible.&lt;/p&gt;&#xA;&lt;p&gt;Por popularidad, &#xA;&lt;a href=&#34;https://hub.docker.com/_/alpine/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Alpine&#xA;&lt;/a&gt; es la distribuciión Linux preferida a la hora de crear imágenes de tamaño reducido (poco menos de 5MB), a menos que, por requerimientos de certificacion o algún otro motivo, sea necesario usar alguna distribución &lt;em&gt;certificada&lt;/em&gt; en particular, algo común en el entorno empresarial y gubernamental.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

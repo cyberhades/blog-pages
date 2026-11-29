@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>VPN on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/vpn/</link>
+		<description>Recent content in VPN on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 04 Nov 2010 13:42:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/vpn/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Herramientas para crear tu propia red local desde Internet usando VPN</title>
+				<link>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</link>
+				<pubDate>Thu, 04 Nov 2010 13:42:07 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/04/herramientas-para-crear-tu-propia-red-local-desde-internet-con-vpn/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;xbox-router2 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xbox-router2_5145793448_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xbox-router2_5145793448_o_opt.jpg&#34; alt=&#34;xbox-router2&#34; width=&#34;433&#34; height=&#34;291&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;(Foto vista en &lt;a href=&#34;http://www.vidaextra.com/xbox-360/crea-tu-propio-adaptador-wireless-para-xbox360-y-olvidate-de-cables&#34;&gt;VidaExtra&lt;/a&gt;)&lt;/p&gt;&#xA;Llevamos tiempo NOP y yo pensando la forma óptima de jugar desde Internet pero en modo red local con nuestras Xbox (sin tener que usar el Xbox Live). Lo tenemos claro, sólo hay que crear una &lt;a href=&#34;http://es.wikipedia.org/wiki/Red_privada_virtual&#34;&gt;VPN&lt;/a&gt; y montar nuestra propia red. Por supuesto &lt;strong&gt;no sólo vale para Xbox&lt;/strong&gt;, también podrías jugar desde cualquier plataforma que tenga opción de jugar por red local. Pero además, &lt;strong&gt;no sólo es para jugar&lt;/strong&gt;, podrías &lt;span style=&#34;text-decoration: underline;&#34;&gt;compartir archivos&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;hacer streaming de video ó musica&lt;/span&gt;, &lt;span style=&#34;text-decoration: underline;&#34;&gt;imprimir&lt;/span&gt; en cualquier impresora conectada en la red, etc  ...&#xA;&lt;p&gt;&lt;strong&gt;Hay dos formas&lt;/strong&gt;, puedes &lt;strong&gt;configurar los routers&lt;/strong&gt; (ya pondremos una entrada próximamente) para crear la VPN (es la mejor opción, pero es más compleja y además depende también del hardware) y la otra es &lt;strong&gt;usar una de estas tres herramientas&lt;/strong&gt; (hay más, hemos seleccionado estas tres por su sencillez de instalación y gestión) instaladas en un PC con Linux o Windows (sólo para el servidor, luego &lt;span style=&#34;text-decoration: underline;&#34;&gt;no importa la plataforma que conectes a la red tanto de ordenadores como de consolas ó incluso reproductores multimedia&lt;/span&gt;).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Windows 7 DirectAccess</title>
+				<link>https://www.cyberhades.com/2009/02/04/windows-7-directaccess/</link>
+				<pubDate>Wed, 04 Feb 2009 19:37:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/04/windows-7-directaccess/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/windows7.jpg&#34; alt=&#34;windows7.jpg&#34; width=&#34;247&#34; height=&#34;133&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;&lt;p&gt;DirectAccess es una nueva característica de Windows 7 y Windows 2008 Server R2. El funcionamiento es el mismo que una &lt;a href=&#34;http://es.wikipedia.org/wiki/Red_privada_virtual&#34;&gt;VPN&lt;/a&gt;, poder crear conexiones seguras por Internet para poder conectarte a tu lugar de trabajo. La diferencia principal es que DirectAccess funciona sin necesidad de intervención del usuario, es transparente.&lt;/p&gt;&#xA;&lt;p&gt;Requerimientos:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;El servidor de DirectAccess se debe de ejecutar en Windows Server 2008 R2&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Los clientes DirectAccess, con Windows 7&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Dos tarjetas de red para los servidores DirectAccess&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Directorio Activo&lt;/li&gt;&#xA;&#x9;&lt;li&gt;IPv6&lt;/li&gt;&#xA;&#x9;&lt;li&gt;PKI (Public Key Infrastructure)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Ventajas:&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;El usuario no tiene que establecer la conexión&lt;/li&gt;&#xA;&#x9;&lt;li&gt;No tiene que reconectar en caso de corte de conexión a Internet&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Las políticas de grupo de aplicacan antes de que el usuario se logee&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Trabaja sin problemas con &lt;a href=&#34;http://4sysops.com/archives/windows-server-2008-network-access-protection-nap-essentials/&#34;&gt;NAP (Network Access Protection)&lt;/a&gt; y NAC (Network Access Control)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Encriptación con &lt;a href=&#34;http://es.wikipedia.org/wiki/IPsec&#34;&gt;IPsec&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Puedes ver un resúmen técnico &lt;a href=&#34;http://www.microsoft.com/downloads/details.aspx?FamilyID=D8EB248B-8BF7-4798-A1D1-04D37F2E013C&amp;amp;displaylang=en&#34;&gt;aquí&lt;/a&gt;.&#xA;&lt;p&gt;Visto en:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

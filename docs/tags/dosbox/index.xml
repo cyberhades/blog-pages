@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dosbox on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dosbox/</link>
+		<description>Recent content in Dosbox on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 18 May 2010 03:34:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dosbox/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Android, iPhone, Symbian, Windows Mobile... Windows 3.11</title>
+				<link>https://www.cyberhades.com/2010/05/18/android-iphone-symbian-windows-mobile-windows-3-11/</link>
+				<pubDate>Tue, 18 May 2010 03:34:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/18/android-iphone-symbian-windows-mobile-windows-3-11/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13827  aligncenter&#34; title=&#34;4613954806_611bb59774_b_d&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/4613954806_611bb59774_b_d.jpg&#34; alt=&#34;&#34; width=&#34;512&#34; height=&#34;384&#34; /&gt;&lt;/p&gt;&#xA;¿Quién quiere un iPhone o un terminal con Android o Symbian, Blackberry, Windows Mobile...? ¡Windows 3.11! Eso es lo último.&#xA;&lt;p&gt;En el siguiente vídeo podemos ver un Nexus One (teléfono de Google) corriendo Windows 3.11 usando &lt;a href=&#34;http://code.google.com/p/adosbox/&#34;&gt;aDosBox&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;aDosBox es una implementación de &lt;a href=&#34;http://www.dosbox.com/wiki/Main_Page&#34;&gt;DosBox&lt;/a&gt; para Android. DosBox es un emulador x86 completo (sonido, gráficos, ratón, módem, etc) que hace posible la ejecución de juegos y otros programas basados en el DOS de Microsoft, MS-DOS.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

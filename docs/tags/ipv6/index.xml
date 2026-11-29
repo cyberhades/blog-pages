@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>IPV6 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ipv6/</link>
+		<description>Recent content in IPV6 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Feb 2011 11:20:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ipv6/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>IPv6 Infographics</title>
+				<link>https://www.cyberhades.com/2011/02/10/ipv6-infographics/</link>
+				<pubDate>Thu, 10 Feb 2011 11:20:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/10/ipv6-infographics/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;IPv6_infographics.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ipv6_infographicspng_5432148895_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ipv6_infographicspng_5432148895_o_opt.png&#34; alt=&#34;IPv6_infographics.png&#34; width=&#34;315&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Haz click en la imagen para verla más grande.&#xA;&lt;p&gt;&lt;a href=&#34;http://www.focus.com/images/view/49504/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IPV6 tutoriales, podcasts y documentación</title>
+				<link>https://www.cyberhades.com/2008/01/08/ipv6-tutoriales-podcasts-y-documentacion/</link>
+				<pubDate>Tue, 08 Jan 2008 21:59:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/01/08/ipv6-tutoriales-podcasts-y-documentacion/</guid>
+				<description>&lt;div&gt;No voy a explicar qué es el IPV6 porque existen páginas y podcasts que lo explican perfectamente, sólo voy a dar una pequeña introdución.&lt;/div&gt;&#xA;&lt;div&gt;Actualmente usamos IPV4 que son las actuales direcciones &lt;a href=&#34;http://es.wikipedia.org/wiki/Direcci%C3%B3n_IP&#34;&gt;IP&lt;/a&gt; del tipo clase A, B, C, D y (E) como por ejemplo: &lt;span style=&#34;color: #000099;&#34;&gt;&lt;strong&gt;192.168.1.2&lt;/strong&gt;&lt;/span&gt; ó &lt;strong&gt;&lt;span style=&#34;color: #000099;&#34;&gt;80.34.23.12&lt;/span&gt;&lt;/strong&gt; ... &lt;a href=&#34;http://bp3.blogger.com/_KIHzJgNGZN0/R4PZ5Hi6UXI/AAAAAAAAAhQ/yrEcxRvNQfU/s1600-h/IPv6_ready_logo_phase1.png&#34;&gt;&lt;img id=&#34;BLOGGER_PHOTO_ID_5153201973943226738&#34; style=&#34;FLOAT: left; MARGIN: 0px 10px 10px 0px; CURSOR: hand&#34; src=&#34;http://bp3.blogger.com/_KIHzJgNGZN0/R4PZ5Hi6UXI/AAAAAAAAAhQ/yrEcxRvNQfU/s200/IPv6_ready_logo_phase1.png&#34; border=&#34;0&#34; alt=&#34;&#34; /&gt;&lt;/a&gt;etc. Son direcionamientos de 32 bits (4 bytes) . Esto se está quedando corto y pronto necesitaremos más direcciones IP (en los próximos 2 años nos quedaremos sin IP libres). En IPV6 son de 128 bits, y cambia el formato ahora se escriben: &lt;span style=&#34;color: #993300;&#34;&gt;&lt;strong&gt;2001:0db8:85a3:08d3:1319:8a2e:0370:7334 &lt;/strong&gt;&lt;span style=&#34;color: #000000;&#34;&gt;, ocho grupos de dígitos &lt;a href=&#34;http://es.wikipedia.org/wiki/Hexadecimal&#34;&gt;hexadecimales&lt;/a&gt;. Con IPV4 podemos crear hasta &lt;em&gt;&lt;strong&gt;4.294.967.296 (2^32)&lt;/strong&gt;&lt;/em&gt; direcciones IP, y con la IPV6 podemos hasta &lt;strong&gt;&lt;em&gt;340.282.366.920.938.463.463.374.607.431.768.211.456 (2128 ó 340 &lt;/em&gt;&lt;/strong&gt;&lt;a title=&#34;Prefijos del SI&#34; href=&#34;http://es.wikipedia.org/wiki/Prefijos_del_SI&#34;&gt;&lt;strong&gt;&lt;em&gt;sextillones&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;) &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;span style=&#34;color: #993300;&#34;&gt;&lt;span style=&#34;color: #000000;&#34;&gt;Si te interesa el tema, ahora te recomiendo que leas y escuches lo siguiente:&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;span style=&#34;color: #993300;&#34;&gt;&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;em&gt;&lt;strong&gt;Podcasts:&lt;/strong&gt;&lt;/em&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;span style=&#34;color: #993300;&#34;&gt;&lt;span style=&#34;color: #000000;&#34;&gt;Magnífica explicación desde el &#34;&lt;a href=&#34;http://elgeekerrante.com/&#34;&gt;El Geek Errante&lt;/a&gt;&#34; sobre IPV6, explicado a un nivel de iniciación y luego más avanzado. Muy recomendable (podcast número 26).&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;a href=&#34;http://elgeekerrante.com/ege-podcast-ep26/&#34;&gt;http://elgeekerrante.com/ege-podcast-ep26/&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;strong&gt;&lt;em&gt;Recursos Web:&lt;/em&gt;&lt;/strong&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;strong&gt;&lt;em&gt;&lt;/em&gt;&lt;/strong&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/Ipv6&#34;&gt;http://es.wikipedia.org/wiki/Ipv6&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;a href=&#34;http://www.consulintel.es/Html/ForoIPv6/Documentos/Tutorial%20de%20IPv6.pdf&#34;&gt;http://www.consulintel.es/Html/ForoIPv6/Documentos/Tutorial%20de%20IPv6.pdf&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div&gt;&lt;a href=&#34;http://www.ipv6.org/&#34;&gt;http://www.ipv6.org/&lt;/a&gt;&lt;/div&gt;&#xA;&lt;div class=&#34;blogger-post-footer&#34;&gt;www.cyberhades.com&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Formato on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/formato/</link>
+		<description>Recent content in Formato on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 22 Dec 2016 03:36:18 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/formato/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Definiendo estructuras de datos desconocidas</title>
+				<link>https://www.cyberhades.com/2016/12/22/definiendo-estructuras-de-datos-desconocidas/</link>
+				<pubDate>Thu, 22 Dec 2016 03:36:18 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/12/22/definiendo-estructuras-de-datos-desconocidas/</guid>
+				<description>&lt;a title=&#34;kaitai_srtuct.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kaitai_srtuctpng_31794843605_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/kaitai_srtuctpng_31794843605_o_opt.png&#34; alt=&#34;kaitai_srtuct.png&#34; width=&#34;500&#34; height=&#34;208&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Cuando tenemos que enfrentarnos a ficheros binarios del tipo ELF, PE, etc, o cualquier otro tipo de fichero cuya estructura es conocida, es &amp;ldquo;relativamente fácil&amp;rdquo; extraer mucha información sobre los mismos. Cuando tenemos que lidiar con ficheros o simplemente datos binarios (paquetes de datos de red, datos en memoria, etc) cuya estructura es desconocida, es prácticamente imposible extraer información útil, a menos que le demos forma a los datos de forma que tenga sentido.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Estructura interna del Portable Executable</title>
+				<link>https://www.cyberhades.com/2013/07/30/estructura-interna-del-portable-executable/</link>
+				<pubDate>Tue, 30 Jul 2013 11:00:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/07/30/estructura-interna-del-portable-executable/</guid>
+				<description>&lt;a title=&#34;index.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/indexjpeg_9398485458_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;index.jpeg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/indexjpeg_9398485458_o_opt.jpg&#34; width=&#34;274&#34; height=&#34;184&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Hace algún tiempo publicamos una &lt;a href=&#34;http://www.cyberhades.com/2012/05/04/estructura-interna-del-pe-portable-executable/&#34;&gt;entrada&lt;/a&gt; con un magnífico diagrama de la estructura interna de los ficheros ejecutables de Windows conocidos como PE o Portable Executable.&lt;/p&gt;&#xA;&lt;p&gt;Pues este diagrama a sufrido varios cambios a lo largo del tiempo y hay una nueva versión disponible (PE102):&lt;/p&gt;&#xA;&lt;iframe src=&#34;http://imgur.com/a/xTUyC/embed&#34; height=&#34;550&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;&#xA;&lt;p&gt;Su autor &lt;a href=&#34;http://code.google.com/p/corkami/&#34;&gt;Ange Albertini (corkami)&lt;/a&gt;, sitio con muy buena información por cierto, ya está trabajando en una versión de ficheros ELF (Executable and Linkable Format) normalmente el formato ejecutable por defecto en distribuciones *nix:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Archivo de formatos de fichero</title>
+				<link>https://www.cyberhades.com/2013/05/29/archivos-de-formatos-de-fichero/</link>
+				<pubDate>Wed, 29 May 2013 02:44:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/05/29/archivos-de-formatos-de-fichero/</guid>
+				<description>&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/standardspng_8873806364_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/standardspng_8873806364_o_opt.png&#34; /&gt;&#xA;&lt;/a&gt;&#xA;&lt;p&gt;El mantener un sitio web con todos los distintos formatos de ficheros es una tarea casi imposible. Hay muchos sitios que empezaron a recopilar dicha información, pero que al final se han ido quedando algo obsoletos porque dejaron de mantenerse.&lt;/p&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://fileformats.archiveteam.org/wiki/Main_Page&#34;&gt;wiki File Formats&lt;/a&gt; es un nuevo intento de no sólo recopilar los formatos de ficheros actuales, sino los que ya están obsoletos o en desuso, con el fin de crear un archivo que quede para la posteridad con dicha información.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Estructura interna del PE (Portable Executable)</title>
+				<link>https://www.cyberhades.com/2012/05/04/estructura-interna-del-pe-portable-executable/</link>
+				<pubDate>Fri, 04 May 2012 03:06:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/04/estructura-interna-del-pe-portable-executable/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pe101-previewjpg_6994545732_o_opt.jpg&#34; alt=&#34;imagen entrada&#34; /&gt;&#xA;&lt;p&gt;En la gran web de &lt;a href=&#34;http://code.google.com/p/corkami/&#34;&gt;corkami&lt;/a&gt; han creado un &lt;a href=&#34;http://code.google.com/p/corkami/wiki/PE101?show=content&#34;&gt;esquema&lt;/a&gt; muy bueno sobre el formato de los ficheros &lt;a href=&#34;http://en.wikipedia.org/wiki/Portable_Executable&#34;&gt;PE (Portable Executable)&lt;/a&gt; de Windows. Resaltan las secciones más interesantes del mismo, mostrando el volcado ASCII, el nombre del campo correspondiente, su valor hexadecimal y una pequeña explicación de dicho campo.&#xA;También muestran las tablas se secciones más importantes, pero no sólo han recogido información interna del PE, sino que además muestran de forma simple los pasos del proceso de carga de estos ficheros en memoria.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Historia del formato de vídeo digital (Infografía)</title>
+				<link>https://www.cyberhades.com/2012/04/29/historia-del-formato-de-video-digital-infografia/</link>
+				<pubDate>Sun, 29 Apr 2012 20:53:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/29/historia-del-formato-de-video-digital-infografia/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;history-of-file-formats-large.jpg by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/history-of-file-formats-largejpg_6979479276_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/history-of-file-formats-largejpg_6979479276_o_opt.jpg&#34; alt=&#34;history-of-file-formats-large.jpg&#34; width=&#34;542&#34; height=&#34;1684&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.makeuseof.com/tag/infographic-history-video-file-formats/&#34;&gt;Fuente&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Analizando el formato GIF, a fondo</title>
+				<link>https://www.cyberhades.com/2011/11/24/analizando-el-formato-gif-a-fondo/</link>
+				<pubDate>Thu, 24 Nov 2011 21:01:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/11/24/analizando-el-formato-gif-a-fondo/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;gif_file_stream by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gif_file_stream_6396106007_o_opt.gif&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gif_file_stream_6396106007_o_opt.gif&#34; alt=&#34;gif_file_stream&#34; width=&#34;620&#34; height=&#34;181&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En &lt;a href=&#34;http://matthewflickinger.com/lab/whatsinagif/bits_and_bytes.asp&#34;&gt;este artículo&lt;/a&gt; puedes encontrar un gran análisis a fondo del &lt;strong&gt;formato de imágen &lt;a href=&#34;http://es.wikipedia.org/wiki/Graphics_Interchange_Format&#34;&gt;GIF&lt;/a&gt;.&lt;/strong&gt; Toda la explicación se complemente con un GIF de ejemplo donde se explican todos sus bytes uno por uno.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Básicamente, &lt;strong&gt;un GIF está formado por diferentes bloques de datos y todos con una misma estructura&lt;/strong&gt;. Luego estos bloques se repiten hasta llegar al final del fichero (trailer). Echa un vistazo al diagrama que encabeza este post donde se muestra perfectamente dicha estructura de bloques repetitiva.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>77 superheroes en formato minimalista (representados como rectángulos)</title>
+				<link>https://www.cyberhades.com/2010/11/26/77-superheroes-en-formato-minimalista-representados-como-rectangulos/</link>
+				<pubDate>Fri, 26 Nov 2010 21:06:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/26/77-superheroes-en-formato-minimalista-representados-como-rectangulos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;shminimal by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shminimal_5209324709_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shminimal_5209324709_o_opt.jpg&#34; alt=&#34;shminimal&#34; width=&#34;397&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Creados por el artista &lt;strong&gt;Fabian Glez&lt;/strong&gt;.&#xA;&lt;p&gt;¿Eres capaz de identificarlos a todos? (respuesta &lt;a href=&#34;http://www.flickr.com/photos/39576416@N07/4669996518/&#34;&gt;aquí&lt;/a&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://io9.com/5698649/77-superheroes-represented-as-minimalist-rectangles&#34;&gt;io9&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

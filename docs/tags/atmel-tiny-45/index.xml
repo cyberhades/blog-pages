@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Atmel Tiny 45 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/atmel-tiny-45/</link>
+		<description>Recent content in Atmel Tiny 45 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Mar 2010 12:00:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/atmel-tiny-45/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo hacer un pequeño osciloscopio USB por 5€</title>
+				<link>https://www.cyberhades.com/2010/03/07/como-hacer-un-pequeno-osciloscopio-usb-por-5e/</link>
+				<pubDate>Sun, 07 Mar 2010 12:00:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/07/como-hacer-un-pequeno-osciloscopio-usb-por-5e/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/usb_adc.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-12568 aligncenter&#34; title=&#34;usb_adc&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/usb_adc.jpg&#34; alt=&#34;&#34; width=&#34;320&#34; height=&#34;126&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Usa un &lt;a href=&#34;http://www.atmel.com/dyn/products/product_card.asp?PN=ATtiny45&#34;&gt;Atmel Tiny45&lt;/a&gt;, &lt;strong&gt;tiene dos entradas analógicas y suministra 5V desde los cuatro pines que tiene a la derecha&lt;/strong&gt;. No lleva oscilador, &lt;strong&gt;el software sincroniza con los 16.5Mhz  del reloj del USB&lt;/strong&gt;. El&lt;a href=&#34;http://www.filefactory.com/file/5e5753/n/firmwarev3_zip&#34;&gt; firmware &lt;/a&gt;en el Tiny45 está escrito en C y compilado con Winavr.  La aplicación para visualizar la información, está hecho en &lt;a href=&#34;http://es.wikipedia.org/wiki/Microsoft_Visual_Studio&#34;&gt;&lt;em&gt;Visual Studio 2005&lt;/em&gt; &lt;/a&gt;y puedes descargar el código&lt;a href=&#34;http://www.reality.be/elo/labos3/files/usb-scope.zip&#34;&gt; aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/attiny45_usb_oscilloscope.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-12570&#34; title=&#34;attiny45_usb_oscilloscope&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/attiny45_usb_oscilloscope.jpg&#34; alt=&#34;&#34; width=&#34;345&#34; height=&#34;269&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/usb_breadboardp.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

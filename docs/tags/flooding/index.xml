@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Flooding on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/flooding/</link>
+		<description>Recent content in Flooding on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 29 Oct 2010 12:49:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/flooding/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Y el buen pastor tiene que matar a la oveja</title>
+				<link>https://www.cyberhades.com/2010/10/29/y-el-buen-pastor-tiene-que-matar-a-la-oveja/</link>
+				<pubDate>Fri, 29 Oct 2010 12:49:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/29/y-el-buen-pastor-tiene-que-matar-a-la-oveja/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;clip_image003 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/clip_image003_5125255113_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/clip_image003_5125255113_o_opt.jpg&#34; alt=&#34;clip_image003&#34; width=&#34;350&#34; height=&#34;326&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Ya hemos hablado de &lt;a href=&#34;http://www.cyberhades.com/2010/10/25/robo-de-sesiones-web-a-golpe-de-raton/&#34;&gt;Firesheep&lt;/a&gt; y de una &lt;a href=&#34;http://www.cyberhades.com/2010/10/27/i-browsed-twitter-insecurely-on-a-public-network-and-all-i-got-was-this-lousy-tweet-httpjonty-co-ukidiocy-what/&#34;&gt;replica&lt;/a&gt; de dicha aplicación, pero después del revuelo que se ha montado, claro el pastor del rebaño tenía que hacer algo.&#xA;&lt;p&gt;&lt;a href=&#34;http://notendur.hi.is/~gas15/FireShepherd/&#34;&gt;FireShepherd&lt;/a&gt; es una aplicación &lt;a href=&#34;http://notendur.hi.is/~gas15/FireShepherd/FireShepherd.cpp&#34;&gt;escrita&lt;/a&gt; en C++ que lo que hace es inundar la red en la que estás, con cookies falsas. Según el autor del mismo, éste mata a Firesheep. Viendo las cookies que genera, seguramente produzca algún error en Firesheep que hace que éste se cuelgue. Este es un ejemplo de la cookie que genera:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

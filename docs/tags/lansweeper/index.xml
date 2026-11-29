@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lansweeper on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/lansweeper/</link>
+		<description>Recent content in Lansweeper on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 14 May 2009 15:39:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/lansweeper/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lansweeper, herramienta para inventario de software y hardware gratuita</title>
+				<link>https://www.cyberhades.com/2009/05/14/lansweeper-herramienta-para-inventario-de-software-y-hardware-gratuita/</link>
+				<pubDate>Thu, 14 May 2009 15:39:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/05/14/lansweeper-herramienta-para-inventario-de-software-y-hardware-gratuita/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-6258  aligncenter&#34; title=&#34;lansweeper&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/lansweeper.jpg&#34; alt=&#34;lansweeper&#34; width=&#34;448&#34; height=&#34;322&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Windows&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esta herramienta administrativa te permite crear un inventario de software y hardware de un equipo en el momento que un usuario hace &lt;strong&gt;logon, &lt;/strong&gt;introduciendo una simple línea de código en el script de inicio de sesión.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Características:&lt;/span&gt;&lt;/p&gt;&#xA;&lt;ul style=&#34;text-align: justify;&#34;&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Datos del usuario, fotos, grupos, número de logons, … &lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Toda la información del hardware&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Todo el software instalado, parches y licencias&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Toda la información sobre la configuración del equipo&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Toda la información sobre la configuración del Windows&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Todo los usuarios del Directorio Activo y el detalle de sus equipos&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Todos los procesos en ejecución&lt;/span&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;span style=&#34;text-decoration: underline;&#34;&gt;Las entradas de registro que configures&lt;/span&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Y bastante más.&#xA;&lt;p&gt;Para descargarla:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Indroduccion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/indroduccion/</link>
+		<description>Recent content in Indroduccion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 24 Apr 2015 01:57:31 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/indroduccion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Beginner’s Guide to IDAPython</title>
+				<link>https://www.cyberhades.com/2015/04/24/the-beginners-guide-to-idapython/</link>
+				<pubDate>Fri, 24 Apr 2015 01:57:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/04/24/the-beginners-guide-to-idapython/</guid>
+				<description>&lt;a title=&#34;idapython.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/idapythonjpg_17248418992_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/idapythonjpg_17248418992_o_opt.jpg&#34; alt=&#34;idapython.jpg&#34; width=&#34;500&#34; height=&#34;368&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;The Beginner’s Guide to IDAPython es un libro electrónico que te puedes &lt;a href=&#34;https://leanpub.com/IDAPython-Book&#34;&gt;descargar&lt;/a&gt; en formato PDF y de forma totalmente gratuita, aunque se recomienda que dones algo de dinero, al menos si te vas a beneficiar de forma profesional.&lt;/p&gt;&#xA;&lt;p&gt;El libro como bien dice el título, trata sobre &lt;a href=&#34;https://code.google.com/p/idapython/&#34;&gt;IDAPython&lt;/a&gt;, un &lt;em&gt;plugin&lt;/em&gt; para &lt;a href=&#34;https://www.hex-rays.com/products/ida/&#34;&gt;IDA Pro&lt;/a&gt; que nos permite integrar scripts en python dentro del mismo y contiene un gran número de ejemplos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

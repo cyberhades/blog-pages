@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gamecube on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gamecube/</link>
+		<description>Recent content in Gamecube on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 15 Jul 2008 22:10:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gamecube/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Primer emulador de Wii / Gamecube para PC</title>
+				<link>https://www.cyberhades.com/2008/07/15/primer-emulador-de-wii-gamecube-para-pc/</link>
+				<pubDate>Tue, 15 Jul 2008 22:10:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/07/15/primer-emulador-de-wii-gamecube-para-pc/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/dolphin.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-570&#34; title=&#34;dolphin&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/dolphin-300x265.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;265&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;De momento sólo puedes ejecutar algunas intros pero el código fuente está liberado, así que seguro dentro de poco empezaremos a ver avances.&lt;/p&gt;&#xA;&lt;p&gt;Está basado en &lt;a href=&#34;http://es.wikipedia.org/wiki/Dolphin_(emulador)&#34;&gt;Dolphin&lt;/a&gt;, conocido emulador de &lt;a href=&#34;http://es.wikipedia.org/wiki/Gamecube&#34;&gt;GameCube&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.elotrolado.net/noticia_primer-emulador-de-wii-para-pc_14897&#34;&gt;&#xA;&lt;a href=&#34;http://www.elotrolado.net/noticia_primer-emulador-de-wii-para-pc_14897&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://www.elotrolado.net/noticia_primer-emulador-de-wii-para-pc_14897&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

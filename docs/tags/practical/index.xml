@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Practical on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/practical/</link>
+		<description>Recent content in Practical on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 15 May 2016 15:05:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/practical/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kit de herramientas usadas en el libro Practical Malware Analysis</title>
+				<link>https://www.cyberhades.com/2016/05/15/kit-de-herramientas-usadas-en-el-libro-practical-malware-analysis/</link>
+				<pubDate>Sun, 15 May 2016 15:05:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/05/15/kit-de-herramientas-usadas-en-el-libro-practical-malware-analysis/</guid>
+				<description>&lt;a title=&#34;pma.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pmajpeg_26754323350_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pmajpeg_26754323350_o_opt.jpg&#34; alt=&#34;pma.jpeg&#34; width=&#34;378&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;Uno de mis libros favoritos de mi pequeña colección es el &lt;a href=&#34;https://www.nostarch.com/malware&#34;&gt;Practical Malware Analysis&lt;/a&gt;. El contenido del mismo y la forma en que se explican los conceptos es excepcional.&#xA;&lt;p&gt;Dicho libro también viene con varias prácticas (con malware real), las cuales te puedes descargar desde la web de apoyo al mismo: &lt;a href=&#34;https://practicalmalwareanalysis.com/labs/&#34;&gt;&#xA;&lt;a href=&#34;https://practicalmalwareanalysis.com/labs/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   https://practicalmalwareanalysis.com/labs/&#xA;&lt;/a&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Por supuesto para llevar a cabo las prácticas y a través del contenido del libro se usan y discuten una gran número de herramientas. La número de herramientas aparecida no es pequeña y prácticamente todas son gratuitas (algunas con opción de pago). Aunque en el libro aparecen enlaces a las mismas, algunos enlaces están rotos o han cambiado.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

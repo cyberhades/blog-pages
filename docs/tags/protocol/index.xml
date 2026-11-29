@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Protocol on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/protocol/</link>
+		<description>Recent content in Protocol on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 19 Oct 2010 02:47:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/protocol/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>HTCPCP/1.0 - rfc2324</title>
+				<link>https://www.cyberhades.com/2010/10/19/htcpcp1-0-rfc2324/</link>
+				<pubDate>Tue, 19 Oct 2010 02:47:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/19/htcpcp1-0-rfc2324/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;coffe_pot_internet by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/coffe_pot_internet_5095533096_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/coffe_pot_internet_5095533096_o_opt.jpg&#34; alt=&#34;coffe_pot_internet&#34; width=&#34;500&#34; height=&#34;331&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;¿Conocías este protocolo, HTCPCP? Hyper Text Coffee Pot Control Protocol. Es un protocolo definido para el control de cafeteras conectadas en red. Como bien dicen en su &lt;a href=&#34;http://tools.ietf.org/html/rfc2324&#34;&gt;web&lt;/a&gt;, esto no es ningún estándar. Éste está basado, o mejor dicho funciona sobre &lt;a href=&#34;http://tools.ietf.org/html/rfc2068&#34;&gt;HTTP 1.1&lt;/a&gt;. Básicamente añade algunos métodos nuevos (BREW, GET, PROPFIND y WHEN) al HTTP, así como campos de cabecera (Safe y Accept-Additions) y códigos de retorno (406 Not Acceptable, 418 I&#39;m a teapot).&#xA;&lt;p&gt;El formato de la URL sería:&#xA;coffee-url  =  coffee-scheme &amp;ldquo;:&amp;rdquo; [ &amp;ldquo;//&amp;rdquo; host ] [&amp;quot;/&amp;quot; pot-designator ] [&amp;quot;?&amp;quot; additions-list ]&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

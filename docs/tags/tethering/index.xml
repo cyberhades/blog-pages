@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tethering on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tethering/</link>
+		<description>Recent content in Tethering on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 25 May 2010 14:39:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tethering/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Froyo, Android 2.2</title>
+				<link>https://www.cyberhades.com/2010/05/25/froyo-android-2-2/</link>
+				<pubDate>Tue, 25 May 2010 14:39:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/25/froyo-android-2-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13971  aligncenter&#34; title=&#34;froyo340x_01-dock&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/froyo340x_01-dock.jpg&#34; alt=&#34;&#34; width=&#34;340&#34; height=&#34;567&#34; /&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://developer.android.com/sdk/android-2.2.html&#34;&gt;Froyo&lt;/a&gt; es el nombre en clave de la última versión del sistema operativo para móviles Android. En ésta, su versión 2.2, han añadido cosas muy interesantes como el Tethering. En la web de lifehacker han publicado un &lt;a href=&#34;http://lifehacker.com/5545923/android-22-screenshots-our-favorite-features-in-froyo&#34;&gt;artículo&lt;/a&gt; dónde comentan las características más destacables de este release y que a continuación paso a enumerar las más interesantes desde mi punto de vista.&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Tethering en el sistema. Lo que nos permite poner el terminal en modo punto de acceso, de forma que conectándonos a través de la red inalámbrica o USB podemos usar la conectividad 3g del móvil para navegar por internet.&lt;/li&gt;&#xA;&lt;li&gt;Soporte de Flash.&lt;/li&gt;&#xA;&lt;li&gt;Mejor control sobre la cámara.&lt;/li&gt;&#xA;&lt;li&gt;Mejoras en el administrador de aplicaciones, gmail, etc.&lt;/li&gt;&#xA;&lt;li&gt;Mejoras en algunos controles del sistema.&lt;/li&gt;&#xA;&lt;li&gt;Incremento de la ejecución javascript en el navegador.&lt;/li&gt;&#xA;&lt;li&gt;Integración con Microsoft Exchange. Muy interesante para el mercado empresarial.&lt;/li&gt;&#xA;&lt;li&gt;Integración de cuentas de twitter, facebook&amp;hellip; en los contactos.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

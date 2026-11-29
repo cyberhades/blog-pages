@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>ADRD on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/adrd/</link>
+		<description>Recent content in ADRD on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 15 Feb 2011 15:16:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/adrd/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ADRD, otro troyano para Android</title>
+				<link>https://www.cyberhades.com/2011/02/15/adrd-otro-troyano-para-android/</link>
+				<pubDate>Tue, 15 Feb 2011 15:16:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/15/adrd-otro-troyano-para-android/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;android_trojan.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_trojanjpeg_5448213768_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android_trojanjpeg_5448213768_o_opt.jpg&#34; alt=&#34;android_trojan.jpeg&#34; width=&#34;239&#34; height=&#34;211&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;AegisLab ha encontrado otro troyano para Android que actualmente está vivito y coleando. El autor de éste, por lo visto lo que hace es re-empaquetar software legítimo, añadiéndole el código de dicho troyano. Este malware, por ahora, es común encontrarlo en los fondos de escritorios o wallpapers.&#xA;&lt;p&gt;En principio todo lo que hace es aparte de mandar tu IMEI e IMSI a cierto servidor (adrd.taxuan.net) de forma cifrada (DES). Aquí un ejemplo:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

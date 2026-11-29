@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Incognito on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/incognito/</link>
+		<description>Recent content in Incognito on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 02 Jun 2015 02:11:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/incognito/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Formas de evitar que los comandos que ejecutas acaben en tu history</title>
+				<link>https://www.cyberhades.com/2015/06/02/formas-de-evitar-que-los-comandos-que-ejecutas-acaben-en-tu-history/</link>
+				<pubDate>Tue, 02 Jun 2015 02:11:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/06/02/formas-de-evitar-que-los-comandos-que-ejecutas-acaben-en-tu-history/</guid>
+				<description>&lt;a title=&#34;bash_history.gif, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bash_historygif_18339443946_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bash_historygif_18339443946_o_opt.gif&#34; alt=&#34;bash_history.gif&#34; width=&#34;500&#34; height=&#34;241&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Puede haber ocasiones en las que no es una buena idea que cuando ejecutemos un comando desde nuestra &lt;em&gt;shell (bash)&lt;/em&gt;, éste se almacene en el &lt;em&gt;history&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En ejemplo real y práctico sería el evitar que se graben datos sensibles tales como contraseñas. A veces tenemos que arrancar un servicio que puede requerir como parámetros un nombre de usuario y una contraseña y estos datos en condiciones normales se quedarían grabados en el &lt;em&gt;history&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

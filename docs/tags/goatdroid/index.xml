@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Goatdroid on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/goatdroid/</link>
+		<description>Recent content in Goatdroid on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 25 Aug 2011 05:23:38 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/goatdroid/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Entorno vulnerable Android</title>
+				<link>https://www.cyberhades.com/2011/08/25/entorno-vulnerable-android/</link>
+				<pubDate>Thu, 25 Aug 2011 05:23:38 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/08/25/entorno-vulnerable-android/</guid>
+				<description>&lt;a title=&#34;android-broken.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android-brokenjpg_6078719360_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android-brokenjpg_6078719360_o_opt.jpg&#34; alt=&#34;android-broken.jpg&#34; width=&#34;500&#34; height=&#34;341&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Todos o casi todos conocéis &lt;a href=&#34;http://es.wikipedia.org/wiki/Secure_Shell&#34;&gt;OWASP&lt;/a&gt; (Open Web Appication Security Project) y además muchos también conocéis &lt;a href=&#34;https://www.owasp.org/index.php/Category:OWASP_WebGoat_Project&#34;&gt;WebGoat&lt;/a&gt;, una aplicación web escrita en J2EE con errores de seguridad específicos con la cual podemos afinar nuestras habilidades y/o herramientas.&lt;/p&gt;&#xA;&lt;p&gt;Pues bien, ahora también tenemos &lt;a href=&#34;https://www.owasp.org/index.php/Projects/OWASP_GoatDroid_Project&#34;&gt;owasp-goatdroid&lt;/a&gt;. Un entorno vulnerable escrito totalmente en Java. Actualmente se encuentra en versión beta y sólo disponemos de un servicio web &lt;a href=&#34;http://es.wikipedia.org/wiki/Representational_State_Transfer&#34;&gt;RESTful&lt;/a&gt; totalmente funcional, así como una aplicación para probarlo. El servicio web correo sobre un servidor &lt;a href=&#34;http://jetty.codehaus.org/jetty/&#34;&gt;Jetty&lt;/a&gt; embebido, por lo tanto no necesitas instalar ningún servidor web. Eso sí, necesitarás MySQL, las SDK de Android y Eclipse.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

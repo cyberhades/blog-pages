@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Nexus One on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nexus-one/</link>
+		<description>Recent content in Nexus One on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 18 May 2010 03:34:43 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nexus-one/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Android, iPhone, Symbian, Windows Mobile... Windows 3.11</title>
+				<link>https://www.cyberhades.com/2010/05/18/android-iphone-symbian-windows-mobile-windows-3-11/</link>
+				<pubDate>Tue, 18 May 2010 03:34:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/05/18/android-iphone-symbian-windows-mobile-windows-3-11/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13827  aligncenter&#34; title=&#34;4613954806_611bb59774_b_d&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/05/4613954806_611bb59774_b_d.jpg&#34; alt=&#34;&#34; width=&#34;512&#34; height=&#34;384&#34; /&gt;&lt;/p&gt;&#xA;¿Quién quiere un iPhone o un terminal con Android o Symbian, Blackberry, Windows Mobile...? ¡Windows 3.11! Eso es lo último.&#xA;&lt;p&gt;En el siguiente vídeo podemos ver un Nexus One (teléfono de Google) corriendo Windows 3.11 usando &lt;a href=&#34;http://code.google.com/p/adosbox/&#34;&gt;aDosBox&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;aDosBox es una implementación de &lt;a href=&#34;http://www.dosbox.com/wiki/Main_Page&#34;&gt;DosBox&lt;/a&gt; para Android. DosBox es un emulador x86 completo (sonido, gráficos, ratón, módem, etc) que hace posible la ejecución de juegos y otros programas basados en el DOS de Microsoft, MS-DOS.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Google ¿da miedo a los hackers?</title>
+				<link>https://www.cyberhades.com/2010/03/27/google-%c2%bfda-miedo-a-los-hackers/</link>
+				<pubDate>Sat, 27 Mar 2010 15:50:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/27/google-%c2%bfda-miedo-a-los-hackers/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/gHZaPec0_I8&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;512&#34; height=&#34;385&#34; src=&#34;http://www.youtube.com/v/gHZaPec0_I8&amp;amp;color1=0xb1b1b1&amp;amp;color2=0xcfcfcf&amp;amp;hl=en_US&amp;amp;feature=player_embedded&amp;amp;fs=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;En esta su cuarta edición, &lt;a href=&#34;http://dvlabs.tippingpoint.com/blog/2010/02/15/pwn2own-2010&#34;&gt;Pwn2Own 2010&lt;/a&gt;, está a punto de cerrar sus puertas.Pwn2Own es un concurso de seguridad en el que se ponen a prueba los navegadores y dispositivos móviles de más relevancia a día de hoy. El concursante que consiga tumbar el navegador o dispositivo móvil, no sólo se lleva consigo el equipo que haya conseguido hacker, sino que a demás se lleva $10.000, si es un navegador y $15.000 si es un móvil.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nexus One, tocado y hundido en menos de una semana</title>
+				<link>https://www.cyberhades.com/2010/01/12/nexus-one-tocado-y-hundido-en-menos-de-una-semana/</link>
+				<pubDate>Tue, 12 Jan 2010 18:44:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/12/nexus-one-tocado-y-hundido-en-menos-de-una-semana/</guid>
+				<description>&lt;p&gt;Pues eso, en menos de una semana el &lt;a href=&#34;http://www.google.com/phone&#34;&gt;flamante juguete&lt;/a&gt; del &lt;a href=&#34;http://www.google.com&#34;&gt;todo poderoso sabio&lt;/a&gt;, ha sido desbloqueado, lo que te permite acceder como root al sistema y por lo tanto controlar el terminal al 100%.&lt;/p&gt;&#xA;&lt;p&gt;En esta &lt;a href=&#34;http://androidandme.com/2010/01/hacks/video-how-to-unlock-and-root-a-nexus-one/&#34;&gt;entrada de Android And Me&lt;/a&gt;, no sólo lo explican paso a paso, sino que también han colgado un vídeo dónde puedes ver el proceso completo y que a continuación os dejo aquí.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;400&#34; height=&#34;225&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=8685475&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;400&#34; height=&#34;225&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=8685475&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El Nexus One ya es oficial</title>
+				<link>https://www.cyberhades.com/2010/01/05/el-nexus-one-ya-es-oficial/</link>
+				<pubDate>Tue, 05 Jan 2010 20:07:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/05/el-nexus-one-ya-es-oficial/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/v2-logo_nexus_one.png&#34;&gt;&lt;img class=&#34;size-full wp-image-11134  aligncenter&#34; title=&#34;v2-logo_nexus_one&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/v2-logo_nexus_one.png&#34; alt=&#34;&#34; width=&#34;280&#34; height=&#34;40&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Como todo apuntaba, la rueda prensa que Google había convocado para hoy era para la presentación oficial del Nexus One. Ya puedes visitar la &lt;a href=&#34;http://www.google.com/phone/&#34;&gt;página oficial&lt;/a&gt;, dónde puedes ver las características oficiales del terminal, así como su precio, 529 dólares o 179 si firmas un contrato con T-Mobile.&#xA;&lt;p&gt;Aquí os dejo algunas de las características que no se conocían, o al menos yo no las conocía.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Sensor de cercanía.&lt;/li&gt;&#xA;&lt;li&gt;Doble micrófono para anular el ruido.&lt;/li&gt;&#xA;&lt;li&gt;Bluetooth stereo.&lt;/li&gt;&#xA;&lt;li&gt;Linterna LED.&lt;/li&gt;&#xA;&lt;li&gt;Sensor de luz.&lt;/li&gt;&#xA;&lt;li&gt;Acelerómetro.&lt;/li&gt;&#xA;&lt;li&gt;Brújula digital.&#xA;&lt;a href=&#34;http://www.google.com/phone/static/en_US-nexusone_tech_specs.html&#34;&gt;Aquí&lt;/a&gt; podéis ver el resto.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;¿Será este el verdadero iPhone killer?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reserva tu Nexus One... si tienes dinero</title>
+				<link>https://www.cyberhades.com/2010/01/05/reserva-tu-nexus-one-si-tienes-dinero/</link>
+				<pubDate>Tue, 05 Jan 2010 14:45:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/05/reserva-tu-nexus-one-si-tienes-dinero/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/nexus_preorder.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11124  aligncenter&#34; title=&#34;nexus_preorder&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/nexus_preorder.jpg&#34; alt=&#34;&#34; width=&#34;461&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Hoy es el día de la rueda de prensa en la que apunta que Google hará oficial la llegada de su teléfono del que ya hablamos &lt;a href=&#34;http://www.cyberhades.com/2009/12/14/nexus-one/&#34;&gt;aquí&lt;/a&gt; y &lt;a href=&#34;http://www.cyberhades.com/2010/01/02/nexus-one-videos/&#34;&gt;aquí&lt;/a&gt;, aunque dicha conferencia no ha tenido lugar todavía, en la página del fabricante del mismo ya puedes &lt;a href=&#34;http://www.mobilecityonline.com/wireless/store/productdetail.asp?productid=25683&amp;amp;refid=froogle&amp;amp;utm_source=froogle&amp;amp;utm_medium=organic&amp;amp;utm_term=HTCNEXUSBKEU&amp;amp;utm_campaign=froogle&#34;&gt;reservar tu terminal&lt;/a&gt;. Eso sí, un poco caro para mi gusto, 600 dólares. Aunque tiene algo que me ha llamado la atención y es la frecuencia a la que trabaja el 3G, que sería compatible con las redes de T&#39;-Mobile y AT&amp;amp;T en EEUU. Cosa que ninguno de los terminales anteriores de HTC proveían. También podéis ver las características finales del terminal en la misma página.&#xA;&lt;p&gt;&lt;a href=&#34;http://and.roid.es/&#34;&gt;Fuente original&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nexus One, vídeos</title>
+				<link>https://www.cyberhades.com/2010/01/02/nexus-one-videos/</link>
+				<pubDate>Sat, 02 Jan 2010 04:17:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/02/nexus-one-videos/</guid>
+				<description>&lt;p&gt;Todo apunta a que el 5 de Enero, Google dará el pistoletazo de salida oficial para el ya conocido Nexus One, del que ya hablamos en su día en &lt;a href=&#34;http://www.cyberhades.com/2009/12/14/nexus-one/&#34;&gt;Cyberhades&lt;/a&gt;. Si tienes pensado en hacerte con uno o simplemente quieres verlo en acción aquí os dejo un par de vídeos. El primero es una impresionante demostración del poder de este terminal y del nuevo Android 2.1, es un vídeo 3D, que como verás no tiene desperdicio. El segundo es un tour por el sistema operativo. Y como también verás la velocidad con la que responde el teléfono a los eventos del usuario es igualmente impresionante.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nexus One</title>
+				<link>https://www.cyberhades.com/2009/12/14/nexus-one/</link>
+				<pubDate>Mon, 14 Dec 2009 17:11:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/14/nexus-one/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10595  aligncenter&#34; title=&#34;nexus_one_image_3&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/nexus_one_image_3.jpg&#34; alt=&#34;nexus_one_image_3&#34; width=&#34;431&#34; height=&#34;623&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Nexus One es el nombre del nuevo teléfono de Google. A diferencia del HTC G1, que fue el primer teléfono que salió al mercado con el sistema operativo Android y que muchos lo denominaron GPhone, el Nexus One ha sido diseñado por la propia Google, aunque según parece la empresa que los está fabricando, también es HTC. Ahora mismo ni siquiera el nombre que se le ha dado, Nexus One, es oficial.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

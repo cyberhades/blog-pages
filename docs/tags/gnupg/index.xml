@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>GnuPG on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/gnupg/</link>
+		<description>Recent content in GnuPG on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 24 Feb 2009 15:30:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/gnupg/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cifrado de Emails</title>
+				<link>https://www.cyberhades.com/2009/02/24/cifrado-de-emails/</link>
+				<pubDate>Tue, 24 Feb 2009 15:30:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/24/cifrado-de-emails/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4692 aligncenter&#34; title=&#34;wcifrado00&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/wcifrado00.jpg&#34; alt=&#34;wcifrado00&#34; width=&#34;250&#34; height=&#34;154&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Al Admin del magnífico blog de &lt;a href=&#34;http://www.kriptopolis.org/&#34; target=&#34;_self&#34;&gt;Kriptópolis&lt;/a&gt;, está publicando una serie de entradas sobre la encriptación del correo electrónico con GnuPG para Thunderbird sobre Windows. Aunque segun el autor comenta, el proceso es prácticamente el mismo que si usáramos Linux, ya que tanto Thunderbird como GnuPG están disponibles para la plataforma del pingüino. Tal y como corren los tiempos, creo que esto es o debería ser de interés general para cualquiera que haga uso del correo electrónico.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

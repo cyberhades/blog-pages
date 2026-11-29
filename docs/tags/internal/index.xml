@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Internal on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/internal/</link>
+		<description>Recent content in Internal on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 04 May 2012 03:06:19 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/internal/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Estructura interna del PE (Portable Executable)</title>
+				<link>https://www.cyberhades.com/2012/05/04/estructura-interna-del-pe-portable-executable/</link>
+				<pubDate>Fri, 04 May 2012 03:06:19 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/04/estructura-interna-del-pe-portable-executable/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pe101-previewjpg_6994545732_o_opt.jpg&#34; alt=&#34;imagen entrada&#34; /&gt;&#xA;&lt;p&gt;En la gran web de &lt;a href=&#34;http://code.google.com/p/corkami/&#34;&gt;corkami&lt;/a&gt; han creado un &lt;a href=&#34;http://code.google.com/p/corkami/wiki/PE101?show=content&#34;&gt;esquema&lt;/a&gt; muy bueno sobre el formato de los ficheros &lt;a href=&#34;http://en.wikipedia.org/wiki/Portable_Executable&#34;&gt;PE (Portable Executable)&lt;/a&gt; de Windows. Resaltan las secciones más interesantes del mismo, mostrando el volcado ASCII, el nombre del campo correspondiente, su valor hexadecimal y una pequeña explicación de dicho campo.&#xA;También muestran las tablas se secciones más importantes, pero no sólo han recogido información interna del PE, sino que además muestran de forma simple los pasos del proceso de carga de estos ficheros en memoria.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

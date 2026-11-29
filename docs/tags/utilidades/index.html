@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Utilidades | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr_30%] gap-6"><section id="posts" class="space-y-2">
+  <h1 class="text-2xl mb-6">UTILIDADES</h1>
+  <ul class="space-y-2">
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Pwntools 3.0</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="pwntools.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pwntoolspng_29098420721_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pwntoolspng_29098420721_o_opt.png" alt="pwntools.png" width="500" height="121" /></a>
+<p>Los que seáis asiduos a participar en <a href="https://en.wikipedia.org/wiki/Capture_the_flag#Computer_security">CTFs</a> ya probablemente conozcáis el proyecto <a href="http://pwntools.com/">Pwntools</a>.</p>
+<p>Éste es un conjunto de utilidades, librerías o <em>framework</em> pensado para hacerte la vida más fácil a la hora de escribir tus <em>exploits</em> o soluciones en los dichos CTFs. Está escrito en Python y provee de una gran cantidad de módulos específicos para cada tarea:</p>
+<ul>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/adb.html"><code class="docutils literal"><span class="pre">pwnlib.adb</span></code> — Android Debug Bridge</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/asm.html"><code class="docutils literal"><span class="pre">pwnlib.asm</span></code> — Assembler functions</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/atexception.html"><code class="docutils literal"><span class="pre">pwnlib.atexception</span></code> — Callbacks on unhandled exception</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/atexit.html"><code class="docutils literal"><span class="pre">pwnlib.atexit</span></code> — Replacement for atexit</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/constants.html"><code class="docutils literal"><span class="pre">pwnlib.constants</span></code> — Easy access to header file constants</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/context.html"><code class="docutils literal"><span class="pre">pwnlib.context</span></code> — Setting runtime variables</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/dynelf.html"><code class="docutils literal"><span class="pre">pwnlib.dynelf</span></code> — Resolving remote functions using leaks</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/encoders.html"><code class="docutils literal"><span class="pre">pwnlib.encoders</span></code> — Encoding Shellcode</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/elf.html"><code class="docutils literal"><span class="pre">pwnlib.elf</span></code> — Working with ELF binaries</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/exception.html"><code class="docutils literal"><span class="pre">pwnlib.exception</span></code> — Pwnlib exceptions</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/fmtstr.html"><code class="docutils literal"><span class="pre">pwnlib.fmtstr</span></code> — Format string bug exploitation tools</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/gdb.html"><code class="docutils literal"><span class="pre">pwnlib.gdb</span></code> — Working with GDB</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/log.html"><code class="docutils literal"><span class="pre">pwnlib.log</span></code> — Logging stuff</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/memleak.html"><code class="docutils literal"><span class="pre">pwnlib.memleak</span></code> — Helper class for leaking memory</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/replacements.html"><code class="docutils literal"><span class="pre">pwnlib.replacements</span></code> — Replacements for various functions</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/rop.html"><code class="docutils literal"><span class="pre">pwnlib.rop</span></code> — Return Oriented Programming</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/rop/rop.html"><code class="docutils literal"><span class="pre">pwnlib.rop.rop</span></code> — Return Oriented Programming</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/rop/srop.html"><code class="docutils literal"><span class="pre">pwnlib.rop.srop</span></code> — Sigreturn Oriented Programming</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/runner.html"><code class="docutils literal"><span class="pre">pwnlib.runner</span></code> — Running Shellcode</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/shellcraft.html"><code class="docutils literal"><span class="pre">pwnlib.shellcraft</span></code> — Shellcode generation</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/shellcraft/amd64.html"><code class="docutils literal"><span class="pre">pwnlib.shellcraft.amd64</span></code> — Shellcode for AMD64</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/shellcraft/arm.html"><code class="docutils literal"><span class="pre">pwnlib.shellcraft.arm</span></code> — Shellcode for ARM</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/shellcraft/common.html"><code class="docutils literal"><span class="pre">pwnlib.shellcraft.common</span></code> — Shellcode common to all architecture</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/shellcraft/i386.html"><code class="docutils literal"><span class="pre">pwnlib.shellcraft.i386</span></code> — Shellcode for Intel 80386</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/shellcraft/regsort.html"><code class="docutils literal"><span class="pre">pwnlib.regsort</span></code> — Register sorting</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/shellcraft/thumb.html"><code class="docutils literal"><span class="pre">pwnlib.shellcraft.thumb</span></code> — Shellcode for Thumb Mode</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/term.html"><code class="docutils literal"><span class="pre">pwnlib.term</span></code> — Terminal handling</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/timeout.html"><code class="docutils literal"><span class="pre">pwnlib.timeout</span></code> — Timeout handling</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/tubes.html"><code class="docutils literal"><span class="pre">pwnlib.tubes</span></code> — Talking to the World!</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/tubes/processes.html"><code class="docutils literal"><span class="pre">pwnlib.tubes.process</span></code> — Processes</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/tubes/serial.html"><code class="docutils literal"><span class="pre">pwnlib.tubes.serialtube</span></code> — Serial Ports</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/tubes/sockets.html"><code class="docutils literal"><span class="pre">pwnlib.tubes.sock</span></code> — Sockets</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/tubes/ssh.html"><code class="docutils literal"><span class="pre">pwnlib.tubes.ssh</span></code> — SSH</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/ui.html"><code class="docutils literal"><span class="pre">pwnlib.ui</span></code> — Functions for user interaction</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/useragents.html"><code class="docutils literal"><span class="pre">pwnlib.useragents</span></code> — A database of useragent strings</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/crc.html"><code class="docutils literal"><span class="pre">pwnlib.util.crc</span></code> — Calculating CRC-sums</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/cyclic.html"><code class="docutils literal"><span class="pre">pwnlib.util.cyclic</span></code> — Generation of unique sequences</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/fiddling.html"><code class="docutils literal"><span class="pre">pwnlib.util.fiddling</span></code> — Utilities bit fiddling</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/hashes.html"><code class="docutils literal"><span class="pre">pwnlib.util.hashes</span></code> — Hashing functions</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/iters.html"><code class="docutils literal"><span class="pre">pwnlib.util.iters</span></code> — Extension of standard module <code class="docutils literal"><span class="pre">itertools</span></code></a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/lists.html"><code class="docutils literal"><span class="pre">pwnlib.util.lists</span></code> — Operations on lists</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/misc.html"><code class="docutils literal"><span class="pre">pwnlib.util.misc</span></code> — We could not fit it any other place</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/net.html"><code class="docutils literal"><span class="pre">pwnlib.util.net</span></code> — Networking interfaces</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/packing.html"><code class="docutils literal"><span class="pre">pwnlib.util.packing</span></code> — Packing and unpacking of strings</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/proc.html"><code class="docutils literal"><span class="pre">pwnlib.util.proc</span></code> — Working with <code class="docutils literal"><span class="pre">/proc/</span></code></a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/safeeval.html"><code class="docutils literal"><span class="pre">pwnlib.util.safeeval</span></code> — Safe evaluation of python code</a></li>
+ 	<li class="toctree-l1"><a class="reference internal" href="https://docs.pwntools.com/en/stable/util/web.html"><code class="docutils literal"><span class="pre">pwnlib.util.web</span></code> — Utilities for working with the WWW</a></li>
+</ul>
+La <a href="https://docs.pwntools.com/en/stable/install.html">instalación</a> es muy sencilla:
+<pre>$ apt-get install python2.7 python2.7-dev python-pip
+$ pip install --upgrade pwntools</pre>
+Aunque Pwntools está desarrollado en sobre Ubuntu, debería de funcionar sin problemas en otras distribuciones Linux e incluso Mac OS X.
+<p>Para que te hagas una idea de como usar este <em>framework</em>, <a href="https://github.com/Gallopsled/pwntools-write-ups">aquí</a> tienes un repositorio con algunas soluciones a varios retos usando el mismo. El código fuente del proyecto se encuentra en <a href="https://github.com/Gallopsled/pwntools">Github</a> y su documentación <a href="http://docs.pwntools.com/en/stable/">aquí</a>.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Aug 23, 2016</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Seguridad</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Hacking</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2016/08/23/pwntools-3-0/" class="absolute inset-0 z-0" aria-label="Read more aboutPwntools 3.0"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">88 herramientas para monitorizar sistemas Linux</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="server_density.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/server_densitypng_26435615595_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/server_densitypng_26435615595_o_opt.png" alt="server_density.png" width="500" height="500" /></a>
+<p>A continuación os dejo una lista de 88 herramientas de monitorización para sistemas Linux. Posiblemente no todos, pero la mayoría estén disponibles en sistemas derivados de Unix. La lista la he sacado de <a href="https://blog.serverdensity.com/80-linux-monitoring-tools-know/">aquí</a>, dónde además tienen una pequeña descripción de cada utilidad.</p>
+<ol>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwiG8pyExY_MAhXM6iYKHXQNCJQQFggcMAA&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Ftop&amp;usg=AFQjCNGrILlJg60LGulx-lyP31wlz3zZfQ&amp;sig2=am2wQ_A7OC8lAGOWK2-noA">Top</a></li>
+ 	<li><a href="http://hisham.hm/htop/">htop</a></li>
+ 	<li><a href="http://www.atoptool.nl/">atop</a></li>
+ 	<li><a href="https://github.com/JeremyJones/Apachetop">apachetop</a></li>
+ 	<li><a href="http://www.proftpd.org/docs/howto/Scoreboard.html">ftptop</a></li>
+ 	<li><a href="http://jeremy.zawodny.com/mysql/mytop/">mytop</a></li>
+ 	<li><a href="https://01.org/powertop">powertop</a></li>
+ 	<li><a href="http://guichaz.free.fr/iotop/">iotop</a></li>
+ 	<li><a href="http://www.ntop.org/products/ntop/">ntopng</a></li>
+ 	<li><a href="http://www.ex-parrot.com/pdw/iftop/">iftop</a></li>
+ 	<li><a href="http://jnettop.kubs.info/wiki/">jnettop</a></li>
+ 	<li><a href="http://bandwidthd.sourceforge.net/">bandwidthd</a></li>
+ 	<li><a href="http://etherape.sourceforge.net/">EtherApe</a></li>
+ 	<li><a href="https://www.kernel.org/pub/software/network/ethtool/">ethtool</a></li>
+ 	<li><a href="http://nethogs.sourceforge.net/">NetHogs</a></li>
+ 	<li><a href="http://iptraf.seul.org/">iptraf</a></li>
+ 	<li><a href="http://ngrep.sourceforge.net/">ngrep</a></li>
+ 	<li><a href="http://oss.oetiker.ch/mrtg/">MRTG</a></li>
+ 	<li><a href="https://github.com/tgraf/bmon/">bmon</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;sqi=2&amp;ved=0ahUKEwidtLOTxY_MAhVDSSYKHUaHAckQFggcMAA&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F8%2Ftraceroute&amp;usg=AFQjCNH28qSpKhk5sxJnb3cyse5DTr3i9A&amp;sig2=9NooKxZebRcvPVTHGgqNYQ&amp;bvm=bv.119408272,d.eWE">traceroute</a></li>
+ 	<li><a href="http://www.phildev.net/iptstate/index.shtml">IPTState</a></li>
+ 	<li><a href="https://unix4lyfe.org/darkstat/">darkstat</a></li>
+ 	<li><a href="http://humdi.net/vnstat/">vnStat</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=4&amp;cad=rja&amp;uact=8&amp;sqi=2&amp;ved=0ahUKEwieyd2pxY_MAhWB5yYKHd90DqsQFggwMAM&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F8%2Fnetstat&amp;usg=AFQjCNHobo7h9JmwQWiNzrWLM7UDxGMB6g&amp;sig2=PJuqEsaPwev_lWYmM8YgtQ">netstat</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=2&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwiauvmyxY_MAhVNgiYKHUVfDMMQFggjMAE&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F8%2Fss&amp;usg=AFQjCNEkW42t7HYiKc-j_yVdaquTerjGHQ&amp;sig2=V4ixcSotQ4H9qAD5Pbuxlg">ss</a></li>
+ 	<li><a href="http://nmap.org/">nmap</a></li>
+ 	<li><a href="http://www.bitwizard.nl/mtr/">MTR</a></li>
+ 	<li><a href="http://www.tcpdump.org/">Tcpdump</a></li>
+ 	<li><a href="http://justniffer.sourceforge.net/">Justniffer</a></li>
+ 	<li><a href="http://nmon.sourceforge.net/pmwiki.php">nmon</a></li>
+ 	<li><a href="http://conky.sourceforge.net/">conky</a></li>
+ 	<li><a href="https://github.com/nicolargo/glances">Glances</a></li>
+ 	<li><a href="https://packages.debian.org/sid/utils/saidar">saidar</a></li>
+ 	<li><a href="http://oss.oetiker.ch/rrdtool/">RRDtool</a></li>
+ 	<li><a href="http://mmonit.com/monit">monit</a></li>
+ 	<li><a href="http://sourceforge.net/projects/procexp/">Linux process explorer</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=6&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwi2ioy6xY_MAhXINiYKHYpTDLcQFgg9MAU&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Fdf&amp;usg=AFQjCNHsd1XxJE03MUUPoDksarj8iwYFfQ&amp;sig2=9wWahFZNYWD9UIJAiBYSvw">df</a></li>
+ 	<li><a href="http://packages.ubuntu.com/lucid/utils/discus">discus</a></li>
+ 	<li><a href="http://www.pogo.org.uk/~mark/xosview/">xosview</a></li>
+ 	<li><a href="http://dag.wiee.rs/home-made/dstat/">Dstat</a></li>
+ 	<li><a href="http://www.net-snmp.org/">Net-SNMP</a></li>
+ 	<li><a href="http://inotify.aiken.cz/?section=incron&amp;page=about&amp;lang=en">incron</a></li>
+ 	<li><a href="http://www.monitorix.org/">monitorix</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=7&amp;cad=rja&amp;uact=8&amp;sqi=2&amp;ved=0ahUKEwiOjbvDxY_MAhVD8CYKHVg0C8MQFghAMAY&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F8%2Fvmstat&amp;usg=AFQjCNHoLQW6y92Dr0TyZ8H5p7_r_b6iYw&amp;sig2=lVm58k3uXbkzVYJdfIsotw">vmstat</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=2&amp;cad=rja&amp;uact=8&amp;sqi=2&amp;ved=0ahUKEwiw6qDKxY_MAhUKJiYKHbr_Db0QFggiMAE&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Fuptime&amp;usg=AFQjCNG5czTBbn_mm5JC7QzGwsDhFem-0w&amp;sig2=ASWC4yGYWAsAm1dNzoLdOA">uptime</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=2&amp;cad=rja&amp;uact=8&amp;sqi=2&amp;ved=0ahUKEwjPgvPRxY_MAhXE6iYKHc6hBZQQFgghMAE&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Fmpstat&amp;usg=AFQjCNHbUpisp9cmqeFzm0bjcgB7qZ7DAQ&amp;sig2=kD6i2SwU2hmFbLqSCu2PLQ">mpstat</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwie0bvZxY_MAhUFMSYKHS7WA2oQFggcMAA&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Fpmap&amp;usg=AFQjCNFF10mCmMcaA44r6f4hzyynHKuHsQ&amp;sig2=QfAS5xb5mzUF50QU9liNXQ">pmap</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=5&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwiRm-TfxY_MAhXB5yYKHc67BXsQFgg2MAQ&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Fps&amp;usg=AFQjCNHTCpogPs0xs-iUmwig4-kS4p6qxg&amp;sig2=1MVxq5JT3nSJRrBKUX120Q">ps</a></li>
+ 	<li><a href="http://sebastien.godard.pagesperso-orange.fr/">sar</a></li>
+ 	<li><a href="http://collectl.sourceforge.net/">collectl</a></li>
+ 	<li><a href="http://sebastien.godard.pagesperso-orange.fr/">iostat</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwiRtP7nxY_MAhXLQyYKHYL5ArQQFggcMAA&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Ffree&amp;usg=AFQjCNHi-8iaQtQZE_4l1vaPia2LfGBwYg&amp;sig2=IIqpO1_jGm6Pi0FyEDySFw">free</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=8&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwik8OztxY_MAhVETCYKHYoFCPIQFghMMAc&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F5%2Fproc&amp;usg=AFQjCNH92ut0s5pCLMI8Cx7lYQn4_otTKA&amp;sig2=uor7YES_HwS2aXI2LU0ErA">/proc file system</a></li>
+ 	<li><a href="http://members.dslextreme.com/users/billw/gkrellm/gkrellm.html">GKrellM</a></li>
+ 	<li><a href="http://freecode.com/projects/gnome-system-monitor">Gnome system monitor</a></li>
+ 	<li><a href="http://goaccess.io/">GoAccess</a></li>
+ 	<li><a href="http://sourceforge.net/projects/logwatch/">Logwatch</a></li>
+ 	<li><a href="http://sourceforge.net/projects/swatch/">Swatch</a></li>
+ 	<li><a href="http://www.vanheusden.com/multitail/">MultiTail</a></li>
+ 	<li><a href="http://www.gnu.org/software/acct/">acct or psacct</a></li>
+ 	<li><a href="http://whowatch.sourceforge.net/">whowatch</a></li>
+ 	<li><a href="http://sourceforge.net/projects/strace/">strace</a></li>
+ 	<li><a href="http://dtrace.org/blogs/about/">DTrace</a></li>
+ 	<li><a href="http://www.webmin.com/">webmin</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwjWpfaBxo_MAhUM4iYKHR0WBk8QFggcMAA&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F2%2Fstat&amp;usg=AFQjCNFtaAfxWTtllcD-ZxidEBXvpmzH4A&amp;sig2=UwDJ1SzAHEE3-qQRhzNdIQ">stat</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=3&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwjEjpyIxo_MAhVGbiYKHVVyDjQQFggpMAI&amp;url=http%3A%2F%2Fwww.tecmint.com%2Fifconfig-command-examples%2F&amp;usg=AFQjCNHo09QfAu4__xOsKU6JS_jJ9bHZEg&amp;sig2=vrYbvTqgWspJlvXrRpc6uA">ifconfig</a></li>
+ 	<li><a href="http://ss64.com/bash/ulimit.html">ulimit</a></li>
+ 	<li><a href="https://github.com/opsengine/cpulimit">cpulimit</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;sqi=2&amp;ved=0ahUKEwiK6oyixo_MAhWDLSYKHRNKDisQFggcMAA&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Flshw&amp;usg=AFQjCNFDm28MlcbhsjJBUYv5ygjTczyf_A&amp;sig2=AX3FetlZDFQDBXZFJPv32Q">lshw</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=2&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwjYzsqoxo_MAhWKQCYKHR2OA5cQFggiMAE&amp;url=http%3A%2F%2Flinux.about.com%2Flibrary%2Fcmd%2Fblcmdl1_w.htm&amp;usg=AFQjCNHOafmuJZ6XRxdifCMrZKdm_iCyWg&amp;sig2=ibFBN2uT6smrIGDxW1gImA">w</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=3&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwjJ1p67xo_MAhUD6iYKHZRpB6MQFggqMAI&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F8%2Flsof&amp;usg=AFQjCNGsB104qPthX_PgVnVlE1M4kaMH7A&amp;sig2=xOvQS4jWdPUi-YS0XP99ng">lsof</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwiChLfExo_MAhXFQyYKHY-vA7YQFggcMAA&amp;url=https%3A%2F%2Fwww.serverdensity.com%2Flinux-server-monitoring%2F&amp;usg=AFQjCNErNXZccrhpCbYqO6KcZt3QAwmDNw&amp;sig2=7VfBAD2UW63Ruz3x6HCV8g">Server Density</a></li>
+ 	<li><a href="http://www.opennms.org/">OpenNMS</a></li>
+ 	<li><a href="http://sysusage.darold.net/">SysUsage</a></li>
+ 	<li><a href="http://sourceforge.net/projects/brainypdm/">brainypdm</a></li>
+ 	<li><a href="http://www.pcp.io/">PCP</a></li>
+ 	<li><a href="https://userbase.kde.org/KSysGuard">KDE system guard</a></li>
+ 	<li><a href="http://munin-monitoring.org/">Munin</a></li>
+ 	<li><a href="http://www.nagios.org/">Nagios</a></li>
+ 	<li><a href="http://www.zenoss.com/">Zenoss</a></li>
+ 	<li><a href="http://www.cacti.net/">Cacti</a></li>
+ 	<li><a href="http://www.zabbix.com/">Zabbix</a></li>
+ 	<li><a href="https://collectd.org/">collectd</a></li>
+ 	<li><a href="http://www.observium.org/">Observium</a></li>
+ 	<li><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=0ahUKEwjJvufSxo_MAhXCSiYKHdgcBMIQFggfMAA&amp;url=http%3A%2F%2Flinux.die.net%2Fman%2F1%2Fnload&amp;usg=AFQjCNFPNIinbWfWySxRi48R2GuHo_tKbg&amp;sig2=wjZJk5JLpJUoBYLKnajVAw">Nload</a></li>
+ 	<li><a href="http://oss.oetiker.ch/smokeping/">SmokePing</a></li>
+ 	<li><a href="http://mobaxterm.mobatek.net/">MobaXterm</a></li>
+ 	<li><a href="http://www.shinken-monitoring.org/">Shinken monitoring</a></li>
+</ol></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Apr 15, 2016</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2016/04/15/88-herramientas-para-monitorizar-sistemas-linux/" class="absolute inset-0 z-0" aria-label="Read more about88 herramientas para monitorizar sistemas Linux"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Herramientas para jugar y aprender criptografía</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="metadecryptor.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/metadecryptorpng_19584270776_o_opt.png">
+<img class=" aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/metadecryptorpng_19584270776_o_opt.png" alt="metadecryptor.png" width="500" height="281" /></a>
+<p>Criptografía es una de esas ciencias que sin una buena base en matemáticas es dura de aprender. Por ello, desde mi punto de vista, cualquier herramienta o utilidad que nos facilite su aprendizaje es bien recibido.</p>
+<p>Una de las herramientas bien conocida por cualquiera que haya jugado un poco con este tema es <a href="https://www.cryptool.org/cryptool1">Cryptool 1</a> y/ó <a href="https://www.cryptool.org/en/cryptool2-en">2</a>, pero esta entrada no es para hablaros de Cryptool, sino de <a href="http://www.kriptanalis.com/2015/07/metadecryptor.html">Metadecryptor</a>.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Jul 11, 2015</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Hacking</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Seguridad</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2015/07/11/herramientas-para-jugar-y-aprender-criptografia/" class="absolute inset-0 z-0" aria-label="Read more aboutHerramientas para jugar y aprender criptografía"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">11 maneras de reutilizar tu viejo teléfono Android</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><img class="aligncenter" alt="t-mobile-g1-android-phone" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/t-mobile-g1-android-phone_8293704941_o_opt.jpg" width="400" height="324" />
+<p style="text-align: center;"><em>T-Mobile G1, el primer móvil con Android. Foto vista <a href="http://mail2web.com/blog/2008/09/t-mobile-g1-first-android-phone/">aquí.</a></em></p>
+<p style="text-align: justify;">En la web <a href="http://www.techradar.com">techradar</a> nos enseñan <strong>11 nuevas funciones para ese viejo teléfono Android</strong> que tienes guardado en tu armario.</p>
+<p style="text-align: justify;">Todas son bastante interesantes, aquí tienes un resumen:</p>
+<ol>
+	<li><span style="color: #c0c0c0;"><strong>Seguridad o cámara para el bebé</strong>.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Streamer de audio</strong> usando <em>AirPlay</em> (y te ahorras lo que cuesta uno de <em>Apple</em>)</span></li>
+	<li><span style="color: #c0c0c0;"> Un <strong>juguete para niños</strong>. <a href="http://www.techradar.com/news/mobile-computing/tablets/how-to-make-android-child-friendly-1045708"><span style="color: #c0c0c0;">Este enlace</span></a> te explica como transformar un dispositivo <em>Android</em> en algo seguro para ser utilizado por niños.</span></li>
+	<li><span style="color: #c0c0c0;"> <strong>Control remoto para todo</strong>. Hay muchas aplicaciones para controlar aplicaciones como Spotify, NetFlix, etc.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Asistente de cocina</strong>. Tanto para recetas como para hacer listas de la compra.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Un pequeño servidor</strong>. Para por ejemplo <em>IRC, DNS, DLNA, Proxy</em>, etc. Echa un vistazo a <a href="https://play.google.com/store/apps/details?id=com.icecoldapps.serversultimate&amp;hl=en"><span style="color: #c0c0c0;">esta web</span></a> donde hay varios proyectos.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Portable media player</strong>. Para ver películas y escuchar música.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Consola portátil de juegos</strong>. En la tienda Google Play hay emuladores como <em>MAME</em>, otros para <em>ZX Spectrum</em>, etc. Eso sí, los juegos los pones tú.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Una cámara IP</strong>. Prueba <a href="https://play.google.com/store/apps/details?id=com.pas.webcam&amp;hl=en%20"><span style="color: #c0c0c0;">esta </span></a>aplicación gratuita.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Una cámara de vídeo</strong>. Lo único es disponer de tarjetas de expansión para poder almacenarlos.</span></li>
+	<li><span style="color: #c0c0c0;"><strong>Navegación por satélite</strong>. Un <em>GPS</em> para el coche por ejemplo. Prueba <em><a href="https://play.google.com/store/apps/details?id=com.navfree.android.OSM.ALL&amp;hl=en%20"><span style="color: #c0c0c0;">Navfree</span></a></em>, una aplicación GPS gratuita que no requiere de conexión de datos.</span></li>
+</ol>
+<p style="text-align: justify;">¿Se te ocurre alguna más?</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 21, 2012</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Android</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Hardware</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Gadgets</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2012/12/21/11-maneras-de-reutilizar-tu-viejo-telefono-android/" class="absolute inset-0 z-0" aria-label="Read more about11 maneras de reutilizar tu viejo teléfono Android"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Las mejores aplicaciones portables para tu pendrive</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/pendrive-comida_7232575934_o_opt.jpg" alt="pendrive-comida" width="500" height="400" />
+<p style="text-align: justify;">En <a href="http://www.howtogeek.com/110549/the-best-free-portable-apps-for-your-flash-drive-toolkit/">este artículo de How-To-Geek</a> <strong>tenemos una estupenda lista de programas (y distribuciones Linux) gratuitos para llevar en nuestra navaja suiza moderna, el pendrive</strong>.</p>
+<p style="text-align: justify;">Está divido en varios apartados como productividad (programas como el fantástico <a href="http://portableapps.com/apps/development/notepadpp_portable">Notepad++</a> están incluidos aquí) ,  editores de imágenes y visores (uno es el<a href="http://portableapps.com/apps/graphics_pictures/gimp_portable"> GIMP portable</a>), <em>Web</em> y <em>FTP</em> (con nuestro amigo <a href="http://portableapps.com/apps/internet/filezilla_portable">FileZilla</a> portable entre ellos), comunicaciones (<a href="http://portableapps.com/apps/internet/skype_portable">Skype portable</a>), etc.</p>
+<p style="text-align: justify;"><strong>Estos son sólo algunos de los programas</strong>, en el artículo original puedes encontrarlos todos con sus enlaces de descarga. La mayoría de ellos se descargan desde la web:</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>May 20, 2012</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Redes</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Trucos</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2012/05/20/las-mejores-aplicaciones-portables-para-tu-pendrive/" class="absolute inset-0 z-0" aria-label="Read more aboutLas mejores aplicaciones portables para tu pendrive"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">25 Herramientas útiles para diseñadores</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a title="generadores by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/generadores_6532293309_o_opt.jpg"><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/generadores_6532293309_o_opt.jpg" alt="generadores" width="610" height="188" /></a></p>
+<p>En <a href="http://www.awcore.com/html/news/14/25-Time-saving-Generators_en">este enlace</a> puedes encontrar varios generadores de &ldquo;objetos&rdquo; para tus programas o páginas web. Por ejemplo <a href="http://www.loadinfo.net/">iconos de carga</a>, colores especiales, iconos <a href="http://es.wikipedia.org/wiki/Favicon">favicon</a>, fondos de pantalla con patrones, <a href="http://www.tabsgenerator.com/">generador de pestañas</a>, <a href="http://www.web20badges.com/">generador de badges</a>, textos, etc.</p>
+<p>Seguro que alguno te puede venir bien.</p>
+<p>Visto en <a href="http://www.awcore.com/">AWcore</a>.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 18, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Varios</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/12/18/25-herramientas-utiles-para-disenadores/" class="absolute inset-0 z-0" aria-label="Read more about25 Herramientas útiles para diseñadores"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">20&#43;1 maneras de sacar más partido a la línea de comandos en Windows</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/00_command_line_6464663597_o_opt.png" alt="00_command_line" width="620" height="270" />
+<p><em><strong>Windows</strong></em></p>
+<p style="text-align: justify;">Yo utilizo la línea de comandos continuamente. Los que ya tenemos una edad y nos hemos criado entre ventanas de fósforo verde y monocromo con cursores parpadeando, nos sentimos más cómodos en este tipo de entorno antes que con el ratón (sobre todo si eres también usuario de <em>Linux</em>). A veces es más rápido realizar tareas desde aquí (sobre todo administrativas) o incluso algunas sólo puedes realizarlas desde el<strong><a href="http://es.wikipedia.org/wiki/S%C3%ADmbolo_del_sistema"> cmd</a></strong>.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 6, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Trucos</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">La forma más sencilla de ...</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/12/06/201-maneras-de-sacar-mas-partido-a-la-linea-de-comandos-en-windows/" class="absolute inset-0 z-0" aria-label="Read more about20&#43;1 maneras de sacar más partido a la línea de comandos en Windows"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Optimizando y reparando el ordenador con TuneUp Utilities</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a title="overview_of_all_functions by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/overview_of_all_functions_6174526435_o_opt.png"><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/overview_of_all_functions_6174526435_o_opt.png" alt="overview_of_all_functions" width="620" height="423" /></a></p>
+<p style="text-align: justify;"><strong><em>Windows</em></strong></p>
+<p style="text-align: justify;">Todos tenemos equipos con sistemas <strong>Windows </strong>(XP, Vista y Windows 7) que llevan meses o años funcionando y que no hemos formateado (por diversas razones) para hacerles una instalación limpia desde cero. <strong>Muchos tardan en arrancar o en apagarse, van muy lentos, tienen aplicaciones instaladas que no podemos desinstalar, etc</strong>.  Siempre puedes intentar optimizar algo el arranque y el registro manualmente pero e<strong>s mejor utilizar una herramienta que haga el trabajo por nosotros, como <a href="http://www.tuneup.es/products/tuneup-utilities/">TuneUp Utilities</a></strong>.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Sep 23, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/09/23/optimizando-y-reparando-el-ordenador-con-tuneup-utilities/" class="absolute inset-0 z-0" aria-label="Read more aboutOptimizando y reparando el ordenador con TuneUp Utilities"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Repositorio de scripts de ImageMagick</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="imagemagick_wizard.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagemagick_wizardpng_6081531974_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagemagick_wizardpng_6081531974_o_opt.png" alt="imagemagick_wizard.png" width="376" height="500" /></a>
+<p>Si alguna vez has tenido que manipular alguna imagen desde la línea de comandos o algún script o incluso desde una página web, seguro que conoces la joya de la corona: <a href="http://www.imagemagick.org/">ImageMagick</a>.</p>
+<p>ImageMagick es un conjunto de herramientas con la que puedes crear, manipular, componer o convertir imágenes. Actualmente reconoce más de 100 formatos distintos. Como dije antes su uso más común es desde la línea de comandos, pero existen implementaciones para mucho otros lenguajes, desde Ada hasta Tcl/TK, pasando por C, C++, Java, Python, Ruby, etc,</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Aug 26, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Trucos</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/08/26/repositorio-de-scripts-de-imagemagick/" class="absolute inset-0 z-0" aria-label="Read more aboutRepositorio de scripts de ImageMagick"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">BlueProximity: usa el bluetooth para bloquear y desbloquear Linux</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a title="bluetoothLogo by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bluetoothlogo_5755681118_o_opt.gif"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bluetoothlogo_5755681118_o_opt.gif" alt="bluetoothLogo" width="288" height="233" /></a></p>
+<p><em><strong>Linux</strong></em></p>
+<p>Usando cualquier dispositivo <a href="http://es.wikipedia.org/wiki/Bluetooth">bluetooth</a>, por ejemplo el móvil, puedes configurar la distancia de proximidad y duración, entonces cuando te alejas del equipo se activa el salvapantallas y se bloquea. Por otro lado, cuando está al alcance el dispositivo bluetooth, automáticamente se desbloquea sin introducir de nuevo la contraseña.</p>
+<p>Visto en <a href="http://www.webupd8.org/2011/05/blueproximity-use-bluetooth-device-to.html">WebUpd8</a>, también lo puedes descargar desde allí.</p>
+<p>Eso sí, no pierdas ni le prestes a nadie el móvil ;)</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>May 24, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Seguridad</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/05/24/blueproximity-usa-el-bluetooth-para-bloquear-y-desbloquear-linux/" class="absolute inset-0 z-0" aria-label="Read more aboutBlueProximity: usa el bluetooth para bloquear y desbloquear Linux"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">WebApps que añaden nuevas funciones interesantes a Gmail</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="gmail by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gmail_5297771109_o_opt.jpg"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gmail_5297771109_o_opt.jpg" alt="gmail" width="160" height="120" /></a> </p>
+Una <a href="http://es.wikipedia.org/wiki/Aplicaci%C3%B3n_web">webapp</a> es mejor que un <a href="http://es.wikipedia.org/wiki/Extensi%C3%B3n_(Mozilla)">add-on </a>(añadido o plugin para algunos navegadores), ya que estas interactúan con Gmail a través de las <a href="http://code.google.com/apis/gmail/oauth/">API de Gmail</a> que son mucho más potentes y permiten más funciones que los add-on:
+<ul>
+	<li> <a href="http://www.otherinbox.com/"><strong>Other Inbox</strong></a>: busca en tu buzón emails que no son importantes y los mueve a carpetas, por ejemplo, alertas de noticias CNN las pasará a la carpeta de noticias mientras que correos de Amazon o iTunes los pasará a la carpeta de compras. Es quizás la mejor manera de limpiar el buzón.</li>
+	<li> <a href="http://www.unsubscribe.com/"><strong>Unsubscribe.me</strong></a>: añade un botón para cancelar subscripciones a listas de correo o servidores de noticias con un simple click.</li>
+	<li><a href="http://findbigmail.com/"><strong>FindBigmail.com</strong></a>: cuando no te queda espacio en el buzón, puedes usar este servicio para buscar los correos más grandes en tu cuenta y borrarlos ó descargarlos para recuperar algo de espacio.</li>
+	<li><a href="http://rapportive.com/"><strong>Rapportive.com</strong></a>: si recibes un correo de alguien no conoces, esta aplicación te dará toda la información posible tomando la dirección de correo del remitente para construir todo un informe desde todas las redes sociales (Facebook, Twitter, etc.) donde esta persona esté presente.</li>
+	<li> <a href="http://awayfind.com/"><strong>AwayFind.com</strong></a>: crea alertas para emails importantes y enviártelas por mensajes de texto o incluso realizando una llamada. Todo esto sin tener que estar mirando el buzón.</li>
+	<li><a href="https://emailoracle.com/"><strong>Email Oracle</strong></a>: permite comprobar que el destinatario ha leido tu correo. Funciona añadiendo una imágen de rastreo en el mensaje, por lo tanto sólo funcionará si el destinatario tiene activada la descarga de imágenes web.</li>
+	<li><a href="http://etacts.com/"><strong>eTacts.com</strong></a>: es parecido a <strong>Rapportive</strong> pero con más funciones. Obtienes una lista de "interacciones" con una persona en el momento que abres uno de sus mensajes. También puedes asignar la frecuencia para estar en contacto con una persona, si no le envías correos por mucho tiempo, eTacs te lo recuerda.</li>
+	<li> <a href="http://www.boomeranggmail.com/"><strong>Boomerang</strong></a>: puedes crear un correo y luego programarlo para que se envíe cuando quieras más tarde. Por ejemplo puedes crear un correo para cumpleaños que se enviará de forma automática cuando llegue la fecha.</li>
+	<li><a href="http://www.labnol.org/software/microsoft-outlook-guide/10722/"><strong>Varias webapps para Outlook:</strong></a> si usas<em> Outlook</em>, echa un vistazo a esta magnífica lista de webapps.</li>
+</ul>
+Esta lista está basada en <a href="http://lifehacker.com/5719112/10-webapps-that-add-great-new-features-to-gmail">esta otra de LifeHacker</a>.</div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 28, 2010</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Google</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2010/12/28/webapps-que-anaden-nuevas-funciones-interesantes-a-gmail/" class="absolute inset-0 z-0" aria-label="Read more aboutWebApps que añaden nuevas funciones interesantes a Gmail"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Xirrus Wi-Fi  Inspector, herramienta para monitorizar y auditar redes WiFi</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a title="Search_and__Troubleshoot_WiFi__Connection_Xirrius_WiFi__Inspector_thumb by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/search_and__troubleshoot_wifi__connection_xirrius_wifi__inspector_thumb_5288228372_o_opt.png"><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/search_and__troubleshoot_wifi__connection_xirrius_wifi__inspector_thumb_5288228372_o_opt.png" alt="Search_and__Troubleshoot_WiFi__Connection_Xirrius_WiFi__Inspector_thumb" width="500" height="369" /></a> </p>
+<p>Esta herramienta (que puedes instalar <strong>como aplicación ó como un gadget</strong>) te permite <strong>buscar redes wifis, configurarla, buscar posibles problemas, ver la cobertura, dispositivos, y detectar posibles  </strong><a href="http://en.wikipedia.org/wiki/Rogue_access_point"><strong>rogue APs</strong></a>.</p>
+<p><strong>El radar</strong> te muestra la ubicación (aunque la orientación no es exacta) para hacerte una idea de las redes que tienes a tu alrededor y la distancia (más o menos) a donde te encuentras con el ordenador. </p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 24, 2010</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Redes</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Gadgets</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2010/12/24/xirrus-wi-fi-inspector-herramienta-para-monitorizar-y-auditar-redes-wifi/" class="absolute inset-0 z-0" aria-label="Read more aboutXirrus Wi-Fi  Inspector, herramienta para monitorizar y auditar redes WiFi"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Recursos y herramientas Android</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/android-rendered.jpg"><img class="size-full wp-image-6523  aligncenter" title="android-rendered" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/05/android-rendered.jpg" alt="" width="448" height="280" /></a></p>
+En este <a href="http://speckyboy.com/2010/08/04/a-useful-selection-of-android-developer-tools-and-resources/">enlace</a> podéis encontrar una entrada muy completa con todo tipo de recursos y utilidades para usuarios y/o desarrolladores de la plataforma Android.
+<p>Desde libros que te puedes descargar de forma totalmente gratuita, enlaces a artículos sobre la  instalación del emulador en distintos sistemas, hasta información sobre el bootloader (sistema de arranque). Es una colección de enlaces muy completa que no te puedes perder.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Aug 30, 2010</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Android</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2010/08/30/recursos-y-herramientas-android/" class="absolute inset-0 z-0" aria-label="Read more aboutRecursos y herramientas Android"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">NirLauncher, más de 100 aplicaciones portables para administradores</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><img class="alignnone size-medium wp-image-14502" title="NirLauncher_thumb" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/NirLauncher_thumb1-300x245.jpg" alt="" width="300" height="245" /></p>
+<a href="http://www.nirsoft.net/">NirSoft</a> ha creado este <strong>NirLauncher</strong> gratuito con el cual podrás ejecutar aplicaciones portables desde un pendrive. <strong>Viene con más de 100 utilidades</strong> para administradores Windows separadas según el ámbito de su utilidad. Además tiene una características especial que te permite añadir la suite <a href="http://technet.microsoft.com/en-us/sysinternals/bb842062.aspx">SysInternals</a> a esta colección de utilidades portables. Si además creamos un pendrive capaz de arrancar, entonces tenemos un verdadero kit de rescate y mantenimiento muy completo. <a href="http://4sysops.com/archives/free-pstart-launch-and-search-tools-on-your-usb-stick/">Aquí</a> tienes un tutorial del autor para crear un USB arrancable de rescate.
+<p>Echa un vistazo al <a href="http://4sysops.com/archives/free-launcher-for-portable-applications-nirlauncher/">artículo original</a>, en él te explica paso a paso todos los procedimientos para su instalación y también para integrar SysInternals.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Jun 25, 2010</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2010/06/25/nirlauncher-mas-de-100-aplicaciones-portables-para-administradores/" class="absolute inset-0 z-0" aria-label="Read more aboutNirLauncher, más de 100 aplicaciones portables para administradores"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Clonezilla, la solución definitiva gratuita para clonar discos</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><img class="size-full wp-image-8727   aligncenter" title="clonezilla" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/clonezilla.jpg" alt="clonezilla" width="169" height="196" /></p>
+<p style="text-align: left;"><strong><em>Windows, Linux y Mac</em></strong></p>
+<p style="text-align: justify;">Clonar discos es la mejor opción tanto para hacer <span style="text-decoration: underline;">copias de seguridad</span> (creas una instantánea exacta de la situación de tu equipo) como para instalar el Sistema Operativo con <span style="text-decoration: underline;">todas las aplicaciones instaladas y operativas</span> sin tener que hacer la instalación de cada una (esta opción es ideal para empresas).</p>
+<p style="text-align: justify;">Hay bastantes programas que se hacen llamar <em>"gratuitos</em>" para hacer clonación de discos, pero la mayoría deja las mejores funciones (algunos incluso las más básicas) para sus <strong>versiones de pago</strong>.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Oct 4, 2009</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Apple</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2009/10/04/clonezilla-la-solucion-definitiva-gratuita-para-clonar-discos/" class="absolute inset-0 z-0" aria-label="Read more aboutClonezilla, la solución definitiva gratuita para clonar discos"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Little Registry Cleaner, otra utilidad gratuita para limpiar el registro de Windows</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><img class="size-medium wp-image-4781  aligncenter" title="littleregistry1" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/littleregistry1-300x199.png" alt="littleregistry1" width="300" height="199" /></p>
+<p><strong><em>Windows</em></strong></p>
+<p>Todo lo que sea mantener limpio y saludable el <a href="http://es.wikipedia.org/wiki/Registro_del_sistema">registro de Windows </a>es siempre bienvenido. Esta pequeña utilidad gratuita tiene la principal función de eliminar entradas inválidas del registro, las cuales provocan la inestabilidad de Windows y lentitud del mismo. De todas formas puedes configurar el tipo de entradas que quieres eliminar, hacer copia del registro, desinstalador incorporado, etc &hellip;</p>
+<p>Mejor echa un vistazo:</p>
+<p><a href="http://sourceforge.net/projects/littlecleaner/">Little Registry Cleaner</a></p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Feb 28, 2009</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2009/02/28/little-registry-cleaner-otra-utilidad-gratuita-para-limpiar-el-registro-de-windows/" class="absolute inset-0 z-0" aria-label="Read more aboutLittle Registry Cleaner, otra utilidad gratuita para limpiar el registro de Windows"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Super Ubuntu, distribución con extras</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a class="thickbox" href="http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif"><img class="ngg-singlepic ngg-center   aligncenter" src="http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif" alt="ubuntu-logo.gif" /></a></p>
+<p><strong>Super Ubuntu</strong> simplemente añade varios extras interesantes a la versión actual de Ubuntu, como por ejemplo codecs multimedia, plugins (flash, java, etc &hellip;), aplicaciones extras, actualizaciones y mucho más que puedes ver <a href="http://hacktolive.org/wiki/Super_Ubuntu_features">aquí</a>.</p>
+<p>Está bastante actualizado y puedes descargarte toda la distribución en un ISO.</p>
+<p>Página de <a href="http://hacktolive.org/wiki/Super_Ubuntu">Super Ubuntu</a></p>
+<p>Visto en:</p>
+<p><a href="http://lifehacker.com/5123360/super-ubuntu-rolls-multimedia-and-helpful-extras-into-ubuntu">
+<a href="http://lifehacker.com/5123360/super-ubuntu-rolls-multimedia-and-helpful-extras-into-ubuntu"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   http://lifehacker.com/5123360/super-ubuntu-rolls-multimedia-and-helpful-extras-into-ubuntu
+</a></a></p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Jan 8, 2009</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2009/01/08/super-ubuntu-distribucion-con-extras/" class="absolute inset-0 z-0" aria-label="Read more aboutSuper Ubuntu, distribución con extras"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Proyectos para tus discos usb (pendrives)</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/picodrive.jpg"></a><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/lego_usb_brick_1_large.jpg"><img class="aligncenter size-medium wp-image-2931" title="lego_usb_brick_1_large" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/12/lego_usb_brick_1_large-300x191.jpg" alt="" width="300" height="191" /></a> </p>
+<p style="text-align: justify;">Esto nos gusta , experimentar con los pendrives que cada vez más se acumulan en nuestra mesa y no sabemos qué hacer con ellos. En <a href="http://gizmodo.com">Gizmodo</a> nos ofrecen varias opciones realmente espectaculares, así que saca todos los discos usb que tengas en los cajones y vamos a darles un poco de vidilla ;)</p>
+<p style="text-align: justify;"> </p>
+<p style="text-align: justify;"><span style="color: #ffcc00;"><strong>1. Crear una llave física para el arranque de nuestro PC</strong>.</span> Windows Vista lleva incluido un sistema para hacer que el sistema no arranque hasta que no insertas un disco usb que actúa como llave. Es una opción genial de seguridad, pero es un poco complicado hacerlo (y peligroso si pierdes el USB) ya que para ello se utiliza <a href="http://en.wikipedia.org/wiki/BitLocker_Drive_Encryption">BitLocker </a>(software de encriptación de Microsoft) el cual requiere hacer varios cambios (encriptar) sobre el disco duro y sus particiones. Si te atreves a hacerlo, el resultado es espectacular, ya que el sistema además de estar totalmente encriptado y seguro no arrancará si no insertas la llave usb correspondiente. Puedes ver todo el proceso <a href="http://www.hackszine.com/blog/archive/2007/02/use_vistas_bitlocker_with_a_us.html">aquí</a>.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 6, 2008</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Hardware</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2008/12/06/proyectos-para-tus-discos-usb-pendrives/" class="absolute inset-0 z-0" aria-label="Read more aboutProyectos para tus discos usb (pendrives)"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Revo Uninstaller, utilidad para desinstalar programas </h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/revo-uninstaller.jpg"><img class="size-medium wp-image-2625  aligncenter" title="revo-uninstaller" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/11/revo-uninstaller-300x224.jpg" alt="" width="300" height="224" /></a></p>
+<p><strong>Windows</strong></p>
+<p>A veces para desinstalar los programas que se nos van acumulando nos hace falta alguna herramienta más aparte del ya conocido &ldquo;Agregar o quitar programas&rdquo; del Panel de Control. Esta versión puedes instalarla tando en el equipo como una versión portable. Realmente son una colección de utilidades para mantener el equipo limpio de basura.</p>
+<p>Estas son las utilidades:</p>
+<p><strong><em><span style="color: #ffff00;">Uninstaller</span></em></strong>, ideal para eliminar las carpetas, ficheros y entradas en el registro que suelen quedar cuando desinstalas programas y aún quedan partes en el disco.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Nov 18, 2008</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2008/11/18/revo-uninstaller-utilidad-para-desinstalar-programas/" class="absolute inset-0 z-0" aria-label="Read more aboutRevo Uninstaller, utilidad para desinstalar programas "></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">NetWorx Monitor, otra utilidad para monitorizar nuestra red</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/networxscreen1.jpg"><img class="aligncenter size-medium wp-image-1797" title="networxscreen1" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/networxscreen1-300x182.jpg" alt="" width="300" height="182" /></a></p>
+<p>En CyberHades nos encantan todas las herramientas que nos puedan hacer la vida más fácil a la hora de encontrar posibles problemas en nuestras redes, estas son algunas de las que ya hemos hablado:</p>
+<p><a href="http://www.cyberhades.com/?p=436">eToolz</a></p>
+<p><a href="http://www.cyberhades.com/?p=1212">3DTraceroute</a></p>
+<p><a href="http://www.cyberhades.com/?p=294">TCPView</a></p>
+<p><a href="http://www.cyberhades.com/?p=332">Windows Sysinternals</a></p>
+<p>Pues ahora otra más para la colección, <a href="http://www.softperfect.com/products/networx/">NetWorx</a>:</p>
+<p><a href="http://lifehacker.com/5059512/networx-monitors-your-bandwidth-and-more">
+<a href="http://lifehacker.com/5059512/networx-monitors-your-bandwidth-and-more"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   http://lifehacker.com/5059512/networx-monitors-your-bandwidth-and-more
+</a></a></p>
+<p>Estadísticas, tráfico de entrada, medidores de velocidad, etc.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Oct 8, 2008</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2008/10/08/networx-monitor-otra-utilidad-para-monitorizar-nuestra-red/" class="absolute inset-0 z-0" aria-label="Read more aboutNetWorx Monitor, otra utilidad para monitorizar nuestra red"></a>
+</article>
+
+
+    
+      <article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Algunas aplicaciones útiles</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/image007-medium.jpg"><img class="alignnone size-medium wp-image-787" title="image007-medium" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/image007-medium-300x228.jpg" alt="" width="300" height="228" /></a></p>
+<p>Seguro que no soy el único que sufre las consecuencias de utilizar más de un PC para trabajo/ocio a diario, lo cual suele provocar (al menos para la gente un poco desordenada como yo) un despliegue de archivos personales o utilidades en cada uno de los equipos, discos portátiles, pendrives, ipod, etc vamos un desorden que a veces nos provoca la perdida de horas para poder reorganizarlo todo y consolidar la información. Al principio decides utilizar el famoso maletín de windows pensando en que te va a solucionar todos tus problemas, y al cabo de unos días decides mandar el maletín a tomar viento porque te produce más problemas que antes. Pues hace un tiempo me encontré una aplicación que hace todo esto mucho más sencillo, ya que te permite hacer distintos tipos de sincronización con todo tipo de unidades y ademas funciona bien. Y sorpresa! es de Microsoft y gratuita :-O, forma parte de las famosas powertoys que no estan nada mal. Se llama Synctoy y podéis encontrarla <a href="http://www.microsoft.com/spain/windowsxp/using/digitalphotography/prophoto/synctoy.mspx">aqui</a>. Hay otra llamada ImageResizer que utilizo mucho, para unificar tamaños de muchas imagenes de golpe con solo dos clics. Os recomiendo que les echéis un vistazo.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Jul 30, 2008</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Microsoft</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Varios</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2008/07/30/algunas-aplicaciones-utiles/" class="absolute inset-0 z-0" aria-label="Read more aboutAlgunas aplicaciones útiles"></a>
+</article>
+
+
+    
+  </ul>
+</section><aside id="sidebar-right" aria-label="Sidebar"
+        class="hidden lg:block sticky  rounded shadow   
+              "><div class="space-y-2">
+<div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-4 shadow mb-4">
+    <span class="flex items-center gap-2">
+        <i class="fas fa-globe"></i>
+        <p class="text-md mb-0">SOCIAL</p>
+    </span>
+    <hr class="border-t border-2 border-blue-500 dark:border-blue-400">
+    <div class="mt-1.5 flex space-x-4 justify-center border-b border-gray-300 dark:border-gray-700 pb-2"><a href="mailto:cyberhades@cyberhades.com" aria-label="Email"
+            class="text-gray-500 hover:text-blue-500 dark:hover:text-blue-400 transition">
+            <i data-lucide="mail" class="w-5 h-5"></i>
+        </a><a href="https://x.com/cyberhadesblog" target="_blank" aria-label="X"
+            class="text-gray-500 hover:text-blue-500 dark:hover:text-blue-400 transition">
+            <i data-lucide="twitter" class="w-5 h-5"></i>
+        </a></div>
+
+    <div class="mt-2 space-y-1"><a href="https://www.mypublicinbox.com/Cyberhades" target="_blank"
+            class="flex items-center w-full p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600  active:scale-[0.98] transform transition">
+            <div class="flex items-center justify-end"><img src="/images/mypublicinbox.ico" alt="" class="w-5 h-5 mr-2"><span class="text-gray-700 dark:text-gray-300">MyPublicInbox</span>
+            </div>
+        </a><a href="https://open.spotify.com/show/0nXNnycCkTNuTcJ0tVeaGC" target="_blank"
+            class="flex items-center w-full p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600  active:scale-[0.98] transform transition">
+            <div class="flex items-center justify-end"><img src="/images/spotify.png" alt="" class="w-5 h-5 mr-2"><span class="text-gray-700 dark:text-gray-300">Spotify</span>
+            </div>
+        </a><a href="https://www.youtube.com/@CyberHades-f7k" target="_blank"
+            class="flex items-center w-full p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600  active:scale-[0.98] transform transition">
+            <div class="flex items-center justify-end"><img src="/images/youtube.ico" alt="" class="w-5 h-5 mr-2"><span class="text-gray-700 dark:text-gray-300">YouTube</span>
+            </div>
+        </a></div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4 shadow mt-2">
+    <span class="flex items-center gap-2">
+      <i class="fas fa-file"></i>
+  <p class="text-md mb-0">ENTRADAS RECIENTES</p>
+  </span>
+  <hr class="border-t border-2 border-blue-500 dark:border-blue-400 mb-2">
+  <ul class="space-y-2 text-sm">
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/28/0x3c-cyberhades-podcast-rafa-no-te-lleves-el-cybertruck-que-se-descongela-el-pavo/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3C Cyberhades Podcast: ¡Rafa, no te lleves el Cybertruck, que se descongela el pavo!
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/21/0x3b-cyberhades-podcast-mucha-ia-s%C3%AD-pero-ya-pensamos-en-el-bot%C3%B3n-gordo-para-apagarla/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3B Cyberhades Podcast: Mucha IA sí, pero ya pensamos en el botón gordo para apagarla
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/14/0x3a-cyberhades-podcast-don-huang-y-la-ia-que-confund%C3%ADa-la-pelota-en-un-partido-de-f%C3%BAtbol/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3A Cyberhades Podcast: Don Huang y la IA que confundía la pelota en un partido de fútbol
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/11/07/0x39-cyberhades-podcast-qu%C3%A9-seco-est%C3%A1-el-pavo-de-acci%C3%B3n-de-gracias-y-compaq-significa-compare-.../"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x39 Cyberhades Podcast: Qué seco está el pavo de Acción de GRacias y Compaq significa Compare ...
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/31/0x38-cyberhades-podcast-el-apolo-11-se-reiniciaba-con-un-enema/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x38 Cyberhades Podcast: El Apolo 11 se reiniciaba con un ENEMA
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/24/0x37-cyberhades-podcast-te-acuerdas-del-p%C3%A1jaro-bebedor-que-automatizaba-el-trabajo-a-hommer/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x37 Cyberhades Podcast: ¿Te acuerdas del pájaro bebedor que &#34;automatizaba&#34; el trabajo a Hommer?
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/17/0x36-cyberhades-podcast-mira-mam%C3%A1-un-coche-volando-.../"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x36 Cyberhades Podcast: Mira mamá un coche volando ...
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/10/0x35-cyberhades-podcast-la-ia-resuelve-700-teoremas-y-deja-un-readme-que-dice-no-pregunt%C3%A9is-c%C3%B3mo/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x35 Cyberhades Podcast: La IA resuelve 700 teoremas y deja un README que dice: No preguntéis cómo
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
+      <a href="/2026/09/26/0x33-cyberhades-podcast-un-a%C3%B1o-de-podcast-y-ning%C3%BAn-patrocinador-de-disquetes-de-3-1-2-todav%C3%ADa/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x33 Cyberhades Podcast: Un año de podcast y ningún patrocinador de disquetes de 3 1/2 todavía
+      </a>
+    </li>
+    
+  </ul>
+</div><div class="bg-gray-100 dark:bg-gray-800 rounded-lg p-4 shadow">
+
+  <a href="/categories/" class="text-md mb-0 block text-gray-900 dark:text-white">
+    <span class="flex items-center gap-2">
+      <i class="fas fa-folder"></i>
+      CATEGORÍAS
+    </span>
+  </a>
+
+  <hr class="border-t border-2 border-blue-500 dark:border-blue-400 mb-2">
+  <div class="flex flex-wrap gap-2">
+    
+    <a href="/categories/airtag" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Airtag  (1) 
+    </a>
+    
+    <a href="/categories/android" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Android  (202) 
+    </a>
+    
+    <a href="/categories/apple" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Apple  (277) 
+    </a>
+    
+    <a href="/categories/astronom%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Astronomía  (154) 
+    </a>
+    
+    <a href="/categories/ciencia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ciencia  (619) 
+    </a>
+    
+    <a href="/categories/cine" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cine  (235) 
+    </a>
+    
+    <a href="/categories/clases" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Clases  (38) 
+    </a>
+    
+    <a href="/categories/conciertos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Conciertos  (9) 
+    </a>
+    
+    <a href="/categories/conferencia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Conferencia  (178) 
+    </a>
+    
+    <a href="/categories/consolas" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Consolas  (88) 
+    </a>
+    
+    <a href="/categories/criptografia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Criptografia  (1) 
+    </a>
+    
+    <a href="/categories/curso" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Curso  (1) 
+    </a>
+    
+    <a href="/categories/cyberhades" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberhades  (56) 
+    </a>
+    
+    <a href="/categories/cyberhades-podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberhades-Podcast  (43) 
+    </a>
+    
+    <a href="/categories/cyberlab" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Cyberlab  (39) 
+    </a>
+    
+    <a href="/categories/demoscene" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Demoscene  (8) 
+    </a>
+    
+    <a href="/categories/dise%C3%B1o" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Diseño  (231) 
+    </a>
+    
+    <a href="/categories/dise%C3%B1o-gr%C3%A1fico" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Diseño Gráfico  (1) 
+    </a>
+    
+    <a href="/categories/docker" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Docker  (6) 
+    </a>
+    
+    <a href="/categories/documental" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Documental  (253) 
+    </a>
+    
+    <a href="/categories/ebook" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ebook  (204) 
+    </a>
+    
+    <a href="/categories/ebooks" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ebooks  (1) 
+    </a>
+    
+    <a href="/categories/ecommerce" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ecommerce  (8) 
+    </a>
+    
+    <a href="/categories/electr%C3%B3nica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Electrónica  (57) 
+    </a>
+    
+    <a href="/categories/entrevista" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Entrevista  (13) 
+    </a>
+    
+    <a href="/categories/er-docu-der-finde" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Er Docu Der Finde  (195) 
+    </a>
+    
+    <a href="/categories/eso-no-se-toca" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Eso No Se Toca  (6) 
+    </a>
+    
+    <a href="/categories/esp32" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Esp32  (3) 
+    </a>
+    
+    <a href="/categories/eventos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Eventos  (165) 
+    </a>
+    
+    <a href="/categories/fotograf%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Fotografía  (162) 
+    </a>
+    
+    <a href="/categories/gadgets" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Gadgets  (290) 
+    </a>
+    
+    <a href="/categories/google" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Google  (190) 
+    </a>
+    
+    <a href="/categories/hacking" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hacking  (1042) 
+    </a>
+    
+    <a href="/categories/hardware" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hardware  (662) 
+    </a>
+    
+    <a href="/categories/historia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Historia  (437) 
+    </a>
+    
+    <a href="/categories/humor" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Humor  (426) 
+    </a>
+    
+    <a href="/categories/ia" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ia  (56) 
+    </a>
+    
+    <a href="/categories/infograf%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Infografía  (155) 
+    </a>
+    
+    <a href="/categories/internet" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Internet  (1) 
+    </a>
+    
+    <a href="/categories/inventos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Inventos  (1) 
+    </a>
+    
+    <a href="/categories/iot" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Iot  (1) 
+    </a>
+    
+    <a href="/categories/juegos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Juegos  (574) 
+    </a>
+    
+    <a href="/categories/kubernetes" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Kubernetes  (5) 
+    </a>
+    
+    <a href="/categories/la-forma-m%C3%A1s-sencilla-de-..." class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      La Forma Más Sencilla De ...  (3) 
+    </a>
+    
+    <a href="/categories/la-pira-de-hades" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      La Pira De Hades  (6) 
+    </a>
+    
+    <a href="/categories/libros" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Libros  (160) 
+    </a>
+    
+    <a href="/categories/linux" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Linux  (378) 
+    </a>
+    
+    <a href="/categories/microhistoria" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microhistoria  (88) 
+    </a>
+    
+    <a href="/categories/microhistorias" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microhistorias  (2) 
+    </a>
+    
+    <a href="/categories/microsoft" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Microsoft  (328) 
+    </a>
+    
+    <a href="/categories/m%C3%A1quinas-de-escribir" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Máquinas De Escribir  (2) 
+    </a>
+    
+    <a href="/categories/m%C3%BAsica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Música  (365) 
+    </a>
+    
+    <a href="/categories/ocio" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Ocio  (401) 
+    </a>
+    
+    <a href="/categories/podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Podcast  (1) 
+    </a>
+    
+    <a href="/categories/podcasts" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Podcasts  (35) 
+    </a>
+    
+    <a href="/categories/privacidad" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Privacidad  (1) 
+    </a>
+    
+    <a href="/categories/programacion" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Programacion  (3) 
+    </a>
+    
+    <a href="/categories/programaci%C3%B3n" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Programación  (854) 
+    </a>
+    
+    <a href="/categories/raspberry-pi" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Raspberry-Pi  (1) 
+    </a>
+    
+    <a href="/categories/recursos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Recursos  (1) 
+    </a>
+    
+    <a href="/categories/recursos-inform%C3%A1tica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Recursos Informática  (977) 
+    </a>
+    
+    <a href="/categories/redes" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Redes  (198) 
+    </a>
+    
+    <a href="/categories/retrocomputer" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Retrocomputer  (218) 
+    </a>
+    
+    <a href="/categories/retroninformatica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Retroninformatica  (2) 
+    </a>
+    
+    <a href="/categories/revista" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Revista  (1) 
+    </a>
+    
+    <a href="/categories/rob%C3%B3tica" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Robótica  (175) 
+    </a>
+    
+    <a href="/categories/sci-fi-y-fantas%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Sci-Fi Y Fantasía  (347) 
+    </a>
+    
+    <a href="/categories/seguridad" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Seguridad  (985) 
+    </a>
+    
+    <a href="/categories/series" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Series  (94) 
+    </a>
+    
+    <a href="/categories/sin-categor%C3%ADa" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Sin Categoría  (38) 
+    </a>
+    
+    <a href="/categories/supercomputaci%C3%B3n" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Supercomputación  (37) 
+    </a>
+    
+    <a href="/categories/trucos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Trucos  (129) 
+    </a>
+    
+    <a href="/categories/tutorial" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Tutorial  (1) 
+    </a>
+    
+    <a href="/categories/unix" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Unix  (1) 
+    </a>
+    
+    <a href="/categories/varios" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Varios  (1203) 
+    </a>
+    
+    <a href="/categories/videojuegos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Videojuegos  (1) 
+    </a>
+    
+    <a href="/categories/videos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Videos  (934) 
+    </a>
+    
+    <a href="/categories/virtualizacion" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Virtualizacion  (36) 
+    </a>
+    
+    <a href="/categories/virtualizaci%C3%B3n" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Virtualización  (1) 
+    </a>
+    
+    <a href="/categories/virus" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Virus  (66) 
+    </a>
+    
+    <a href="/categories/v%C3%ADdeojuegos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Vídeojuegos  (1) 
+    </a>
+    
+    <a href="/categories/v%C3%ADdeos" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Vídeos  (3) 
+    </a>
+    
+    <a href="/categories/wordpress" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Wordpress  (1) 
+    </a>
+    
+    <a href="/categories/y-t%C3%BA-de-qu%C3%A9-vas" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Y-Tú-De-Qué-Vas  (1) 
+    </a>
+    
+    <a href="/categories/y-t%C3%BA-de-qu%C3%A9-vas" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      ¿Y Tú De Qué Vas?  (9) 
+    </a>
+    
+  </div>
+</div></div>
+
+
+</aside></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Codigo on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/codigo/</link>
+		<description>Recent content in Codigo on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 24 Mar 2017 00:05:20 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/codigo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Guías de estilo de programación de Google</title>
+				<link>https://www.cyberhades.com/2017/03/24/guias-codigo-estilo-google/</link>
+				<pubDate>Fri, 24 Mar 2017 00:05:20 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/24/guias-codigo-estilo-google/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/coding-stylejpg_32800447503_o_opt.jpg&#34; alt=&#34;Coding style&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Cuando escribimos &lt;em&gt;software&lt;/em&gt;, está claro que el objetivo final es que el mismo sea funcional y que cumpla con los requisitos del sistema. Aparte de la funcionalidad en sí, es importante escribir código que sea fácil de mantener, y esto es especialmente importante si es desarrollado en equipo. Incluso si tu eres el único, te vas a hacer un favor grandísimo escribiendo código bien estructurado y que seas capaz de entender cuando vuelvas a él meses más tarde.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Understanding on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/understanding/</link>
+		<description>Recent content in Understanding on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 23 Jan 2012 02:15:28 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/understanding/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Curso audiovisual basado en el libro Understanding Cryptography</title>
+				<link>https://www.cyberhades.com/2012/01/23/curso-audiovisual-basado-en-el-libro-understanding-cryptography/</link>
+				<pubDate>Mon, 23 Jan 2012 02:15:28 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/23/curso-audiovisual-basado-en-el-libro-understanding-cryptography/</guid>
+				<description>&lt;a title=&#34;bild_header_startseite.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bild_header_startseitejpg_6745953119_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/bild_header_startseitejpg_6745953119_o_opt.jpg&#34; alt=&#34;bild_header_startseite.jpg&#34; width=&#34;500&#34; height=&#34;186&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://wiki.crypto.rub.de/&#34;&gt;&#xA;&lt;a href=&#34;http://wiki.crypto.rub.de&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://wiki.crypto.rub.de&#xA;&lt;/a&gt;&lt;/a&gt; han tienen publicado una clase sobre &lt;a href=&#34;http://es.wikipedia.org/wiki/Criptograf%C3%ADa&#34;&gt;criptografía&lt;/a&gt; usando como libro base &lt;a href=&#34;http://www.crypto-textbook.com/&#34;&gt;Understanding Cryptography&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El curso está dividido en 13 apartados:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 1 - Introduction to Cryptography&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#1&#34;&gt;1 - Introduction to Cryptography&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 2 - Stream Ciphers&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#2&#34;&gt;2 - Streamciphers&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 3 - DES and Alternatives&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#3&#34;&gt;3 - DES and Alternatives&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 4 - AES&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#4&#34;&gt;4 - AES&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 5 - More about Block Ciphers&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#5&#34;&gt;5 - More about Block Ciphers&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 6 - Intro to Public-Key Crypto&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#6&#34;&gt;6 - Intro to Public-Key Crypto&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 7 - RSA&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#7&#34;&gt;7 - RSA&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 8 - Discrete Logarithm Based Crypto&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#8&#34;&gt;8 - Discrete Logarithm Based Crypto&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 9 - Elliptic Curve Cryptos&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#9&#34;&gt;9 - Elliptic Curve Cryptos&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 10 - Digital Signatures&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#10&#34;&gt;10 - Digital Signatures&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 11 - Hash Functions&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#11&#34;&gt;11 - Hash Functions&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 12 - Message Authentication Codes (MACs)&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#12&#34;&gt;12 - Message Authentication Codes (MACs)&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a title=&#34;Chapter 13 - Key Establishment&#34; href=&#34;http://wiki.crypto.rub.de/Buch/movies.php#13&#34;&gt;13 - Key Establishment&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;En cada apartado puedes ver el/los vídeos del mismo. Hay disponibles dos versiones: inglés y alemán. No español :(&#xA;&lt;p&gt;&lt;a href=&#34;http://wiki.crypto.rub.de/Buch/movies.php&#34;&gt;Enlace original&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

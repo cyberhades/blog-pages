@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ebooks on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/ebooks/</link>
+		<description>Recent content in Ebooks on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 22 Mar 2017 23:30:19 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/ebooks/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SAVE, un estudio sobre la Ingeniería Social 2.0</title>
+				<link>https://www.cyberhades.com/2017/03/22/save-estudio-ingenieria-social-20/</link>
+				<pubDate>Wed, 22 Mar 2017 23:30:19 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/03/22/save-estudio-ingenieria-social-20/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/savepng_33439465932_o_opt.png&#34; alt=&#34;SAVE&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*SAVE*&lt;/center&gt;&#xA;&lt;p&gt;Si hay una técnica de &lt;em&gt;hacking&lt;/em&gt; que no tiene antídoto, esa es la Ingeniería Social. Por ello, ésta es seguramente la técnica más efectiva actualmente.&#xA;El exponencial uso de las redes sociales y sobre todo el uso de internet como plataforma para buscar nuestro minuto de gloria, los usuarios descuidan la cantidad de información que publican. Esta información, aunque parezca inofensiva y &amp;ldquo;poco&amp;rdquo; personal, es crucial a la hora de ser usada para que alguien pueda impersonar nuestra identidad, o inlcuso sea usa en contra nuestra para ganar nuestra confianza y por consiguiente ser victima de un ataque de ingeniería social.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

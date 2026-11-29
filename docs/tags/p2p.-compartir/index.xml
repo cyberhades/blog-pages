@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>P2p. Compartir on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/p2p.-compartir/</link>
+		<description>Recent content in P2p. Compartir on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 13 Mar 2010 04:54:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/p2p.-compartir/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bájate las Rainbow Tables pre-generadas</title>
+				<link>https://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/</link>
+				<pubDate>Sat, 13 Mar 2010 04:54:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/13/bajate-las-rainbow-tables-pre-generadas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12714  aligncenter&#34; title=&#34;p2p-nodes&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/p2p-nodes.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;Muchos sabemos la importancia que han tomado las llamadas &lt;a href=&#34;http://en.wikipedia.org/wiki/Rainbow_table&#34;&gt;Rainbow Tables&lt;/a&gt; hoy en día, por como aceleran el proceso de &lt;span style=&#34;text-decoration: line-through;&#34;&gt;crackeo&lt;/span&gt; descifrado de códigos &lt;a href=&#34;http://es.wikipedia.org/wiki/Hash&#34;&gt;hash&lt;/a&gt;, normalmente &lt;a href=&#34;http://es.wikipedia.org/wiki/MD5&#34;&gt;MD5&lt;/a&gt; y &lt;a href=&#34;http://es.wikipedia.org/wiki/Secure_Hash_Algorithm&#34;&gt;SHA-1&lt;/a&gt;.&#xA;&lt;p&gt;En la página de &lt;a href=&#34;http://nomorecrypto.com/&#34;&gt;nomorecrypto.com&lt;/a&gt; han puesto en marcha un pequeño proyecto cuya idea es compartir dichas tablas a través de las redes &lt;a href=&#34;http://es.wikipedia.org/wiki/Peer-to-peer&#34;&gt;peer-to-peer&lt;/a&gt; o P2P. Actualmente disponen de 2 archivos &lt;a href=&#34;http://es.wikipedia.org/wiki/BitTorrent&#34;&gt;torrent&lt;/a&gt;. Uno de ellos es una tabla de 120Gb y el otro de 31Gb.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

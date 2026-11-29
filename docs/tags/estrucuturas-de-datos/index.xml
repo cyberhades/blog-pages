@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Estrucuturas De Datos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/estrucuturas-de-datos/</link>
+		<description>Recent content in Estrucuturas De Datos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 03 Apr 2017 20:32:46 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/estrucuturas-de-datos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Retos de algoritmos y estructuras de datos en Python para entrevistas de trabajo</title>
+				<link>https://www.cyberhades.com/2017/04/03/retos-en-python-para-entrevistas-de-trabajo/</link>
+				<pubDate>Mon, 03 Apr 2017 20:32:46 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/04/03/retos-en-python-para-entrevistas-de-trabajo/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stack_queue_wikipediapng_33696619551_o_opt.png&#34; alt=&#34;Pila&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Operaciones con pilas*&lt;/center&gt;&#xA;&lt;p&gt;Si estás buscando trabajo como programador o te lo estás pensando, es muy importante que vayas bien preparado a las entrevistas de trabajos, no sólo tendrás más opciones para conseguir que te contraten, sino que además podrás negociar tu sueldo de acuerdo a las habilidades que has demostrado.&lt;/p&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;https://github.com/donnemartin/interactive-coding-challenges&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Interactive Coding Challenges&#xA;&lt;/a&gt; es un proyecto alojado en &lt;em&gt;Github&lt;/em&gt; en el que se recogen, hasta la fecha, un total de 120 retos de programación interactivos, sacados de preguntas comunes en entrevistas de trabajo. Además de los retos, también se incluyen las soluciones y &#xA;&lt;a href=&#34;https://apps.ankiweb.net/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Anki Flashcards&#xA;&lt;/a&gt; (tarjetas de memorización). Todos los retos constan en resolver preguntas relacionadas con estructuras de datos y algoritmos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

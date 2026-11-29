@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bluray on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bluray/</link>
+		<description>Recent content in Bluray on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 29 Sep 2010 16:03:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bluray/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Liberado el código de cifrado/descifrado de HDCP</title>
+				<link>https://www.cyberhades.com/2010/09/29/liberado-el-codigo-de-cifradodescifrado-de-hdcp/</link>
+				<pubDate>Wed, 29 Sep 2010 16:03:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/29/liberado-el-codigo-de-cifradodescifrado-de-hdcp/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;hdcp by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hdcp_5035901633_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hdcp_5035901633_o_opt.jpg&#34; alt=&#34;hdcp&#34; width=&#34;346&#34; height=&#34;192&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://es.wikipedia.org/wiki/High-Bandwidth_Digital_Content_Protection&#34;&gt;HDCP&lt;/a&gt; en muy resumidas palabras es un algoritmo de  cifrado/descifrado de contenido digital de elevado ancho de banda. Este es el algoritmo usado para proteger el contenido de los discos Blu-ray por ejemplo.&#xA;A mediados de este mes saltó la &lt;a href=&#34;http://www.engadget.com/2010/09/14/hdcp-master-key-supposedly-released-unlocks-hdtv-copy-protect/&#34;&gt;noticia&lt;/a&gt; de que la clave maestra de este algoritmo se había filtrado y hoy leo a través de &lt;a href=&#34;http://developers.slashdot.org/story/10/09/29/0513225/HDCP-EncryptionDecryption-Code-Released?from=rss&#34;&gt;Slashdot&lt;/a&gt; que se ha &lt;a href=&#34;http://www.cs.sunysb.edu/~rob/hdcp.html&#34;&gt;liberado el código fuente de dicho algoritmo&lt;/a&gt;.&#xA;&lt;p&gt;Según comentan los autores del mismo, este algoritmo es eficiente cuando es implementado en hardware. La implementación software del mismo es muy lenta por el intenso uso de operaciones de bit.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

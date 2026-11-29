@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Onlline on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/onlline/</link>
+		<description>Recent content in Onlline on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 10 Oct 2012 02:36:16 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/onlline/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutor de Python online</title>
+				<link>https://www.cyberhades.com/2012/10/10/tutor-de-python-online/</link>
+				<pubDate>Wed, 10 Oct 2012 02:36:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/10/tutor-de-python-online/</guid>
+				<description>&lt;a title=&#34;opt-v3-cs61a-embed.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/opt-v3-cs61a-embedpng_8072654564_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/opt-v3-cs61a-embedpng_8072654564_o_opt.png&#34; alt=&#34;opt-v3-cs61a-embed.png&#34; width=&#34;432&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Muchos ya sabemos escribir algunas líneas de código y también sabemos lo fácil y rápido que se pueden escribir scripts sencillos en python. Si quieres dar un paso más y no sólo saber tirar líneas de código, sino además saber como se mueven los datos por la memoria, los objetos que se crean, sus punteros, etc. entonces &lt;a href=&#34;http://pythontutor.com/&#34;&gt;Online Python Tutor&lt;/a&gt; es para ti. Es una herramienta genial, online y gratuita en la que puedes escribir, probar y depurar tus programas. Además, lo que más me ha gustado de la misma, es que puedes ver de forma gráfica los objetos y marcos de memoria (frames) que va creando tu programa. Es ideal sobre todo para depurar tus programas.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

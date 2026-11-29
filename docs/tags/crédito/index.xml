@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Crédito on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/cr%C3%A9dito/</link>
+		<description>Recent content in Crédito on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 20 Jan 2011 15:14:33 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/cr%C3%A9dito/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Soundminer te escucha</title>
+				<link>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</link>
+				<pubDate>Thu, 20 Jan 2011 15:14:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/20/soundminer-te-escucha/</guid>
+				<description>&lt;p&gt;Soundminer es el resultado de un trabajo de investigación sobre seguridad en sistemas Android.&#xA;Esto es una prueba de concepto de como con unos permisos mínimos en el sistema, una aplicación podría robar datos confidenciales del usuario y trasmitirlos a algún servidor malicioso.&lt;/p&gt;&#xA;&lt;p&gt;En este caso Soundminer es capaz de robar números de tarjetas de crédito, tanto hablado (en una llamada de teléfono), como introducido desde el teclado (capturando los tonos). Esta aplicación usa el micrófono del terminal para grabar los sonidos (voz y tonos), analizarlos y luego transmitirlos. La transmisión la hace usando otro programa como puente.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Robo del PIN en cajeros automáticos</title>
+				<link>https://www.cyberhades.com/2011/01/06/robo-del-pin-en-cajeros-automaticos/</link>
+				<pubDate>Thu, 06 Jan 2011 17:54:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/06/robo-del-pin-en-cajeros-automaticos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;500x_stealing-code-keyboard by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/500x_stealing-code-keyboard_5330085585_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/500x_stealing-code-keyboard_5330085585_o_opt.jpg&#34; alt=&#34;500x_stealing-code-keyboard&#34; width=&#34;500&#34; height=&#34;281&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;La tecnología evoluciona y con ella la forma de hacernos la vida más fácil, pero como en la vida, todo tiene su lado positivo y su lado negativo.&#xA;&lt;p&gt;Ya hace algún tiempo publicamos &lt;a href=&#34;http://www.cyberhades.com/2010/01/25/cajero-trucado-para-robar-tarjetas-de-credito/&#34;&gt;aquí&lt;/a&gt; unas fotos de un cajero trucado para robar tu tarjeta de crédito (datos de la banda magnética) con un lector falso conectado a un teléfono móvil, el cual te grababa mientras introducías tu PIN.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cajero automático falso engaña a los hackers de la Defcon</title>
+				<link>https://www.cyberhades.com/2009/08/07/cajero-automatico-falso-engana-a-los-hackers-de-la-defcon/</link>
+				<pubDate>Fri, 07 Aug 2009 16:34:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/07/cajero-automatico-falso-engana-a-los-hackers-de-la-defcon/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-7656 aligncenter&#34; title=&#34;atm-in-las-vegas2-199x300&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/atm-in-las-vegas2-199x300.jpg&#34; alt=&#34;atm-in-las-vegas2-199x300&#34; width=&#34;199&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;Foto: Wired&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Un cajero automático falso &lt;a href=&#34;http://en.wikipedia.org/wiki/Automated_teller_machine&#34;&gt;ATM&lt;/a&gt; &lt;/strong&gt;se colocó en mitad del casino donde se estaba celebrando la &lt;a href=&#34;http://www.cyberhades.com/?s=defcon+17&#34;&gt;Defcon de este año&lt;/a&gt; donde muchos asistentes al evento la usaron hasta que alguien sospechó del aparato. No se sabe el tiempo que llevaba en el hotel pero e&lt;span style=&#34;text-decoration: underline;&#34;&gt;staba colocado de forma que ninguna cámara del casino pudiera grabarla&lt;/span&gt; ... y mi pregunta es ¿tan fácil es meter un aparato de que es casi un armario dentro de un casino con toda la seguridad que rodea a estos negocios?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

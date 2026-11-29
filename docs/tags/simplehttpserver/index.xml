@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Simplehttpserver on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/simplehttpserver/</link>
+		<description>Recent content in Simplehttpserver on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 18 Apr 2010 14:04:23 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/simplehttpserver/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Servidor web muy simple</title>
+				<link>https://www.cyberhades.com/2010/04/18/servidor-web-muy-simple/</link>
+				<pubDate>Sun, 18 Apr 2010 14:04:23 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/04/18/servidor-web-muy-simple/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/simplehttpserver.png&#34;&gt;&lt;img class=&#34;size-full wp-image-13389  aligncenter&#34; title=&#34;simplehttpserver&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/04/simplehttpserver.png&#34; alt=&#34;&#34; width=&#34;527&#34; height=&#34;186&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Muchas veces he necesitado mandar un fichero a alguien, que por su tamaño, no podía mandarlo por correo electrónico. Siempre puedes partir el fichero en trozos más pequeños, pero cuando el receptor del mensaje, todo lo que sabe es usar el navegador web y poco más, esa no es una opción.&#xA;&lt;p&gt;Otra opción es el uso de los servicios online de compartición de ficheros, pero normalmente tienes que crear una cuenta, o si no estás registrado tienes que hacer un par de clicks, esperar XX segundos, etc. Podría funcionar, pero tampoco es la mejor opción.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

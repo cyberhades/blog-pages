@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Processing on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/processing/</link>
+		<description>Recent content in Processing on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 07 Feb 2010 11:00:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/processing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Herramientas para programar animaciones y algunos ejemplos</title>
+				<link>https://www.cyberhades.com/2010/02/07/herramientas-para-programar-animaciones-y-algunos-ejemplos/</link>
+				<pubDate>Sun, 07 Feb 2010 11:00:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/07/herramientas-para-programar-animaciones-y-algunos-ejemplos/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;473&#34; height=&#34;271&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=1593564&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;473&#34; height=&#34;271&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=1593564&amp;amp;server=vimeo.com&amp;amp;show_title=1&amp;amp;show_byline=1&amp;amp;show_portrait=0&amp;amp;color=&amp;amp;fullscreen=1&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/1593564&#34;&gt;Music Is Math&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/user656427&#34;&gt;Glenn Marshall&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; Si hacer una animación usando una aplicación ya es complicado &lt;strong&gt;imagina crearlas usando código de programación al estilo de la &lt;a href=&#34;http://es.wikipedia.org/wiki/Demoscene&#34;&gt;demoscene&lt;/a&gt;&lt;/strong&gt;. El mérito es doble, hay que tener creatividad pero a la vez un dominio absoluto de las matemáticas y del lenguaje de programación que se utilice.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En este extenso y espectacular artículo de &lt;a href=&#34;http://www.smashingmagazine.com/2010/02/06/beautiful-motion-graphics-created-with-programming-showcase-tools-and-tutorials/#more-16802&#34;&gt;SmashingMagazine&lt;/a&gt; puedes encontrar &lt;strong&gt;ejemplos de animaciones creadas usando código,  y también algunas aplicaciones gratuitas para crearlas&lt;/strong&gt; como &lt;a href=&#34;http://www.processing.org&#34;&gt;Processing&lt;/a&gt; ó &lt;a href=&#34;http://www.nodebox.net/&#34;&gt;NodeBox&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>bashreduce</title>
+				<link>https://www.cyberhades.com/2009/07/08/bashreduce/</link>
+				<pubDate>Wed, 08 Jul 2009 10:09:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/07/08/bashreduce/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-533&#34; title=&#34;300px-bash_screenshot&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/300px-bash_screenshot.png&#34; alt=&#34;300px-bash_screenshot&#34; width=&#34;300&#34; height=&#34;292&#34; /&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://github.com/erikfrey/bashreduce/tree/master&#34;&gt;bashreduce &lt;/a&gt;es un proyecto relativamente nuevo el cual provee a la shell de bash de procesamiento paralelo. Basándose en la idea de &lt;a href=&#34;http://en.wikipedia.org/wiki/MapReduce&#34;&gt;mapreduce&lt;/a&gt;.&#xA;Esta enfocado al procesamiento de datos. A groso modo, la idea es dividir los datos en fragmentos más pequeños y distribuirlos por distintos sistemas. De esta forma el proceso X correrá en cada máquina/procesador, pero sólo con una parte de los datos a procesar.&lt;/p&gt;&#xA;&lt;p&gt;Para su instalación debemos bajarnos los fuentes y compilarlos:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Processing 1.0 (Beta), lenguaje Open Source multimedia</title>
+				<link>https://www.cyberhades.com/2008/09/25/processing-10-beta-lenguaje-open-source-multimedia/</link>
+				<pubDate>Thu, 25 Sep 2008 08:31:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/09/25/processing-10-beta-lenguaje-open-source-multimedia/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/processing-logo.png&#34;&gt;&lt;img class=&#34;size-medium wp-image-1514  aligncenter&#34; title=&#34;processing-logo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/processing-logo.png&#34; alt=&#34;&#34; width=&#34;64&#34; height=&#34;64&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Processing_(programming_language)&#34;&gt;Processing&lt;/a&gt; es un lenguaje de programación de código abierto basado en&lt;a href=&#34;http://en.wikipedia.org/wiki/Java_programming&#34;&gt; Java&lt;/a&gt;, fácil de usar diseñado para realizar proyectos multimedia. También se utiliza para aprender las bases de la programación en general (ya que es un lenguaje muy esquemático), además puedes programar código para aplicaciones locales en un PC/MAC, aplicaciones Web o incluso aplicaciones para dispositivos móviles.&lt;/p&gt;&#xA;&lt;p&gt;El secreto está en la gran cantidad de librerias o applet ya programados para todo tipo de efectos (en el ejemplo de abajo se usa un applet para aplicar leyes físicas a objetos) y en la sencillez de la programación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

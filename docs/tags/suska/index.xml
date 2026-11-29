@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Suska on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/suska/</link>
+		<description>Recent content in Suska on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 08 Jan 2010 14:26:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/suska/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Suska</title>
+				<link>https://www.cyberhades.com/2010/01/08/suska/</link>
+				<pubDate>Fri, 08 Jan 2010 14:26:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/08/suska/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/suska-atari-st.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-11184  aligncenter&#34; title=&#34;suska-atari-st&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/suska-atari-st.jpg&#34; alt=&#34;&#34; width=&#34;470&#34; height=&#34;313&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Suska es un proyecto de código abierto que emula por hardware un Atari ST usando una FPGA. Actualmente emula al 100% la mayoría de los chips principales de Atari ST. Todo el código está escrito en &lt;a href=&#34;http://es.wikipedia.org/wiki/VHDL&#34;&gt;VHDL&lt;/a&gt;, incluso el micro 68000 de Motorola ha sido integrado en dicha FPGA.&#xA;&lt;p&gt;Desde la &lt;a href=&#34;http://www.experiment-s.de/en/blog&#34;&gt;web del proyecto&lt;/a&gt; podéis seguir la evolución del mismo. Y si eres un nostálgico del Atari, también te puedes comprar una &lt;a href=&#34;http://shop.inventronik.de/store/1&#34;&gt;placa completa ya montada&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

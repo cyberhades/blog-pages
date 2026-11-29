@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>0day on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/0day/</link>
+		<description>Recent content in 0day on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 15 Jul 2015 15:56:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/0day/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Zero days - security leaks for sale (Documental)</title>
+				<link>https://www.cyberhades.com/2015/07/15/zero-days-security-leaks-for-sale-documental/</link>
+				<pubDate>Wed, 15 Jul 2015 15:56:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/07/15/zero-days-security-leaks-for-sale-documental/</guid>
+				<description>&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/4BTTiWkdT8Q&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;p&gt;El documental está en inglés, pero puedes activar los subtítulos (inglés también).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>0day en Adobe flash player, Reader y Acrobat</title>
+				<link>https://www.cyberhades.com/2011/03/15/0day-en-adobe-flash-player-reader-y-acrobat/</link>
+				<pubDate>Tue, 15 Mar 2011 03:10:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/15/0day-en-adobe-flash-player-reader-y-acrobat/</guid>
+				<description>&lt;a title=&#34;flashhacker.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/flashhackerpng_5527620295_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/flashhackerpng_5527620295_o_opt.png&#34; alt=&#34;flashhacker.png&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Adobe ha anunciado la existencia de una vulnerabilidad crítica en sus productos:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Adobe Flash Player 10.2.152.33 y versiones anteriores para Windows, Macintosh, Linux y Solaris.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Adobe Flash Player 10.2.154.18 y anteriores para usuarios de Chrome&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Adobe Flash Player 10.1.106.16 y anteriores para Android&lt;/li&gt;&#xA;&#x9;&lt;li&gt;La librería Authplay.dll que se incluye con Adobe Reader y Acrobat X (10.0.1) y anteriores 10.x y 9.x para Windows y Macintosh.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Dicha vulnerabilidad puede causar el cuelgue en la aplicación o incluso la toma del control del sistema afectado. Por lo visto hay indicios de que esta vulnerabilidad está siendo activamente explotada a través de ficheros flash embebidos en hojas de cálculo Microsoft Excel como un adjunto en emails.&#xA;&lt;p&gt;En estos momentos está trabajando en el parche que corrija esta falla. Mientras tanto ojito!!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>0day CSS exploit en IE sobre Windows 7</title>
+				<link>https://www.cyberhades.com/2010/12/20/0day-css-exploit-en-ie-sobre-windows-7/</link>
+				<pubDate>Mon, 20 Dec 2010 22:45:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/20/0day-css-exploit-en-ie-sobre-windows-7/</guid>
+				<description>&lt;p&gt;Aquí os dejo un vídeo que acaban de publicar en la web de &lt;a href=&#34;http://www.offensive-security.com&#34;&gt;Offensive Security&lt;/a&gt;, donde muestran como sobre un Windows 7 totalmente actualizado, ejecutan código local a través de un ataque CSS contra IE, en esta caso abren la calculadora.&lt;/p&gt;&#xA;&lt;iframe src=&#34;http://player.vimeo.com/video/18023495&#34; width=&#34;400&#34; height=&#34;250&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/18023495&#34;&gt;Internet Explorer CSS 0day on Windows 7&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/user3671545&#34;&gt;Offensive Security&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;Esta es la &lt;a href=&#34;http://www.offensive-security.com/offsec/internet-explorer-css-0day-on-windows-7/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=internet-explorer-css-0day-on-windows-7&#34;&gt;entrada original&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>Adobe Shockwave 0day in the wild</title>
+				<link>https://www.cyberhades.com/2010/10/22/adobe-shockwave-0day-in-the-wild/</link>
+				<pubDate>Fri, 22 Oct 2010 13:36:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/22/adobe-shockwave-0day-in-the-wild/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Pues nada como dice el título hay un &lt;a href=&#34;http://www.exploit-db.com/exploits/15296/&#34;&gt;0day&lt;/a&gt; que afecta a Adobe Shockwave player. Aquí podéis ver un vídeo de la vulnerabilidad ejecutándose, dónde vemos que el atacante gana una shell en la máquina remota.&#xA;Si por alguna razón no se ve el vídeo, podéis ir este &lt;a href=&#34;http://www.offensive-security.com/vulndev/adobe-shockwave-player-rcsl-chunk-memory-corruption-0day/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=adobe-shockwave-player-rcsl-chunk-memory-corruption-0day&#34;&gt;enlace&lt;/a&gt; o bajarlo en alta calidad desde &lt;a href=&#34;http://www.offensive-security.com/adobe-shockwave-player-rcsL-exploit-0day.mp4&#34;&gt;aquí&lt;/a&gt;.&#xA;&lt;iframe src=&#34;http://player.vimeo.com/video/16060620&#34; width=&#34;400&#34; height=&#34;250&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;&lt;p&gt;&lt;a href=&#34;http://vimeo.com/16060620&#34;&gt;Adobe Shockwave player rcsL chunk memory corruption 0day&lt;/a&gt; from &lt;a href=&#34;http://vimeo.com/user3671545&#34;&gt;Offensive Security&lt;/a&gt; on &lt;a href=&#34;http://vimeo.com&#34;&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;El exploit se puede ejecutar tanto de forma local como remota, lo que lo hace muy peligroso. Shockwave es un plugin que se instala en tu navegador para ver vídeos de ese mismo formato. Este exploit permita la ejecución de código en la maquina local o provocar una denegación de servicio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>0day en Adobe Reader y Adobe Acrobat</title>
+				<link>https://www.cyberhades.com/2009/10/10/0day-en-adobe-reader-y-adobe-acrobat/</link>
+				<pubDate>Sat, 10 Oct 2009 16:56:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/10/0day-en-adobe-reader-y-adobe-acrobat/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8883  aligncenter&#34; title=&#34;adobe_0day&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/adobe_0day.jpg&#34; alt=&#34;adobe_0day&#34; width=&#34;491&#34; height=&#34;240&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.trendmicro.com/new-adobe-zero-day-exploit/&#34;&gt;Trend Micro avisó ayer&lt;/a&gt; de un &lt;a href=&#34;http://es.wikipedia.org/wiki/Ataque_de_d%C3%ADa_cero&#34;&gt;0day exploit&lt;/a&gt; en los citados productos de Adobe. Trend Micro identifica este troyano como &lt;a href=&#34;http://threatinfo.trendmicro.com/vinfo/virusencyclo/default5.asp?VName=TROJ_PIDIEF.UO&#34;&gt;TROJ_PIDIEF.UO&lt;/a&gt;. Este fichero PDF contiene código JavaScript embebido que ha sido bautizado como &lt;a href=&#34;http://threatinfo.trendmicro.com/vinfo/virusencyclo/default5.asp?VName=JS_AGENTT.DT&amp;amp;VSect=P&#34;&gt;JS_AGENTT.DT&lt;/a&gt;. Este JavaSctript es usado para ejecutar código arbitrario usando una técnica denominada &lt;a href=&#34;http://en.wikipedia.org/wiki/Heap_spraying&#34;&gt;Heap Spraying&lt;/a&gt; (Pulverizado del montículo).&#xA;Basado en el estudio realizado por Trend Micro, también han detectado que dicho PDF también contiene una puerta trasera (backdoor) identificada como &lt;a href=&#34;http://threatinfo.trendmicro.com/vinfo/virusencyclo/default5.asp?VName=BKDR_PROTUX.BD&#34;&gt;BKDR_PROTUS.BD&lt;/a&gt;. Actualmente se conocen variantes Protux capaz de proveer acceso a nivel de usuario ilimitado al atacante.&#xA;Según comentan también en el post, Adobe lanzará un parche para corregir esta vulnerabilidad el próximo martes. Ahora mismo la única forma de protegernos contra este error es deshabilitando la ejecución de JavaScript.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>0day exploit en FreeBSD 7.2</title>
+				<link>https://www.cyberhades.com/2009/10/09/0day-exploit-en-freebsd-7-2/</link>
+				<pubDate>Fri, 09 Oct 2009 02:37:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/09/0day-exploit-en-freebsd-7-2/</guid>
+				<description>&lt;img class=&#34;aligncenter size-full wp-image-1335&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34; alt=&#34;hack&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&#xA;&lt;p&gt;Se ha hecho público un &lt;a href=&#34;http://es.wikipedia.org/wiki/Ataque_de_d%C3%ADa_cero&#34;&gt;exploit 0day&lt;/a&gt; para FreeBSD 7.2 versiones anteriores incluida la 6.4. El exploit se aprovecha de un error en el sistema VFS y devfs. &lt;a href=&#34;http://www.frasunek.com/devfs.txt&#34;&gt;Aquí&lt;/a&gt; podéis ver el exploit en cuestión.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://security-sh3ll.blogspot.com/2009/10/freebsd-72-vfsdevfs-race-condition.html&#34;&gt;Security-Shell&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Be good my friend!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vulnerabilidad sin parche en Power Point Presentation</title>
+				<link>https://www.cyberhades.com/2009/04/07/vulnerabilidad-sin-parche-en-power-point-presentation/</link>
+				<pubDate>Tue, 07 Apr 2009 11:47:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/07/vulnerabilidad-sin-parche-en-power-point-presentation/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-871 aligncenter&#34; title=&#34;microsoft&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/08/microsoft.jpg&#34; alt=&#34;microsoft&#34; width=&#34;212&#34; height=&#34;60&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Microsoft confirma una &lt;a href=&#34;http://www.microsoft.com/technet/security/advisory/969136.mspx&#34; target=&#34;_self&#34;&gt;vulnerabilidad&lt;/a&gt; 0day en su software de presentaciones, Microsoft Power Point Presentation, aunque le quita importancia diciendo que el posible ataque es muy limitiado. El equipo de seguridad de Microsoft, recomienda, mientras no haya parche, abrir sólo ficheros de fuentes de confianza o anima a la utilización del nuevo formato XML en Power Point 2007 que no se encuentra afectado. Más información &lt;a href=&#34;http://www.bit-tech.net/news/bits/2009/04/06/zero-day-powerpoint-vuln-confirmed/1&#34; target=&#34;_self&#34;&gt;aquí&lt;/a&gt; y &lt;a href=&#34;http://www.betanews.com/article/Zeroday-vulnerability-in-PowerPoint-spawns-Microsoft-alert/1238749676&#34; target=&#34;_self&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

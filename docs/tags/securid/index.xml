@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Securid on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/securid/</link>
+		<description>Recent content in Securid on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Mar 2011 04:33:58 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/securid/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>RSA SecurID, ¿comprometido?</title>
+				<link>https://www.cyberhades.com/2011/03/18/rsa-secureid-%c2%bfcomprometido/</link>
+				<pubDate>Fri, 18 Mar 2011 04:33:58 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/18/rsa-secureid-%c2%bfcomprometido/</guid>
+				<description>&lt;a title=&#34;1010053834.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1010053834jpg_5535963903_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/1010053834jpg_5535963903_o_opt.jpg&#34; alt=&#34;1010053834.jpg&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Parece que RSA, subsidaria de EMC ha sufrido una &lt;a href=&#34;http://www.rsa.com/node.aspx?id=3872&#34;&gt;intrusión&lt;/a&gt; en sus sistemas. El acontecimiento está bajo investigación en estos momentos y por lo tanto no se ha hecho pública mucha información.&lt;/p&gt;&#xA;&lt;p&gt;Por ahora se especula que se hayan podido robar los códigos de que usan sus productos &lt;a href=&#34;http://en.wikipedia.org/wiki/SecurID&#34;&gt;SecurID&lt;/a&gt;. Éstos son, ver foto, unos dispositivos que generan números de 6 cifras aleatorios cada 60 segundos. Bueno, al menos los que yo uso, que uso dos por cierto.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

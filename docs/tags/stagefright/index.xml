@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Stagefright on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/stagefright/</link>
+		<description>Recent content in Stagefright on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 07 Mar 2016 04:06:59 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/stagefright/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Metaphor, prueba de concepto de explotación de Stagefright</title>
+				<link>https://www.cyberhades.com/2016/03/07/metaphor-prueba-de-concepto-de-explotacion-de-stagefright/</link>
+				<pubDate>Mon, 07 Mar 2016 04:06:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/03/07/metaphor-prueba-de-concepto-de-explotacion-de-stagefright/</guid>
+				<description>&lt;a title=&#34;stagefright.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stagefrightjpg_24947538473_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stagefrightjpg_24947538473_o_opt.jpg&#34; alt=&#34;stagefright.jpg&#34; width=&#34;500&#34; height=&#34;333&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Seguro que muchos os acordáis de la noticia que salió a la luz el año pasado sobre &lt;a href=&#34;https://www.blackhat.com/docs/us-15/materials/us-15-Drake-Stagefright-Scary-Code-In-The-Heart-Of-Android.pdf&#34;&gt;Stagefright&lt;/a&gt; (PDF). El enlace es de la presentación de dicha vulnerabilidad en Black Hat.&lt;/p&gt;&#xA;&lt;p&gt;Dicha noticia levantó bastante revuelo, porque anunciaba que cualquier teléfono móvil con Android (versiones entre 2.2 - 4.0, 5.0 y 5.1) era vulnerable y podría ser comprometido con un simple mensaje multimedia (realmente con cualquier fichero multimedia) sin intervención del usuario. El culpable, una librería (&lt;em&gt;libstagefright&lt;/em&gt;) encargada del procesamiento multimedia. La recomendación, mientras no hubiera parche era la de deshabilitar la opción de descarga automática cuando se recibiera un mensaje multimedia (para no ser comprometido de forma automática) y la de no abrir un mensaje de fuente desconocida (sentido común).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

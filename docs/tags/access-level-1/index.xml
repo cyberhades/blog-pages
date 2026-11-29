@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Access Level 1 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/access-level-1/</link>
+		<description>Recent content in Access Level 1 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Oct 2013 15:44:25 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/access-level-1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>No cON Name CTF Pre Quals: Access Level 1</title>
+				<link>https://www.cyberhades.com/2013/10/01/noconname-ctf-pre-quals-access-level-1/</link>
+				<pubDate>Tue, 01 Oct 2013 15:44:25 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/01/noconname-ctf-pre-quals-access-level-1/</guid>
+				<description>&lt;a title=&#34;level1.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/level1png_10038569515_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;level1.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/level1png_10038569515_o_opt.png&#34; width=&#34;500&#34; height=&#34;186&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En el primer nivel o el primer reto de la Pre Qual del &lt;a href=&#34;http://ctf.noconname.org/&#34;&gt;CTF de la NoConName&lt;/a&gt; , nos encontramos con una página en la que se nos pide un clave (Key). Cuando introducimos algún texto, inmediatamente nos muestra un mensaje: Invalid Password! (a menos que hayas introducido una clave válida en el primer intento, lo cual me sorprendería :)).&lt;/p&gt;&#xA;&lt;p&gt;Lo primero que podemos apreciar es que el mensaje viene de la típica ventana que muestra el navegador cuando se ejecuta un &lt;em&gt;alert&lt;/em&gt; en javascript. Esto nos dice que la comprobación de la contraseña se hace (al menos parte de la misma) en el lado del cliente, es decir en nuestro navegador.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

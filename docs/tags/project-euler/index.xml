@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Project Euler on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/project-euler/</link>
+		<description>Recent content in Project Euler on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 07 Jun 2011 17:03:45 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/project-euler/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Project Euler, una web para resolver programando problemas matemáticos</title>
+				<link>https://www.cyberhades.com/2011/06/07/project-euler-una-web-para-resolver-programando-problemas-matematicos/</link>
+				<pubDate>Tue, 07 Jun 2011 17:03:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/07/project-euler-una-web-para-resolver-programando-problemas-matematicos/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;peuler by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/peuler_5808107111_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/peuler_5808107111_o_opt.jpg&#34; alt=&#34;peuler&#34; width=&#34;510&#34; height=&#34;290&#34; /&gt;&lt;/a&gt;&lt;a title=&#34;peuler by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/peuler_5808107111_o_opt.jpg&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://projecteuler.net/&#34;&gt;Project Euler&lt;/a&gt; es una &lt;strong&gt;web llena de desafíos matemáticos que tienen que resolverse mediante programación&lt;/strong&gt;, donde más que tu nivel de matemáticas, lo que te aydará a resolverlo es tu nivel de programación. No te exigen que subas el código, sólo te piden la solución exacta para verificarla (por supuesto, puedes encontrar la solución por otras vías, pero esa no es la finalidad de la web).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Migracion on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/migracion/</link>
+		<description>Recent content in Migracion on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 11 Aug 2009 11:36:27 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/migracion/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Git para usuarios de Subversion</title>
+				<link>https://www.cyberhades.com/2009/08/11/git-para-usuarios-de-subversion/</link>
+				<pubDate>Tue, 11 Aug 2009 11:36:27 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/11/git-para-usuarios-de-subversion/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1931  aligncenter&#34; title=&#34;programming&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/programming.jpg&#34; alt=&#34;programming&#34; width=&#34;240&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ya en su día hablamos &lt;a href=&#34;http://www.cyberhades.com/2009/01/17/guia-ilustrada-de-git-para-windows/&#34;&gt;aquí&lt;/a&gt; de el sistema de control de versiones &lt;a href=&#34;http://www.git-scm.org/&#34;&gt;Git&lt;/a&gt; tienen más adeptos. Si tú, tu empresa o el proyecto en el que trabajas o colaboras, están pensando de migrar de &lt;a href=&#34;http://en.wikipedia.org/wiki/Subversion_(software)&#34;&gt;Subversion&lt;/a&gt; a &lt;a href=&#34;http://www.git-scm.org/&#34;&gt;Git&lt;/a&gt;, en la web &lt;a href=&#34;http://www.ibm.com/developerworks/&#34;&gt;DeveloperWorks&lt;/a&gt; de &lt;a href=&#34;http://www.ibm.com/&#34;&gt;IBM&lt;/a&gt;, nos deleitan con un magnífico &lt;a href=&#34;http://www.ibm.com/developerworks/linux/library/l-git-subversion-1/index.html&#34;&gt;artículo&lt;/a&gt; dónde hacen una introducción a &lt;a href=&#34;http://www.git-scm.org/&#34;&gt;Git&lt;/a&gt; para usuarios de &lt;a href=&#34;http://en.wikipedia.org/wiki/Subversion_(software)&#34;&gt;Subversion&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Análsis Forense on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/an%C3%A1lsis-forense/</link>
+		<description>Recent content in Análsis Forense on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 05 Jun 2017 09:49:00 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/an%C3%A1lsis-forense/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Imágenes para practicar análisis forense digital</title>
+				<link>https://www.cyberhades.com/2017/06/05/imagenes-para-analisis-forense/</link>
+				<pubDate>Mon, 05 Jun 2017 09:49:00 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/06/05/imagenes-para-analisis-forense/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/forensejpeg_34304549393_o_opt.jpg&#34; alt=&#34;Análisis Forense&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Análisis Forense*&lt;/center&gt;&#xA;&lt;p&gt;El análisis forense es uno de esos campos que es tan importante como la defensa. Alguien dijo que hay dos tipos de empresas: aquellas que han sido comprometidas y aquellas que aún no saben que han sido comprometidas.&#xA;Muchos expertos también recomiendan, sin dejar de lado una buena defensa, tener una buena estrategia de recuperación, porque no hay que preguntarse si vamos a ser comprometidos, sino cuando, y cuando esto ocurra ¿Cuál es tu plan? Por supuesto saber cómo hemos sido comprometidos es un requisito inamovible.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

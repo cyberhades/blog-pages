@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Talk on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/talk/</link>
+		<description>Recent content in Talk on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 08 Oct 2009 14:21:10 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/talk/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Teleconferencias gratuitas con Google Talk</title>
+				<link>https://www.cyberhades.com/2009/10/08/teleconferencias-gratuitas-con-google-talk/</link>
+				<pubDate>Thu, 08 Oct 2009 14:21:10 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/08/teleconferencias-gratuitas-con-google-talk/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8799  aligncenter&#34; title=&#34;gtalk-conference&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/gtalk-conference.png&#34; alt=&#34;gtalk-conference&#34; width=&#34;353&#34; height=&#34;278&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://www.techbabu.com/2009/09/how-to-make-free-conferencing-call-with-gtalk/&#34;&gt;este post&lt;/a&gt; nos explican un pequeño truco para poder hacer teleconferencias gratuitas a través de &lt;a href=&#34;http://www.google.com/talk/&#34;&gt;Google Talk&lt;/a&gt;. La idea es el poder varias instancias de dicha aplicación. Para ello, tenemos que cambiar el parámetro /startmenu con /nomutex cuando abrimos nuestro &lt;a href=&#34;http://www.google.com/talk/&#34;&gt;Google Talk&lt;/a&gt;.&#xA;Los pasos son sencillos:&lt;/p&gt;&#xA;&lt;p&gt;1.- Crea un acceso directo a &lt;a href=&#34;http://www.google.com/talk/&#34;&gt;Google Talk&lt;/a&gt; en tu escritorio.&#xA;2.- Haz click con el botón derecho del ratón y selecciona propiedades.&#xA;3.- Cambia /startmenu por /nomutex.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

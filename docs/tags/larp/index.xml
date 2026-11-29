@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>LARP on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/larp/</link>
+		<description>Recent content in LARP on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 11 Mar 2010 16:50:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/larp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tuneando el LHC: imanes más potentes</title>
+				<link>https://www.cyberhades.com/2010/03/11/tuneando-el-lhc-imanes-mas-potentes/</link>
+				<pubDate>Thu, 11 Mar 2010 16:50:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/11/tuneando-el-lhc-imanes-mas-potentes/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12665 aligncenter&#34; title=&#34;1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/1.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La idea es sustituir los electroimanes por unos nuevos construidos por el LARP (&lt;em&gt;Programa de Investigación del Acelerador LHC&lt;/em&gt;) que usan un avanzado material superconductor, logrando un campo magnético lo suficientemente fuerte como para enfocar haces intensos de protones en las regiones de interacción del LHC, por tanto, los experimentos podrán recolectar más datos en menos tiempo. Pero también implicará que los electroimanes, que enfocan los haces hacia pequeños puntos en las regiones de interacción y que están a menos de 20 metros de los puntos de colisión, sean &lt;strong&gt;sometidos a una radiación y un calor mayores que aquellos para los que están diseñados actualmente. &lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

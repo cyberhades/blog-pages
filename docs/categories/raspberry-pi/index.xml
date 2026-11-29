@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Raspberry-Pi on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/raspberry-pi/</link>
+		<description>Recent content in Raspberry-Pi on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 16 Nov 2017 22:06:45 -0500</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/raspberry-pi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Introducción a la Organización del Ordenador Usando Ensamblador con un Raspberry Pi</title>
+				<link>https://www.cyberhades.com/2017/11/16/2017-11-16-introduccion-organizacion-ordenador-ensamblador-arm-raspberry-pi/</link>
+				<pubDate>Thu, 16 Nov 2017 22:06:45 -0500</pubDate>
+				<guid>https://www.cyberhades.com/2017/11/16/2017-11-16-introduccion-organizacion-ordenador-ensamblador-arm-raspberry-pi/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/subsistemapng_38418220926_o_opt.png&#34; alt=&#34;Subsistema del Ordenador&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Subsistema del Ordenador*&lt;/center&gt;&#xA;&lt;p&gt;[Introduction to Computer OrganizationARM Assembly Language Using the Raspberry Pi]&#xA;(&#xA;&lt;a href=&#34;http://bob.cs.sonoma.edu/IntroCompOrg-RPi/frontmatter-1.html&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://bob.cs.sonoma.edu/IntroCompOrg-RPi/frontmatter-1.html&#xA;&lt;/a&gt;) es un libro electrónico y gratuito que nos enseña cómo funciona el hardware, a bajo nivel, de un ordenador desde el punto de vista del programador.&lt;/p&gt;&#xA;&lt;p&gt;Para ello, se basa en uno de nuestros &amp;ldquo;juguetes&amp;rdquo; favoritos: Raspberry Pi, con Raspbian y usando lenguaje ensamblador para la arquitectura de la CPU de dicho dispositivo: ARM.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Nessus on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/nessus/</link>
+		<description>Recent content in Nessus on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 May 2011 17:34:12 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/nessus/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nessus para Android</title>
+				<link>https://www.cyberhades.com/2011/05/26/nessus-para-android/</link>
+				<pubDate>Thu, 26 May 2011 17:34:12 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/05/26/nessus-para-android/</guid>
+				<description>&lt;a title=&#34;nessus_android.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nessus_androidpng_5761621427_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nessus_androidpng_5761621427_o_opt.png&#34; alt=&#34;nessus_android.png&#34; width=&#34;300&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En la web de &lt;a href=&#34;http://blog.tenablesecurity.com/&#34;&gt;Tenable Network Security&lt;/a&gt; (autores de Nessus), acaban de publicar una &lt;a href=&#34;http://blog.tenablesecurity.com/2011/05/announcing-the-nessus-droid-app.html&#34;&gt;entrada&lt;/a&gt; donde anuncian la disponibilidad de &lt;a href=&#34;http://www.tenable.com/products/nessus&#34;&gt;Nessus&lt;/a&gt; para terminales Android, el cual te puedes descargar totalmente gratis desde el &lt;a href=&#34;http://www.espandroid.com/aplicaciones_android/negocios/com.tenable/nessus.php&#34;&gt;android market&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Nessus es uno de los escáners de vulnerabilidades más conocidos y usados por profesionales de la seguridad.&lt;/p&gt;&#xA;&lt;p&gt;Entre las características que nos ofrecen esta versión para Android, tenemos:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;Posibilidad de conectar con un servidor Nesssu 4.2 o posterior.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Lanzar un escaneo en el servidor&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Empezar, parar o pausar un escaneo activo&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Crear y ejecutar nuevos escaneos y plantillas&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Visualización y filtrado de informes&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Requiere Android 2.2.X o posterior.</description>
+			</item>
+	</channel>
+</rss>

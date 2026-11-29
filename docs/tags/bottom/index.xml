@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bottom on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/bottom/</link>
+		<description>Recent content in Bottom on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 11 Jan 2011 02:18:20 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/bottom/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Git de abajo a arriba</title>
+				<link>https://www.cyberhades.com/2011/01/11/git-de-abajo-a-arriba/</link>
+				<pubDate>Tue, 11 Jan 2011 02:18:20 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/11/git-de-abajo-a-arriba/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;git_pieces by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/git_pieces_5344852040_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/git_pieces_5344852040_o_opt.jpg&#34; alt=&#34;git_pieces&#34; width=&#34;464&#34; height=&#34;345&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Este es un pequeño PDF de 31 páginas que explica de una forma muy sencilla como funciona Git. El índice del mismo es el siguiente:&#xA;&lt;p&gt;&lt;strong&gt;1. License&#xA;2. Introduction&#xA;3. Repository: Directory content tracking&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Introducing the blob&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Blobs are stored in trees&lt;/li&gt;&#xA;&#x9;&lt;li&gt;How trees are made&lt;/li&gt;&#xA;&#x9;&lt;li&gt;The beauty of commits&lt;/li&gt;&#xA;&#x9;&lt;li&gt;A commit by any other name...&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Branching and the power of rebase&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;strong&gt;4. The Index: Meet the middle man&lt;/strong&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Taking the index farther&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;strong&gt;5. To reset, or not to reset&lt;/strong&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Doing a mixed reset&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Doing a soft reset&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Doing a hard reset&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;strong&gt;6. Last links in the chain: Stashing and the reflog&#xA;7. Conclusion&#xA;8. Further reading&lt;/strong&gt;&#xA;&lt;p&gt;Visto &lt;a href=&#34;http://ftp.newartisans.com/pub/git.from.bottom.up.pdf&#34;&gt;aquí&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

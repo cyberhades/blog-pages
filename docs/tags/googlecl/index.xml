@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Googlecl on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/googlecl/</link>
+		<description>Recent content in Googlecl on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Jun 2010 08:19:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/googlecl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Google desde la línea de comandos</title>
+				<link>https://www.cyberhades.com/2010/06/19/google-desde-la-linea-de-comandos/</link>
+				<pubDate>Sat, 19 Jun 2010 08:19:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/19/google-desde-la-linea-de-comandos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/googlecl.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-14372  aligncenter&#34; title=&#34;googlecl&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/googlecl-300x208.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;208&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;¿Eres un amante de la línea de comandos?&#xA;&lt;p&gt;Google acaba de liberar GoogleCL, una herramienta que nos permita interactuar desde la línea de comandos con varios servicios de Google. Algunas de las cosas que puedes hacer son: publicar en un blog alojado en &lt;a href=&#34;http://www.blogger.com/&#34;&gt;Blogger&lt;/a&gt;, editar un documento en &lt;a href=&#34;http://docs.google.com/&#34;&gt;Google Docs&lt;/a&gt;, añadir un evento al &lt;a href=&#34;http://www.google.com/calendar/&#34;&gt;calendario&lt;/a&gt;, subir fotos a &lt;a href=&#34;http://picasa.google.com/&#34;&gt;Picasa&lt;/a&gt;, etc.&lt;/p&gt;&#xA;&lt;p&gt;Aquí podéis algunos ejemplos:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;$ google blogger post --blog &#34;My blog&#34; --tags &#34;python, googlecl,  development&#34; my_post.html&lt;/pre&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;$ google calendar add &#34;Lunch  with Jason tomorrow at noon&#34;&lt;/pre&gt;&#xA;&lt;pre class=&#34;brush:bash&#34;&gt;$ google docs edit --title  &#34;Shopping list&#34; --editor vim&lt;/pre&gt;&#xA;&lt;p&gt;Esta herramienta está totalmente escrita en Python.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

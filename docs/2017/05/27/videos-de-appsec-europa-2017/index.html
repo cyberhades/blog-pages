@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html class=""
+id="theme-root" 
+lang="es"
+dir="ltr">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="theme-name" content="tailroad" />
+<title>Vídeos de OWASP AppSec Europa 2017 | Cyberhades</title>
+<meta name="description" content="">
+<link rel="shortcut icon" href="/favicon.ico">
+<script>
+  document.documentElement.classList.toggle(
+  "dark",
+  localStorage.theme === "dark" ||
+    (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+);
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous"></head>
+
+<body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+  <div class="px-4 py-2 lg:px-6">
+    <div class="flex items-center justify-between ">      
+      <div class="flex items-center space-x-2">
+        <a href="/"  title="Cyberhades"  rel="home"
+          class="flex items-center">
+          
+          <div class="flex flex-col leading-tight">
+            <span class="text-xl font-bold text-gray-900 dark:text-gray-100">Cyberhades</span>
+          </div>
+          
+        </a>
+      </div>
+
+      <nav class="flex flex-wrap gap-4 text-sm">
+        
+<nav class="flex flex-wrap gap-4 text-sm">
+  
+    
+    
+    
+    
+
+    <a href="/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Inicio</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/secciones/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Secciones</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/info/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Info</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/libros/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Libros</span>
+    </a>
+  
+    
+    
+    
+    
+
+    <a href="/en/"
+       class="flex items-center gap-2 px-4 py-2 rounded-md font-medium transition-colors duration-200
+              
+                text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800
+              ">
+      
+      <span>Entradas Inglés</span>
+    </a>
+  
+</nav>
+      </nav>
+
+      <div class="flex items-center space-x-4">  
+          <div class="flex items-center border border-gray-600 rounded-full px-4 py-2">
+        <i data-lucide="search" class="w-5 h-5 text-gray-400 mr-2"></i>
+        <input id="searchInput" type="text" placeholder="Search..." aria-label="Search Articles"
+          class="bg-transparent focus:outline-none text-sm text-gray-900 dark:text-white placeholder-gray-400" />                  
+        <kbd id="search-shortcut" class="ml-3 text-xs font-mono text-gray-500 dark:text-gray-300 bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded">
+        
+      </kbd>
+      </div>
+          <button id="theme-toggle"
+            class="p-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 cursor-pointer"
+            aria-label="Toggle theme">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+    </div>    
+  </div>
+</header><main id="main-content" class="w-full" role="main">
+    <div class="mx-auto max-w-5xl w-full py-6 px-4 sm:px-6 lg:px-8"><div class="grid grid-cols-1 lg:grid-cols-[1fr]"><section id="posts" class="space-y-2"><h1 class="text-3xl font-bold mb-2">Vídeos de OWASP AppSec Europa 2017</h1>
+
+<div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
+  <div class="flex items-center gap-1"><i class="fas fa-clock"></i>4 Mins read
+  </div>
+
+  <div class="flex items-center gap-1">
+      <i class="fas fa-calendar"></i>
+      <time datetime="2017-05-27T08:47:57-04:00">27 de mayo de 2017</time>
+    </div>
+  
+
+  <div class="flex items-center gap-1">
+    <i class="fas fa-folder"></i>
+    
+    <a href="/categories/hacking/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Hacking
+    </a>
+    
+    <a href="/categories/seguridad/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Seguridad
+    </a>
+    
+    <a href="/categories/v%C3%ADdeos/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Vídeos
+    </a>
+    
+    <a href="/categories/conferencia/" class=" text-xs font-medium transition 
+         hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+      Conferencia
+    </a>
+    
+    
+  </div>
+</div><article class="prose dark:prose-invert max-w-none"><p><img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/appsec-eu-2017png_34113430873_o_opt.png" alt="OWASP AppSec EU 2017"></p>
+<center>*OWASP AppSec EU 2017*</center>
+<p>Perfecto para el fin de semana si no tienes nada planeado, ya están disponibles los 
+<a href="https://www.youtube.com/playlist?list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   vídeos
+</a> de la 
+<a href="https://2017.appsec.eu/"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   OWASP AppSec Europa 2017
+</a>:</p>
+<ul>
+<li>
+<a href="https://www.youtube.com/watch?v=dPUpTXwtu98&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=1"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Conference Opening Address by Gary Robinson
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=L7vuvUjeiSE&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=2"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Gift Of Feedback by Shannon Lietz
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=wAS2M_VrigQ&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=3"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Boosting The Security Of Your Angular 2 Application by Philippe De Ryck
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=p07acPBi-qw&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=4"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Don&rsquo;t Trust The DOM: Bypassing XSS Mitigations Via Script Gadgets by Sebastian Lekies
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=m8G4KPgX4bU&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=5"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Key Under The Doormat by Stephan Huber and Steven Arzt
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=bOSdFnFAYNc&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=6"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   OWASP Juice Shop by BjÃ¶rn Kimminich
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=W-bF0twTxUw&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=7"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Printer Security by Jens MÃ¼ller and Vladislav Mladenov
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=qptrw4Usbhk&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=8"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   2017: Rise Of The Machines by Kev D&rsquo;Arcy, Nicholas Raite and Rohini Sulatycki
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=I1r8e4MGASA&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=9"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Looking Back To Look Ahead by Brian Honan
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=Ajtgmmu78d0&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=10"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Making Vulnerability Management Suck Less With DefectDojo by Greg Ande
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=Da1RVEml-3k&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=11"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Don&rsquo;t Get Caught Em-bed by Aaron Guzman
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=YBBqtrJmMRc&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=12"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   So We Broke All CSPs    You Won&rsquo;t Guess What Happened Next by Michele Spagnuolo
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=NJ-uocnTIvI&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=13"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Long Term Study On SSL TLS Certificates by Enrico Branca
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=p_wH0ZI5sPo&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=14"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   What Is A DevSecOps Engineer?  by Helen Beal
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=ZjB-RPVgFIM&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=15"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Security And The Self Contained Unit Of Software by Gareth Rushgrove
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=NMwlV3CBzwk&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=16"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   I Am Not A Robot: Job Security In A DevSecOps World by Correy Voo
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=n3rNyPHUZT4&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=17"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Improving The Security Of Software Defined Infrastructures by Theodoor Scholte
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=ORtYTDSmi4U&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=18"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   An SDLC For The DevSecOps Era by Zane Lackey
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=GaIiEK2tN5s&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=19"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Requirements Gathering For Succesful DevSecOps Pipeline by A Volkman and H Yasar
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=O3GUzpxU9FM&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=20"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Integrating Security In Agile Projects by Elena Kravchenko and Efrat Wasserman
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=kArPka7r9Jo&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=21"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Secure DevOps Journey: A How To Guide by Peter Chestna
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=mzoShGGAFLo&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=22"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Embedding GDPR Into The SDLC by Sebastien Deleersnyder and Siebe De Roovere
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=hHIgW8ZUi4A&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=23"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Threat Modeling with PASTA by Tony UcedaVelez
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=_fi1UWXbHac&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=24"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Flaws In Hordes, The Security In Crowds by Mike Shema
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=MtTOeY2Udw0&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=25"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Dark Side Of Search Engines Optimizations Campaigns by Or Katz
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=3r0u8YpiDTY&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=26"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Evil Friend In Your Browser by Achim D  Brucker
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=eO9gBAmKS58&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=27"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Introducing The OWASP ModSecurity Core Rule Set 3 0 by Christian Folini
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=9Hmpv0qBJ0M&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=28"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   What The Kidnapping And Ransom Economy Teaches Us About Ransomware by J Grossman
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=_XzFfbUS_kw&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=29"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Pentesting Voice Biometrics Solutions by Jakub Kaluzny
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=VI7HVDy_bYU&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=30"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   How To Steal Mobile Wallet? by Wojtek Dworakowski and Slawomir Jasek
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=wgkj4ZgxI4c&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=31"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Exploiting CORS Misconfigurations For Bitcoins And Bounties by James Kettle
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=i0Cm67zC9Gs&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=32"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Analysis And Detection Of Authentication Cross Site Request Forgery by Luca Compagna
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=HPq7g_eUlco&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=33"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Preventing 10 Common Security Mistakes In The MEAN Stack by David Bohannon
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=bW5pS4e_MX8&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=34"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   On The (In-)Security Of JavaScript Object Signing And Encryption by Dennis Detering
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=a6uv_uXU9Pk&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=35"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Everything Is Quantum! by Jaya Baloo
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=M4PK_pWtJxY&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=36"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Conference Closing Address by Gary Robinson
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=IqQHMkALurI&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=37"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   How To Lead Better Security Through Our Mini Hardening Project by Kazuki Tsubo
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=HJthzZO1D9A&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=38"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Security Best Practices In Azure Cloud by Viktorija Almazova
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=THJVzf-u7Iw&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=39"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Fixing Mobile AppSec: The OWASP Mobile Project by Bernhard Mueller and Sven Schleier
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=_dnyi0thm-A&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=40"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The Path Of Secure Software by Katy Anton
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=FXCzdWm2qDg&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=41"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   DNS Hijacking Using Cloud Providers: No Verification Needed by Frans RosÃ©n
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=30yRXk70F7A&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=42"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Combining The Security Risks Of Native And Web Development Hybrid Apps
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=DOxLio0Sy5Q&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=43"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   The DevSecOps Playbook From A Practitioner&rsquo;s Perspective by Shannon Lietz
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=EJmTdtbaT88&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=44"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   DevSecOps: A Rose By Any Other Name Would Smell Sweeter by Nigel Kersten
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=mPTmuaC2lOI&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=45"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Pushing Left Like A Boss: Application Security Foundations by Tanya Janca
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=JRmWlLY8MGE&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=46"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Security In The Land Of Microservices by Jack Mannino
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=a9HBedVuB7Y&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=47"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Application Security For DevSecOps by Joseph Feiman
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=0UX8fE17moU&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=48"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Securing The Continuous Integration Process by Irene Michlin
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=n0lnJvrzJWg&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=49"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Monitoring Attack Surface And Integrating Security Into DevOps Pipelines
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=Uc941CUWedc&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=50"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   DevSec: Continuous Patch And Security Assessment With Inspec by Christoph Hartmann
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=3PgWM8qwWas&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=51"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Creating An AppSec Pipeline With Containers In A Week by Jeroen Willemsen
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=KjjznjL84qc&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=52"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   DevSecOps Roundup: An Overview Of The Current State Of DevSecOps
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=WePVoeYrhpg&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=53"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Incremental Threat Modeling by Irene Michlin
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=QuzysykRqZ4&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=54"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   How To Put The Sec In DevOps by Helen Bravo
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=6vQuWK_jGEU&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=55"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Could A Few Lines Of Code F!#ck It All Up! by Erez Yalon
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=dgst7NPKtA4&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=56"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   An Introduction To Quantum Safe Cryptography by Liz O&rsquo;Sullivan
+</a></li>
+<li>
+<a href="https://www.youtube.com/watch?v=cjQQCrQ_wvs&amp;list=PLpr-xdpM8wG8RHOguwOZhUHkKiDeWpvFp&amp;index=57"
+   
+     target="_blank" rel="noopener noreferrer"
+   >
+   Dangerous Optimizations And The Loss Of Causality by Robert C  Seacord
+</a></li>
+</ul>
+</article>
+<br>
+    <div class="flex flex-wrap items-center gap-2">
+      <i class="fas fa-tags"></i>
+      
+        <a href="/tags/videos/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        Videos
+      </a>
+        <a href="/tags/appsec/"
+           class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
+        border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        AppSec
+      </a>
+    </div>
+<br></section></div>
+    </div> 
+</main>
+  <footer class="border-t border-gray-200 dark:border-gray-700"><div class="flex flex-row text-xs text-gray-500 dark:text-gray-400 items-center px-4 lg:px-6">
+  <div class="w-full">
+    &copy; 2026 Cyberhades.
+    <span>Generado con <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">Hugo</a> y <a href="https://github.com/Sathishbs/Tailroad/" class="hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700" rel="nofollow noopener" target="_blank">Tailroad</a> theme.</span>
+  </div>
+  <div class="flex space-x-2 ">
+    
+  </div>
+</div>
+</footer><button id="scrollTopBtn"
+        class="hidden fixed bottom-6 right-6 z-50 bg-gray-800 text-white px-4 py-2 rounded-full shadow-lg hover:bg-gray-700 transition duration-300"
+        aria-label="Scroll to top">
+  ^
+</button><script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+
+      <script src="/js/main.4bbde676f03a3208027a28f849d182967de5bfdd6b983f132c4cba39ee4678d0.js" integrity="sha256-S73mdvA6MggCeij4SdGCln3lv91rmD8TLEy6Oe5GeNA=" crossorigin="anonymous"></script>
+      <script src="/js/theme.53c91f6a0e91fe26ae654ca710fafd7af0f4fb9d8f5c8775242b41b966437ee3.js" integrity="sha256-U8kfag6R/iauZUynEPr9evD0&#43;52PXId1JCtBuWZDfuM=" crossorigin="anonymous"></script>
+      <script src="/js/toc.f0d11850d7f59e4c2f79d6672c961dae4b90ffff9b05f3ce338147675c43359c.js" integrity="sha256-8NEYUNf1nkwvedZnLJYdrkuQ//&#43;bBfPOM4FHZ1xDNZw=" crossorigin="anonymous"></script>
+      <script src="/js/code.6c32af83995789313f1c9a1ba72b554e3d2b56d2046d74b32d8eb32ddbc6b400.js" integrity="sha256-bDKvg5lXiTE/HJobpytVTj0rVtIEbXSzLY6zLdvGtAA=" crossorigin="anonymous"></script>
+      <script src="/js/search.db1ce50ecbf5ef971a3bfbde6ff7e11aa9ee16812aa4f047f371a1000b5dbfff.js" integrity="sha256-2xzlDsv175caO/veb/fhGqnuFoEqpPBH83GhAAtdv/8=" crossorigin="anonymous"></script></body>
+</html>

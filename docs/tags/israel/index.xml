@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Israel on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/israel/</link>
+		<description>Recent content in Israel on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 21 Jun 2011 07:07:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/israel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Stuxnet: Anatomía de un virus informático</title>
+				<link>https://www.cyberhades.com/2011/06/21/stuxnet-anatomia-de-un-virus-informatico/</link>
+				<pubDate>Tue, 21 Jun 2011 07:07:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/21/stuxnet-anatomia-de-un-virus-informatico/</guid>
+				<description>&lt;a title=&#34;Stuxnet.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stuxnetjpg_5855418904_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/stuxnetjpg_5855418904_o_opt.jpg&#34; alt=&#34;Stuxnet.jpg&#34; width=&#34;490&#34; height=&#34;275&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Poco tengo que decir sobre &lt;a href=&#34;http://es.wikipedia.org/wiki/Stuxnet&#34;&gt;Stuxnet&lt;/a&gt; más que es el virus más potente hasta ahora conocido. Este virus está especialmente diseñado para &lt;strong&gt;atacar plantas nucleares, sistemas de tráfico aéreo y fábricas&lt;/strong&gt;. Según los análisis llevados a cabo hasta el momento, este espécimen es &lt;strong&gt;20 veces más complejo&lt;/strong&gt; que cualquier otro virus conocido. Prueba de ello, es que éste llevaba en su arsenal nada más y nada menos que &lt;strong&gt;20 &lt;a href=&#34;http://es.wikipedia.org/wiki/Ataque_de_d%C3%ADa_cero&#34;&gt;0days&lt;/a&gt;&lt;/strong&gt;.&#xA;Stuxnet tenía un objetivo muy claro sabotear las plantas de enriquecimiento de uranio Iraníes. Según rumores, no hay evidencias, Israel podría ser uno de los responsables de este malware, así como EEUU e incluso se sospecha de Siemens, cuyo software corren las centrales nucleares Iraníes.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

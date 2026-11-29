@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Novedades on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/novedades/</link>
+		<description>Recent content in Novedades on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 15 Jan 2012 17:39:26 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/novedades/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>HispaBrick Magazine, revista gratuita sobre LEGO</title>
+				<link>https://www.cyberhades.com/2012/01/15/hispabrick-magazine-revista-gratuita-sobre-lego/</link>
+				<pubDate>Sun, 15 Jan 2012 17:39:26 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/15/hispabrick-magazine-revista-gratuita-sobre-lego/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;HBN12 by CyberHades, on Flickr&#34; href=&#34;http://issuu.com/hispabrickmagazine/docs/_hm012_esp_issuu&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hbn12_6701815337_o_opt.jpg&#34; alt=&#34;HBN12&#34; width=&#34;460&#34; height=&#34;640&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Click en la portada de este número 12 para verlo online)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Genial &lt;strong&gt;revista en castellano e inglés con noticias, eventos, tutoriales, entrevistas, construcciones, etc, todas relacionadas con el mundo de &lt;a href=&#34;http://www.lego.com/es-es/&#34;&gt;LEGO&lt;/a&gt;&lt;/strong&gt;. Pero no creas que es una revista para niños, está &lt;strong&gt;orientada a usuarios más exigentes, para auténticos &lt;em&gt;hackers&lt;/em&gt; de LEGO&lt;/strong&gt;. Como muestra, en el último número aparece una comparativa de todos los motores &lt;a href=&#34;http://www.philohome.com/motors/motorcomp.htm&#34;&gt;Technic 9V&lt;/a&gt; de LEGO, donde incluyen tablas completas con su &lt;a href=&#34;http://es.wikipedia.org/wiki/Par_motor&#34;&gt;par&lt;/a&gt;, velocidad de rotación, corriente, potencia mecánica, etc.:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>9 características que podemos esperar en Gingerbread</title>
+				<link>https://www.cyberhades.com/2010/11/24/9-caracteristicas-que-podemos-esperar-en-gingerbread/</link>
+				<pubDate>Wed, 24 Nov 2010 18:55:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/24/9-caracteristicas-que-podemos-esperar-en-gingerbread/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;Gingerbread by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gingerbread_5204797686_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gingerbread_5204797686_o_opt.jpg&#34; alt=&#34;Gingerbread&#34; width=&#34;375&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Gingerbread es el nombre en clave de la próxima versión de Android, versión 2.3. Como siempre hay muchas especulaciones sobre las novedades que se añadirán o las que no.&#xA;&lt;p&gt;Aunque Google o ninguna de las empresas detrás de Android se han pronunciado de forma oficial, parece que ya hay algunas de estas funcionalidades que han sido filtradas por fuentes anónimas.&lt;/p&gt;&#xA;&lt;p&gt;A continuación os listo 9 de las nuevas características o especulaciones con más peso que esta nueva versión traerá:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Virtual Box 3.1</title>
+				<link>https://www.cyberhades.com/2009/12/05/virtual-box-3-1/</link>
+				<pubDate>Sat, 05 Dec 2009 15:20:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/05/virtual-box-3-1/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4583  aligncenter&#34; title=&#34;logo_vbox-sun&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/logo_vbox-sun.png&#34; alt=&#34;logo_vbox-sun&#34; width=&#34;145&#34; height=&#34;150&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;El software de virtualización &lt;a href=&#34;http://www.virtualbox.org/&#34;&gt;VirtualBox&lt;/a&gt;, del que ya hablamos en su día &lt;a href=&#34;http://www.cyberhades.com/2009/07/01/virtualbox-3/&#34;&gt;aquí&lt;/a&gt;, llega a su versión 3.1, donde las mejoras que nos ofrecen son realmente impresionantes. Por lo visto, presume de ser el primer sistema que ofrece &amp;ldquo;Teletransporte&amp;rdquo; entre máquinas con distinto sistema operativo, distinto tipo (cliente o servidor) e incluso distinta arquitectura de CPU, como Intel o AMD. Esto es, que permite mover una máquina virtual entre distintos hosts, mientras que ésta está corriendo. Otra de las mejoras el soporte 2D, eso sí, sólo para Windows. Esto implica que ahora puedes usar, por ejemplo Aero en un Windows 7 virtualizado. Otra interesante funcionalidad es la posibilidad de poder cambiar el modo de red en caliente, es decir, mientras la máquina virtual esta corriendo, sin necesidad de reiniciarla. Y por último, otra de las mejoras a destacar es que han acelerado el sistema en un 30%, además de mejor uso de los recursos como el disco duro o la memoria RAM.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Primeras impresiones Ubuntu 9.04 &#34;Jaunty Jackalope&#34;</title>
+				<link>https://www.cyberhades.com/2009/03/26/primeras-impresiones-ubuntu-904-jaunty-jackalope/</link>
+				<pubDate>Thu, 26 Mar 2009 21:11:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/26/primeras-impresiones-ubuntu-904-jaunty-jackalope/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a class=&#34;thickbox&#34; href=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34;&gt;&lt;img class=&#34;ngg-singlepic ngg-center aligncenter&#34; src=&#34;http://www.cyberhades.com/wp-content/gallery/cyberblog/ubuntu-logo.gif&#34; alt=&#34;ubuntu-logo.gif&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Algunas de las nuevas características son, sistema de ficheros ext4 más rápido, nuevos temas, nueva versión de Gnome y un tiempo de arranque (boot) muy optimizado.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Echa un vistazo a este enlace si quieres más información:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://news.softpedia.com/news/Ubuntu-9-04-Alpha-6-Screenshot-Tour-106631.shtml&#34;&gt;Softpedia&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://lifehacker.com/5180833/first-look-at-ubuntu-904-jaunty-jackalope-beta&#34;&gt;LifeHacker&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>8085 on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/8085/</link>
+		<description>Recent content in 8085 on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 03 Mar 2013 20:37:40 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/8085/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Espectacular análisis de ingeniería inversa a los registros del microprocesador 8085</title>
+				<link>https://www.cyberhades.com/2013/03/03/espectacular-analisis-ingenieria-inversa-a-los-registros-del-microprocesador-8085/</link>
+				<pubDate>Sun, 03 Mar 2013 20:37:40 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/03/espectacular-analisis-ingenieria-inversa-a-los-registros-del-microprocesador-8085/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;FileRegister8085 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fileregister8085_8525718262_o_opt.jpgsizes/o/in/photostream/&#34;&gt;&lt;img class=&#34;aligncenter&#34; alt=&#34;FileRegister8085&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/fileregister8085_8525718262_o_opt.jpg&#34; width=&#34;405&#34; height=&#34;800&#34; /&gt;&lt;/a&gt;&#xA;&lt;em&gt; &lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt; Detalle de los registros del 8085 y su implemetación hardware (click para ampliar)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Lo había&lt;a href=&#34;https://twitter.com/cyberhadesblog&#34;&gt; &lt;em&gt;retwitteado&lt;/em&gt; en nuestra cuenta&lt;/a&gt; pero &lt;strong&gt;merece una entrada en el blog&lt;/strong&gt;. Es más que un análisis, es &lt;strong&gt;toda una lección de ingeniería&lt;/strong&gt; &lt;strong&gt;donde esquemas lógicos se superponen a fotografías reales de las entrañas del &lt;a href=&#34;http://es.wikipedia.org/wiki/Intel_8085&#34;&gt;microprocesador 8085&lt;/a&gt; .&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Y como muestra, fijaros en la foto que encabeza este post, la primera es el esquema gráfico/lógico de los registros del 8085 y abajo podéis ver la fotografía con su equivalente en &lt;em&gt;hardware&lt;/em&gt;, espectacular (hay mucho más ejemplos en el artículo).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Trace on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/trace/</link>
+		<description>Recent content in Trace on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 09 May 2014 18:15:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/trace/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Analizando la actividad de tu sistema Linux</title>
+				<link>https://www.cyberhades.com/2014/05/09/analizando-la-actividad-de-tu-sistema-linux/</link>
+				<pubDate>Fri, 09 May 2014 18:15:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/05/09/analizando-la-actividad-de-tu-sistema-linux/</guid>
+				<description>&lt;a title=&#34;Sysdig.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sysdigjpg_13959349128_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/sysdigjpg_13959349128_o_opt.jpg&#34; alt=&#34;Sysdig.jpg&#34; width=&#34;450&#34; height=&#34;450&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Puedes tener muchas razones por las que quieras monitorizar el comportamiento o actividad de un sistema, ya sean por razones de seguridad, rendimiento, etc.&lt;/p&gt;&#xA;&lt;p&gt;Actualmente, en los sistemas basados en el núcleo de Linux tienes un buen puñado de utilidades que te permiten llevar a cabo esta tarea, pero en esta entrada quiero hablar sobre una que yo particularmente no conocía llamada: &lt;a href=&#34;http://www.sysdig.org/&#34;&gt;sysdig&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Sysdig es una herramienta open source que nos permite guardar el estado y actividad del sistema y más tarde filtrar y analizar. Según la propia web de Sysdig, es una mezcla de strace + tcpdump + lsof + funcionalidad extra con la ayuda de un poco de &lt;a href=&#34;http://www.lua.org/&#34;&gt;Lua&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurando ficheros bash</title>
+				<link>https://www.cyberhades.com/2009/08/26/depurando-ficheros-bash/</link>
+				<pubDate>Wed, 26 Aug 2009 15:24:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/26/depurando-ficheros-bash/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-533  aligncenter&#34; title=&#34;300px-bash_screenshot&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/07/300px-bash_screenshot.png&#34; alt=&#34;300px-bash_screenshot&#34; width=&#34;300&#34; height=&#34;292&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Para aquellos que tengan que lidiar con scripts escritos en Bash, en este &lt;a href=&#34;http://aymanh.com/how-debug-bash-scripts&#34;&gt;post&lt;/a&gt; hay algunos trucos que nos ayudarán a depurar y tracear la ejecución de los mismos.&#xA;Gracias al &lt;a href=&#34;http://aymanh.com/how-debug-bash-scripts&#34;&gt;post&lt;/a&gt; mencionado anteriormente, también me entero de la existencia de &lt;a href=&#34;http://bashdb.sourceforge.net/&#34;&gt;bashdb&lt;/a&gt;, un depurador para scripts Bash que desconocía por completo. Tiene muy buena pinta. Habrá que probarlo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

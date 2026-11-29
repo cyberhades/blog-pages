@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Paralelos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/paralelos/</link>
+		<description>Recent content in Paralelos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 13 Mar 2009 19:02:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/paralelos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Algoritmos paralelos</title>
+				<link>https://www.cyberhades.com/2009/03/13/algoritmos-paralelos/</link>
+				<pubDate>Fri, 13 Mar 2009 19:02:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/03/13/algoritmos-paralelos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1931 aligncenter&#34; title=&#34;programming&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/programming.jpg&#34; alt=&#34;programming&#34; width=&#34;240&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Siguiendo con el &lt;a href=&#34;http://www.cyberhades.com/2009/01/27/introduccion-a-la-algoritmia-mit/&#34; target=&#34;_self&#34;&gt;post&lt;/a&gt; que en su día publicamos en CyberHades, sobre introducción a la algoritmia, &lt;a href=&#34;http://www.catonmat.net/blog/mit-introduction-to-algorithms-part-thirteen/&#34; target=&#34;_self&#34;&gt;aqui&lt;/a&gt; tenemos una nueva entrega a modo de resumen sobre la clase de Algoritmos Paralelos ofrecida por la archiconocida &lt;a href=&#34;http://web.mit.edu/&#34; target=&#34;_self&#34;&gt;MIT&lt;/a&gt;. Si eres un programador serio, el conocimiento sobre programación paralela o concurrente es un deber si quieres aprovechar los procesadores multinucleo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

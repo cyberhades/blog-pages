@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Microcontroller on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/microcontroller/</link>
+		<description>Recent content in Microcontroller on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 02 Feb 2009 00:35:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/microcontroller/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Teensy USB</title>
+				<link>https://www.cyberhades.com/2009/02/02/teensy-usb/</link>
+				<pubDate>Mon, 02 Feb 2009 00:35:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/02/teensy-usb/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4308 aligncenter&#34; title=&#34;teensy&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/teensy.gif&#34; alt=&#34;teensy&#34; width=&#34;200&#34; height=&#34;142&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.pjrc.com/teensy/&#34; target=&#34;_self&#34;&gt;Teensy&lt;/a&gt; es un completo sistema de desarrollo microcontrolador por USB. Tiene un procesador AVR 16Mhz (AT90USB162).Todo lo que necesitas es un PC con un conector USB.&lt;/p&gt;&#xA;&lt;p&gt;Así si te gusta la programación y la electrónica, por tan sólo 19 dólares tienes un juguetito con el que distraerte.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

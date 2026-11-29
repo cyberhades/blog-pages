@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Analisis Forense on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/analisis-forense/</link>
+		<description>Recent content in Analisis Forense on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 29 May 2015 00:35:57 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/analisis-forense/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Análisis forense en sistemas Mac OS X</title>
+				<link>https://www.cyberhades.com/2015/05/29/analisis-forense-en-sistemas-mac-os-x/</link>
+				<pubDate>Fri, 29 May 2015 00:35:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2015/05/29/analisis-forense-en-sistemas-mac-os-x/</guid>
+				<description>&lt;a title=&#34;forensics_mac_osx.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/forensics_mac_osxpng_18026123069_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34; aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/forensics_mac_osxpng_18026123069_o_opt.png&#34; alt=&#34;forensics_mac_osx.png&#34; width=&#34;500&#34; height=&#34;251&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En un trabajo de investigación académica para la Universidad de Londres (Royal Holloway) realizado por Joaquín Moreno Garijo, éste ha publicado un documento basado en el que se detallan la recuperación de datos internos en Mac OS X usando técnicas de análisis forense.&lt;/p&gt;&#xA;&lt;p&gt;El estudio se basa en la documentación y recuperación de datos persistentes generados por el sistema operativo, es decir, datos que Mac OS X genera y escribe en el sistema de ficheros, que no están publicamente documentado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Echando un vistazo a la Forensic FOCA</title>
+				<link>https://www.cyberhades.com/2012/05/09/echando-un-vistazo-a-la-forensic-foca/</link>
+				<pubDate>Wed, 09 May 2012 04:49:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/05/09/echando-un-vistazo-a-la-forensic-foca/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/forensic_focajpg_7162555786_o_opt.jpg&#34; alt=&#34;Forensic FOCA&#34; /&gt;&#xA;&lt;p&gt;El &lt;a href=&#34;http://es.wikipedia.org/wiki/C%C3%B3mputo_forense&#34;&gt;análisis forense (cómputo forense)&lt;/a&gt;, conocido en ocasiones como una ciencia, ha acaparado la atención de muchos profesionales en los últimos años, por desgraci. Digo por desgracia, porque normalmente cuando requerimos los servicios de un analista informático forense, son por motivos de instrusión en nuestros sistemas.&#xA;Aunque normalmente asociamos el análisis forense como paso posterior a una irrupción ilegítima, esta ciencia también se puede aplicar a otro tipo de casos no criminales.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Plantilla para el análisis forense de la memoria</title>
+				<link>https://www.cyberhades.com/2012/04/26/plantilla-para-el-analisis-forense-de-la-memoria/</link>
+				<pubDate>Thu, 26 Apr 2012 03:54:45 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/04/26/plantilla-para-el-analisis-forense-de-la-memoria/</guid>
+				<description>&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2jpg_7114576303_o_opt.jpg&#34; alt=&#34;image&#34; /&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://forensicmethods.com&#34;&gt;forensicmethods.com&lt;/a&gt; han creado una &lt;a href=&#34;http://forensicmethods.com/wp-content/uploads/2012/04/Memory-Forensics-Cheat-Sheet-v1.pdf&#34;&gt;plantilla&lt;/a&gt; (PDF) o cheat sheet sobre el análisis forense de la memoria. Dicha plantilla está orientada al uso de la herramienta &lt;a href=&#34;https://www.volatilesystems.com/default/volatility&#34;&gt;Volatility&lt;/a&gt; y el creador de la misma (Chad Tilbury), se basó en la clase sobre Análisis Forense de Windows (&lt;a href=&#34;https://www.sans.org/security-training/advanced-computer-forensic-analysis-incident-response-98-mid&#34;&gt;FOR408&lt;/a&gt;: Windows Forensics) impartida por SANS.&lt;/p&gt;&#xA;&lt;p&gt;Muy buena para tenerla a mano.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

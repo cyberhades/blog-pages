@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Electronicos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/electronicos/</link>
+		<description>Recent content in Electronicos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 26 Feb 2013 13:37:21 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/electronicos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Más libros para la colección</title>
+				<link>https://www.cyberhades.com/2013/02/26/mas-libros-para-la-coleccion/</link>
+				<pubDate>Tue, 26 Feb 2013 13:37:21 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/26/mas-libros-para-la-coleccion/</guid>
+				<description>&lt;a title=&#34;images.jpeg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_8509127159_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;images.jpeg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/imagesjpeg_8509127159_o_opt.jpg&#34; width=&#34;259&#34; height=&#34;194&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Aquí os dejo una lista con algunos libros que he ido acumulando durante algunas semanas. Happy reading:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.cl.cam.ac.uk/~rja14/book.html&#34;&gt;Security Engineering&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://otexts.com/fpp/&#34;&gt;Forecasting: principles and practice&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://hintjens.com/blog:30&#34;&gt;Code Connected Volume 1&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://ristrettolo.gy/&#34;&gt;CoffeeScript Ristretto&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://skilldrick.github.com/easy6502/&#34;&gt;Easy 6502&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://leananalyticsbook.com/wp-content/uploads/2013/01/Analytics-Lessons-Learned.pdf&#34;&gt;Analytics Lessons Learned&lt;/a&gt; (PDF)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.igvita.com/posa/high-performance-networking-in-google-chrome&#34;&gt;High Performance Networking in Google Chrome&#xA;&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.red-gate.com/products/dotnet-development/ants-performance-profiler/entrypage/avoid-find-fix-asp-problems&#34;&gt;50 Ways to Avoid, Find and Fix ASP.NET Performance Issues&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.commanster.eu/ms/glm.pdf&#34;&gt;Applying Generalized Linear Models&lt;/a&gt; (PDF)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.dartlang.org/docs/dart-up-and-running&#34;&gt;Dart: Up and Running&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://pweb.netcom.com/~tjensen/ptr/&#34;&gt;Pointers and Arrays in C&#xA;&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://interactivepython.org/courselib/static/pythonds/index.html&#34;&gt;Problem Solving with Algorithms and Data Structures&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Un poco de lectura técnica para el fin de semana</title>
+				<link>https://www.cyberhades.com/2012/02/03/un-poco-de-lectura-tecnica-para-el-fin-de-semana/</link>
+				<pubDate>Fri, 03 Feb 2012 12:42:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/03/un-poco-de-lectura-tecnica-para-el-fin-de-semana/</guid>
+				<description>&lt;a title=&#34;dog.gif, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/doggif_6809870851_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/doggif_6809870851_o_opt.gif&#34; alt=&#34;dog.gif&#34; width=&#34;395&#34; height=&#34;295&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Nada como empezar el fin de semana viendo Er docu der finde y un poco de lectura técnica ;)&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://nlp.stanford.edu/IR-book/&#34;&gt;Introduction to Information Retrieval&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.mat.unb.br/clausahm/area/AnAlg-07.2d/Referencias/HowToThinkAboutAlgorithms-Edmonds.pdf&#34;&gt;How to Think About Algorithms&lt;/a&gt; (PDF)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.nltk.org/book?=&#34;&gt;Natural Language Processing with Python&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.ecrypt.eu.org/documents/D.SYM.5.pdf&#34;&gt;Lightweight Cryptographic Algorithm&lt;/a&gt; (PDF)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.cs.arizona.edu/people/rts/tdbbook.pdf&#34;&gt;Developing Time-Oriented Database Applications in SQL&lt;/a&gt; (PDF)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.thegeekstuff.com/linux-101-hacks-ebook/&#34;&gt;The Little Redis Book&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/graphbook/&#34;&gt;Graphbook - A book on algorithmic graph theory&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.softwaretestinghelp.com/manual-testing-help-ebook-free-download/&#34;&gt;Manual Testing Help&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://web4.cs.ucl.ac.uk/staff/D.Barber/pmwiki/pmwiki.php?n=Main.Textbook&#34;&gt;Bayesian Reasoning and Machine Learning&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.infoq.com/minibooks/good-relationships-spring-data&#34;&gt;Good Relationships&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Google eBooks</title>
+				<link>https://www.cyberhades.com/2010/12/14/google-ebooks/</link>
+				<pubDate>Tue, 14 Dec 2010 04:06:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/12/14/google-ebooks/</guid>
+				<description>&lt;p&gt;Esta es otra de las grandes apuestas de Google. No va a tener nada fácil hacer frente la librería online más potente hoy en día: Amazon.&lt;/p&gt;&#xA;&lt;p&gt;El Google eBooks, es un servicio online con más de 3 millones de libros disponibles, posiblemente al mismo precio o muy parecido al resto, lease Amazon, Barnes&amp;amp;Nobles, etc, pero el potencial de éste, desde mi punto de vista, es la posibilidad de poder compartir tu libro con diferentes dispositivo, que a diferencia de Amazon, por ejemplo, no te permite hacerlo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Findmyhash on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/findmyhash/</link>
+		<description>Recent content in Findmyhash on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 Sep 2011 04:59:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/findmyhash/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Encuentra mi hash</title>
+				<link>https://www.cyberhades.com/2011/09/29/encuentra-mi-hash/</link>
+				<pubDate>Thu, 29 Sep 2011 04:59:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/09/29/encuentra-mi-hash/</guid>
+				<description>&lt;a title=&#34;550px-Rainbow_table1.svg.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/550px-rainbow_table1svgpng_6194081246_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/550px-rainbow_table1svgpng_6194081246_o_opt.png&#34; alt=&#34;550px-Rainbow_table1.svg.png&#34; width=&#34;500&#34; height=&#34;193&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;La única forma de &lt;em&gt;crackear &lt;/em&gt;un hash es a través de fuerza bruta. Como ya sabéis, un hash es el resultado de la aplicación de una función hash, valga la redundancia, aplicado a una entrada de datos. La particularidad de estas funciones es que no pueden ser invertidas, es decir, a partir un hash no podemos saber el valor original.&lt;/p&gt;&#xA;&lt;p&gt;Por lo tanto, como decía antes, la única forma de llegar al los datos originales es por fuerza bruta, pero eso no suele ser una opción por el coste en tiempo, a menos que el dato original sea muy corto o que sea una palabra común que puede ser fácilmente encontrada en un diccionario, lo que nos llevaría a lo que se conoce como ataques de diccionario, que no deja de ser un ataque por fuerza bruta.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

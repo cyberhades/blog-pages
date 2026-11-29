@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Scroogle on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/scroogle/</link>
+		<description>Recent content in Scroogle on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 25 Feb 2010 04:03:50 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/scroogle/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Búsquedas anónimas en Google</title>
+				<link>https://www.cyberhades.com/2010/02/25/busquedas-anonimas-en-google/</link>
+				<pubDate>Thu, 25 Feb 2010 04:03:50 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/25/busquedas-anonimas-en-google/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-12338  aligncenter&#34; title=&#34;scrooge3&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/02/scrooge3.jpg&#34; alt=&#34;&#34; width=&#34;335&#34; height=&#34;143&#34; /&gt;&lt;/p&gt;&#xA;Creo que ha día de hoy a nadie se le escapa el control que tiene Google de nuestros datos. Ya no sólo aquellos que usamos Gmail, sino los que usamos cualquiera de sus servicios. ¿Conoces a alguien que no use ningún servicio de Google?&#xA;&lt;p&gt;En este post no te voy a decir como dar de baja tu cuenta de Gmail, pero sí voy a hablar de un servicio que nos ayudará a ser un poco más anónimos en nuestras búsquedas en el buscador por excelencia.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

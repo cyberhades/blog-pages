@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Safecode on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/safecode/</link>
+		<description>Recent content in Safecode on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Feb 2011 16:41:09 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/safecode/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cómo escribir código seguro</title>
+				<link>https://www.cyberhades.com/2011/02/11/como-escribir-codigo-seguro/</link>
+				<pubDate>Fri, 11 Feb 2011 16:41:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/11/como-escribir-codigo-seguro/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;safecode.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/safecodepng_5435908885_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/safecodepng_5435908885_o_opt.png&#34; alt=&#34;safecode.png&#34; width=&#34;500&#34; height=&#34;343&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;La segunda edición del documento titulado: A Guide to the Most Effective SecureDevelopment Practices in Use Today, ha sido publicado hace unos de días.&#xA;&lt;p&gt;En esta versión se han revisado y actualizado las prácticas desde el punto de seguridad que se deben seguir durante el diseño, programación y testeo durante el ciclo de vida del software. En éste también se han añadido dos secciones nuevas: enumeración de debilidades comunes y una guía de verificación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

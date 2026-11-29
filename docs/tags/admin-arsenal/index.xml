@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Admin Arsenal on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/admin-arsenal/</link>
+		<description>Recent content in Admin Arsenal on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 06 Apr 2009 23:30:08 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/admin-arsenal/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Administración y distribución remota de programas</title>
+				<link>https://www.cyberhades.com/2009/04/06/administracion-y-distribucion-remota-de-programas/</link>
+				<pubDate>Mon, 06 Apr 2009 23:30:08 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/06/administracion-y-distribucion-remota-de-programas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-5594  aligncenter&#34; title=&#34;adminarsenalsoftwaredeployment&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/04/adminarsenalsoftwaredeployment-222x300.png&#34; alt=&#34;adminarsenalsoftwaredeployment&#34; width=&#34;222&#34; height=&#34;300&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Sólo tienes que seleccionar unos ficheros MSI, MSU o EXE y podrás instalarlos de forma remota en un ordenador o en varios. Con Admin Arsenal podrás hacer instalaciones desatendidas, desinstalar o reparar programas, incluso es posible reiniciar el ordenador después de la instalación si es necesario.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una cosa que debes tener en cuenta antes de hacer la distribución es tener todos tus equipos en línea. De todas formas tienes la opción &lt;a href=&#34;http://es.wikipedia.org/wiki/Wake_on_LAN&#34;&gt;Wake On Lan&lt;/a&gt; para arrancar tus equipos vía remota.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

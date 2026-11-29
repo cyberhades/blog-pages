@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Foro on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/foro/</link>
+		<description>Recent content in Foro on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 31 Mar 2011 10:00:32 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/foro/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Overflowed Minds, recursos para la seguridad informática</title>
+				<link>https://www.cyberhades.com/2011/03/31/overflowed-minds-recursos-para-la-seguridad-informatica/</link>
+				<pubDate>Thu, 31 Mar 2011 10:00:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/03/31/overflowed-minds-recursos-para-la-seguridad-informatica/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://www.overflowedminds.net/&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/overflowed_5573971103_o_opt.png&#34; alt=&#34;overflowed&#34; width=&#34;360&#34; height=&#34;121&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Ayer nuestro amigo &lt;a href=&#34;http://www.elladodelmal.com/2011/03/overflowed-minds-aprendiendo-hacer.html&#34;&gt;Chema habló &lt;/a&gt;sobre &lt;a href=&#34;http://www.overflowedminds.net/&#34;&gt;OverFlowed Minds&lt;/a&gt;, una &lt;strong&gt;nueva comunidad sobre temas de seguridad informática&lt;/strong&gt; donde podéis encontrar interesantes &lt;a href=&#34;http://www.overflowedminds.net/papers.php&#34;&gt;papers&lt;/a&gt; así como un &lt;a href=&#34;http://foro.overflowedminds.net/&#34;&gt;foro&lt;/a&gt; (que aún está empezando pero lo que hay publicado es muy interesante) y que desde&lt;em&gt; CyberHades &lt;/em&gt;os animamos a que os &lt;a href=&#34;http://foro.overflowedminds.net/ucp.php?mode=register&amp;amp;sid=8cb2604dfdeefe0c8fed6c3bdaa5f2d0&#34;&gt;suscribáis&lt;/a&gt; y aportéis toda la documentación y/o información que podáis.&lt;/p&gt;&#xA;&lt;p&gt;Estos son los papers que hasta ahora hay publicados, todos realacionados con la creación de &lt;a href=&#34;http://es.wikipedia.org/wiki/Exploit&#34;&gt;exploits&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://www.overflowedminds.net/Papers/Newlog/Introduccion-Explotacion-Software-Linux.pdf&#34;&gt;Introducción a la explotación de software en sistemas Linux&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://www.overflowedminds.net/Papers/vlan7/0x01_local_linux_x86_shellcoding_without_any_high_level_language.pdf&#34;&gt;Local Linux x86 Shellcoding without any high-level language&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://www.overflowedminds.net/Papers/vlan7/0x02_bypassing_local_Linux_x86_ASLR_protection.pdf&#34;&gt;Bypassing local Linux x86 ASLR protection&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;No os olvidéis del foro, por ejemplo &lt;a href=&#34;http://foro.overflowedminds.net/viewtopic.php?f=5&amp;amp;t=19#p1072&#34;&gt;este mensaje &lt;/a&gt;aporta unos enlaces &lt;strong&gt;muy interesantes sobre recursos sobre programación en ASM&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Anatomía del troll de los foros</title>
+				<link>https://www.cyberhades.com/2010/08/09/anatomia-del-troll-de-los-foros/</link>
+				<pubDate>Mon, 09 Aug 2010 00:13:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/09/anatomia-del-troll-de-los-foros/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/08/troll-foros.jpg&#34; target=&#34;_blank&#34;&gt;&lt;img class=&#34;aligncenter size-full wp-image-15139&#34; title=&#34;troll-foros&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/08/troll-foros.jpg&#34; alt=&#34;&#34; width=&#34;518&#34; height=&#34;653&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Dícese de la especie hostil que suele habitar por ciertas comunidades de Internet,  buscando atención, alabanzas y veneración hacia su persona...&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://www.emezeta.com/articulos/anatomia-del-troll-de-los-foros&#34; target=&#34;_blank&#34;&gt;emezeta&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Foro para programadores de juegos</title>
+				<link>https://www.cyberhades.com/2010/07/19/foro-para-programadores-de-juegos/</link>
+				<pubDate>Mon, 19 Jul 2010 09:00:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/19/foro-para-programadores-de-juegos/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; title=&#34;loop&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/gameloop_4804725160_o_opt.png&#34; alt=&#34;&#34; width=&#34;388&#34; height=&#34;368&#34; /&gt;&lt;/p&gt;&#xA;El gran conocido foro de programación, &lt;a href=&#34;http://stackoverflow.com/&#34;&gt;stackoverflow&lt;/a&gt;, está estrenando nuevo foro dedicado a las &lt;a href=&#34;http://gaming.stackexchange.com/&#34;&gt;consultas sobre juegos&lt;/a&gt;.</description>
+			</item>
+			<item>
+				<title>stackoverflow sobre hacking y seguridad</title>
+				<link>https://www.cyberhades.com/2010/03/21/stackoverflow-sobre-hacking-y-seguridad/</link>
+				<pubDate>Sun, 21 Mar 2010 17:35:09 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/21/stackoverflow-sobre-hacking-y-seguridad/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;264&#34; /&gt;&lt;/p&gt;&#xA;En la web de &lt;a href=&#34;http://www.securitytube.net/&#34;&gt;SecurityTube.net&lt;/a&gt;, un sitio que alberga una gran cantidad de vídeos sobre seguridad y hacking, han creado un subproyecto llamado &lt;a href=&#34;http://questions.securitytube.net/&#34;&gt;Questions&lt;/a&gt;, que para aquellos que conozcan la magnífica &lt;a href=&#34;http://stackoverflow.com/&#34;&gt;stackoverflow&lt;/a&gt;, les resultará muy familiar.&#xA;&lt;p&gt;&lt;a href=&#34;http://questions.securitytube.net/&#34;&gt;Questions&lt;/a&gt; es prácticamente una copia de &lt;a href=&#34;http://stackoverflow.com/&#34;&gt;stackoverflow&lt;/a&gt;, pero orientado sólo a la seguridad y hacking. Otro gran recurso para tener en nuestros marcadores y visitar a menudo.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

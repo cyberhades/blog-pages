@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Estructuras on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/estructuras/</link>
+		<description>Recent content in Estructuras on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Mar 2013 04:58:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/estructuras/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Colección de estructuras de datos del núcleo de Windows</title>
+				<link>https://www.cyberhades.com/2013/03/02/coleccion-de-estructuras-de-datos-del-nucleo-de-windows/</link>
+				<pubDate>Sat, 02 Mar 2013 04:58:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/03/02/coleccion-de-estructuras-de-datos-del-nucleo-de-windows/</guid>
+				<description>&lt;a title=&#34;figure_datastructure_1.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/figure_datastructure_1png_8520589256_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;figure_datastructure_1.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/figure_datastructure_1png_8520589256_o_opt.png&#34; width=&#34;500&#34; height=&#34;130&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Desde &lt;a href=&#34;http://www.codemachine.com/&#34;&gt;CodeMachine&lt;/a&gt; podemos acceder a un &lt;a href=&#34;http://www.codemachine.com/article_kernelstruct.html&#34;&gt;artículo&lt;/a&gt; muy útil para aquellos que de alguna forma tengan que enfrentarse a la ardua tarea de depurar una aplicación en Windows y tenga que tratar con algún driver del sistema o el propio núcleo.&lt;/p&gt;&#xA;&lt;p&gt;En dicho artículo se nos detallan varias de las estructuras de datos internas del núcleo de Windows. Por cada estructura se nos da una breve explicación sobre la misma, más algunos detalles sobres los campos más importantes de ésta.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

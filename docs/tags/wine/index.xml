@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Wine on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wine/</link>
+		<description>Recent content in Wine on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 13 Mar 2012 04:30:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wine/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vamos, un sacacorchos de bolsillo...</title>
+				<link>https://www.cyberhades.com/2012/03/13/vamos-un-sacacorchos-de-bolsillo/</link>
+				<pubDate>Tue, 13 Mar 2012 04:30:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/13/vamos-un-sacacorchos-de-bolsillo/</guid>
+				<description>&lt;p&gt;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/wSuH9u0kvhU?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;Para cuando vaya a servir el vino está aireado y todo&amp;hellip; de todas formas la maquinaria es preciosa.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo abrir una botella de vino con un zapato</title>
+				<link>https://www.cyberhades.com/2010/06/07/como-abrir-una-botella-de-vino-con-un-zapato/</link>
+				<pubDate>Mon, 07 Jun 2010 15:30:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/07/como-abrir-una-botella-de-vino-con-un-zapato/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/YAx2TXt1v_I&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;rel=0&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/YAx2TXt1v_I&amp;amp;hl=en_US&amp;amp;fs=1&amp;amp;rel=0&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;¡Todo un crack!&#xA;&lt;a href=&#34;http://www.wimp.com/wineshoe/&#34;&gt;Aquí&lt;/a&gt; la explicación (en Francés).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>WINE se actualiza v1.1.4, incluso para soporte de Chrome</title>
+				<link>https://www.cyberhades.com/2008/09/08/wine-se-actualiza-v114-incluso-para-soporte-de-chrome/</link>
+				<pubDate>Mon, 08 Sep 2008 17:58:33 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/09/08/wine-se-actualiza-v114-incluso-para-soporte-de-chrome/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;strong&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/wine.jpg&#34;&gt;&lt;img class=&#34;size-medium wp-image-1291  aligncenter&#34; title=&#34;wine&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/wine.jpg&#34; alt=&#34;&#34; width=&#34;213&#34; height=&#34;94&#34; /&gt;&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Linux&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Visto en:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://lifehacker.com/5046581/wine-updates-with-better-chrome-support&#34;&gt;&#xA;&lt;a href=&#34;http://lifehacker.com/5046581/wine-updates-with-better-chrome-support&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   http://lifehacker.com/5046581/wine-updates-with-better-chrome-support&#xA;&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Algunas de las mejoras:&lt;/p&gt;&#xA;&lt;p&gt;- Reparación de varios bugs (menos &amp;ldquo;cuelgues&amp;rdquo;)&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;WinHTTP mejorado&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Más soporte JavaScript&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;etc &amp;hellip; para más información pulsa aquí.&lt;/p&gt;&#xA;&lt;p&gt;Por si no lo sabes, &lt;a href=&#34;http://es.wikipedia.org/wiki/Wine&#34;&gt;WINE&lt;/a&gt; es una aplicación para ejecutar programas Windows en entornos Linux. Algunas de las aplicaciones que puedes ejecutar (probadas) son por ejemplo World of Warcraft, Photoshop, Microsoft Office, etc &amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Si quieres saber más sobre la aplicación, aquí tienes un manual fantástico sobre como se configura:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

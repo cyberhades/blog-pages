@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Flaw on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/flaw/</link>
+		<description>Recent content in Flaw on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 12 Aug 2009 22:37:02 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/flaw/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Agujero de Seguridad en WordPress</title>
+				<link>https://www.cyberhades.com/2009/08/12/agujero-de-seguridad-en-wordpress/</link>
+				<pubDate>Wed, 12 Aug 2009 22:37:02 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/12/agujero-de-seguridad-en-wordpress/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-medium wp-image-1335  aligncenter&#34; title=&#34;hack&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/09/hack-300x198.jpg&#34; alt=&#34;hack&#34; width=&#34;300&#34; height=&#34;198&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Acaba de salir una nueva versión de Wordpress, la 2.8.4 y gran culpa la tiene el fallo de seguridad que se publicó ayer, el cual permitía resetear la contraseña del primer usuario que aparece en la base de datos, el cual suele ser &amp;ldquo;admin&amp;rdquo;.&#xA;&lt;a href=&#34;http://wordpress.org/development/2009/08/2-8-4-security-release/&#34;&gt;Aquí&lt;/a&gt; tenéis el anuncio oficial de Wordpress, en el que se recomienda encarecidamente la actualización a la última versión.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tetros on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tetros/</link>
+		<description>Recent content in Tetros on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 05 Oct 2016 15:46:11 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tetros/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tetris instalable en el sector de arranque</title>
+				<link>https://www.cyberhades.com/2016/10/05/tetris-instalable-en-el-sector-de-arranque/</link>
+				<pubDate>Wed, 05 Oct 2016 15:46:11 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/10/05/tetris-instalable-en-el-sector-de-arranque/</guid>
+				<description>&lt;a title=&#34;tetros.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tetrospng_30048688341_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tetrospng_30048688341_o_opt.png&#34; alt=&#34;tetros.png&#34; width=&#34;500&#34; height=&#34;334&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Sí, has leído bien el título. TetrOS es una versión del juego de Tetris que cabe perfectamente en el &lt;a href=&#34;https://es.wikipedia.org/wiki/Bloque_de_arranque&#34;&gt;sector de arranque&lt;/a&gt; de tu disco.&lt;/p&gt;&#xA;&lt;p&gt;El sector de arranque tiene un tamaño reservado de 512 bytes, y TetrOS sólo ocupa 446 bytes, el &lt;a href=&#34;https://es.wikipedia.org/wiki/Registro_de_arranque_principal#Estructura&#34;&gt;tamaño exacto del gestor de arranque del registro de arranque principal&lt;/a&gt; (Master Boot Record o MBR). Con lo que podríamos instalar TetrOS en el sector de arranque de nuestro disco duro y no necesitaríamos ni siquiera tener un sistema operativa, de ahí el nombre TetrOS (Tetris Operating System).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

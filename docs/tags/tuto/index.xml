@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tuto on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/tuto/</link>
+		<description>Recent content in Tuto on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 13 Nov 2009 12:51:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/tuto/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutoriales para 3D Studio Max</title>
+				<link>https://www.cyberhades.com/2009/11/13/tutoriales-para-3d-studio-max/</link>
+				<pubDate>Fri, 13 Nov 2009 12:51:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/13/tutoriales-para-3d-studio-max/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9764 alignnone&#34; title=&#34;3ds-max-2009&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/3ds-max-2009.png&#34; alt=&#34;3ds-max-2009&#34; width=&#34;322&#34; height=&#34;333&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Cuando comienzo a dar clases a algún alumno de 3D siempre aparece la pregunta ¿Necesito tener instalada la última versión? Navegando, navegando, me he encontrado con un tutorial de Max bastante bueno (&lt;em&gt;muy masticadito&lt;/em&gt;) para que se empiece &#34;desde cero&#34;. Aunque no está actualizado, y está basado en un Max antiguo, es perfecto para conocer el entorno y las funciones. Realmente cuando alcanzas cierto nivel es cuando empiezas a necesitar una versión posterior que te facilite las cosas. Esto es parecido a lo que explica cybercaronte en  los &#34;&lt;a href=&#34;http://www.cyberhades.com/2009/11/12/consejos-para-empezar-a-programar/&#34; target=&#34;_blank&#34;&gt;Consejos para empezar a programar&lt;/a&gt;&#34;: no hay que darle mucha importancia a que lenguaje se debe utilizar al principio. Cuando entiendes la base entiendes Maya, Softimage, Max...&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

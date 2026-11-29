@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Autocad on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/autocad/</link>
+		<description>Recent content in Autocad on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 03 Feb 2012 10:55:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/autocad/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Solucionando algunos problemas de memoria en Windows 32-bit</title>
+				<link>https://www.cyberhades.com/2012/02/03/solucionando-algunos-problemas-de-memoria-en-windows-de-32-bits/</link>
+				<pubDate>Fri, 03 Feb 2012 10:55:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/03/solucionando-algunos-problemas-de-memoria-en-windows-de-32-bits/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;RAM by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ram_6811381455_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ram_6811381455_o_opt.png&#34; alt=&#34;RAM&#34; width=&#34;356&#34; height=&#34;365&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Imágen obtenida de &lt;a href=&#34;http://blogs.technet.com/b/markrussinovich/archive/2008/07/21/3092070.aspx&#34;&gt;aquí&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una aclaración, un sistema operativo de 32-bit,&lt;strong&gt; en principio&lt;/strong&gt;, sólo puede acceder a una memoria de &lt;strong&gt;4GB: 2^32=4,3 GB&lt;/strong&gt;. Sin embargo existe una característica que lleva implementándose desde 1995 que es la llamada &lt;strong&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Physical_Address_Extension&#34;&gt;PAE&lt;/a&gt;&lt;/strong&gt; &lt;strong&gt;(Physical Address Extension) &lt;/strong&gt;además de incluirse en los microprocesadores &lt;a href=&#34;http://es.wikipedia.org/wiki/X86&#34;&gt;x86&lt;/a&gt; una ampliación de&lt;strong&gt; las líneas de direcciones de 32 a 36 bits&lt;/strong&gt;. Esto, en teoría, &lt;strong&gt;incrementaría la cantidad de memoria accesible de 4 a 64GB&lt;/strong&gt; (usando por ejemplo las &lt;a href=&#34;http://en.wikipedia.org/wiki/Page_table&#34;&gt;page tables&lt;/a&gt;). Linux &lt;a href=&#34;http://kerneltrap.org/node/2450&#34;&gt;puede utilizar esta función&lt;/a&gt; desde el&lt;em&gt; Kernel 2.3.23&lt;/em&gt;, en cambio en Windows tenemos que hacer algunas operaciones para poder activarlo (aunque al menos en Windows XP, Vista y Windows 7, nunca podrás pasar el límite físico de 4GB, pero sí podrás aprovecharla más y te reconocerá los 4GB íntegros).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía para eliminar errores de sombras con LightScape 3.2</title>
+				<link>https://www.cyberhades.com/2010/10/22/guia-para-eliminar-errores-de-sombras-con-lightscape-3-2/</link>
+				<pubDate>Fri, 22 Oct 2010 15:45:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/22/guia-para-eliminar-errores-de-sombras-con-lightscape-3-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/lightscape_5056981631_o_opt.jpg&#34; alt=&#34;lightscape&#34; width=&#34;350&#34; height=&#34;212&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Algunos diseñadores, Gerardo Lucas, Noxxot, Rocío... me han preguntado a través de &lt;a href=&#34;http://www.cyberhades.com/2009/08/12/lightscape-3-2-porque-para-muchos-de-nosotros-sigue-siendo-el-mejor/&#34; target=&#34;_blank&#34;&gt;un post&lt;/a&gt; de este blog soluciones a los problemas que genera Lightscape con algunas caras y con booleanas o &lt;span style=&#34;color: #ff6600;&#34;&gt;&lt;strong&gt;elementos de formación avanzada como Primitivas Extendidas y Solevados&lt;/strong&gt;&lt;/span&gt; usados para arquitectura o ingeniería de piezas. Lo primero que tengo que decir es que a pesar de haber estado un año y medio trabajando-estudiando esta herramienta de la mano de Autodesk los problemas que esta posee son exasperantes ya que cuando aparece un error de radiosidad se suele atajar recurriendo a la imaginación, al engaño y al efecto óptico :-) Estas técnicas son fruto del ensayo-error en mi trabajo y de las clases con mis alumnos. No son perfectas ya que no existe manual alguno de este tema pero si alguien sabe algún truco más estaré encantado de publicarlo o rectificarlo. Intentaré utilizar un lenguaje sencillo alejándome de los tecnicismo que en estos casos no suelen ayudar en nada.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Autocad disponible en la ITunes Store</title>
+				<link>https://www.cyberhades.com/2010/09/30/autocad-disponible-en-la-itunes-store/</link>
+				<pubDate>Thu, 30 Sep 2010 16:21:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/30/autocad-disponible-en-la-itunes-store/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/autocad-itunes-1_5037514248_o_opt.jpg&#34; alt=&#34;autocad itunes 1&#34; width=&#34;250&#34; height=&#34;375&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;La gente de Autodesk se ha preguntado como poder entrar fácilmente en los equipos apple de los arquitectos y la respuesta es muy sencilla: por la puerta grande, la ITunes. La aplicación está lejos de ser de esas miniaplicaciones adaptadas a PDAs y demás electrónica de bolsillo. Es bastante completa y, además de visualizar los DWG, también permite editarlos con multitouch. Se puede trabajar en modo simultaneo con otros usuarios y &lt;strong&gt;guardar en el cloud que facilita Autodesk&lt;/strong&gt;, el problema de ésta es que solo se puede trabajar desde ella y no desde un archivo externo o enviado por correo, por ejemplo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>BrisCAD: un Autocad serio para Linux</title>
+				<link>https://www.cyberhades.com/2010/06/14/briscad-un-autocad-serio-para-linux/</link>
+				<pubDate>Mon, 14 Jun 2010 00:16:57 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/06/14/briscad-un-autocad-serio-para-linux/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/briscad1.png&#34; target=&#34;_blank&#34;&gt;&lt;img class=&#34;size-full wp-image-14290 aligncenter&#34; title=&#34;briscad&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/06/briscad1.png&#34; alt=&#34;&#34; width=&#34;512&#34; height=&#34;387&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Sufro en mis propias carnes los problemas de CAD que puede llegar a tener un estudio de arquitectura en un proyecto de gran envergadura. Cuando se traspasan archivos entre estudios con diferentes versiones de autocad puede organizarse todo un caos en el universo de las importaciones y/o plumillas. Se necesitan programas muy robustos y con niveles de compatibilidad del 100% pero, seamos serios, no existen buenas alternativas para usuarios de CAD dentro del mundo de linux. Alrededor del 90% de los estudios de arquitectura que hay en España utilizan Autocad y por ende Windows. &lt;a href=&#34;http://www.bricsys.com/en_INTL/&#34; target=&#34;_blank&#34;&gt;Bricsys&lt;/a&gt; quiere quitarnos la razón a todos los que así pensamos, y esperemos que así sea. BrisCAD lleva algún tiempo funcionando y se está declarando un firme competidor para Autodesk. Es un programa de dibujo lineal orientado al sector profesional y sus características impresionan:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

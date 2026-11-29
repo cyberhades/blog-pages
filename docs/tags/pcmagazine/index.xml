@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>PCMagazine on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/pcmagazine/</link>
+		<description>Recent content in PCMagazine on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 14 Feb 2011 09:38:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/pcmagazine/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>El mundo secreto de los aparatos con microcontroladores integrados</title>
+				<link>https://www.cyberhades.com/2011/02/14/el-mundo-secreto-de-los-aparatos-con-microcontroladores-integrados/</link>
+				<pubDate>Mon, 14 Feb 2011 09:38:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/02/14/el-mundo-secreto-de-los-aparatos-con-microcontroladores-integrados/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;xboxmando by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xboxmando_5443238056_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xboxmando_5443238056_o_opt.jpg&#34; alt=&#34;xboxmando&#34; width=&#34;500&#34; height=&#34;397&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;Genial &lt;a href=&#34;http://www.pcmag.com/article2/0,2817,2379383,00.asp&#34;&gt;artículo de PCMagazine &lt;/a&gt;donde te sorprenderán los gadgets y otros &lt;strong&gt;aparatos electrónicos que tienen integrados potentes microcontroladores&lt;/strong&gt;. Por ejemplo, un test de embarazo tiene más potencia de cálculo que un &lt;a href=&#34;http://es.wikipedia.org/wiki/Apple_II&#34;&gt;Apple II &lt;/a&gt;ó el mando de juego de la Xbox que tiene más potencia que la consola &lt;a href=&#34;http://es.wikipedia.org/wiki/NES&#34;&gt;NES&lt;/a&gt;.&#xA;&lt;p&gt;Esta invasión empezó en 1974, cuando &lt;a href=&#34;http://es.wikipedia.org/wiki/Microcontrolador&#34;&gt;se inventó el primer microcontrolador&lt;/a&gt;, donde se integraban la mayor parte de un ordenador (RAM, CPU, etc) en un sólo chip.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dart on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/dart/</link>
+		<description>Recent content in Dart on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Oct 2011 19:05:35 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/dart/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Dart, el nuevo lenguaje de programación web de Google</title>
+				<link>https://www.cyberhades.com/2011/10/10/dart-el-nuevo-lenguaje-de-programacion-web-de-google/</link>
+				<pubDate>Mon, 10 Oct 2011 19:05:35 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/10/10/dart-el-nuevo-lenguaje-de-programacion-web-de-google/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;dart-logo-banner1-348x196 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dart-logo-banner1-348x196_6230842793_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/dart-logo-banner1-348x196_6230842793_o_opt.jpg&#34; alt=&#34;dart-logo-banner1-348x196&#34; width=&#34;348&#34; height=&#34;196&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Hoy &lt;a href=&#34;http://googlecode.blogspot.com/2011/10/dart-language-for-structured-web.html&#34;&gt;Google&lt;/a&gt; &lt;strong&gt;ha presentado su nuevo lenguaje llamado Dart&lt;/strong&gt; anunciado como &#34;&lt;em&gt;familiar y natural&lt;/em&gt;&#34;. Está orientado a la programación web y &lt;strong&gt;es parecido a &lt;a href=&#34;http://es.wikipedia.org/wiki/Java_(lenguaje_de_programaci%C3%B3n)&#34;&gt;Java&lt;/a&gt;&lt;/strong&gt;. Y cuando decimos parecido es porque actúa igual que Java y se ejecuta en una &lt;a href=&#34;http://es.wikipedia.org/wiki/M%C3%A1quina_virtual_Java&#34;&gt;VM&lt;/a&gt; &lt;strong&gt;como Java&lt;/strong&gt;. En cambio lleva una herramienta incorporada que convierte código Dart a &lt;a href=&#34;http://es.wikipedia.org/wiki/Javascript&#34;&gt;Javascript&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El objetivo es introducir una VM de Dart que pueda ejecutar código en el servidor pero se supone que más rápido (igual que &lt;a href=&#34;http://es.wikipedia.org/wiki/Node.js&#34;&gt;Node.js&lt;/a&gt;). El &lt;a href=&#34;http://es.wikipedia.org/wiki/Compilador_cruzado&#34;&gt;compilador cruzado&lt;/a&gt; &lt;em&gt;Dart-to-Javascript&lt;/em&gt;&lt;strong&gt; permitirá ejecutar código Dart en cualquier navegador actual.&lt;/strong&gt; También habrá una herramienta llamada Dartboard la cual funciona igual que una consola Javascript.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

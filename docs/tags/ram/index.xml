@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>RAM on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/ram/</link>
+		<description>Recent content in RAM on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 24 Oct 2012 23:34:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/ram/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fabricando un display LCD conectado a tu ordenador por USB</title>
+				<link>https://www.cyberhades.com/2012/10/24/fabricando-un-display-lcd-conectado-a-tu-ordenador-por-usb/</link>
+				<pubDate>Wed, 24 Oct 2012 23:34:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/10/24/fabricando-un-display-lcd-conectado-a-tu-ordenador-por-usb/</guid>
+				<description>&lt;p&gt;Interesante &lt;strong&gt;proyecto para crear un display externo para controlar el estado de algunos parámetros del ordenador&lt;/strong&gt; como el tiempo que lleva conectado (útil para servidores por ejemplo), uso de la CPU, uso de la RAM, fecha, hora o lo que se te ocurra.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; title=&#34;Front by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/front_8120432595_o_opt.jpg&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/front_8120432595_o_opt.jpg&#34; alt=&#34;Front&#34; width=&#34;500&#34; height=&#34;233&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es bastante sencillo, &amp;ldquo;sólo&amp;rdquo; utiliza un &lt;a class=&#34;vt-p&#34; href=&#34;http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en010280&#34;&gt;PIC 18F2550&lt;/a&gt;, que ofrece de forma nativa control sobre el puerto USB.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a class=&#34;vt-p&#34; href=&#34;http://www.agehringer.com/usb-computer-status-display&#34;&gt;Aquí&lt;/a&gt; tienes toda la información, materiales, esquemas y todo lo que necesites para fabricarlo.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Solucionando algunos problemas de memoria en Windows 32-bit</title>
+				<link>https://www.cyberhades.com/2012/02/03/solucionando-algunos-problemas-de-memoria-en-windows-de-32-bits/</link>
+				<pubDate>Fri, 03 Feb 2012 10:55:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/03/solucionando-algunos-problemas-de-memoria-en-windows-de-32-bits/</guid>
+				<description>&lt;p&gt;&lt;a title=&#34;RAM by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ram_6811381455_o_opt.png&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/ram_6811381455_o_opt.png&#34; alt=&#34;RAM&#34; width=&#34;356&#34; height=&#34;365&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Imágen obtenida de &lt;a href=&#34;http://blogs.technet.com/b/markrussinovich/archive/2008/07/21/3092070.aspx&#34;&gt;aquí&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Una aclaración, un sistema operativo de 32-bit,&lt;strong&gt; en principio&lt;/strong&gt;, sólo puede acceder a una memoria de &lt;strong&gt;4GB: 2^32=4,3 GB&lt;/strong&gt;. Sin embargo existe una característica que lleva implementándose desde 1995 que es la llamada &lt;strong&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Physical_Address_Extension&#34;&gt;PAE&lt;/a&gt;&lt;/strong&gt; &lt;strong&gt;(Physical Address Extension) &lt;/strong&gt;además de incluirse en los microprocesadores &lt;a href=&#34;http://es.wikipedia.org/wiki/X86&#34;&gt;x86&lt;/a&gt; una ampliación de&lt;strong&gt; las líneas de direcciones de 32 a 36 bits&lt;/strong&gt;. Esto, en teoría, &lt;strong&gt;incrementaría la cantidad de memoria accesible de 4 a 64GB&lt;/strong&gt; (usando por ejemplo las &lt;a href=&#34;http://en.wikipedia.org/wiki/Page_table&#34;&gt;page tables&lt;/a&gt;). Linux &lt;a href=&#34;http://kerneltrap.org/node/2450&#34;&gt;puede utilizar esta función&lt;/a&gt; desde el&lt;em&gt; Kernel 2.3.23&lt;/em&gt;, en cambio en Windows tenemos que hacer algunas operaciones para poder activarlo (aunque al menos en Windows XP, Vista y Windows 7, nunca podrás pasar el límite físico de 4GB, pero sí podrás aprovecharla más y te reconocerá los 4GB íntegros).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Bill Gates nunca dijo eso de los 640KB de RAM ...</title>
+				<link>https://www.cyberhades.com/2011/01/30/bill-gates-nunca-dijo-eso-de-los-640kb-de-ram/</link>
+				<pubDate>Sun, 30 Jan 2011 16:47:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/30/bill-gates-nunca-dijo-eso-de-los-640kb-de-ram/</guid>
+				<description>&lt;blockquote&gt; &#xA;&lt;p&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;640K [of computer memory] ought to be enough for anybody. — Bill Gates&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;640K (de RAM) debe de ser suficiente para todos - Bill Gates&lt;/blockquote&gt;&#xA;&lt;a href=&#34;http://en.wikiquote.org/wiki/Bill_Gates#Misattributed&#34;&gt;Aquí&lt;/a&gt; se justifica diciendo:&lt;/p&gt;&#xA;&lt;blockquote&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff6600;&#34;&gt;I&#39;ve said some stupid things and some wrong things, but not that. No one involved in computers would ever say that a certain amount of memory is enough for all time … I keep bumping into that silly quotation attributed to me that says 640K of memory is enough. There&#39;s never a citation; the quotation just floats like a rumor, repeated again and again.&lt;/span&gt;&lt;/strong&gt;&#xA;&lt;p&gt;He dicho algunas cosas estúpidas y algunas cosas erróneas, pero no esa. Nadie que esté involucrado con ordenadores diría que una cantidad de memoria es suficiente para siempre &amp;hellip; no me libro de esta tonta frase atribuida a mi que dice que 640KB de memoria es bastante. Nunca ha habido una frase; esta nota sólo flota como un rumor, que se repite una y otra vez &amp;hellip;&lt;/blockquote&gt;&#xA;Visto en &lt;a href=&#34;http://www.codinghorror.com/blog/2011/01/24-gigabytes-of-memory-ought-to-be-enough-for-anybody.html&#34;&gt;CodingHorror&lt;/a&gt; (por cierto, interesante post sobre la memoria RAM)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>La lanzadera espacial de la NASA funciona con un megabyte de RAM</title>
+				<link>https://www.cyberhades.com/2010/03/30/la-lanzadera-espacial-de-la-nasa-funciona-con-un-megabyte-de-ram/</link>
+				<pubDate>Tue, 30 Mar 2010 03:40:14 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/03/30/la-lanzadera-espacial-de-la-nasa-funciona-con-un-megabyte-de-ram/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-13033  aligncenter&#34; title=&#34;space_shuttle_launch&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/03/space_shuttle_launch.jpg&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;316&#34; /&gt;&lt;/p&gt;&#xA;Sí, has leído bien, el ordenador que controla la lanzadera funciona con un sólo megabyte de RAM, de acuerdo con &lt;a href=&#34;http://astroblog.cosmobc.com/2010/03/27/did-you-know-the-space-shuttle-runs-on-only-one-megabyte-of-ram/&#34;&gt;este artículo&lt;/a&gt;.&#xA;&lt;p&gt;Por lo visto este ordenador funciona con un hardware bastante antiguo, unos 30 años, aunque el que use 1 MB de RAM es consecuencia de una actualización que dicho sistema sufrió en 1991. Obviamente este sistema no tiene que tratar con gráficos ni nada por el estilo, sino con el procesamiento de datos puro y duro, aunque todavía tenga que hacer todo tipo de operaciones complicadas con dichos datos.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

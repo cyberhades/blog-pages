@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Rubén Santamarta on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/rub%C3%A9n-santamarta/</link>
+		<description>Recent content in Rubén Santamarta on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 05 Aug 2010 05:15:06 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/rub%C3%A9n-santamarta/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cross-site scripting (XSS) y la Agencia Tributaria (Rubén Santamarta)</title>
+				<link>https://www.cyberhades.com/2010/08/05/cross-site-scripting-xss-y-la-agencia-tributaria-ruben-santamarta/</link>
+				<pubDate>Thu, 05 Aug 2010 05:15:06 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/08/05/cross-site-scripting-xss-y-la-agencia-tributaria-ruben-santamarta/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;RubenSantamarta by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubensantamarta_4835230547_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubensantamarta_4835230547_o_opt.jpg&#34; alt=&#34;RubenSantamarta&#34; width=&#34;400&#34; height=&#34;311&#34; /&gt;&lt;/a&gt; &lt;/p&gt;&#xA;El gran &lt;a href=&#34;http://es.linkedin.com/in/rubensantamarta&#34;&gt;Rubén Santamarta &lt;/a&gt;ya lleva tiempo avisando de este fallo (incluso él mismo avisó a la Agencia Tributaria, sin que le hicieran mucho caso) allí por donde va con sus charlas magistrales sobre &lt;span style=&#34;text-decoration: underline;&#34;&gt;seguridad informática&lt;/span&gt; e &lt;a href=&#34;http://es.wikipedia.org/wiki/Ingenier%C3%ADa_inversa&#34;&gt;ingeniería inversa &lt;/a&gt;(temas que domina a la perfección). Tuvimos la suerte de verlo dos veces este verano, en la &lt;a href=&#34;http://www.cyberhades.com/?s=Campus+party+2010&#34;&gt;Campus Party &lt;/a&gt;y en el &lt;a href=&#34;http://www.cyberhades.com/2010/05/31/iii-curso-de-verano-de-seguridad-informatica-con-la-uem/&#34;&gt;Curso de Verano de Seguridad Informática en Valencia&lt;/a&gt;, y ambas lo comentó (sin dar detalles).&#xA;&lt;p&gt;Pues al final ha&lt;a href=&#34;http://blog.48bits.com/2010/08/03/weaponized-xss-el-caso-de-la-agencia-tributaria/&#34;&gt; publicado en el blog 48bits &lt;/a&gt;&lt;strong&gt;toda la información sobre este &lt;a href=&#34;http://es.wikipedia.org/wiki/Cross-site_scripting&#34;&gt;fallo XSS&lt;/a&gt;&lt;/strong&gt;, a ver si ahora nuestra Agencia Tributaria toma algunas medidas de seguridad.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

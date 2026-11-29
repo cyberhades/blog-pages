@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Prueba on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/prueba/</link>
+		<description>Recent content in Prueba on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 26 Feb 2012 21:45:34 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/prueba/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>¿Cuánto sabes de programar en C?, unas cuantas preguntas para probarlo</title>
+				<link>https://www.cyberhades.com/2012/02/26/cuanto-sabes-de-programar-en-c-unas-cuantas-preguntas-para-probarlo/</link>
+				<pubDate>Sun, 26 Feb 2012 21:45:34 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/26/cuanto-sabes-de-programar-en-c-unas-cuantas-preguntas-para-probarlo/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://stevenkobes.com/ctest.html&#34;&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/testc_6932667013_o_opt.jpg&#34; alt=&#34;testc&#34; width=&#34;358&#34; height=&#34;403&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Aquí tienes&lt;strong&gt; 16 preguntas nada fáciles de contestar para probar el nivel que tienes en programación &lt;a href=&#34;http://es.wikipedia.org/wiki/C_(lenguaje_de_programaci%C3%B3n)&#34;&gt;C&lt;/a&gt;&lt;/strong&gt;. Estas preguntas aparecieron originalmente en un artículo en &lt;a href=&#34;http://www.programmersheaven.com/articles/pathak/article2.htm&#34;&gt;ProgrammersHeaven &lt;/a&gt;escrito por &lt;em&gt;Ashok K. Pathak&lt;/em&gt;. Prueban el nivel de conocimiento de C a nivel general (&lt;a href=&#34;http://es.wikipedia.org/wiki/Puntero_(inform%C3%A1tica)&#34;&gt;punteros&lt;/a&gt;, &lt;a href=&#34;http://es.wikipedia.org/wiki/Recursividad&#34;&gt;recursividad&lt;/a&gt;, etc) pero incluye también otras características un poco raras para probarte (además de algunas trampas en el código para hacerlo menos legible).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;¿Cuántas has respondido correctamente?&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Todo el test (con preguntas y respuestas) &lt;a href=&#34;http://stevenkobes.com/ctest.html&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CTF #nullcon 2012: Análisis de logs 1</title>
+				<link>https://www.cyberhades.com/2012/01/27/ctf-nullcon-2012-analisis-de-logs-1/</link>
+				<pubDate>Fri, 27 Jan 2012 11:58:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/01/27/ctf-nullcon-2012-analisis-de-logs-1/</guid>
+				<description>&lt;a title=&#34;nullcon1.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/nullcon1jpg_6760809403_o_opt.jpg&#34; alt=&#34;nullcon1.jpg&#34; width=&#34;314&#34; height=&#34;99&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;En esta primera prueba se nos da un &lt;a href=&#34;http://www.nullcon.net/challenge/data/report&#34;&gt;fichero de logs&lt;/a&gt; (&lt;a href=&#34;http://cirt.net/nikto2&#34;&gt;Nikto&lt;/a&gt;) no muy largo con lo cual muy rápido de analizar. Entre las líneas del mismo podemos ver esto:&lt;/p&gt;&#xA;&lt;pre class=&#34;brush: html&#34;&gt;&#xA;...&#xA;+ OSVDB-3092: GET /test.txt : This might be interesting...&#xA;+ OSVDB-3092: GET /phpmyadmin/ : phpMyAdmin is for managing MySQL databases, and should be protected or limited to authorized hosts.&#xA;+ OSVDB-3268: GET /challenge/logically_insane/ : Directory indexing is enabled: /challenge/logically_insane/&#xA;+ OSVDB-3268: GET /icons/ : Directory indexing is enabled: /icons&#xA;+ OSVDB-3268: GET /images/ : Directory indexing is enabled: /images&#xA;...&#xA;&lt;/pre&gt;&#xA;&lt;p&gt;/challenge/logically_insane/ me llamó la atención. Según el escáner ese directorio tiene habilitado la función de listar. Pues accedamos al mismo:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Las mejores fotos del lanzamiento del 1-X</title>
+				<link>https://www.cyberhades.com/2009/11/02/las-mejores-fotos-del-lanzamiento-del-1-x/</link>
+				<pubDate>Mon, 02 Nov 2009 08:00:15 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/02/las-mejores-fotos-del-lanzamiento-del-1-x/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9468 aligncenter&#34; title=&#34;500x_ares1&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/500x_ares1.jpg&#34; alt=&#34;500x_ares1&#34; width=&#34;464&#34; height=&#34;228&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Ya hablamos sobre &lt;a href=&#34;http://www.cyberhades.com/2009/10/21/luz-verde-para-la-nueva-generacion-de-cohetes-de-la-nasa/&#34;&gt;Ares 1-X aquí&lt;/a&gt;, ahora puedes ver &lt;strong&gt;las mejores fotos del lazamiento de prueba&lt;/strong&gt;  realizado hace unos días:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://io9.com/5394201/see-the-ares-i+x-launch-like-never-before&#34;&gt;io9 See The Ares 1-X Launch Like Never Before&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Al parecer &lt;strong&gt;no fue todo lo exitoso que se esperaba&lt;/strong&gt;, después de analizar los sensores y las partes recuperadas del cohete.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Más información en:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.fayerwayer.com/2009/10/el-lanzamiento-del-cohete-ares-i-x-no-fue-del-todo-exitoso/&#34;&gt;FayerWayer&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Banco de pruebas de Nokia</title>
+				<link>https://www.cyberhades.com/2009/10/08/banco-de-pruebas-de-nokia/</link>
+				<pubDate>Thu, 08 Oct 2009 16:30:55 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/08/banco-de-pruebas-de-nokia/</guid>
+				<description>&lt;p&gt;En &lt;a href=&#34;http://www.engadget.com/2009/10/07/video-nokias-product-testing-labs-in-3-minutes-42-seconds/&#34;&gt;engadget.com&lt;/a&gt; he visto este vídeo de algunas de las pruebas que la hacen a los teléfonos Nokia, para poner a prueba la calidad de los mismos.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object id=&#34;viddler&#34; classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;437&#34; height=&#34;267&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowScriptAccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.viddler.com/simple_on_site/83bf6752&#34; /&gt;&lt;param name=&#34;name&#34; value=&#34;viddler&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed id=&#34;viddler&#34; type=&#34;application/x-shockwave-flash&#34; width=&#34;437&#34; height=&#34;267&#34; src=&#34;http://www.viddler.com/simple_on_site/83bf6752&#34; name=&#34;viddler&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;La prueba que más me ha gustado es la del martillo que le pega al teléfono como si fuera una pelota de golf. Y lo más impresionante es que el teléfono parece que sale intacto.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El Experimento Marshmallow</title>
+				<link>https://www.cyberhades.com/2009/09/19/el-experimento-marshmallow/</link>
+				<pubDate>Sat, 19 Sep 2009 10:05:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/19/el-experimento-marshmallow/</guid>
+				<description>&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;490&#34; height=&#34;328&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/6EjJsPylEOY&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;490&#34; height=&#34;328&#34; src=&#34;http://www.youtube.com/v/6EjJsPylEOY&amp;amp;hl=es&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Es una prueba famosa realizada por &lt;em&gt;Walter Mischel&lt;/em&gt;  de la &lt;strong&gt;Universidad de Stanford&lt;/strong&gt;. Consiste en dejar a un niño sólo con un &lt;a href=&#34;http://en.wikipedia.org/wiki/Marshmallow&#34;&gt;marshmallow&lt;/a&gt; y decirle que &lt;strong&gt;si no se lo come, en un rato le darán otro&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Prepárate a reirte un rato con las reacciones de los angelitos ;)&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://larryfire.wordpress.com/2009/09/19/kids-marshmallow-experiment/&#34;&gt;The Fire Wire&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

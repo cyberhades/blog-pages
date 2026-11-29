@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Library on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/library/</link>
+		<description>Recent content in Library on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 05 Apr 2011 03:26:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/library/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Librerías para el desarrollo de aplicaciones root para Android</title>
+				<link>https://www.cyberhades.com/2011/04/05/librerias-para-el-desarrollo-de-aplicaciones-root-para-android/</link>
+				<pubDate>Tue, 05 Apr 2011 03:26:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/04/05/librerias-para-el-desarrollo-de-aplicaciones-root-para-android/</guid>
+				<description>&lt;a title=&#34;root.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rootpng_5590468593_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rootpng_5590468593_o_opt.png&#34; alt=&#34;root.png&#34; width=&#34;338&#34; height=&#34;294&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/RootTools&#34;&gt;RootTools&lt;/a&gt; es un conjunto de herramientas o más bien librerías que le hará la vida más fácil a aquellos que quieran desarrollar una aplicación para Android en la que se requiera acceso root.&lt;/p&gt;&#xA;&lt;p&gt;Es un proyecto de código abierto alojado en &lt;a href=&#34;http://code.google.com/p/roottools/&#34;&gt;Google&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Lo que nos ofrece este proyecto es lo siguiente:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Checking_for_busybox&#34;&gt;Comprobar si el sistema tiene instalado buysbox&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Checking_for_su&#34;&gt;Comprobar si &#34;su&#34; está instalado&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Checking_the_SD_Card_for_available_space&#34;&gt;Comprobar el espacio disponible en la memoria externa (SD card)&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Running_root_commands&#34;&gt;Ejecutar comandos como root&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;Para usar esta librería sólo tienes que &lt;a href=&#34;http://code.google.com/p/roottools/downloads/list&#34;&gt;bajártela&lt;/a&gt; e &lt;a href=&#34;http://code.google.com/p/roottools/wiki/Usage#Including_the_Library_in_Eclipse&#34;&gt;incluirla en el Classpath&lt;/a&gt; de tu aplicación.&#xA;&lt;p&gt;Quiero dejar claro que esto no es una librería para ganar acceso root en tu android, sino unas librerías que te ayudan a verificar ciertos parámetros en el sistema, los cuales, de forma general, te indican que el usuario tiene acceso root.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Google Closure Tools</title>
+				<link>https://www.cyberhades.com/2009/11/06/google-closure-tools/</link>
+				<pubDate>Fri, 06 Nov 2009 16:08:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/11/06/google-closure-tools/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-9562  aligncenter&#34; title=&#34;closure&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/11/closure.png&#34; alt=&#34;closure&#34; width=&#34;128&#34; height=&#34;128&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Google ha hecho público lo que ellos llaman &lt;a href=&#34;http://googlecode.blogspot.com/2009/11/introducing-closure-tools.html&#34;&gt;Closure Tools&lt;/a&gt;. Es un conjunto de herramientas que nos ayudarán con el desarrollo en JavaScript de nuestras aplicaciones web.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Closure compiler&lt;/strong&gt;&#xA;Esta herramienta, básicamente lo que hace es comprimir nuestros ficheros JavaScript, eliminando los espacios en blanco y sustituyendo las variables por nombres más cortos. Además de eso, también es capaz de detectar errores comunes en dicho lenguaje.&#xA;Junto con este compilador, también puedes usar &lt;a href=&#34;http://code.google.com/closure/compiler/docs/inspector.html&#34;&gt;Closure Inspector&lt;/a&gt;. Éste es una extensión para &lt;a href=&#34;http://getfirebug.com/&#34;&gt;Firebug&lt;/a&gt;, que te permitirá depurar tu código JavaScipt &lt;a href=&#34;http://es.wikipedia.org/wiki/Ofuscaci%C3%B3n&#34;&gt;ofuscado&lt;/a&gt; como si no lo estuviera.&#xA;El compilador esta disponible en tres formas distintas: &lt;a href=&#34;http://code.google.com/p/closure-compiler/downloads/list&#34;&gt;línea de comandos&lt;/a&gt;, &lt;a href=&#34;http://closure-compiler.appspot.com/&#34;&gt;aplicación web&lt;/a&gt; y API RESTful.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Akuma</title>
+				<link>https://www.cyberhades.com/2009/02/23/akuma/</link>
+				<pubDate>Mon, 23 Feb 2009 10:00:13 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/23/akuma/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4649 aligncenter&#34; title=&#34;javanet&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/javanet.jpg&#34; alt=&#34;javanet&#34; width=&#34;500&#34; height=&#34;60&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://akuma.dev.java.net/&#34; target=&#34;_self&#34;&gt;Akuma&lt;/a&gt; es un proyecto alojado en &lt;a href=&#34;http://www.java.net/&#34; target=&#34;_self&#34;&gt;Java.net&lt;/a&gt;. Es una librería Java, que nos permite convertir nuestra aplicación (escrita en Java) en un demonio Unix. Esta librería implementa el API de POSIX, de forma que podemos hacer que nuestra aplicación se ejecute como un proceso en el background, con las mismas propiedades que las de un demonio estandar.&#xA;Actualmente, esta versión funciona sobre Linux (x86, amd64), Solaris (x86, amd64, sparc, sparcv9) y Mac OS X.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Torrent on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/torrent/</link>
+		<description>Recent content in Torrent on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 03 Aug 2013 02:28:24 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/torrent/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Documental oficial de la DEF CON ya disponible</title>
+				<link>https://www.cyberhades.com/2013/08/03/documental-oficial-de-la-def-con-ya-disponible/</link>
+				<pubDate>Sat, 03 Aug 2013 02:28:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/08/03/documental-oficial-de-la-def-con-ya-disponible/</guid>
+				<description>&lt;a title=&#34;db_file_img_6910_475xauto.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/db_file_img_6910_475xautojpg_9426706346_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;db_file_img_6910_475xauto.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/db_file_img_6910_475xautojpg_9426706346_o_opt.jpg&#34; width=&#34;475&#34; height=&#34;454&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Éste sería el documental perfecto para nuestra sección &lt;a href=&#34;http://www.cyberhades.com/category/er-docu-der-finde/&#34;&gt;Er docu der finde&lt;/a&gt;, pero ahí sólo ponemos documentales en español o al menos subtitulados y éste ahora mismo sólo está en inglés.&lt;/p&gt;&#xA;&lt;p&gt;El documental de la DEF CON fue filmado durante el verano del año 2012 con motivo del 20 aniversario de esta archiconocida conferencia sobre seguridad. La producción del mismo a estado a cargo de &lt;a href=&#34;http://en.wikipedia.org/wiki/Jason_Scott_Sadofsky&#34;&gt;Jason Scott&lt;/a&gt;, famoso por sus magníficos documentales como el de la &lt;a href=&#34;http://www.bbsdocumentary.com/&#34;&gt;historia de las BBSs&lt;/a&gt; y creador del sitio &lt;a href=&#34;http://www.textfiles.com/&#34;&gt;textfiles.com&lt;/a&gt;. El encargo se lo hizo el propio &lt;a href=&#34;http://es.wikipedia.org/wiki/Jeff_Moss_%28hacker%29&#34;&gt;Jeff Moss&lt;/a&gt;, fundador de no sólo DEF CON, sino también de BlackHat.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>20 años de DEF CON a descarga</title>
+				<link>https://www.cyberhades.com/2013/06/08/20-anos-de-def-con-a-descarga/</link>
+				<pubDate>Sat, 08 Jun 2013 22:22:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/06/08/20-anos-de-def-con-a-descarga/</guid>
+				<description>&lt;a title=&#34;maze.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mazejpg_8989482083_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;maze.jpg&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/mazejpg_8989482083_o_opt.jpg&#34; width=&#34;500&#34; height=&#34;225&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Si el otro día hablábamos de la &lt;a href=&#34;http://www.cyberhades.com/2013/06/06/descarga-de-todo-el-material-de-la-defcon-20/&#34;&gt;disponibilidad del material de la DEF CON 20&lt;/a&gt;, hoy os hablamos de una nueva página que han creado en la web de la DEF CON llamada &lt;a href=&#34;https://www.defcon.org/html/links/dc-torrent.html&#34;&gt;DEF CON Torrent Links&lt;/a&gt;, dónde podemos descargarnos todo el material de cada una de las ediciones de esta conferencia, más algún material extra a través de ficheros torrent.&lt;/p&gt;&#xA;&lt;p&gt;Estos son todos los enlaces a los ficheros torrent:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Descarga una copia de The Pirate Bay con un script en Perl, son sólo 90MB </title>
+				<link>https://www.cyberhades.com/2012/02/09/descarga-una-copia-de-the-pirate-bay-con-un-script-en-perl-son-solo-90mb/</link>
+				<pubDate>Thu, 09 Feb 2012 20:28:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/02/09/descarga-una-copia-de-the-pirate-bay-con-un-script-en-perl-son-solo-90mb/</guid>
+				<description>&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tpb-copy_6847776509_o_opt.png&#34; alt=&#34;tpb-copy&#34; width=&#34;585&#34; height=&#34;240&#34; /&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;em&gt;(Parte del contenido del fichero descargado)&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;The Pirate Bay &lt;a href=&#34;http://torrentfreak.com/the-pirate-bay-will-stop-serving-torrents-120112/&#34;&gt;no alojará más ficheros&lt;/a&gt;.&lt;a href=&#34;http://es.wikipedia.org/wiki/.torrent&#34;&gt;torrent&lt;/a&gt; en sus servidores.  Usaran ahora los &lt;a href=&#34;http://es.wikipedia.org/wiki/Magnet&#34;&gt;magnet torrents&lt;/a&gt; (&lt;em&gt;enlaces magnéticos&lt;/em&gt;), ficheros &lt;strong&gt;&lt;a href=&#34;http://es.wikipedia.org/wiki/.torrent&#34;&gt;torrent&lt;/a&gt;&lt;/strong&gt; que contienen más información sobre la descarga y no necesitan servidores para comenzarla (&lt;a href=&#34;http://en.wikipedia.org/wiki/Magnet_URI_scheme&#34;&gt;aquí&lt;/a&gt; tienes más información sobre su estructura).&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://pastebin.com/8RXXthXB&#34;&gt;Usando este script&lt;/a&gt; en &lt;a href=&#34;http://www.perl.org/&#34;&gt;Perl&lt;/a&gt;, un usario de &lt;a href=&#34;http://thepiratebay.se/&#34;&gt;The Pirate Bay&lt;/a&gt; llamado &#34;&lt;em&gt;allisfine&lt;/em&gt;&#34;, ha creado este fichero que &lt;a href=&#34;https://thepiratebay.se/torrent/7016365&#34;&gt;puedes descargar con todos los torrent &lt;/a&gt;que existen en dicha web. En total, &lt;strong&gt; 1.643.194&lt;/strong&gt;. El tamaño del fichero es de &lt;strong&gt;90MB&lt;/strong&gt; pero al descomprimirlo se queda en &lt;strong&gt;164MB&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>52.000.000 de usuarios en torrent. ¿p2p muerto?</title>
+				<link>https://www.cyberhades.com/2009/12/28/52-000-000-de-usuarios-en-torrent-%c2%bfp2p-muerto/</link>
+				<pubDate>Mon, 28 Dec 2009 14:02:31 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/28/52-000-000-de-usuarios-en-torrent-%c2%bfp2p-muerto/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/utorrent.jpg&#34;&gt;&lt;img class=&#34;size-full wp-image-10902 aligncenter&#34; title=&#34;utorrent&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/utorrent.jpg&#34; alt=&#34;&#34; width=&#34;446&#34; height=&#34;295&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;A la técnica de intentar hacer creer a tu enemigo que vas ganando en una guerra se la denomina &#34;psicológica&#34;. Si se hace correctamente es más eficaz que otras como la &#34;química&#34; o la &#34;de bombardeo&#34;. &lt;strong&gt;La guerra psicológica&lt;/strong&gt; se utiliza desde los tiempos de los samurais y es muy efectiva, tanto que a día de hoy se sigue utilizando.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Si se &#34;agrede&#34; a la población con un sumatorio de ideas tales como &#34;&lt;strong&gt;te vamos a cortar la conexión si sigues descargando&lt;/strong&gt;&#34; o &#34;&lt;strong&gt;te vamos a multar por cada canción descargada&lt;/strong&gt;&#34; pero no da resultado, entonces cual es el siguiente paso... intentar inculcar poco a poco que cada vez hay menos gente que descarga y por lo tanto cada vez eres más &#34;visible&#34; para el hombre del coco que va ha venir y te va ha comer.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

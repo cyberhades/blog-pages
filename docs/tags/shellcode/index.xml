@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Shellcode on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/shellcode/</link>
+		<description>Recent content in Shellcode on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 27 Mar 2012 03:52:52 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/shellcode/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutoriales sobre como escribir shellcodes</title>
+				<link>https://www.cyberhades.com/2012/03/27/tutoriales-sobre-como-escribir-shellcodes/</link>
+				<pubDate>Tue, 27 Mar 2012 03:52:52 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/03/27/tutoriales-sobre-como-escribir-shellcodes/</guid>
+				<description>&lt;a title=&#34;shellcodeb.GIF, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shellcodebgif_7019682525_o_opt.gif&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shellcodebgif_7019682525_o_opt.gif&#34; alt=&#34;shellcodeb.GIF&#34; width=&#34;485&#34; height=&#34;256&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;De acuerdo con la &lt;a href=&#34;http://es.wikipedia.org/wiki/Shellcode&#34;&gt;wikipedia&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;blockquote&gt;Una &lt;strong&gt;shellcode&lt;/strong&gt; es un conjunto de órdenes programadas generalmente en &lt;a title=&#34;Lenguaje ensamblador&#34; href=&#34;http://es.wikipedia.org/wiki/Lenguaje_ensamblador&#34;&gt;lenguaje ensamblador&lt;/a&gt; y trasladadas a opcodes que suelen ser inyectadas en la &lt;a title=&#34;Pila (programación)&#34; href=&#34;http://es.wikipedia.org/wiki/Pila_(programaci%C3%B3n)&#34;&gt;pila&lt;/a&gt; (o stack) de ejecución de un programa para conseguir que la máquina en la que reside se ejecute la operación que se haya programado.&#xA;&lt;p&gt;El término shellcode deriva de su propósito general, esto era una porción de un exploit utilizada para obtener una shell. Este es actualmente el propósito más común con que se utilizan&amp;hellip;&lt;/blockquote&gt;&#xA;Normalmente uno no se suele crear sus propios shellcodes y se suele acudir a sitios como shell-storm dónde tienen shellcodes para todos los gustos, sistemas y tamaños (en este caso suele importar).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Shellcode parlante</title>
+				<link>https://www.cyberhades.com/2011/01/03/shellcode-parlante/</link>
+				<pubDate>Mon, 03 Jan 2011 14:24:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/01/03/shellcode-parlante/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;shell-code by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shell-code_5319510927_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/shell-code_5319510927_o_opt.jpg&#34; alt=&#34;shell-code&#34; width=&#34;300&#34; height=&#34;300&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Normalmente una &lt;a href=&#34;http://es.wikipedia.org/wiki/Shellcode&#34;&gt;shellcode&lt;/a&gt; lo que lanza es una shell en un sistema vulnerable, de ahí su nombre.&#xA;&lt;p&gt;Pero el otro día me encontré con esta &lt;a href=&#34;http://skypher.com/index.php/2010/12/31/w32-speaking-shellcode-pwn-in-style/&#34;&gt;entrada&lt;/a&gt; en &lt;a href=&#34;http://skypher.com/&#34;&gt;skypher.com&lt;/a&gt;, donde su autor habla sobre una shellcode que lo que hace es decir por los altavoces &amp;ldquo;You got pwned!&amp;rdquo; :-)&lt;/p&gt;&#xA;&lt;p&gt;Esta shellcode usa la &lt;a href=&#34;http://msdn.microsoft.com/en-us/library/ee705648.aspx&#34;&gt;API de Microsoft Speech&lt;/a&gt;, por lo tanto este payload sólo funciona bajo Windows y tiene un tamaño de 242 bytes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Proyecto Shellcode</title>
+				<link>https://www.cyberhades.com/2010/07/08/proyecto-shellcode/</link>
+				<pubDate>Thu, 08 Jul 2010 21:39:24 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/08/proyecto-shellcode/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-14689  aligncenter&#34; title=&#34;shellcode_project&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/07/shellcode_project.gif&#34; alt=&#34;&#34; width=&#34;346&#34; height=&#34;67&#34; /&gt;&lt;/p&gt;&#xA;El &lt;a href=&#34;http://www.projectshellcode.com/&#34;&gt;proyecto shellcode (Shellcode Project)&lt;/a&gt; es un proyecto que pretende convertirse en un repositorio no sólo de &lt;a href=&#34;http://es.wikipedia.org/wiki/Shellcode&#34;&gt;shellcodes&lt;/a&gt;, sino también de tutoriales, presentaciones y cualquier otro tipo de material relacionados con shellcodes.&#xA;&lt;p&gt;El primer paso o idea de este proyecto era precisamente lo que acabo de comentar,  recopilar información y código. Y la segunda idea de este proyecto es la de crear un framwork con los shellcodes, de forma que podamos usarlos de una forma fácil. Ya existe un framework de este tipo y súper conocido: &lt;a href=&#34;www.metasploit.com/&#34;&gt;Metasploit&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

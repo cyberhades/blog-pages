@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>WEP on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/wep/</link>
+		<description>Recent content in WEP on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 09 Jun 2011 11:40:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/wep/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Rompiendo contraseñas WEP a base de copiar y pegar</title>
+				<link>https://www.cyberhades.com/2011/06/09/rompiendo-contrasenas-wep-a-base-de-copiar-y-pegar/</link>
+				<pubDate>Thu, 09 Jun 2011 11:40:22 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/06/09/rompiendo-contrasenas-wep-a-base-de-copiar-y-pegar/</guid>
+				<description>&lt;a title=&#34;2008-11-06-wifi.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008-11-06-wifijpg_5814028264_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008-11-06-wifijpg_5814028264_o_opt.jpg&#34; alt=&#34;2008-11-06-wifi.jpg&#34; width=&#34;450&#34; height=&#34;240&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://zx2c4.com/projects/wepautocrack/&#34;&gt;WEPAutoCrack&lt;/a&gt; es un script escrito en python que nos lo pone muy fácil a la hora de romper contraseñas WEP. Cuando ejecutamos el script, pasando como parámetro el dispositivo de red que vamos a usar. Nos muestra una lista de las redes disponibles que queremos atacar, seleccionamos una y nos muestra un listado con los comandos y sus parámetros que tenemos que ejecutar. A partir de ahí todo es &lt;del&gt;coser y cantar&lt;/del&gt; copiar y pegar :)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Más alpiste para el crackeo de redes inalámbricas</title>
+				<link>https://www.cyberhades.com/2010/10/20/mas-alpiste-para-el-crackeo-de-redes-inalambricas/</link>
+				<pubDate>Wed, 20 Oct 2010 21:05:47 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/20/mas-alpiste-para-el-crackeo-de-redes-inalambricas/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;xb0k08 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xb0k08_5099892681_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/xb0k08_5099892681_o_opt.jpg&#34; alt=&#34;xb0k08&#34; width=&#34;378&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;El contenido del documento en cuestión es el siguiente:&#xA;&lt;p&gt;About WEP&#xA;About WPA&#xA;Tools used to crack Wi-Fi&#xA;Things to know before cracking WPA/WEP&#xA;Cracking WEP Wesside-ng&#xA;Cracking WEP 0841&#xA;Cracking WEP Chop Chop&#xA;Cracking WPA with Airolib-ng &amp;amp; Cowpatty&#xA;Cracking WPA with A Dictionary&#xA;Things to remember when training&lt;/p&gt;&#xA;&lt;p&gt;Podéis descargar el documento desde &lt;a href=&#34;http://www.4shared.com/file/164165855/81721e82/Wireless_Encrypted_Networks.html&#34;&gt;aquí&lt;/a&gt; o desde &lt;a href=&#34;http://dl.dropbox.com/u/122298/Wireless%20Encrypted%20Networks.pdf&#34;&gt;aquí&lt;/a&gt; (este enlace es de los cómodos, como le gusta a nuestro amigo Newlog ;-))&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rompiendo claves WEP y WPA a golpe de ratón</title>
+				<link>https://www.cyberhades.com/2010/02/27/rompiendo-claves-wep-y-wpa-a-golpe-de-raton/</link>
+				<pubDate>Sat, 27 Feb 2010 04:06:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/02/27/rompiendo-claves-wep-y-wpa-a-golpe-de-raton/</guid>
+				<description>&lt;p&gt;La herramienta se llama &lt;a href=&#34;http://code.google.com/p/grimwepa/&#34;&gt;GRIM WEPA&lt;/a&gt;, está desarrollada en Java y preparada para ser instalada sobre &lt;a href=&#34;http://www.backtrack-linux.org/&#34;&gt;Backtrack 4&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Los pasos son tan sencillos como:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Poner tu tarjeta en modo monitor.&lt;/li&gt;&#xA;&lt;li&gt;Instalar GRIM WEPA, si no lo tienes instalado aún.&lt;/li&gt;&#xA;&lt;li&gt;Ejecutar dicho programa.&lt;/li&gt;&#xA;&lt;li&gt;Seleccionar to tarjeta, tu objetivo y el tipo de ataque.&lt;/li&gt;&#xA;&lt;li&gt;Y por supuesto esperar.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Esto no es ninguna técnica nueva que acelera al crackeo de las claves WEP o WPA, sino una interfaz gráfica que en varios clicks nos permite ejecutar dicho proceso.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cómo crackear una WiFi con seguridad WEP (Video)</title>
+				<link>https://www.cyberhades.com/2010/01/31/como-crackear-una-wifi-con-seguridad-wep-video/</link>
+				<pubDate>Sun, 31 Jan 2010 12:22:32 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/31/como-crackear-una-wifi-con-seguridad-wep-video/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;&lt;span style=&#34;color: #ff0000;&#34;&gt;Aviso:&lt;/span&gt;&lt;/strong&gt; este es sólo un video instructivo, que sobre todo quiere hacer ver lo &lt;strong&gt;INSEGURO que es usar &lt;a href=&#34;http://es.wikipedia.org/wiki/WEP&#34;&gt;WEP&lt;/a&gt;&lt;/strong&gt; &lt;strong&gt;en una red WiFi&lt;/strong&gt;. No seas &lt;a href=&#34;http://es.wikipedia.org/wiki/Script_Kiddie&#34;&gt;script kiddie&lt;/a&gt; y usa este video como algo donde aprender un poco sobre seguridad (para hacer auditorías) y Linux.&lt;/p&gt;&#xA;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;489&#34; height=&#34;311&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/jETwvEDaJeQ&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;489&#34; height=&#34;311&#34; src=&#34;http://www.youtube.com/v/jETwvEDaJeQ&amp;amp;hl=es_ES&amp;amp;fs=1&amp;amp;&#34; allowfullscreen=&#34;true&#34; allowscriptaccess=&#34;always&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt; Se utiliza el fantástico &lt;em&gt;Live CD Linux&lt;/em&gt; llamado &lt;a href=&#34;http://www.backtrack-linux.org/&#34;&gt;Back Track &lt;/a&gt;&lt;strong&gt;4&lt;/strong&gt; para todo el proceso.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Visto en &lt;a href=&#34;http://lifehacker.com/5459822/crack-a-wi+fi-networks-wep-password-with-backtrack-the-fancy-video-version&#34;&gt;LifeHacker&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

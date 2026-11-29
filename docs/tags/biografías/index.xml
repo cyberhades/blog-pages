@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Biografías on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/biograf%C3%ADas/</link>
+		<description>Recent content in Biografías on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 23 Oct 2009 18:00:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/biograf%C3%ADas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tres libros sobre programadores</title>
+				<link>https://www.cyberhades.com/2009/10/23/tres-libros-sobre-programadores/</link>
+				<pubDate>Fri, 23 Oct 2009 18:00:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/23/tres-libros-sobre-programadores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt; &lt;img class=&#34;size-full wp-image-9245 aligncenter&#34; title=&#34;programadoreslibros&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/10/programadoreslibros.jpg&#34; alt=&#34;programadoreslibros&#34; width=&#34;354&#34; height=&#34;158&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;strong&gt;Si quieres aprender un poco más sobre la vida que hay detrás de algún programador o simplemente algo de inspiración&lt;/strong&gt;, no puedes perderte cualquiera de estos tres libros. De paso aprovechamos y hablamos un poco sobre estos genios de la Informática:&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.amazon.com/dp/1430219483/?tag=codinghorror-20&#34;&gt;&lt;strong&gt;Coders at work&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul style=&#34;text-align: justify;&#34;&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Frances Allen&lt;/strong&gt;: pionera en optimizar compiladores, primera mujer que ganó el &lt;a href=&#34;http://es.wikipedia.org/wiki/Premio_Turing&#34;&gt;Premio Turing en 2006&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Joe Armstrong&lt;/strong&gt;: inventor del &lt;a href=&#34;http://es.wikipedia.org/wiki/Erlang&#34;&gt;Erlang&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Joshua Bloch&lt;/strong&gt;: Java, ahora en Google.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Bernie Cosell&lt;/strong&gt;: maestro &lt;a href=&#34;http://es.wikipedia.org/wiki/Debugger&#34;&gt;debugger&lt;/a&gt; y responsable de bastante código de la &lt;a href=&#34;http://es.wikipedia.org/wiki/Arpanet&#34;&gt;Arpanet&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Douglas Crockford&lt;/strong&gt;: fundador JSON, trabaja en Yahoo con Javascript.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;L. Peter Deutsch&lt;/strong&gt;: creador del &lt;a href=&#34;http://es.wikipedia.org/wiki/Ghostscript&#34;&gt;Ghostscript&lt;/a&gt;, implementó Smalltalk-80 en Xerox PARC y Lisp 1.5 on PDP-1&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Brendan Eich&lt;/strong&gt;: invetor del JavaScript, trabaja en Mozilla Corporation&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Brad Fitzpatrick&lt;/strong&gt;: OpenID y escritor en LiveJournal.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Dan Ingalls&lt;/strong&gt;: diseñó e implementó el &lt;a href=&#34;http://es.wikipedia.org/wiki/Smalltalk&#34;&gt;Smalltalk&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Simon Peyton Jones&lt;/strong&gt;: Coinventor del Haskell y el compilador &lt;a href=&#34;http://es.wikipedia.org/wiki/Haskell&#34;&gt;Haskell&lt;/a&gt;.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Donald Knuth&lt;/strong&gt;: Autor del libro &lt;a href=&#34;http://en.wikipedia.org/wiki/The_Art_of_Computer_Programming&#34;&gt;&lt;em&gt;The Art of Computer Programming&lt;/em&gt; &lt;/a&gt;y creador de &lt;a href=&#34;http://es.wikipedia.org/wiki/Tex&#34;&gt;TeX&lt;/a&gt;&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Peter Norvig&lt;/strong&gt;: director de investigación en Google y trabajos sobre IA.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Guy Steele&lt;/strong&gt;: coinventor de Scheeme, trabaja en Fortress.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Ken Thompson&lt;/strong&gt;: inventor del UNIX.&lt;/li&gt;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;Jamie Zawinski&lt;/strong&gt;: Mozilla hacker y autor del Emacs.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a href=&#34;http://www.amazon.com/dp/1556152116/?tag=codinghorror-20&#34;&gt;&lt;strong&gt;Programmers at work&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

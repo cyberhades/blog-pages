@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sniffer on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/sniffer/</link>
+		<description>Recent content in Sniffer on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 06 Nov 2012 09:16:39 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/sniffer/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tutorial introducción a tcpdump </title>
+				<link>https://www.cyberhades.com/2012/11/06/tutorial-introduccion-a-tcpdump/</link>
+				<pubDate>Tue, 06 Nov 2012 09:16:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2012/11/06/tutorial-introduccion-a-tcpdump/</guid>
+				<description>&lt;p style=&#34;text-align: justify;&#34;&gt;&lt;a class=&#34;vt-p&#34; title=&#34;tcpdump by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tcpdump_8159054735_o_opt.png&#34;&gt;&lt;img class=&#34;alignleft&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/tcpdump_8159054735_o_opt.png&#34; alt=&#34;tcpdump&#34; width=&#34;240&#34; height=&#34;160&#34; /&gt;&lt;/a&gt;En &lt;a class=&#34;vt-p&#34; href=&#34;http://danielmiessler.com/study/tcpdump/&#34;&gt;este enlace&lt;/a&gt; tienes un &lt;strong&gt;estupendo tutorial de una de las herramientas de análisis de redes más utilizada,&lt;em&gt; &lt;a class=&#34;vt-p&#34; href=&#34;http://www.tcpdump.org/&#34;&gt;tcpdump&lt;/a&gt;&lt;/em&gt;&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Eso sí, &lt;strong&gt;hay que conocer un poco el funcionamiento del protocolo &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Internet_protocol_suite&#34;&gt;TCP/IP&lt;/a&gt;&lt;/strong&gt; (&lt;a class=&#34;vt-p&#34; href=&#34;http://www.redbooks.ibm.com/redbooks/pdfs/gg243376.pdf&#34;&gt;aquí&lt;/a&gt; tienes un libro completo) antes de ponerte a analizar paquetes de datos, ya que &lt;a class=&#34;vt-p&#34; href=&#34;http://en.wikipedia.org/wiki/Tcpdump&#34;&gt;&lt;em&gt;tcpdump&lt;/em&gt; &lt;/a&gt;es una muy buena herramienta pero la información que devuelve y su utilización desde la línea de comandos hacen que sea &lt;strong&gt;a la vez potente pero un poco más complicada de usar.&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Esnifando el tráfico de impresoras</title>
+				<link>https://www.cyberhades.com/2010/11/29/esnifando-el-trafico-de-impresoras/</link>
+				<pubDate>Mon, 29 Nov 2010 03:38:48 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/11/29/esnifando-el-trafico-de-impresoras/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;ARPpoison2 by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/arppoison2_5216726078_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/arppoison2_5216726078_o_opt.jpg&#34; alt=&#34;ARPpoison2&#34; width=&#34;500&#34; height=&#34;405&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;a href=&#34;http://blog.c22.cc/2010/11/23/printer-mitm-revisited-prn-2-me/&#34;&gt;prn-2-me&lt;/a&gt; (print to me) es un &lt;a href=&#34;https://sites.google.com/a/c22.cc/storage/poc_scripts/prn2me.py?attredirects=0&amp;amp;d=1&#34;&gt;script&lt;/a&gt; escrito en python, por &lt;a href=&#34;http://twitter.com/ChrisJohnRiley&#34;&gt;Chris John Riley&lt;/a&gt;, que podemos correr para que actúe como un &#34;proxy&#34; el cual nos permite esnifar y guardar los trabajos PCL y PostScript enviados a imprimir.&#xA;&lt;p&gt;Un par de cosas que aclarar:&lt;/p&gt;&#xA;&lt;p&gt;1.- Digo proxy, porque este script, además de guardar la trabajo de impresión, es capaz de redireccionar dicho trabajo a una impresora real. Todo lo que necesitamos saber es la IP y el puerto de dicha impresora y aquí no ha pasado nada :-)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Networkminer NFAT, herramienta para análisis forense de redes (gratuita)</title>
+				<link>https://www.cyberhades.com/2009/09/22/networkminer-nfat-herramienta-para-analisis-forense-de-redes-gratuita/</link>
+				<pubDate>Tue, 22 Sep 2009 15:40:04 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/22/networkminer-nfat-herramienta-para-analisis-forense-de-redes-gratuita/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-8491 aligncenter&#34; title=&#34;networkminer_thumb&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/09/networkminer_thumb.jpg&#34; alt=&#34;networkminer_thumb&#34; width=&#34;392&#34; height=&#34;273&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;Esta aplicación puede ser utilizada como &lt;strong&gt;capturador pasivo de datos&lt;/strong&gt; (&lt;a href=&#34;http://es.wikipedia.org/wiki/Sniffer&#34;&gt;sniffer de paquetes&lt;/a&gt;), localizar  puertos abiertos, etc .. &lt;span style=&#34;text-decoration: underline;&#34;&gt;pero sin introducir ningún tipo de datos en la red&lt;/span&gt;. También puede usar ficheros &lt;a href=&#34;http://es.wikipedia.org/wiki/Pcap&#34;&gt;PCAP&lt;/a&gt; para analizar o incluso regenerar y reparar datos. &lt;/p&gt;&#xA;&lt;p&gt;Puedes descargarla desde &lt;a href=&#34;http://www.sourceforge.net/projects/networkminer&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Visto en &lt;a href=&#34;http://4sysops.com/archives/network-miner/&#34;&gt;Sysops&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>High on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/high/</link>
+		<description>Recent content in High on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Oct 2009 10:17:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/high/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>64 blogs para desarrolladores</title>
+				<link>https://www.cyberhades.com/2009/10/01/64-blogs-para-desarrolladores/</link>
+				<pubDate>Thu, 01 Oct 2009 10:17:03 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/10/01/64-blogs-para-desarrolladores/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-1931  aligncenter&#34; title=&#34;programming&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/programming.jpg&#34; alt=&#34;programming&#34; width=&#34;240&#34; height=&#34;170&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;En &lt;a href=&#34;http://help.dottoro.com/blog/64-high-ranked-blogs-for-developers/&#34;&gt;este enlace&lt;/a&gt; podemos ver una lista de un total de 64 blogs relacionados con el desarrollo de aplicaciones, aunque en muchos de ellos no se trata este tema exclusivamente. Sólo tienen una particularidad, todos ellos tienen al menos un &lt;a href=&#34;http://es.wikipedia.org/wiki/PageRank&#34;&gt;PageRank&lt;/a&gt; de 6, a día de hoy.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

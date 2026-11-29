@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Power Point on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/power-point/</link>
+		<description>Recent content in Power Point on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 07 Apr 2009 11:47:37 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/power-point/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vulnerabilidad sin parche en Power Point Presentation</title>
+				<link>https://www.cyberhades.com/2009/04/07/vulnerabilidad-sin-parche-en-power-point-presentation/</link>
+				<pubDate>Tue, 07 Apr 2009 11:47:37 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/04/07/vulnerabilidad-sin-parche-en-power-point-presentation/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-871 aligncenter&#34; title=&#34;microsoft&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/08/microsoft.jpg&#34; alt=&#34;microsoft&#34; width=&#34;212&#34; height=&#34;60&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: left;&#34;&gt;Microsoft confirma una &lt;a href=&#34;http://www.microsoft.com/technet/security/advisory/969136.mspx&#34; target=&#34;_self&#34;&gt;vulnerabilidad&lt;/a&gt; 0day en su software de presentaciones, Microsoft Power Point Presentation, aunque le quita importancia diciendo que el posible ataque es muy limitiado. El equipo de seguridad de Microsoft, recomienda, mientras no haya parche, abrir sólo ficheros de fuentes de confianza o anima a la utilización del nuevo formato XML en Power Point 2007 que no se encuentra afectado. Más información &lt;a href=&#34;http://www.bit-tech.net/news/bits/2009/04/06/zero-day-powerpoint-vuln-confirmed/1&#34; target=&#34;_self&#34;&gt;aquí&lt;/a&gt; y &lt;a href=&#34;http://www.betanews.com/article/Zeroday-vulnerability-in-PowerPoint-spawns-Microsoft-alert/1238749676&#34; target=&#34;_self&#34;&gt;aquí&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

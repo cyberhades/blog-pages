@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Recursos on Cyberhades</title>
+		<link>https://www.cyberhades.com/categories/recursos/</link>
+		<description>Recent content in Recursos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 07 Jun 2017 06:52:16 -0400</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/categories/recursos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Repositorio de cheat sheets</title>
+				<link>https://www.cyberhades.com/2017/06/07/repositorio-de-cheat-sheets/</link>
+				<pubDate>Wed, 07 Jun 2017 06:52:16 -0400</pubDate>
+				<guid>https://www.cyberhades.com/2017/06/07/repositorio-de-cheat-sheets/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/cheatshpng_35024169111_o_opt.png&#34; alt=&#34;Cheat.sh&#34;&gt;&lt;/p&gt;&#xA;&lt;center&gt;*Cheat.sh*&lt;/center&gt;&#xA;&lt;p&gt;En España las llamamos chuletas, al menos en el sur. Las &lt;em&gt;cheat sheets&lt;/em&gt; son pequeñas notas o apuntes que nos ayudan a recordar los puntos importantes sobre cierto tema.&#xA;En informática son muy comunes por lo amplía que ésta es.&lt;/p&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;http://cheat.sh/&#34;&#xA;   &#xA;     target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&#xA;   &gt;&#xA;   Cheat.sh&#xA;&lt;/a&gt; es un sitio web que unifica varios repositorios de chuletas. Éste provee de una interfaz web limpia desde la que podemos acceder a un total de 783 chuletas (actualmente) agrupadas en 8 secciones. Dichas secciones cubren comandos de Linux y varios lenguajes de programación.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

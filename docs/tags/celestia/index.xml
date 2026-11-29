@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Celestia on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/celestia/</link>
+		<description>Recent content in Celestia on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 10 Oct 2008 10:08:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/celestia/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Celestia, simulador espacial 3D freeware</title>
+				<link>https://www.cyberhades.com/2008/10/10/celestia-simulador-espacial-3d-freeware/</link>
+				<pubDate>Fri, 10 Oct 2008 10:08:46 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2008/10/10/celestia-simulador-espacial-3d-freeware/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;strong&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/celestia.jpg&#34;&gt;&lt;img class=&#34;aligncenter size-medium wp-image-1912&#34; title=&#34;celestia&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2008/10/celestia-300x201.jpg&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;201&#34; /&gt;&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Windows, Mac, Linux&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Espectacular simulador de nuestros sistema solar y de más de 100.000 estrellas (puedes viajar a todas y acada una de ellas), todo en 3D. La última versión que puedes descargar desde &lt;a href=&#34;http://www.shatters.net/celestia/download.html&#34;&gt;aquí&lt;/a&gt; mejora en muchos aspectos, sobre todo en el mapeado de los planetas y satélites, ya que han incluido los datos recopilados por las últimas sondas espaciales. También existen multitud de add-on para ampliar este catálogo e incluso hacer simulaciones de viajes espaciales. Está programado usando la librería gráfica open source, &lt;a href=&#34;http://es.wikipedia.org/wiki/Opengl&#34;&gt;OpenGL&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

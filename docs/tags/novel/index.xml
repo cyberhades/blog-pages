@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Novel on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/novel/</link>
+		<description>Recent content in Novel on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Dec 2009 12:51:01 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/novel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ubun-student </title>
+				<link>https://www.cyberhades.com/2009/12/10/ubun-student/</link>
+				<pubDate>Thu, 10 Dec 2009 12:51:01 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/12/10/ubun-student/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-10515  aligncenter&#34; title=&#34;ubunstudentlogo&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/12/ubunstudentlogo.png&#34; alt=&#34;ubunstudentlogo&#34; width=&#34;150&#34; height=&#34;100&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://launchpad.net/ubun-student&#34;&gt;Ubun-student&lt;/a&gt; es una pequeña herramienta que te facilita mucho las cosas a la hora de trabajar con un sistema operativo Ubuntu Linux. Sin duda alguna, los más novatos lo van a agradecer.&lt;/p&gt;&#xA;&lt;p&gt;Esta herramienta te hará la vida más fácil a la hora de instalar aplicaciones, configurar el sistema, trabajar con los repositorios de aplicaciones, etc. Y si ya eres un experto con Ubuntu, esta es la herramienta perfecta para recomendarle a aquellos que quieren iniciarse en Linux.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

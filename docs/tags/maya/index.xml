@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Maya on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/maya/</link>
+		<description>Recent content in Maya on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 29 Oct 2010 11:18:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/maya/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Axsotic 3D Spherical Mouse</title>
+				<link>https://www.cyberhades.com/2010/10/29/axsotic-3d-spherical-mouse/</link>
+				<pubDate>Fri, 29 Oct 2010 11:18:54 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/10/29/axsotic-3d-spherical-mouse/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;521&#34; height=&#34;293&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://vimeo.com/moogaloop.swf?clip_id=16253164&amp;amp;server=vimeo.com&amp;amp;show_title=0&amp;amp;show_byline=0&amp;amp;show_portrait=0&amp;amp;color=e6e6e6&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;521&#34; height=&#34;293&#34; src=&#34;http://vimeo.com/moogaloop.swf?clip_id=16253164&amp;amp;server=vimeo.com&amp;amp;show_title=0&amp;amp;show_byline=0&amp;amp;show_portrait=0&amp;amp;color=e6e6e6&amp;amp;fullscreen=1&amp;amp;autoplay=0&amp;amp;loop=0&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;El principal problema que existe a la hora de hacer 3D, sobre todo para la recreación de modelado y animatrónica, es dividir el Espacio en tres vistas (top, front y left) y dejar la ventana de perspectiva para las visualizaciones complejas y los retoques finales. Ahora con este nuevo ratón &lt;strong&gt;X, Y y Z estan unidos en un solo dispositivo&lt;/strong&gt; y si además trabajas con una digitalizadora las posibilidades se multiplican por mil... si eres zurdo :-(... es que todo no se puede tener.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Colección de tutoriales para Maya 3D</title>
+				<link>https://www.cyberhades.com/2009/08/28/coleccion-de-tutoriales-para-maya-3d/</link>
+				<pubDate>Fri, 28 Aug 2009 18:00:56 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/08/28/coleccion-de-tutoriales-para-maya-3d/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-8023&#34; title=&#34;maya10_full_boxshot_140x&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/08/maya10_full_boxshot_140x1.jpg&#34; alt=&#34;maya10_full_boxshot_140x&#34; width=&#34;241&#34; height=&#34;297&#34; /&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: justify;&#34;&gt;En &lt;a href=&#34;http://www.smashingmagazine.com&#34;&gt;Smashing Magazine &lt;/a&gt;nos ofrece una serie de tutoriales (todos en inglés) para aprender a  &lt;strong&gt;modelar&lt;/strong&gt;, &lt;strong&gt;animar&lt;/strong&gt;, &lt;strong&gt;texturizar&lt;/strong&gt;, etc ... usando esta fantástica herramienta &lt;strong&gt;3D&lt;/strong&gt; llamada &lt;a href=&#34;http://es.wikipedia.org/wiki/Maya_(programa)&#34;&gt;Maya&lt;/a&gt;. Recuerda que la mayoría de películas 3D (como por ejemplo &lt;em&gt;Ice Age y &lt;/em&gt;&lt;em&gt;Monstruos vs Alienígenas&lt;/em&gt;) hechas con &lt;a href=&#34;http://es.wikipedia.org/wiki/Autodesk&#34;&gt;Autodesk&lt;/a&gt; Maya (sí sí, Autodesk ha comprado Maya). Tanto como si quieres crear películas, efectos, juegos, simulación, etc ... Maya es una herramienta creada expresamente para ello. De hecho existen infinidad de modelos 3D y plugins para efectos, ya que es muy personalizable.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

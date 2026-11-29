@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Retos Hacking on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/retos-hacking/</link>
+		<description>Recent content in Retos Hacking on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 07 Sep 2010 07:44:41 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/retos-hacking/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Algunas soluciones a retos hacking</title>
+				<link>https://www.cyberhades.com/2010/09/07/algunas-soluciones-a-retos-hacking/</link>
+				<pubDate>Tue, 07 Sep 2010 07:44:41 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/09/07/algunas-soluciones-a-retos-hacking/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a title=&#34;hackingdefined by CyberHades, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hackingdefined_4965627376_o_opt.jpg&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/hackingdefined_4965627376_o_opt.jpg&#34; alt=&#34;hackingdefined&#34; width=&#34;226&#34; height=&#34;279&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt; (imágen: &lt;a href=&#34;http://www.hackingisnotacrime.com&#34;&gt;www.hackingisnotacrime.com&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;strong&gt;Realizar un reto hacking requiere un alto nivel&lt;/strong&gt; en muchos campos de la seguridad informática así como en  programación, criptografía, análisis forense, redes, uso de herramientas como &lt;a href=&#34;http://nmap.org/&#34;&gt;nmap&lt;/a&gt; ó &lt;a href=&#34;http://www.metasploit.com/&#34;&gt;metasploit&lt;/a&gt;, etc...&#xA;&lt;p&gt;Por eso &lt;strong&gt;estudiar las soluciones a estos retos son un gran recurso para aprender &lt;/strong&gt;todas estas facetas de la Informática.&lt;/p&gt;&#xA;&lt;p&gt;Estos son algunos retos y sus soluciones, a medida que encuentre más los iré publicando:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

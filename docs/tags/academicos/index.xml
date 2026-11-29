@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Academicos on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/academicos/</link>
+		<description>Recent content in Academicos on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 21 Mar 2016 02:34:44 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/academicos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Colección de documentos académicos entorno a Ruby</title>
+				<link>https://www.cyberhades.com/2016/03/21/coleccion-de-documentos-academicos-entorno-a-ruby/</link>
+				<pubDate>Mon, 21 Mar 2016 02:34:44 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2016/03/21/coleccion-de-documentos-academicos-entorno-a-ruby/</guid>
+				<description>&lt;a title=&#34;ruby.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubypng_25319526973_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubypng_25319526973_o_opt.png&#34; alt=&#34;ruby.png&#34; width=&#34;499&#34; height=&#34;500&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Personalmente creo firmemente en la educación continua y la lectura es uno de los pilares fundamentales de la  misma. De hecho, la lectura en general debería ser parte de nuestra vida.&lt;/p&gt;&#xA;&lt;p&gt;Leer libros, artículos, blogs, etc es algo que me gusta bastante, pero algo a lo que le tengo amor-odio son lo textos académicos. He leído muchos que he disfrutado y otros que son muy aburridos, quizás porque están llenos de teoría y anotaciones matemáticas que me superan.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

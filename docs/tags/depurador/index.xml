@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Depurador on Cyberhades</title>
+		<link>https://www.cyberhades.com/tags/depurador/</link>
+		<description>Recent content in Depurador on Cyberhades</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Jul 2014 15:54:17 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.cyberhades.com/tags/depurador/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Debugger x32/x64 para Windows</title>
+				<link>https://www.cyberhades.com/2014/07/25/debugger-x32x64-para-windows/</link>
+				<pubDate>Fri, 25 Jul 2014 15:54:17 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2014/07/25/debugger-x32x64-para-windows/</guid>
+				<description>&lt;a title=&#34;slide1.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/slide1png_14555355909_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/slide1png_14555355909_o_opt.png&#34; alt=&#34;slide1.png&#34; width=&#34;500&#34; height=&#34;298&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://x64dbg.com/&#34;&gt;x64_dbg&lt;/a&gt; es un depurador o debugger para arquitecturas Intel de 32 y 64 bits para sistemas Windows. La interfaz es muy parecida a la del archiconocido &lt;a href=&#34;http://www.ollydbg.de/&#34;&gt;OllyDbg&lt;/a&gt;, por lo que si estás familiarizado con éste, te resultará muy fácil usar x64_dbg.&#xA;También provee de varias características que podemos encontrar en IDA Pro, buque insignia en este campo.&lt;/p&gt;&#xA;&lt;p&gt;En resumidas cuentas, las características que x64_dbg nos ofrece en este momento son:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurando binarios Linux desde el navegador</title>
+				<link>https://www.cyberhades.com/2013/10/17/depurando-binarios-linux-desde-el-navegador/</link>
+				<pubDate>Thu, 17 Oct 2013 03:08:39 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/10/17/depurando-binarios-linux-desde-el-navegador/</guid>
+				<description>&lt;a title=&#34;schemdbg.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/schemdbgpng_10320669485_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;schemdbg.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/schemdbgpng_10320669485_o_opt.png&#34; width=&#34;500&#34; height=&#34;246&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Ya os hablamos de &lt;a href=&#34;http://www.cyberhades.com/2013/07/12/voltron-tmux-gdb-sexy/&#34;&gt;Voltron&lt;/a&gt;, un servicio que usando la flexibilidad de &lt;a href=&#34;http://www.gnu.org/software/gdb/&#34;&gt;GDB&lt;/a&gt; nos permitía crear a través de varios terminales una interfaz un poco más amena que la nos ofrece el propio GDB.&lt;/p&gt;&#xA;&lt;p&gt;Usando la misma idea y necesidad (depuración de binarios bajo Linux), &lt;a href=&#34;https://github.com/hexgolems/schem&#34;&gt;SchemDBG&lt;/a&gt; es una interfaz gráfica escrita en &lt;a href=&#34;http://coffeescript.org/&#34;&gt;CoffeeScript&lt;/a&gt; y enfocada con un único navegador en mente: &lt;a href=&#34;http://www.chromium.org/&#34;&gt;Chromium&lt;/a&gt;, la versión &lt;em&gt;open source&lt;/em&gt; de Google Chrome. Aunque dicho interfaz podría funcionar en otros navegadores, los creadores de la misma, en principio, no piensan dar soporte al resto y el desarrollo seguirá enfocado a Chromium.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurador de expresiones regulares</title>
+				<link>https://www.cyberhades.com/2013/02/28/depurador-de-expresiones-regulares/</link>
+				<pubDate>Thu, 28 Feb 2013 03:22:00 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2013/02/28/depurador-de-expresiones-regulares/</guid>
+				<description>&lt;a title=&#34;Selection_001.png, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_8514954392_o_opt.png&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; alt=&#34;Selection_001.png&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_8514954392_o_opt.png&#34; width=&#34;500&#34; height=&#34;326&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Después de muchos año programando, una de las cosas que siempre se me atragantan son las expresiones regulares. Es verdad que las uso de forma muy esporádica, pero cuando tengo que escribir alguna expresión regular que vaya más allá de ver si una cadena de caracteres empieza o termina de una forma determinada, me tiemblan las piernas. :)&lt;/p&gt;&#xA;&lt;p&gt;Todo lo que se de ayuda bien venido es. Por eso ya me estoy guardando en los favoritos &lt;a href=&#34;http://www.debuggex.com&#34;&gt;Debuggex&lt;/a&gt;. Una herramienta que nos ayuda a construir y probar nuestras expresiones regulares. El sitio está en beta ahora mismo, pero tiene buena pinta.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Debugger de 64 bits para Windows</title>
+				<link>https://www.cyberhades.com/2011/07/01/debugger-de-64-bits-para-windows/</link>
+				<pubDate>Fri, 01 Jul 2011 04:29:43 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2011/07/01/debugger-de-64-bits-para-windows/</guid>
+				<description>&lt;a title=&#34;defend-reverse-engineering.jpg, on Flickr&#34; href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/defend-reverse-engineeringjpg_5889225577_o_opt.jpg&#34;&gt;&#xA;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/defend-reverse-engineeringjpg_5889225577_o_opt.jpg&#34; alt=&#34;defend-reverse-engineering.jpg&#34; width=&#34;480&#34; height=&#34;360&#34; /&gt;&lt;/a&gt;&#xA;&lt;p&gt;Se llama &lt;a href=&#34;http://www.duxcore.com/products.html&#34;&gt;Visual DuxDebugger&lt;/a&gt; y es un depurador/desensamblador de 64 bits para Windows que se presentó en la pasada &lt;a href=&#34;http://www.summercon.org/presentations.html&#34;&gt;SummerCon 2011&lt;/a&gt;.&#xA;Entre sus &lt;strong&gt;características&lt;/strong&gt; tenemos:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Soporte completo de procesos nativos de 64 bits&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Soporte completo de procesos .NET de 64 bits&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Análisis de código completo&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Análisis de memoria completo&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Edición de código&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Edición de memoria&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Exportación de módulos (EXE/DLL/CSV)&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Depuración de múltiples procesos&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Depuración de procesos hijo&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;strong&gt;Requiere&lt;/strong&gt;:&#xA;&lt;ul&gt;&#xA;&#x9;&lt;li&gt;Windows 7 64bits / Windows Server 2008 R2&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Pentium 4 3.0 GHz&lt;/li&gt;&#xA;&#x9;&lt;li&gt;2GB de RAM&lt;/li&gt;&#xA;&#x9;&lt;li&gt;Resolución de 1280 x 1024&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;Lo puedes descargar desde &lt;a href=&#34;http://www.duxcore.com/fs_files/VisualDuxDbgSetup.zip&#34;&gt;aquí&lt;/a&gt;. Y también puedes ver &lt;a href=&#34;http://www.duxcore.com/videos.html&#34;&gt;algunos vídeos&lt;/a&gt; de demostración.</description>
+			</item>
+			<item>
+				<title>Desensambla, modifica y ensambla APKs</title>
+				<link>https://www.cyberhades.com/2010/07/28/desensambla-modifica-y-ensambla-apks/</link>
+				<pubDate>Wed, 28 Jul 2010 01:24:51 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/07/28/desensambla-modifica-y-ensambla-apks/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;aligncenter&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/android-market_4835639283_o_opt.jpg&#34; alt=&#34;&#34; width=&#34;247&#34; height=&#34;243&#34; /&gt;&lt;/p&gt;&#xA;Bueno, first things first. La extensión .&lt;a href=&#34;http://es.wikipedia.org/wiki/APK_%28formato%29&#34;&gt;apk&lt;/a&gt; es usada por las aplicaciones Android. Es decir, si te vas al Market de Android e instalas una aplicación, básicamente lo que haces es bajarte un fichero.apk e instalarlo en el terminal.&#xA;&lt;p&gt;Como muchos ya sabéis, normalmente las aplicaciones para &lt;a href=&#34;http://www.android.com/&#34;&gt;Android&lt;/a&gt; están escritas en Java. Bueno, realmente un Java un poco modificado, ya que este sistema no dispone de una JVM de Oracle o OpenJDK, o algo así, sino que lo que tiene es una máquina virtual llamada &lt;a href=&#34;http://es.wikipedia.org/wiki/Dalvik&#34;&gt;Dalvik&lt;/a&gt;, que no es más que una máquina virtual de Java optimizada para correr en dispositivos de poca potencia o embebidos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Immunity Debugger 1.74</title>
+				<link>https://www.cyberhades.com/2010/01/14/immunity-debugger-1-74/</link>
+				<pubDate>Thu, 14 Jan 2010 16:01:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2010/01/14/immunity-debugger-1-74/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;a href=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/immdbg-menubar.png&#34;&gt;&lt;img class=&#34;size-full wp-image-11312  aligncenter&#34; title=&#34;immdbg-menubar&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2010/01/immdbg-menubar.png&#34; alt=&#34;&#34; width=&#34;492&#34; height=&#34;232&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;Se acaba de publicar una nueva versión de este gran depurador. Tiene una interfaz muy limpia y tiene una pinta muy parecida al archiconocido &lt;a href=&#34;http://www.ollydbg.de/&#34;&gt;Ollydbg&lt;/a&gt;.&#xA;&lt;p&gt;Entre sus características se encuentran:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Consumo mínimo de recursos.&lt;/li&gt;&#xA;&lt;li&gt;Extensible con scripts en python.&lt;/li&gt;&#xA;&lt;li&gt;Conectable a herramientas de fuzzying o de explotación automáticas.&lt;/li&gt;&#xA;&lt;li&gt;Comandos remotos.&lt;/li&gt;&#xA;&lt;li&gt;Generación gráfica de las funciones del fichero que estamos depurando.&#xA;&amp;hellip;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;También han cuidado la transición para aquellos usuarios que vienen de otros depuradores como &lt;a href=&#34;http://www.microsoft.com/whdc/devtools/debugging/installx86.mspx&#34;&gt;WinDBG&lt;/a&gt; o &lt;a href=&#34;http://http://www.microsoft.com/whdc/devtools/debugging/installx86.mspx&#34;&gt;GDB&lt;/a&gt;, implementando aliases de forma que los comandos tengan el mismo significado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Depurador Visual para C64</title>
+				<link>https://www.cyberhades.com/2009/09/11/depurador-visual-para-c64/</link>
+				<pubDate>Fri, 11 Sep 2009 18:36:59 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/09/11/depurador-visual-para-c64/</guid>
+				<description>&lt;p&gt;Impresionante&lt;a href=&#34;http://icu64.blogspot.com/&#34;&gt; depurador&lt;/a&gt; para C64.&lt;/p&gt;&#xA;&lt;p&gt;&lt;object classid=&#34;clsid:d27cdb6e-ae6d-11cf-96b8-444553540000&#34; width=&#34;425&#34; height=&#34;344&#34; codebase=&#34;http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0&#34;&gt;&lt;param name=&#34;allowFullScreen&#34; value=&#34;true&#34; /&gt;&lt;param name=&#34;allowscriptaccess&#34; value=&#34;always&#34; /&gt;&lt;param name=&#34;src&#34; value=&#34;http://www.youtube.com/v/tjcvR5McmSg&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; /&gt;&lt;param name=&#34;allowfullscreen&#34; value=&#34;true&#34; /&gt;&lt;embed type=&#34;application/x-shockwave-flash&#34; width=&#34;425&#34; height=&#34;344&#34; src=&#34;http://www.youtube.com/v/tjcvR5McmSg&amp;amp;hl=en&amp;amp;fs=1&amp;amp;&#34; allowscriptaccess=&#34;always&#34; allowfullscreen=&#34;true&#34;&gt;&lt;/embed&gt;&lt;/object&gt;&lt;/p&gt;&#xA;&lt;p&gt;Como añoro mi transtape para mi Spectrum y mi ¡¡¡¡Action Replay!!!! Esto me ha tocado la fibra.&lt;/p&gt;&#xA;&lt;p&gt;Visto &lt;a href=&#34;http://rdist.root.org/2009/08/11/awesome-c64-visual-debugger/&#34;&gt;aquí&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Haciendo debugging del Kernel de Windows usando máquinas virtuales (con VMWare)</title>
+				<link>https://www.cyberhades.com/2009/02/27/haciendo-debugging-del-kernel-de-windows-usando-maquinas-virtuales-con-vmware/</link>
+				<pubDate>Fri, 27 Feb 2009 08:00:16 +0000</pubDate>
+				<guid>https://www.cyberhades.com/2009/02/27/haciendo-debugging-del-kernel-de-windows-usando-maquinas-virtuales-con-vmware/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&lt;img class=&#34;size-full wp-image-4769  aligncenter&#34; title=&#34;debugwindows7&#34; src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/2009/02/debugwindows7.jpg&#34; alt=&#34;debugwindows7&#34; width=&#34;387&#34; height=&#34;336&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;Usando &lt;a href=&#34;http://www.vmware.com/&#34;&gt;VMWare Workstation &lt;/a&gt;(gratuito para uso personal simplemente con &lt;a href=&#34;http://www.vmware.com/downloads/login.do&#34;&gt;registrarte aquí&lt;/a&gt;) para ejecutar &lt;a href=&#34;http://es.wikipedia.org/wiki/M%C3%A1quina_virtual&#34;&gt;máquinas virtuales&lt;/a&gt;, que incluye el &lt;a href=&#34;http://es.wikipedia.org/wiki/GDB&#34;&gt;GDB&lt;/a&gt; (ó GNU Debugger) y te permite analizar las máquinas virtuales que corren en VMWare, todo esto en remoto usando el &lt;a href=&#34;http://www.hex-rays.com/idapro/&#34;&gt;desensamblador IDA  &lt;/a&gt;(del que ya hemos hablado antes en CyberHades en &lt;a href=&#34;http://www.cyberhades.com/2008/12/01/los-mejores-programas-de-depuracion-debugging-y-desensambladores/&#34;&gt;nuestro artículo &lt;/a&gt;sobre los mejores &lt;a href=&#34;http://es.wikipedia.org/wiki/Debugger&#34;&gt;debugger&lt;/a&gt;s). Primero arrancamos la máquina virtual, luego conectamos desde IDA usando GDB y ya tenemos podremos empezar a analizar todo el núcleo de la máquina virtual que estemos ejecutando.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
