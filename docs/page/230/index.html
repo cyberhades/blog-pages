@@ -12571,10 +12571,43 @@ dir="ltr">
   
     
   
+    
+  
 
 <div class="text-sm text-gray-700 dark:text-gray-300">
   
 </div>
+
+<article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Cifrado en forma de melodía</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="atbash_cipher_complete.gif, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/atbash_cipher_completegif_5728926128_o_opt.gif">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/atbash_cipher_completegif_5728926128_o_opt.gif" alt="atbash_cipher_complete.gif" width="500" height="204" /></a>
+<p>Otra forma de llevar texto cifrado encima y disimularlo es ser capaz de oirlo como si de una canción se tratara. En este caso no vamos a hablar de <a href="http://es.wikipedia.org/wiki/Esteganograf%C3%ADa">esteganografía</a>, sino de <strong><a href="http://cs.oswego.edu/~ebelling/hon301/mcsystem/">MC System</a></strong>.</p>
+<p>MC System es un sistema capaz de, a partir de un mensaje de texto y de un archivo <a href="http://es.wikipedia.org/wiki/MIDI">MIDI</a>, crear otro archivo <a href="http://es.wikipedia.org/wiki/MIDI">MIDI</a> con los datos del mensaje de texto.</p>
+<p>A ver me explico, o lo voy a intentar. El sistema se basa en un cifrado por sustitución. Lo que hace es mapear las letras más frecuentes del <a href="http://gutenberg.org/">Proyecto Gutenberg</a> con las notas más frecuentes de la clave (nuestro fichero MIDI) y luego sustituyendo las notas originales por las correspondientes a las letras de nuestro texto. El proceso sería lo opuesto.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>May 17, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Seguridad</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Música</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/05/17/cifrado-en-forma-de-melodia/" class="absolute inset-0 z-0" aria-label="Read more aboutCifrado en forma de melodía"></a>
+</article>
+
+
 
 <article class="group relative">
     <div
@@ -12882,46 +12915,6 @@ Visto en <a href="http://www.universetoday.com/85703/video-watch-endeavours-fina
                 </span></footer>
         </div></div>
     <a href="/2011/05/13/presentaciones-de-la-syscan-2011-celebrada-en-singapur/" class="absolute inset-0 z-0" aria-label="Read more aboutPresentaciones de la SyScan 2011 celebrada en Singapur"></a>
-</article>
-
-
-
-<article class="group relative">
-    <div
-        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
-        <div id="content" class="flex flex-col justify-between">
-            <div>
-                <header class="mb-2">
-                    <div class="flex items-center justify-between">
-                         
-                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Actualizando RubyGems en Ubuntu</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="rubygems.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubygemspng_5716583986_o_opt.png">
-<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/rubygemspng_5716583986_o_opt.png" alt="rubygems.png" width="256" height="256" /></a>
-<p>Hoy necesitaba instalar una pequeña aplicación a través de rubygems, pero cuando ejecuté el comando:</p>
-<pre class="brush:bash">tuxotron@tuxotron-laptop:~$ sudo gem i XXXX --source http://XXXX.org
-ERROR:  Error installing XXXX:
-XXXX requires RubyGems version &gt;= 1.3.6</pre>
-<p>Crap! ¿Qué versión tengo?</p>
-<pre class="brush:bash">tuxotron@tuxotron-laptop:~$ gem --version
-1.3.5</pre>
-<p>Bueno, gem tiene un parámetro para actualizar:</p>
-<pre class="brush:bash">tuxotron@tuxotron-laptop:~$ gem update --system
-ERROR:  While executing gem ... (RuntimeError)
-gem update --system is disabled on Debian. RubyGems can be updated using the official Debian repositories by aptitude or apt-get.</pre>
-<p>Bueno que estaba. Vamos a probar con los pasos descritos en <a href="http://thisworked.com/content/2009/03/update-ruby-gems-ubuntu">esta entrada</a>:</p></div></header>
-            </div>
-            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
-                
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-calendar"></i>May 13, 2011</span>
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-folder"></i>
-                    <div class="justify-end"><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span></div>
-                </span></footer>
-        </div></div>
-    <a href="/2011/05/13/actualizando-rubygems-en-ubuntu/" class="absolute inset-0 z-0" aria-label="Read more aboutActualizando RubyGems en Ubuntu"></a>
 </article>
 
 
@@ -14257,6 +14250,13 @@ gem update --system is disabled on Debian. RubyGems can be updated using the off
   <ul class="space-y-2 text-sm">
     
     <li class="line-clamp-1">
+      <a href="/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3D Cyberhades Podcast: A USB regalado no le mires el Kernel
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
       <a href="/2026/11/28/0x3c-cyberhades-podcast-rafa-no-te-lleves-el-cybertruck-que-se-descongela-el-pavo/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x3C Cyberhades Podcast: ¡Rafa, no te lleves el Cybertruck, que se descongela el pavo!
@@ -14316,13 +14316,6 @@ gem update --system is disabled on Debian. RubyGems can be updated using the off
       <a href="/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386
-      </a>
-    </li>
-    
-    <li class="line-clamp-1">
-      <a href="/2026/09/26/0x33-cyberhades-podcast-un-a%C3%B1o-de-podcast-y-ning%C3%BAn-patrocinador-de-disquetes-de-3-1-2-todav%C3%ADa/"
-        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-        0x33 Cyberhades Podcast: Un año de podcast y ningún patrocinador de disquetes de 3 1/2 todavía
       </a>
     </li>
     
@@ -14406,7 +14399,7 @@ gem update --system is disabled on Debian. RubyGems can be updated using the off
     
     <a href="/categories/cyberhades-podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
         border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-      Cyberhades-Podcast  (43) 
+      Cyberhades-Podcast  (44) 
     </a>
     
     <a href="/categories/cyberlab" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
