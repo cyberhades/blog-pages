@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 28 Nov 2026 01:00:42 -0500</lastBuildDate>
+			<lastBuildDate>Thu, 03 Dec 2026 01:00:42 -0500</lastBuildDate>
 		
 			<atom:link href="https://www.cyberhades.com/post/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>0x3D Cyberhades Podcast: A USB regalado no le mires el Kernel</title>
+				<link>https://www.cyberhades.com/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/</link>
+				<pubDate>Thu, 03 Dec 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0x3DC-header.png&#34; alt=&#34;Cyberhades Podcast&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hablamos de los rumores sobre RSA-2048, criptografía postcuántica atribuidos a Anthropic pero no damos RSA por roto. Modelos de OpenAI superando pruebas de ciberseguridad, experiencias con Claude y Gemini y debatimos auditorías, evaluaciones de riesgos y límites a la automejora de la IA. Disputas legales entre OpenAI y Apple, hardware de OpenAI y la subasta de Character.AI de los chats incluso de menores, abre un apartado polémico.&lt;/p&gt;&#xA;&lt;p&gt;También hablamos de modelos nuevo de Amazon o Nemotron de NVidia, entre otros. Jensen Huang admite que ha habido filtración de chips a China y en cibeseguridad filtraciones en Decathlon, fallo en Google Authenticator y los QR impresos en fotocopiadoras Xerox que llevan a web para adultos.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>0x3C Cyberhades Podcast: ¡Rafa, no te lleves el Cybertruck, que se descongela el pavo!</title>
 				<link>https://www.cyberhades.com/2026/11/28/0x3c-cyberhades-podcast-rafa-no-te-lleves-el-cybertruck-que-se-descongela-el-pavo/</link>
@@ -75,13 +82,6 @@
 				<pubDate>Sat, 03 Oct 2026 01:00:42 -0500</pubDate>
 				<guid>https://www.cyberhades.com/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/</guid>
 				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0x34C-header.png&#34; alt=&#34;Cyberhades Podcast&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Vaya episodio hoy, empezamos con el Dev-Day de OpenAI, los costes y límites de la IA y las opciones locales con Exo y Cascadia. También comentamos GLM-5.3, la presunta publicación de 53 imágenes por agentes y los matices del ataque a firmas RSA y mucho más.&lt;/p&gt;&#xA;&lt;p&gt;Luego nos entra la vena retro y hablamos del NewBrain y aprender C en un 386 en 2026. Luego pasamos a IDA Pro, PS5 y el futuro de programar con IA. Recuperamos casetes con listado de BASIC en la carátula, GNU, el fracaso de la red social de Google Orkut y los libros de Dyson (Turing´s Cathetral) y Stoll (The Cuckoo&amp;rsquo;s Egg), con espacio para otro de esos juegos en papel, documentos en audio pero sin resumir y las peripecias consulares de Rafa (que ya no sabe si es español o no). Y por supuesto, más noticias de IA y Ciberseguridad.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>0x33 Cyberhades Podcast: Un año de podcast y ningún patrocinador de disquetes de 3 1/2 todavía</title>
-				<link>https://www.cyberhades.com/2026/09/26/0x33-cyberhades-podcast-un-a%C3%B1o-de-podcast-y-ning%C3%BAn-patrocinador-de-disquetes-de-3-1-2-todav%C3%ADa/</link>
-				<pubDate>Sat, 26 Sep 2026 01:00:42 -0500</pubDate>
-				<guid>https://www.cyberhades.com/2026/09/26/0x33-cyberhades-podcast-un-a%C3%B1o-de-podcast-y-ning%C3%BAn-patrocinador-de-disquetes-de-3-1-2-todav%C3%ADa/</guid>
-				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0x33C-header.png&#34; alt=&#34;Cyberhades Podcast&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;¡¡Cumplimos un año!!, y aquí seguimos, esta vez hablamos de IA360, ALIA y gran reto del proyecto. La carrera de modelos comparte tema con RoboHarm, supuestos incidentes de agentes de IA y el dilema entre vigilancia, responsabilidad y privacidad.&lt;/p&gt;&#xA;&lt;p&gt;Viajamos del Sinclair QL y la filosofía hacker de Torvalds a Discoplay y la mano digital de Catmull. También hablamos de cámaras Flock, Neuralink, centros de datos orbitales y Doom en SQL. Celebramos un año de conversaciones entre cacharreo, dudas y memoria informática.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

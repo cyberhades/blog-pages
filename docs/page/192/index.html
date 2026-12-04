@@ -12571,10 +12571,53 @@ dir="ltr">
   
     
   
+    
+  
 
 <div class="text-sm text-gray-700 dark:text-gray-300">
   
 </div>
+
+<article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Emulador de PC escrito en Javascript</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="Selection_001.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6232591557_o_opt.png">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_001png_6232591557_o_opt.png" alt="Selection_001.png" width="500" height="273" /></a>
+<p>Hace unos meses <a href="http://bellard.org/">Fabrice Bellard</a> nos deleitó, una vez más, con un <a href="http://bellard.org/jslinux/tech.html">emulador de PC escrito en javascript</a>. El emulador emulaba, valga la redundancia los siguientes componentes:</p>
+<ul>
+	<li>CPU compatible 32 bit x86</li>
+	<li>Controlador de interrupciones programable 8259</li>
+	<li>Temporizador de interrupciones programable 8254</li>
+	<li>16450 UART</li>
+	<li>Reloj de tiempo real</li>
+</ul>
+<div>Como demostración, el autor compiló un núcleo de Linux 2.6.20 y lo usó para poner en funcionamiento dicho emulador. <a href="http://bellard.org/jslinux/">Aquí</a> podéis ver el emulador en acción. Impresionante como puedes ver, pero el sistema es volátil, es decir, que cuando salgas del mismo lo que hayas hecho se pierde.</div>
+<a href="http://blog.kevinvandervlist.nl/">Kevin van der Vlist</a> le ha dado un vuelta de tuerca a este emulador y basándose en el mismo, ha añadido soporte de persistencia. Añadiendo al kernel un dispositivo de bloques y aprovechando la nueva API de almacenamiento local que nos ofrece HTML5, a través del emulador expone dicho dispositivo de datos al kernel de Linux emulando los mismos puertos de E/S (I/O) usados por la disquetera, es decir, lo que grabemos dentro del Linux se almacena en el almacenamiento local de nuestro navegador.
+<p>Además esta nueva versión arranca la, actualmente, última versión de Linux 3.0.4.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Oct 11, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">virtualizacion</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Hacking</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/10/11/emulador-de-pc-escrito-en-javascript/" class="absolute inset-0 z-0" aria-label="Read more aboutEmulador de PC escrito en Javascript"></a>
+</article>
+
+
 
 <article class="group relative">
     <div
@@ -12889,47 +12932,6 @@ Desde <a href="http://chmag.in/issue/oct2011.pdf">aquí</a> te puedes descargar 
                 </span></footer>
         </div></div>
     <a href="/2011/10/08/cyberhades-estara-en-el-asegurit-3/" class="absolute inset-0 z-0" aria-label="Read more aboutCyberHades estará en el Asegur@IT 3 "></a>
-</article>
-
-
-
-<article class="group relative">
-    <div
-        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
-        <div id="content" class="flex flex-col justify-between">
-            <div>
-                <header class="mb-2">
-                    <div class="flex items-center justify-between">
-                         
-                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">10 lenguajes de programación no tan conocidos que merece la pena echarles un vistazo</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a title="intro11.png by CyberHades, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/intro11png_5845154248_o_opt.png"><img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/intro11png_5845154248_o_opt.png" alt="intro11.png" width="300" height="300" /></a></p>
-<p style="text-align: justify;">No son C, C++, Java, PHP, Python ó Ruby. Posiblemente <strong>estos lenguajes de programación puedan ser los sucesores de los más conocidos</strong> en un futuro, por eso no está mal saber un poco más sobre ellos:</p>
-<ol>
-	<li><strong><a href="http://es.wikipedia.org/wiki/Haskell">Haskell</a></strong>: <a href="http://www.haskell.org/">http://www.haskell.org/</a></li>
-	<li><strong><a href="http://es.wikipedia.org/wiki/Erlang">Erlang</a></strong>: <a href="http://www.erlang.org/">http://www.erlang.org/</a></li>
-	<li><strong><a href="http://en.wikipedia.org/wiki/Io_(programming_language)">Io</a></strong>: <a href="http://iolanguage.com/">http://iolanguage.com/</a></li>
-	<li><strong><a href="http://en.wikipedia.org/wiki/Plt_scheme">PLT Scheme</a></strong>: <a href="http://plt-scheme.org/">http://plt-scheme.org/</a></li>
-	<li><strong><a href="http://en.wikipedia.org/wiki/Clojure">Clojure</a></strong>: <a href="http://clojure.org/">http://clojure.org/</a></li>
-	<li><a href="http://en.wikipedia.org/wiki/Squeak"><strong>Squeak</strong>:</a> <a href="http://www.squeak.org/">http://www.squeak.org/</a></li>
-	<li><strong><a href="http://en.wikipedia.org/wiki/Ocaml">Ocaml</a></strong>: <a href="http://caml.inria.fr/">http://caml.inria.fr/</a></li>
-	<li><strong><a href="http://en.wikipedia.org/wiki/Factor_(programming_language)">Factor</a></strong>: <a href="http://factorcode.org/">http://factorcode.org/</a></li>
-	<li><strong><a href="http://es.wikipedia.org/wiki/Lua">Lua</a></strong>: <a href="http://www.lua.org/">http://www.lua.org/</a></li>
-	<li><strong><a href="http://es.wikipedia.org/wiki/Scala_(lenguaje_de_programaci%C3%B3n)">Scala:</a></strong> <a href="http://www.scala-lang.org/">http://www.scala-lang.org/</a></li>
-</ol>
-En <a href="http://www.h3rald.com/articles/10-programming-languages/">la web del artículo original</a> encontrarás (en inglés) más detalles sobre ellos.</div></header>
-            </div>
-            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
-                
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-calendar"></i>Oct 8, 2011</span>
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-folder"></i>
-                    <div class="justify-end"><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Recursos Informática</span><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span></div>
-                </span></footer>
-        </div></div>
-    <a href="/2011/10/08/10-lenguajes-de-programacion-no-tan-conocidos-que-merece-la-pena-echarles-un-vistazo/" class="absolute inset-0 z-0" aria-label="Read more about10 lenguajes de programación no tan conocidos que merece la pena echarles un vistazo"></a>
 </article>
 
 
@@ -14265,6 +14267,13 @@ En <a href="http://www.h3rald.com/articles/10-programming-languages/">la web del
   <ul class="space-y-2 text-sm">
     
     <li class="line-clamp-1">
+      <a href="/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3D Cyberhades Podcast: A USB regalado no le mires el Kernel
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
       <a href="/2026/11/28/0x3c-cyberhades-podcast-rafa-no-te-lleves-el-cybertruck-que-se-descongela-el-pavo/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x3C Cyberhades Podcast: ¡Rafa, no te lleves el Cybertruck, que se descongela el pavo!
@@ -14324,13 +14333,6 @@ En <a href="http://www.h3rald.com/articles/10-programming-languages/">la web del
       <a href="/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386
-      </a>
-    </li>
-    
-    <li class="line-clamp-1">
-      <a href="/2026/09/26/0x33-cyberhades-podcast-un-a%C3%B1o-de-podcast-y-ning%C3%BAn-patrocinador-de-disquetes-de-3-1-2-todav%C3%ADa/"
-        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-        0x33 Cyberhades Podcast: Un año de podcast y ningún patrocinador de disquetes de 3 1/2 todavía
       </a>
     </li>
     
@@ -14414,7 +14416,7 @@ En <a href="http://www.h3rald.com/articles/10-programming-languages/">la web del
     
     <a href="/categories/cyberhades-podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
         border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-      Cyberhades-Podcast  (43) 
+      Cyberhades-Podcast  (44) 
     </a>
     
     <a href="/categories/cyberlab" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 

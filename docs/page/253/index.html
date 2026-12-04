@@ -12571,10 +12571,42 @@ dir="ltr">
   
     
   
+    
+  
 
 <div class="text-sm text-gray-700 dark:text-gray-300">
   
 </div>
+
+<article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">El pequeño libro de los semáforos</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="semaforo.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/semaforojpg_5475530408_o_opt.jpg">
+<img class="aligncenter" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/semaforojpg_5475530408_o_opt.jpg" alt="semaforo.jpg" width="194" height="259" /></a>
+<p>El concepto de semáforo dentro de la informática se aplica a la sincronización de procesos o hilos y que se aplica dentro de la programación concurrente. Aunque el concepto es puramente vinculado a la programación, éste se suele estudiar también en los libros de sistemas operativos. Ya que es un concepto esencial en los sistemas multitarea o multiproceso.</p>
+<p>Dicho esto, el título de esta entrada no es más que la traducción de un libro titulado: The Little Book of Semaphores. Éste nos ayudará a identificar patrones a problemas comunes de sincronización, así como a ayudarnos a implementar una solución para dicho problema.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Feb 25, 2011</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Ebook</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Programación</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2011/02/25/el-pequeno-libro-de-los-semaforos/" class="absolute inset-0 z-0" aria-label="Read more aboutEl pequeño libro de los semáforos"></a>
+</article>
+
+
 
 <article class="group relative">
     <div
@@ -12842,47 +12874,6 @@ O su título original: Computer Vision: Algorithms and Applications. Es un libro
                 </span></footer>
         </div></div>
     <a href="/2011/02/22/fotos-de-la-lanzadera-espacial-realizadas-por-cyberhades/" class="absolute inset-0 z-0" aria-label="Read more aboutFotos de la Lanzadera Espacial realizadas por CyberHades"></a>
-</article>
-
-
-
-<article class="group relative">
-    <div
-        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
-        <div id="content" class="flex flex-col justify-between">
-            <div>
-                <header class="mb-2">
-                    <div class="flex items-center justify-between">
-                         
-                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Consulta la Wikipedia desde la línea de comandos a través de DNS</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p style="text-align: center;"><a title="wikipedia.jpg, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wikipediajpg_5467187086_o_opt.jpg">
-<img src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/wikipediajpg_5467187086_o_opt.jpg" alt="wikipedia.jpg" width="203" height="249" /></a></p>
-Como gran entusiasta de la línea comandos, este truco me gustó mucho:
-<pre class="brush:bash">dig +short txt.wp.dg.cx</pre>
-Nos devuelve el registro TXT de los servidores DNS de la <a href="http://www.wikipedia.org/">Wikipedia</a>. Además del texto, también se incluye el link a la entrada del artículo. Por ejemplo:
-<pre class="brush:bash">$ dig +short txt hacking.wp.dg.cx
-"Hacking may refer to: A form of the verb hack, Computer security hacking where someone attempts to defeat or exploit the security capabilities of a computer system, A casual form of horse-riding, see Equestrianism, Illegal taxicab operation, The act of jo" "ke thievery, The name of a specific Erbherrschaft (hereditary Lordship), Raising a bird of prey in an artificial nest, A... http://a.vu/w:Hacking"</pre>
-Para facilitarnos la vida podemos crearnos un script.
-Otras opciones:
-<pre class="brush:bash">mwiki () { blah=`echo $@ | sed -e 's/ /_/g'`; dig +short txt $blah.wp.dg.cx; }</pre>
-<pre class="brush:bash">mwiki() { dig +short txt "$*".wp.dg.cx; }</pre>
-<pre class="brush:bash">nslookup -q=txt .wp.dg.cx</pre>
-<pre class="brush:bash">mwiki () { dig +short txt `echo $*|sed 's|  *|_|g'`.wp.dg.cx; }</pre>
-En todos los casos se usa el comando dig o nslookup, comandos típicos para hacer consultas a servidores DNS.
-<p><a href="http://www.commandlinefu.com/commands/view/2829/query-wikipedia-via-console-over-dns">Enlace original</a>. Visto <a href="http://onethingwell.org/post/2858158431/wikipedia-cli">aquí</a>.</p></div></header>
-            </div>
-            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
-                
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-calendar"></i>Feb 22, 2011</span>
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-folder"></i>
-                    <div class="justify-end"><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Trucos</span><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Linux</span></div>
-                </span></footer>
-        </div></div>
-    <a href="/2011/02/22/consulta-la-wikipedia-desde-la-linea-de-comandos-a-traves-de-dns/" class="absolute inset-0 z-0" aria-label="Read more aboutConsulta la Wikipedia desde la línea de comandos a través de DNS"></a>
 </article>
 
 
@@ -14218,6 +14209,13 @@ En todos los casos se usa el comando dig o nslookup, comandos típicos para hace
   <ul class="space-y-2 text-sm">
     
     <li class="line-clamp-1">
+      <a href="/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3D Cyberhades Podcast: A USB regalado no le mires el Kernel
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
       <a href="/2026/11/28/0x3c-cyberhades-podcast-rafa-no-te-lleves-el-cybertruck-que-se-descongela-el-pavo/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x3C Cyberhades Podcast: ¡Rafa, no te lleves el Cybertruck, que se descongela el pavo!
@@ -14277,13 +14275,6 @@ En todos los casos se usa el comando dig o nslookup, comandos típicos para hace
       <a href="/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386
-      </a>
-    </li>
-    
-    <li class="line-clamp-1">
-      <a href="/2026/09/26/0x33-cyberhades-podcast-un-a%C3%B1o-de-podcast-y-ning%C3%BAn-patrocinador-de-disquetes-de-3-1-2-todav%C3%ADa/"
-        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-        0x33 Cyberhades Podcast: Un año de podcast y ningún patrocinador de disquetes de 3 1/2 todavía
       </a>
     </li>
     
@@ -14367,7 +14358,7 @@ En todos los casos se usa el comando dig o nslookup, comandos típicos para hace
     
     <a href="/categories/cyberhades-podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
         border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-      Cyberhades-Podcast  (43) 
+      Cyberhades-Podcast  (44) 
     </a>
     
     <a href="/categories/cyberlab" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
