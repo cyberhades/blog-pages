@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>PKCS#11 on Cyberhades</title>
-		<link>https://www.cyberhades.com/tags/pkcs%2311/</link>
+		<link>https://www.cyberhades.com/tags/pkcs11/</link>
 		<description>Recent content in PKCS#11 on Cyberhades</description>
 		<generator>Hugo</generator>
 		<language>es</language>
@@ -12,7 +12,7 @@
 		
 			<lastBuildDate>Thu, 05 Aug 2010 16:20:56 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.cyberhades.com/tags/pkcs%2311/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.cyberhades.com/tags/pkcs11/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>eDNI en Ubuntu 10.04 (Lucid Lynx)</title>
 				<link>https://www.cyberhades.com/2010/08/05/edni-en-ubuntu-10-04-lucid-lynx/</link>

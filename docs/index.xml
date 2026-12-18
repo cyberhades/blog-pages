@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Thu, 03 Dec 2026 01:00:42 -0500</lastBuildDate>
+			<lastBuildDate>Thu, 17 Dec 2026 01:00:42 -0500</lastBuildDate>
 		
 			<atom:link href="https://www.cyberhades.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>0x3E Cyberhades Podcast: Hola otra vez IA ¿qué ase?: anda toma un tetris y no me ataques</title>
+				<link>https://www.cyberhades.com/2026/12/17/0x3e-cyberhades-podcast-hola-otra-vez-ia-qu%C3%A9-ase-anda-toma-un-tetris-y-no-me-ataques/</link>
+				<pubDate>Thu, 17 Dec 2026 01:00:42 -0500</pubDate>
+				<guid>https://www.cyberhades.com/2026/12/17/0x3e-cyberhades-podcast-hola-otra-vez-ia-qu%C3%A9-ase-anda-toma-un-tetris-y-no-me-ataques/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0x3EC-header.png&#34; alt=&#34;Cyberhades Podcast&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;En este episodio hablamos de cómo los agentes atacantes se pusieron a jugar con los videojuegos que les dejaron como señuelo. En pruebas atribuidas a Tracebit completaron un 21 % menos de objetivos; algunos esquivaron la trampa. Si la IA generase ejecutables sin código fuente, ¿qué revisaríamos antes de instalarlos y qué quedaría del software libre? Corregir fallos con IA parece encontrar menos resistencia, pero comprobar falsas alarmas sigue dando trabajo. También miramos demos que prometen deducir PIN por movimientos y escritura por vibraciones, sin precisión acreditada. Las filtraciones en bancos nos recuerda cuánto gana una llamada fraudulenta si quien llama sabe nuestro nombre, DNI y teléfono. Las imágenes de un blog dejaron de cargar durante partidos y atribuimos el fallo a los bloqueos de LaLiga y contamos cómo un proxy devolvió el acceso.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>0x3D Cyberhades Podcast: A USB regalado no le mires el Kernel</title>
 				<link>https://www.cyberhades.com/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/</link>
@@ -75,13 +82,6 @@
 				<pubDate>Sat, 10 Oct 2026 01:00:42 -0500</pubDate>
 				<guid>https://www.cyberhades.com/2026/10/10/0x35-cyberhades-podcast-la-ia-resuelve-700-teoremas-y-deja-un-readme-que-dice-no-pregunt%C3%A9is-c%C3%B3mo/</guid>
 				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0x35C-header.png&#34; alt=&#34;Cyberhades Podcast&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Esta semana recordamos cómo era comprar videojuegos en 1993, recuperamos un Altair 8800 ejecutando Star Trek desde un casete y repasamos la historia de WordStar, Lotus 1-2-3 y Clipper. Hablamos de Margaret Hamilton y del software del programa Apolo, de los videojuegos en VHS y de la eterna obsesión por ejecutar Doom en cualquier dispositivo.&lt;/p&gt;&#xA;&lt;p&gt;También comentamos los modelos de Mistral y Qwen, las marcas de agua de OpenAI, los avances y las controversias de la IA aplicada a las matemáticas y los riesgos de los agentes autónomos. Repasamos las últimas noticias de ciberseguridad, la reducción de validez de los certificados de Let&amp;rsquo;s Encrypt, el aumento del precio de la memoria, la posibilidad de instalar GPU en cargadores eléctricos y los planes de Apple para el hogar. Y terminamos con una curiosidad: sensores de puertas que aprovechan la piel del ajo.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>0x34 Cyberhades Podcast: Un mojón para la IA, yo programo en C en un 386</title>
-				<link>https://www.cyberhades.com/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/</link>
-				<pubDate>Sat, 03 Oct 2026 01:00:42 -0500</pubDate>
-				<guid>https://www.cyberhades.com/2026/10/03/0x34-cyberhades-podcast-un-moj%C3%B3n-para-la-ia-yo-programo-en-c-en-un-386/</guid>
-				<description>&lt;p&gt;&lt;img src=&#34;https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/0x34C-header.png&#34; alt=&#34;Cyberhades Podcast&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Vaya episodio hoy, empezamos con el Dev-Day de OpenAI, los costes y límites de la IA y las opciones locales con Exo y Cascadia. También comentamos GLM-5.3, la presunta publicación de 53 imágenes por agentes y los matices del ataque a firmas RSA y mucho más.&lt;/p&gt;&#xA;&lt;p&gt;Luego nos entra la vena retro y hablamos del NewBrain y aprender C en un 386 en 2026. Luego pasamos a IDA Pro, PS5 y el futuro de programar con IA. Recuperamos casetes con listado de BASIC en la carátula, GNU, el fracaso de la red social de Google Orkut y los libros de Dyson (Turing´s Cathetral) y Stoll (The Cuckoo&amp;rsquo;s Egg), con espacio para otro de esos juegos en papel, documentos en audio pero sin resumir y las peripecias consulares de Rafa (que ya no sabe si es español o no). Y por supuesto, más noticias de IA y Ciberseguridad.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

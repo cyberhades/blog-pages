@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Visual C# on Cyberhades</title>
-		<link>https://www.cyberhades.com/tags/visual-c%23/</link>
+		<link>https://www.cyberhades.com/tags/visual-c/</link>
 		<description>Recent content in Visual C# on Cyberhades</description>
 		<generator>Hugo</generator>
 		<language>es</language>
@@ -12,7 +12,7 @@
 		
 			<lastBuildDate>Mon, 21 Sep 2009 13:55:43 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.cyberhades.com/tags/visual-c%23/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.cyberhades.com/tags/visual-c/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Diseña tus propios videojuegos para Windows, Zune y XBOX 360 con Microsoft XNA</title>
 				<link>https://www.cyberhades.com/2009/09/21/disena-tus-propios-videojuegos-para-windows-zune-y-xbox-360-con-microsoft-xna/</link>
