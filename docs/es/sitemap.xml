@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.cyberhades.com/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <loc>https://www.cyberhades.com/2026/12/17/0x3e-cyberhades-podcast-hola-otra-vez-ia-qu%C3%A9-ase-anda-toma-un-tetris-y-no-me-ataques/</loc>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
   </url><url>
     <loc>https://www.cyberhades.com/author/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -19,7 +19,7 @@
                 />
   </url><url>
     <loc>https://www.cyberhades.com/categories/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -32,7 +32,7 @@
                 />
   </url><url>
     <loc>https://www.cyberhades.com/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -45,16 +45,16 @@
                 />
   </url><url>
     <loc>https://www.cyberhades.com/tags/cyberhades/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
   </url><url>
     <loc>https://www.cyberhades.com/categories/cyberhades-podcast/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
   </url><url>
     <loc>https://www.cyberhades.com/tags/podcast/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
   </url><url>
     <loc>https://www.cyberhades.com/post/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -67,7 +67,7 @@
                 />
   </url><url>
     <loc>https://www.cyberhades.com/tags/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -80,7 +80,7 @@
                 />
   </url><url>
     <loc>https://www.cyberhades.com/author/tuxotron/</loc>
-    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
+    <lastmod>2026-12-17T01:00:42-05:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -91,6 +91,9 @@
                 hreflang="en"
                 href="https://www.cyberhades.com/en/author/tuxotron/"
                 />
+  </url><url>
+    <loc>https://www.cyberhades.com/2026/12/03/0x3d-cyberhades-podcast-a-usb-regalado-no-le-mires-el-kernel/</loc>
+    <lastmod>2026-12-03T01:00:42-05:00</lastmod>
   </url><url>
     <loc>https://www.cyberhades.com/2026/11/28/0x3c-cyberhades-podcast-rafa-no-te-lleves-el-cybertruck-que-se-descongela-el-pavo/</loc>
     <lastmod>2026-11-28T01:00:42-05:00</lastmod>
@@ -31387,7 +31390,7 @@
     <loc>https://www.cyberhades.com/tags/modulo/</loc>
     <lastmod>2010-08-05T16:20:56+00:00</lastmod>
   </url><url>
-    <loc>https://www.cyberhades.com/tags/pkcs%2311/</loc>
+    <loc>https://www.cyberhades.com/tags/pkcs11/</loc>
     <lastmod>2010-08-05T16:20:56+00:00</lastmod>
   </url><url>
     <loc>https://www.cyberhades.com/tags/black-hat-2010/</loc>
@@ -41572,7 +41575,7 @@
     <loc>https://www.cyberhades.com/2009/09/21/disena-tus-propios-videojuegos-para-windows-zune-y-xbox-360-con-microsoft-xna/</loc>
     <lastmod>2009-09-21T13:55:43+00:00</lastmod>
   </url><url>
-    <loc>https://www.cyberhades.com/tags/visual-c%23/</loc>
+    <loc>https://www.cyberhades.com/tags/visual-c/</loc>
     <lastmod>2009-09-21T13:55:43+00:00</lastmod>
   </url><url>
     <loc>https://www.cyberhades.com/tags/xna/</loc>
