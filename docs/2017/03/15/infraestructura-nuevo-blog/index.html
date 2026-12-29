@@ -227,12 +227,12 @@ En nuestro caso usamos Nginx como servidor web (Hugo dispone de su propio servid
 <li>Recoger los cambios de gitlab.com.</li>
 <li>Generación del sitio web.</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cd $WORKSPACE
-</span></span><span style="display:flex;"><span>hugo --config<span style="color:#f92672">=</span>config-prod.toml
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>cd $WORKSPACE
+</span></span><span style="display:flex"><span>hugo --config<span style="color:#f92672">=</span>config-prod.toml
 </span></span></code></pre></div><ol start="3">
 <li>Generación de una imagen Docker con el contenido del sitio que acabamos de generar. La imagen está etiquetada con el número del <em>build</em> de Jenkins. Esto nos permite fácilmente hacer un <em>rollback</em> del blog en caso que la publicación del mismo tenga algíun problema.</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>docker image build -t cyberhades/blog:$BUILD_NUMBER .
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>docker image build -t cyberhades/blog:$BUILD_NUMBER .
 </span></span></code></pre></div><ol start="4">
 <li>La imagen Docker que acabamos de crear se manda a 
 <a href="https://hub.docker.com/"
@@ -242,21 +242,21 @@ En nuestro caso usamos Nginx como servidor web (Hugo dispone de su propio servid
    Docker Hub
 </a>.</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>docker push cyberhades/blog:$BUILD_NUMBER
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>docker push cyberhades/blog:$BUILD_NUMBER
 </span></span></code></pre></div><ol start="5">
 <li>Jenkins se conecta al servidor (Digital Ocean)</li>
 <li>Se descarga la imagen que acabamos de subir desde Docker Hub</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>docker pull cyberhades/blog:$BUILD_NUMBER
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>docker pull cyberhades/blog:$BUILD_NUMBER
 </span></span></code></pre></div><ol start="7">
 <li>Para el contenedor actual que corre el blog y lo borra</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>docker container stop blog-container
-</span></span><span style="display:flex;"><span>docker container rm blog-container
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>docker container stop blog-container
+</span></span><span style="display:flex"><span>docker container rm blog-container
 </span></span></code></pre></div><ol start="8">
 <li>Crea un contenedor nuevo con la imagen que nos hemos descargado</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>docker container run --name blog-container --restart<span style="color:#f92672">=</span>always -d -p 1313:80 cyberhades/blog:$BUILD_NUMBER
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>docker container run --name blog-container --restart<span style="color:#f92672">=</span>always -d -p 1313:80 cyberhades/blog:$BUILD_NUMBER
 </span></span></code></pre></div></li>
 </ul>
 <p>Todo el proceso de despligue tarda unos 17 minutos y todo está automatizado a través de un servidor privado (Ubuntu server, Intel i7 quad core, 8Gb RAM y SSD) con Jenkins.</p>
@@ -288,7 +288,7 @@ Los comentarios están integrado con
         <a href="/tags/cyberhades/"
            class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
         border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-        CyberHades
+        Cyberhades
       </a>
         <a href="/tags/wordpress/"
            class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
