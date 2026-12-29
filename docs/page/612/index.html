@@ -16,7 +16,7 @@ dir="ltr">
   localStorage.theme === "dark" ||
     (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
 );
-</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous">	<meta name="generator" content="Hugo 0.172.3">
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous">	<meta name="generator" content="Hugo 0.173.2">
 </head>
 
 <body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
@@ -12575,10 +12575,68 @@ dir="ltr">
   
     
   
+    
+  
 
 <div class="text-sm text-gray-700 dark:text-gray-300">
   
 </div>
+
+<article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Core Wars</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p><a href="http://bp3.blogger.com/_KIHzJgNGZN0/R3bf_Xi6T9I/AAAAAAAAAeA/WPqqqzyavj4/s1600-h/corewars.gif"><img id="BLOGGER_PHOTO_ID_5149549503689936850" style="DISPLAY: block; MARGIN: 0px auto 10px; CURSOR: hand; TEXT-ALIGN: center" src="http://bp3.blogger.com/_KIHzJgNGZN0/R3bf_Xi6T9I/AAAAAAAAAeA/WPqqqzyavj4/s320/corewars.gif" border="0" alt="" /></a></p>
+<div>Las "<a href="http://es.wikipedia.org/wiki/Core_War">Core Wars</a>" (ó RedCode) son programas escritos en una variante propia de <a href="http://es.wikipedia.org/wiki/Ensamblador">ensamblador</a>, donde luchan por ocupar la mayor parte de la memoria para así, eliminar al programa oponente. Se habló por primera vez de las CoreWars en un artículo de la revista "<a href="http://www.corewars.org/sciam/">Investigación y Ciencia</a>" de 1988, por A.K. Dewdney (en el enlace puedes ver el artículo original en inglés).</div>
+<div><em><span style="color: #666666;">( DEWDNEY, A. K. Artículo: JUEGOS DE ORDENADOR, en: Investigación y Ciencia. No. 145, 1988. )</span></em></div>
+<div>Para nosotros tiene mucho atractivo desde hace tiempo, DuenD y yo hemos pasado algunas horas haciendo programitas y simulando batallas usando el <a href="http://www.corewar.info/emulator.htm">MARS</a> (programa que simula el campo de batalla, si pulsas en el enlace verás varias páginas donde descargarlo).</div>
+<div>Es todo un simulador de <a href="http://es.wikipedia.org/wiki/Vida_artificial">vida artificial</a>, ya que una vez creado el código y ejecutado, tienes que programarlo lo mejor posible para que sobreviva dentro del campo de batalla haciendo varias operaciones, como reproducirse, saltar entre posiciones, eliminarse, etc ... sin ninguna acción exterior. Ni que decir tiene que también son una especie de "virus" ... en un entorno controlado.</div>
+<div>Antes de nada, vamos a ver un poco como es el campo de batalla. Los programas no saben donde termina/empieza la memoria MARS. La posición de memoria "0" no es la primera, es donde está el código del programa, la siguiente será la "1", la "-1" <span style="color: #000000;">será una</span> posición atrás, etc ... La unidad básica de cada posición de memoria (o sea el contenido) es una instrucción (p.e.: <strong><span style="color: #000066;">MOV 0 1</span></strong> ). En el ejemplo, la instrucción consta de una operación (<span style="color: #000066;"><strong>MOV</strong></span>), una dirección de origen (<strong><span style="color: #000066;">0</span></strong>) y una de destino (<strong><span style="color: #000066;">1</span></strong>). En el ejemplo, <strong><span style="color: #000066;">MOV 0 1</span></strong> copiaría el contenido de la posición de memoria "<strong><span style="color: #000066;">0</span></strong>", en este caso "<span style="color: #000066;"><strong>MOV 0 1</strong></span>" a la posición "<strong><span style="color: #000066;">1</span></strong>", o sea, la siguiente posición, resumiendo, esta instrucción se copia a sí misma de una posición a otra en cada ejecución del programa. Y hablando de ejecución, MARS ejecuta sólo una instrucción DE CADA PROGRAMA en cada ciclo. Por ejemplo, si el programa A tiene una sola instrucción y el programa B tiene 3 instrucciones este sería el proceso de ejecución:</div>
+<div><span style="color: #006600;">Ciclo 1: Instrucción 1 PROGRAMA A</span></div>
+<div>Ciclo 2: Instrucción 1 PROGRAMA B</div>
+<div><span style="color: #006600;">Ciclo 3: Instrucción 1 PROGRAMA A</span></div>
+<div>Ciclo 4: Instrucción 2 PROGRAMA B</div>
+<div><span style="color: #006600;">Ciclo 5: Instrucción 1 PROGRAMA A</span></div>
+<div>Ciclo 6: Instrucción 3 PROGRAMA B</div>
+<div>Vamos a ver un ejemplo de programa "CoreWar" (por cierto, a los programas se les suele llamar "guerreros"):</div>
+<div><em><span style="color: #006600;">Guerrero "Trasgo" ó "Imp" (creo) (el más básico de todos):</span></em></div>
+<div>MOV 0 1</div>
+<div>Así de simple, es el de antes, simplemente se irá copiando en cada posición consecutiva de memoria hasta que logre eliminar al programa contrario.</div>
+<div>´</div>
+<div><em><span style="color: #006600;">Guerrero "Enano" ó "Dwarf":</span></em></div>
+<div><em></em></div>
+<div>ADD #4, 3</div>
+<div>MOV 2, @2</div>
+<div>JMP -2</div>
+<div>DAT #0, #0</div>
+<div>Este ya es más complejo, sólo comentar que cuando un número lleva delante el # quiere decir que hace referencia al número en sí, no al contenido de la dirección. En el ejemplo, ADD #4 , 3 implica sumar el número 4 al contenido de la posición de memoria 3, en nuestro caso al ser un DAT #0, #0 (DAT asigna el valor 0 al contenido de la misma posición de memoria), quedaría como DAT #0, #4 ... es un poco complejo al principio pero puedes ver una buena explicación en:</div>
+<div><a href="http://vyznev.net/corewar/guide.html">http://vyznev.net/corewar/guide.html</a></div>
+<div>Voy a ver si pico a DuenD y a NOP para jugar de nuevo a las Core y publicaremos nuestros guerreros y nuestros resultados.</div>
+<div>Sólo pretendo dar una pequeña guía de iniciación con este artículo, si el tema os parece interesante no dudéis en mandarnos un email o escribir algún comentario para ampliar el tema.</div>
+<div class="blogger-post-footer">www.cyberhades.com</div></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Dec 30, 2007</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Historia</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Retrocomputer</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">virus</span><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Ciencia</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2007/12/30/core-wars/" class="absolute inset-0 z-0" aria-label="Read more aboutCore Wars"></a>
+</article>
+
+
 
 <article class="group relative">
     <div
@@ -12918,36 +12976,6 @@ Luego sólo teneis que entrar en vuestro router y cambiar este parametro por el 
                 </span></footer>
         </div></div>
     <a href="/2007/12/16/dos-retrojuegos-miticos-version-pc-y-gratuitos/" class="absolute inset-0 z-0" aria-label="Read more aboutDos retrojuegos míticos, versión PC y gratuitos"></a>
-</article>
-
-
-
-<article class="group relative">
-    <div
-        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
-        <div id="content" class="flex flex-col justify-between">
-            <div>
-                <header class="mb-2">
-                    <div class="flex items-center justify-between">
-                         
-                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Tocando los bowlings</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><p>Via <a href="http://www.carlosblanco.com/">Carlos Blanco</a>, vemos una interesante forma de tocarlos en el reino animal.</p>
-<p><object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" width="400" height="345" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0"><param name="src" value="http://www.metacafe.com/fplayer/924473/how_do_a_kitten_peeve_a_dog___very_funny.swf" /><param name="wmode" value="transparent" /><embed type="application/x-shockwave-flash" width="400" height="345" src="http://www.metacafe.com/fplayer/924473/how_do_a_kitten_peeve_a_dog___very_funny.swf" wmode="transparent"></embed></object>
-<span style="font-size: xx-small;">
-<a href="http://www.metacafe.com/watch/924473/how_do_a_kitten_peeve_a_dog_very_funny/">How Do A Kitten Peeve A Dog ? Very Funny - video powered by Metacafe</a></span></p>
-<div class="blogger-post-footer">www.cyberhades.com</div></div></header>
-            </div>
-            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
-                
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-calendar"></i>Dec 16, 2007</span>
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-folder"></i>
-                    <div class="justify-end"><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Humor</span></div>
-                </span></footer>
-        </div></div>
-    <a href="/2007/12/16/tocando-los-bowlings/" class="absolute inset-0 z-0" aria-label="Read more aboutTocando los bowlings"></a>
 </article>
 
 
@@ -14283,6 +14311,13 @@ Luego sólo teneis que entrar en vuestro router y cambiar este parametro por el 
   <ul class="space-y-2 text-sm">
     
     <li class="line-clamp-1">
+      <a href="/2026/12/29/0x3f-cyberhades-podcast-ni%C3%B1o-baja-el-macintosh-de-la-chimenea-que-no-cabe-papa-noel/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3F Cyberhades Podcast: ¡Niño, baja el Macintosh de la chimenea que no cabe Papa Noel!
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
       <a href="/2026/12/17/0x3e-cyberhades-podcast-hola-otra-vez-ia-qu%C3%A9-ase-anda-toma-un-tetris-y-no-me-ataques/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x3E Cyberhades Podcast: Hola otra vez IA ¿qué ase?: anda toma un tetris y no me ataques
@@ -14342,13 +14377,6 @@ Luego sólo teneis que entrar en vuestro router y cambiar este parametro por el 
       <a href="/2026/10/17/0x36-cyberhades-podcast-mira-mam%C3%A1-un-coche-volando-.../"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x36 Cyberhades Podcast: Mira mamá un coche volando ...
-      </a>
-    </li>
-    
-    <li class="line-clamp-1">
-      <a href="/2026/10/10/0x35-cyberhades-podcast-la-ia-resuelve-700-teoremas-y-deja-un-readme-que-dice-no-pregunt%C3%A9is-c%C3%B3mo/"
-        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-        0x35 Cyberhades Podcast: La IA resuelve 700 teoremas y deja un README que dice: No preguntéis cómo
       </a>
     </li>
     
@@ -14432,7 +14460,7 @@ Luego sólo teneis que entrar en vuestro router y cambiar este parametro por el 
     
     <a href="/categories/cyberhades-podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
         border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-      Cyberhades-Podcast  (45) 
+      Cyberhades-Podcast  (46) 
     </a>
     
     <a href="/categories/cyberlab" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 

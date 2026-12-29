@@ -184,32 +184,32 @@ dir="ltr">
 <h2 id="what-spiffe-and-spire-provide">What SPIFFE and SPIRE Provide</h2>
 <p>SPIFFE—the <strong>Secure Production Identity Framework for Everyone</strong>—approaches the problem from a slightly different direction. SPIFFE starts by defining what a workload identity looks like.</p>
 <p>That identity is represented by a SPIFFE ID:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>spiffe://example.org/payments/backend
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>spiffe://example.org/payments/backend
 </span></span></code></pre></div><p>SPIFFE then defines credentials called <strong>SVIDs—SPIFFE Verifiable Identity Documents</strong>—that allow a workload to prove that identity.</p>
 <p>One common form is an X.509 certificate called an X509-SVID. JWT-SVID is also supported.</p>
 <p>SPIRE is an implementation of the SPIFFE specifications. It performs functions such as workload and node attestation, issuing SVIDs, rotating credentials, and distributing trust bundles.</p>
 <p>A simplified SPIRE architecture looks like this:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>                 SPIRE Server
-</span></span><span style="display:flex;"><span>                      │
-</span></span><span style="display:flex;"><span>                Identity Policy
-</span></span><span style="display:flex;"><span>                      │
-</span></span><span style="display:flex;"><span>                 Trust Bundle
-</span></span><span style="display:flex;"><span>                      │
-</span></span><span style="display:flex;"><span>                      ▼
-</span></span><span style="display:flex;"><span>                 SPIRE Agent
-</span></span><span style="display:flex;"><span>                      │
-</span></span><span style="display:flex;"><span>              Workload Attestation
-</span></span><span style="display:flex;"><span>                      │
-</span></span><span style="display:flex;"><span>                      ▼
-</span></span><span style="display:flex;"><span>                Workload API
-</span></span><span style="display:flex;"><span>                      │
-</span></span><span style="display:flex;"><span>             ┌────────┴────────┐
-</span></span><span style="display:flex;"><span>             │                 │
-</span></span><span style="display:flex;"><span>         X509-SVID        Trust Bundle
-</span></span><span style="display:flex;"><span>             │                 │
-</span></span><span style="display:flex;"><span>             └────────┬────────┘
-</span></span><span style="display:flex;"><span>                      ▼
-</span></span><span style="display:flex;"><span>                   Workload
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>                 SPIRE Server
+</span></span><span style="display:flex"><span>                      │
+</span></span><span style="display:flex"><span>                Identity Policy
+</span></span><span style="display:flex"><span>                      │
+</span></span><span style="display:flex"><span>                 Trust Bundle
+</span></span><span style="display:flex"><span>                      │
+</span></span><span style="display:flex"><span>                      ▼
+</span></span><span style="display:flex"><span>                 SPIRE Agent
+</span></span><span style="display:flex"><span>                      │
+</span></span><span style="display:flex"><span>              Workload Attestation
+</span></span><span style="display:flex"><span>                      │
+</span></span><span style="display:flex"><span>                      ▼
+</span></span><span style="display:flex"><span>                Workload API
+</span></span><span style="display:flex"><span>                      │
+</span></span><span style="display:flex"><span>             ┌────────┴────────┐
+</span></span><span style="display:flex"><span>             │                 │
+</span></span><span style="display:flex"><span>         X509-SVID        Trust Bundle
+</span></span><span style="display:flex"><span>             │                 │
+</span></span><span style="display:flex"><span>             └────────┬────────┘
+</span></span><span style="display:flex"><span>                      ▼
+</span></span><span style="display:flex"><span>                   Workload
 </span></span></code></pre></div><p>Looking at these two architectures side by side, the overlap becomes obvious.</p>
 <h2 id="where-kubernetes-and-spiffe-overlap">Where Kubernetes and SPIFFE Overlap</h2>
 <p>Both systems recognize the same fundamental problem: workloads need a secure way to establish their identity without relying on long-lived secrets. Both can provide short-lived X.509 certificates, support automatic credential rotation, provide mechanisms for distributing the CA certificates workloads need to establish trust, and both can ultimately support mutual TLS between workloads.</p>
@@ -260,23 +260,23 @@ dir="ltr">
 <p>The biggest difference is that <strong>SPIFFE defines identity semantics. Kubernetes does not.</strong></p>
 <p>Kubernetes provides a mechanism for requesting a certificate, but it deliberately leaves much of the meaning of that certificate to the signer.</p>
 <p>A signer could issue:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>CN=payments-backend
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>CN=payments-backend
 </span></span></code></pre></div><p>or:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>DNS:backend.payments.svc.cluster.local
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>DNS:backend.payments.svc.cluster.local
 </span></span></code></pre></div><p>or:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>URI:spiffe://example.org/payments/backend
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>URI:spiffe://example.org/payments/backend
 </span></span></code></pre></div><p>All three are possible approaches.</p>
 <p>SPIFFE, on the other hand, explicitly defines the workload identity:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>URI:spiffe://example.org/payments/backend
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>URI:spiffe://example.org/payments/backend
 </span></span></code></pre></div><p>That identity can remain meaningful regardless of how or where the workload happens to run.</p>
 <p><strong>Kubernetes Pod Certificates are Kubernetes-specific.</strong></p>
 <p>SPIFFE is not.</p>
 <p>SPIFFE identities can represent workloads running on:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>Kubernetes
-</span></span><span style="display:flex;"><span>Virtual machines
-</span></span><span style="display:flex;"><span>Bare metal
-</span></span><span style="display:flex;"><span>Cloud platforms
-</span></span><span style="display:flex;"><span>Edge systems
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>Kubernetes
+</span></span><span style="display:flex"><span>Virtual machines
+</span></span><span style="display:flex"><span>Bare metal
+</span></span><span style="display:flex"><span>Cloud platforms
+</span></span><span style="display:flex"><span>Edge systems
 </span></span></code></pre></div><p>That makes SPIFFE useful as an identity layer across heterogeneous infrastructure. Kubernetes Pod Certificates naturally stop at the Kubernetes boundary.</p>
 <h2 id="attestation">Attestation</h2>
 <p>SPIRE also has an explicit concept of <strong>attestation</strong>.</p>
@@ -294,11 +294,11 @@ dir="ltr">
 <h2 id="federation">Federation</h2>
 <p>SPIFFE also defines a model for establishing trust between different <strong>trust domains</strong>.</p>
 <p>For example:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>spiffe://production.example.com
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>            ↕
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>spiffe://partner.example.net
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>spiffe://production.example.com
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>            ↕
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>spiffe://partner.example.net
 </span></span></code></pre></div><p>Those environments can exchange trust bundles and establish policies for authenticating identities belonging to another trust domain.</p>
 <p>Kubernetes ClusterTrustBundles provide the mechanism needed to distribute CA certificates, which is an important building block, but Kubernetes doesn&rsquo;t define the broader identity or federation semantics around those trust relationships.</p>
 <h2 id="final-thoughts">Final thoughts</h2>

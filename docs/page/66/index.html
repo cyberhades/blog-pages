@@ -16,7 +16,7 @@ dir="ltr">
   localStorage.theme === "dark" ||
     (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
 );
-</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous">	<meta name="generator" content="Hugo 0.172.3">
+</script><link rel="stylesheet" href="/css/main.4e68883875665cc5076838c44eea5d2f9b7b41d7b94c4453810bd36a2d5986d0.css" integrity="sha256-TmiIOHVmXMUHaDjETupdL5t7Qde5TERTgQvTai1ZhtA=" crossorigin="anonymous">	<meta name="generator" content="Hugo 0.173.2">
 </head>
 
 <body class="flex flex-col text-gray-900 dark:text-white bg-white dark:bg-gray-900"><header class="w-full sticky top-0 z-50 bg-gray-100 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
@@ -12575,10 +12575,42 @@ dir="ltr">
   
     
   
+    
+  
 
 <div class="text-sm text-gray-700 dark:text-gray-300">
   
 </div>
+
+<article class="group relative">
+    <div
+        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
+        <div id="content" class="flex flex-col justify-between">
+            <div>
+                <header class="mb-2">
+                    <div class="flex items-center justify-between">
+                         
+                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Guía de fortificación y seguridad de servidores web Apache</h2>
+                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="securing_apache.gif, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/securing_apachegif_10384703325_o_opt.png">
+<img class="aligncenter" alt="securing_apache.gif" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/securing_apachegif_10384703325_o_opt.png" width="400" height="282" /></a>
+<p>De acuerdo con <a href="http://news.netcraft.com/archives/2013/10/02/october-2013-web-server-survey.html">Netcraft</a>, a día de hoy Apache sigue siendo el rey en servidores web y por lo tanto el más usado a través de internet.</p>
+<p>Es por ello, que también sea seguramente el más atacado por la cuota de mercado que ocupa. Por lo que tener un servidor Apache bien configurado es una tarea obligatoria para cualquier administrador.</p>
+<p><a href="http://www.chandank.com/webservers/apache/apache-web-server-hardening-security">Esta guía</a> recientemente publicada nos ayuda con esta tarea. Trata desde el filtrado de información, hasta la configuración de los ficheros logs, pasando por la autorización, seguridad en aplicaciones web, configuración de SSL y Mod Security.</p></div></header>
+            </div>
+            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
+                
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-calendar"></i>Oct 20, 2013</span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-folder"></i>
+                    <div class="justify-end"><span
+                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Seguridad</span></div>
+                </span></footer>
+        </div></div>
+    <a href="/2013/10/20/guia-de-fortificacion-y-seguridad-de-servidores-web-apache/" class="absolute inset-0 z-0" aria-label="Read more aboutGuía de fortificación y seguridad de servidores web Apache"></a>
+</article>
+
+
 
 <article class="group relative">
     <div
@@ -12961,46 +12993,6 @@ dir="ltr">
                 </span></footer>
         </div></div>
     <a href="/2013/10/15/quien-sustituira-tu-tarjeta-de-credito-qr-o-nfc/" class="absolute inset-0 z-0" aria-label="Read more about¿Quién sustituirá tu tarjeta de crédito? ¿QR o NFC?"></a>
-</article>
-
-
-
-<article class="group relative">
-    <div
-        class="grid min-h-32 grid-cols-[1fr_auto] gap-4 rounded-md border border-gray-200 bg-white p-4 shadow-sm transition duration-300  dark:border-gray-700 dark:bg-gray-800 group-hover:bg-gray-200 dark:group-hover:bg-gray-500 group-hover:shadow-md">
-        <div id="content" class="flex flex-col justify-between">
-            <div>
-                <header class="mb-2">
-                    <div class="flex items-center justify-between">
-                         
-                        <h2 class="text-lg font-semibold text-gray-900 dark:text-white w-full line-clamp-1">Pong, huevo de pascua en VMWare</h2>
-                    </div><div class="mt-2 line-clamp-2 text-sm text-gray-700 dark:text-gray-300"><a title="Selection_006.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10279703795_o_opt.png">
-<img class="aligncenter" alt="Selection_006.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10279703795_o_opt.png" width="500" height="338" /></a>
-<p>Si usas los productos de VMWare: Fusion, Workstation, Player o vSphere y se te apetece echar una partidita al <a href="http://es.wikipedia.org/wiki/Pong">Pong</a>, esto es lo que tienes que hacer:</p>
-<ol>
-	<li>Crea un fichero vacío (touch disco.img)</li>
-	<li>Arranca una máquina virtual asignando dicho fichero al dispositivo disquetera (floppy)</li>
-</ol>
-Una vez hecho eso tenemos un bonito Pong:
-<a title="Selection_007.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_007png_10279720996_o_opt.png">
-<img class="aligncenter" alt="Selection_007.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_007png_10279720996_o_opt.png" width="500" height="428" /></a>
-<p>Si quieres añadirle un poco de colorido escribe la palabra <em>pride</em></p>
-<a title="Selection_006.png, on Flickr" href="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10279898683_o_opt.png">
-<img class="aligncenter" alt="Selection_006.png" src="https://pub-d73538f472504dc68f15273743d896cd.r2.dev/imagenes/selection_006png_10279898683_o_opt.png" width="500" height="430" /></a>
-<p>Yo sólo lo he probado con la versión Player 6.0.0 y funciona perfectamente.</p></div></header>
-            </div>
-            <footer class="mt-4 flex justify-between text-sm text-gray-600 dark:text-gray-400">
-                
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-calendar"></i>Oct 14, 2013</span>
-                <span class="flex items-center gap-2">
-                    <i class="fas fa-folder"></i>
-                    <div class="justify-end"><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Trucos</span><span
-                            class="rounded-full bg-blue-100 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-800 dark:text-blue-100">Juegos</span></div>
-                </span></footer>
-        </div></div>
-    <a href="/2013/10/14/pong-huevo-de-pascua-en-vmware/" class="absolute inset-0 z-0" aria-label="Read more aboutPong, huevo de pascua en VMWare"></a>
 </article>
 
 
@@ -14336,6 +14328,13 @@ Una vez hecho eso tenemos un bonito Pong:
   <ul class="space-y-2 text-sm">
     
     <li class="line-clamp-1">
+      <a href="/2026/12/29/0x3f-cyberhades-podcast-ni%C3%B1o-baja-el-macintosh-de-la-chimenea-que-no-cabe-papa-noel/"
+        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
+        0x3F Cyberhades Podcast: ¡Niño, baja el Macintosh de la chimenea que no cabe Papa Noel!
+      </a>
+    </li>
+    
+    <li class="line-clamp-1">
       <a href="/2026/12/17/0x3e-cyberhades-podcast-hola-otra-vez-ia-qu%C3%A9-ase-anda-toma-un-tetris-y-no-me-ataques/"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x3E Cyberhades Podcast: Hola otra vez IA ¿qué ase?: anda toma un tetris y no me ataques
@@ -14395,13 +14394,6 @@ Una vez hecho eso tenemos un bonito Pong:
       <a href="/2026/10/17/0x36-cyberhades-podcast-mira-mam%C3%A1-un-coche-volando-.../"
         class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
         0x36 Cyberhades Podcast: Mira mamá un coche volando ...
-      </a>
-    </li>
-    
-    <li class="line-clamp-1">
-      <a href="/2026/10/10/0x35-cyberhades-podcast-la-ia-resuelve-700-teoremas-y-deja-un-readme-que-dice-no-pregunt%C3%A9is-c%C3%B3mo/"
-        class=" hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-        0x35 Cyberhades Podcast: La IA resuelve 700 teoremas y deja un README que dice: No preguntéis cómo
       </a>
     </li>
     
@@ -14485,7 +14477,7 @@ Una vez hecho eso tenemos un bonito Pong:
     
     <a href="/categories/cyberhades-podcast" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
         border hover:border-transparent hover:bg-purple-600 hover:text-white active:bg-purple-700">
-      Cyberhades-Podcast  (45) 
+      Cyberhades-Podcast  (46) 
     </a>
     
     <a href="/categories/cyberlab" class="inline-block px-3 py-1 rounded-full text-xs font-medium transition 
